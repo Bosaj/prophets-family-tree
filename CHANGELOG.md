@@ -8,7 +8,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ### Fixed
 
-- Qur'an du'as on /duas: about half the verses showed the offline message. api.alquran.cloud allows 12 requests a second and refuses the rest with no CORS header. Requests now start 8 a second at most, and a refused one is tried again twice before the offline message (#51).
+- Qur’an du‘as on /duas: about half the verses showed the offline message. api.alquran.cloud allows 12 requests a second and refuses the rest with no CORS header. Requests now start 8 a second at most, and a refused one is tried again twice before the offline message (#51).
 
 ## [2.15.0] — 2026-12-07
 ### Added

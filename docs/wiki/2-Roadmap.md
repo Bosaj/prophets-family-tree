@@ -29,8 +29,8 @@ Shajara follows [Semantic Versioning](https://semver.org/): content corrections 
 | [v2.13.2](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.13.2) | 2026-11-20 | Every page and opened state checked on a phone in four languages; fixes it found |
 | [v2.14.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.14.0) | 2026-11-20 | How to make du‘a and when it is answered; du‘as from the Qur’an; 22 new du‘as; the Prophet’s ﷺ life event by event; four companions |
 | [v2.14.1](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.14.1) | 2026-11-21 | Family cards no longer spill on phones; phone check in the full Chromium engine; wiki up to date |
-| [v2.15.1](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.1) | 2026-12-07 | Qur'an du'as all load on `/duas`: requests to alquran.cloud stay under its 12-a-second limit, and a refused one is tried again (#51) |
 | [v2.15.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.0) | 2026-12-07 | One hadith followed from the Prophet ﷺ to today (`/hadith#road`); timeline to the printed books and today; QuranEnc.com translations with version and footnotes; HadeethEnc.com explanations |
+| [v2.15.1](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.1) | 2026-12-07 | Qur’an du‘as all load on `/duas`: requests to alquran.cloud stay under its 12-a-second limit, and a refused one is tried again (#51) |
 
 There is no v2.1.0: work planned under that number shipped in v2.2.0.
 
