@@ -186,6 +186,14 @@ describe('Qur’an loader', () => {
     expect(p.source).toEqual({ name: 'Isa Garcia', quranEnc: { key: 'spanish_garcia', version: '9.9.9', url: 'https://quranenc.com/es/browse/spanish_garcia/112' } })
   })
 
+  it('lets the live site reach every API the Qur’an sheet uses (CSP connect-src)', async () => {
+    const { readFileSync } = await import('node:fs')
+    const vercel = JSON.parse(readFileSync('vercel.json', 'utf8')) as { headers: { headers: { key: string; value: string }[] }[] }
+    const csp = vercel.headers.flatMap((h) => h.headers).find((h) => h.key === 'Content-Security-Policy')!.value
+    const connect = csp.split(';').find((d) => d.trim().startsWith('connect-src'))!
+    for (const origin of ['https://api.alquran.cloud', 'https://quranenc.com']) expect(connect).toContain(origin)
+  })
+
   it('falls back to the alquran.cloud translation when QuranEnc cannot be reached', async () => {
     const fake = (async (url: string) => {
       if (!url.startsWith('https://api.alquran.cloud')) return new Response('', { status: 503 })
