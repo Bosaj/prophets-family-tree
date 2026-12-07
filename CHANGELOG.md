@@ -4,6 +4,12 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.15.1] — 2026-12-07
+
+### Fixed
+
+- Qur’an du‘as on /duas: about half the verses showed the offline message. api.alquran.cloud allows 12 requests a second and refuses the rest with no CORS header. Requests now start 8 a second at most, and a refused one is tried again twice before the offline message (#51).
+
 ## [2.15.0] — 2026-12-07
 ### Added
 - **From the Prophet ﷺ to your screen** (`/hadith#road`): the first hadith of al-Bukhari followed as a tree. One line for four generations (‘Umar, ‘Alqamah, al-Taymi, Yahya ibn Sa‘id), then ten of Yahya’s students in seven cities, each linked to the places where the six books record his line: Malik (al-Bukhari 54, 5070; Muslim 1907; al-Nasa’i 75), Sufyan ibn ‘Uyaynah (al-Bukhari 1), Sufyan al-Thawri (al-Bukhari 2529; Abu Dawud 2201), Hammad ibn Zayd (al-Bukhari 3898, 6953), ‘Abd al-Wahhab al-Thaqafi (al-Bukhari 6689; al-Tirmidhi 1647), al-Layth ibn Sa‘d and Yazid ibn Harun (Ibn Majah 4227), Ibn al-Mubarak (al-Nasa’i 75), Abu Khalid al-Ahmar (al-Nasa’i 3794) and Hafs ibn Ghiyath (Muslim 1907). Every chain was read in the Arabic text of each book.
