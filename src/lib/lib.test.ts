@@ -1,6 +1,6 @@
 import { buildLayout, lineage, relativesOf, type LayoutFilterOptions } from './layout'
 import { parsePath, hrefOf } from './router'
-import { loadPassage } from './quran'
+import { loadPassage, retry, throttle } from './quran'
 import { fold, search } from '../components/Search'
 import { people } from '../data/people'
 
@@ -159,7 +159,7 @@ describe('Qur’an loader', () => {
       )
     }) as typeof fetch
     const p = await loadPassage('96:1', 'en', fake)
-    expect(urls[0]).toBe('https://api.alquran.cloud/v1/surah/96/editions/quran-uthmani,en.sahih?offset=0&limit=1')
+    expect(urls).toContain('https://api.alquran.cloud/v1/surah/96/editions/quran-uthmani,en.sahih?offset=0&limit=1')
     expect(p.ayahs[0]!.arabic).toBe('ٱقْرَأْ بِٱسْمِ رَبِّكَ')
     expect(p.ayahs[0]!.translation).toMatch(/Recite/)
   })
@@ -209,6 +209,71 @@ describe('Qur’an loader', () => {
     const p = await loadPassage('112:2', 'fr', fake)
     expect(p.ayahs[0]!.translation).toBe('Allah, el Eterno')
     expect(p.source).toEqual({ name: 'Muhammad Hamidullah' })
+  })
+})
+
+describe('alquran.cloud rate limit (#51)', () => {
+  afterEach(() => vi.useRealTimers())
+
+  it('starts at most 8 requests in any second, in order, and drops none', async () => {
+    vi.useFakeTimers()
+    const turn = throttle(8)
+    const started: number[] = []
+    const jobs = Array.from({ length: 24 }, (_, i) => turn(async () => started.push(i)))
+    await vi.advanceTimersByTimeAsync(0)
+    expect(started).toHaveLength(8)
+    await vi.advanceTimersByTimeAsync(999)
+    expect(started).toHaveLength(8)
+    await vi.advanceTimersByTimeAsync(1)
+    expect(started).toHaveLength(16)
+    await vi.advanceTimersByTimeAsync(1000)
+    await Promise.all(jobs)
+    expect(started).toEqual(Array.from({ length: 24 }, (_, i) => i))
+  })
+
+  it('tries a failed request again after a wait, then gives up', async () => {
+    vi.useFakeTimers()
+    let calls = 0
+    const flaky = retry(async () => {
+      calls++
+      if (calls < 3) throw new TypeError('Failed to fetch')
+      return 'ok'
+    }, 2, 1100)
+    await vi.advanceTimersByTimeAsync(2200)
+    await expect(flaky).resolves.toBe('ok')
+    expect(calls).toBe(3)
+
+    let tries = 0
+    const dead = retry(async () => {
+      tries++
+      throw new Error('offline')
+    }, 2, 1100)
+    const caught = dead.catch((e: Error) => e.message)
+    await vi.advanceTimersByTimeAsync(2200)
+    expect(await caught).toBe('offline')
+    expect(tries).toBe(3)
+  })
+
+  it('loads a passage when alquran.cloud refuses the first try', async () => {
+    let refused = false
+    const fake = (async (url: string) => {
+      if (!url.startsWith('https://api.alquran.cloud')) return new Response('', { status: 503 })
+      if (!refused) {
+        refused = true
+        throw new TypeError('Failed to fetch')
+      }
+      return new Response(
+        JSON.stringify({
+          data: [
+            { name: 'x', englishName: 'x', ayahs: [{ number: 6224, numberInSurah: 3, text: 'لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ' }] },
+            { name: '', englishName: '', ayahs: [{ number: 6224, numberInSurah: 3, text: 'He neither begets nor is born' }] },
+          ],
+        }),
+      )
+    }) as typeof fetch
+    const p = await loadPassage('112:3', 'en', fake)
+    expect(refused).toBe(true)
+    expect(p.ayahs[0]!.arabic).toBe('لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ')
   })
 })
 

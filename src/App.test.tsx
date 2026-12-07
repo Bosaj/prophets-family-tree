@@ -45,8 +45,9 @@ describe('App', () => {
     const sheet = document.querySelector('dialog[aria-labelledby="verse-title"]') as HTMLDialogElement
     expect(sheet.open).toBe(true)
     // the network is disabled in tests, so the sheet shows its error state instead of hanging
-    expect(await screen.findByText('The verses could not be loaded. Check your connection.')).toBeInTheDocument()
-  })
+    // (after the two alquran.cloud retries, about 2.2 s: issue #51)
+    expect(await screen.findByText('The verses could not be loaded. Check your connection.', {}, { timeout: 5000 })).toBeInTheDocument()
+  }, 15000)
 
   it('shows a not-found page for unknown people', async () => {
     await renderAt('/p/unknown')

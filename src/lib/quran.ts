@@ -53,6 +53,54 @@ function json<T>(fetcher: typeof fetch, url: string): Promise<T> {
   })
 }
 
+const wait = (ms: number) => new Promise<void>((done) => setTimeout(done, ms))
+
+/**
+ * Starts at most `max` jobs in any `windowMs`, in the order they were asked for.
+ * Later jobs wait for their turn; nothing is dropped.
+ */
+export function throttle(max: number, windowMs = 1000) {
+  const starts: number[] = []
+  let turn: Promise<void> = Promise.resolve()
+  return <T>(job: () => Promise<T>): Promise<T> => {
+    const slot = turn.then(async () => {
+      for (;;) {
+        const now = Date.now()
+        while (starts.length && now - starts[0]! >= windowMs) starts.shift()
+        if (starts.length < max) {
+          starts.push(now)
+          return
+        }
+        await wait(starts[0]! + windowMs - now)
+      }
+    })
+    turn = slot
+    return slot.then(job)
+  }
+}
+
+/** Runs `job`; if it fails, waits `delayMs` and tries again, `retries` times at most. */
+export async function retry<T>(job: () => Promise<T>, retries: number, delayMs: number): Promise<T> {
+  for (let left = retries; ; left--) {
+    try {
+      return await job()
+    } catch (e) {
+      if (left <= 0) throw e
+      await wait(delayMs)
+    }
+  }
+}
+
+/**
+ * api.alquran.cloud allows 12 requests a second for each visitor. Above that it answers
+ * 429 with no CORS header, so the browser sees only a network error (issue #51).
+ * /duas asks for 24 passages at once, so requests start 8 a second at most, and a
+ * failed one is tried again after the server's Retry-After (1 s).
+ */
+const alquranTurn = throttle(8)
+const ALQURAN_RETRIES = 2
+const ALQURAN_RETRY_MS = 1100
+
 /** The current version of a QuranEnc translation, read from its list. */
 function quranEncVersion(lang: Lang, key: string, fetcher: typeof fetch): Promise<string> {
   const hit = versions.get(key)
@@ -101,7 +149,7 @@ export function loadPassage(ref: string, lang: Lang, fetcher: typeof fetch = fet
   if (hit) return hit
   const limit = Math.min(p.to - p.a + 1, MAX_AYAHS)
   const url = `https://api.alquran.cloud/v1/surah/${p.s}/editions/quran-uthmani,${TRANSLATION[lang]}?offset=${p.a - 1}&limit=${limit}`
-  const base = json<{ data: ApiEdition[] }>(fetcher, url)
+  const base = retry(() => alquranTurn(() => json<{ data: ApiEdition[] }>(fetcher, url)), ALQURAN_RETRIES, ALQURAN_RETRY_MS)
   const qe = QURANENC[lang]
   const reviewed = qe
     ? Promise.all([
