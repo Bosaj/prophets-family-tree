@@ -8,6 +8,7 @@ import { HISN, type HisnItem } from '../data/hisn'
 import { DUA_ADAB, DUA_TIMES, type AdabPoint } from '../data/duaAdab'
 import { arabicDigits, loadPassage, type Passage } from '../lib/quran'
 import { A, LevelChip, q, RefChip, useOpenVerse } from './ui'
+import { TranslationCredit } from './VerseSheet'
 
 const t = (en: string, fr: string, ar: string, es: string): L4 => ({ en, fr, ar, es })
 
@@ -43,6 +44,7 @@ const UI = {
     'Momentos y estados en los que, según los hadices, la súplica tiene más probabilidad de ser respondida. El día de ‘Arafa está en la página del calendario hiyrí.',
   ),
   verseLoading: t('Loading the verses…', 'Chargement des versets…', 'جارٍ تحميل الآيات…', 'Cargando los versículos…'),
+  notes: t('Translator’s notes', 'Notes du traducteur', 'حواشي الترجمة', 'Notas del traductor'),
   verseOffline: t('The verses load from the Mushaf when you are online.', 'Les versets se chargent depuis le Mushaf quand vous êtes en ligne.', 'تُحمَّل الآيات من المصحف عند الاتصال بالإنترنت.', 'Los versículos se cargan del Mushaf cuando estás en línea.'),
   kicker: t('Supplications of the Prophet ﷺ', 'Invocations du Prophète ﷺ', 'أدعية النبي ﷺ', 'Súplicas del Profeta ﷺ'),
   title: t('What he said at each moment of his life', 'Ce qu’il disait à chaque moment de sa vie', 'ما قاله في كل محطة من حياته', 'Lo que dijo en cada momento de su vida'),
@@ -149,6 +151,15 @@ function QuranDua({ r }: { r: string }) {
           </p>
           <p className="mt-3 text-sm leading-relaxed text-ink-2 sm:text-base" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
             {passage.ayahs.map((a) => a.translation).join(' ')}
+          </p>
+          {passage.ayahs.some((a) => a.footnotes) && (
+            <details className="mt-2 text-xs text-ink-3">
+              <summary className="cursor-pointer select-none">{pick(UI.notes)}</summary>
+              <p className="mt-1.5 whitespace-pre-line leading-relaxed">{passage.ayahs.map((a) => a.footnotes).filter(Boolean).join('\n')}</p>
+            </details>
+          )}
+          <p className="mt-1.5 text-xs text-ink-3">
+            <TranslationCredit source={passage.source} />
           </p>
         </>
       ) : (

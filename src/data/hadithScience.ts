@@ -176,7 +176,106 @@ export const TIMELINE: (HsPoint & { when: L4 })[] = [
     l: 'tradition',
     r: ['book:mawduat'],
   },
+  {
+    id: 'yunini',
+    when: t('Up to the 7th century AH', 'Jusqu’au VIIe siècle H', 'حتى القرن السابع', 'Hasta el siglo VII H'),
+    title: t('Comparing the copies letter by letter', 'Comparer les copies lettre par lettre', 'مقابلة النسخ حرفًا حرفًا', 'Comparar las copias letra por letra'),
+    text: t(
+      'Sahih al-Bukhari reached later generations mainly through al-Firabri (d. 320 AH), who heard it from al-Bukhari, and then through many lines of copies, such as those of Abu Dharr al-Harawi (d. 434) and Karimah al-Marwaziyyah (d. 463), a woman scholar in Makkah from whom many read it. In Damascus, al-Yunini (d. 701) compared these copies letter by letter, with the grammarian Ibn Malik present, and marked every difference between them with a symbol in his own copy.',
+      'Le Sahih d’al-Bukhari est parvenu aux générations suivantes surtout par al-Firabri (m. 320 H), qui l’entendit d’al-Bukhari, puis par de nombreuses lignes de copies, comme celles d’Abu Dharr al-Harawi (m. 434) et de Karima al-Marwaziyya (m. 463), une savante de La Mecque auprès de qui beaucoup l’ont lu. À Damas, al-Yunini (m. 701) compara ces copies lettre par lettre, en présence du grammairien Ibn Malik, et marqua chaque différence entre elles d’un symbole dans sa propre copie.',
+      'وصل صحيح البخاري إلى من بعده أساسًا من طريق الفربري (ت 320هـ) الذي سمعه من البخاري، ثم بروايات كثيرة، منها رواية أبي ذر الهروي (ت 434هـ) ورواية كريمة المروزية (ت 463هـ)، وهي عالمة بمكة قرأه عليها كثيرون. وفي دمشق قابل اليونيني (ت 701هـ) هذه الروايات حرفًا حرفًا بحضور النحوي ابن مالك، وأثبت كل فرق بينها برمز في نسخته.',
+      'El Sahih de al-Bujari llegó a las generaciones siguientes sobre todo por al-Firabri (m. 320 H), que lo oyó de al-Bujari, y después por muchas líneas de copias, como las de Abu Dharr al-Harawi (m. 434) y Karima al-Marwaziyya (m. 463), una sabia de La Meca ante quien muchos lo leyeron. En Damasco, al-Yunini (m. 701) comparó estas copias letra por letra, en presencia del gramático Ibn Malik, y marcó cada diferencia entre ellas con un símbolo en su propia copia.',
+    ),
+    l: 'tradition',
+    r: ['book:fathbari', 'book:sultaniyya'],
+  },
+  {
+    id: 'fath',
+    when: t('9th century AH', 'IXe siècle H', 'القرن التاسع', 'Siglo IX H'),
+    title: t('A commentary that checks every chain', 'Un commentaire qui vérifie chaque chaîne', 'شرح يفحص كل إسناد', 'Un comentario que comprueba cada cadena'),
+    text: t(
+      'Ibn Hajar al-‘Asqalani (d. 852 AH) wrote Fath al-Bari, the best-known commentary on al-Bukhari. For each hadith he gathers the other routes, notes where the copies differ, explains hard words and answers objections. At its start he gives his own chain of teachers back to al-Bukhari, and he openly doubts numbers given by earlier scholars when he could not confirm them himself.',
+      'Ibn Hajar al-‘Asqalani (m. 852 H) écrivit Fath al-Bari, le commentaire le plus connu d’al-Bukhari. Pour chaque hadith, il rassemble les autres voies, note où les copies diffèrent, explique les mots difficiles et répond aux objections. Au début, il donne sa propre chaîne de maîtres jusqu’à al-Bukhari, et il met ouvertement en doute des chiffres donnés par des savants antérieurs quand il ne pouvait pas les confirmer lui-même.',
+      'ألّف ابن حجر العسقلاني (ت 852هـ) فتح الباري، أشهر شروح البخاري. يجمع لكل حديث طرقه الأخرى، ويبيّن اختلاف النسخ، ويشرح الغريب، ويجيب عن الاعتراضات. وفي أوله يسوق إسناده إلى البخاري شيخًا شيخًا، ويستبعد صراحة أعدادًا ذكرها من قبله إذا لم يستطع التحقق منها بنفسه.',
+      'Ibn Hayar al-‘Asqalani (m. 852 H) escribió Fath al-Bari, el comentario más conocido de al-Bujari. Para cada hadiz reúne las otras vías, señala dónde difieren las copias, explica las palabras difíciles y responde a las objeciones. Al principio da su propia cadena de maestros hasta al-Bujari, y pone en duda abiertamente cifras dadas por sabios anteriores cuando no podía confirmarlas él mismo.',
+    ),
+    l: 'tradition',
+    r: ['book:fathbari', 'book:hadysari'],
+  },
+  {
+    id: 'print',
+    when: t('1311–1313 AH (1893–1896)', '1311–1313 H (1893–1896)', '1311–1313هـ', '1311–1313 H (1893–1896)'),
+    title: t('From the manuscript to print', 'Du manuscrit à l’imprimé', 'من المخطوط إلى المطبوع', 'Del manuscrito a la imprenta'),
+    text: t(
+      'The Ottoman sultan ‘Abd al-Hamid II had Sahih al-Bukhari printed at Bulaq in Cairo from al-Yunini’s copy, checked by scholars of al-Azhar: the Sultaniyya edition. It kept al-Yunini’s symbols for the differences between copies in the margins, so a reader can still see them, and many editions in use today are based on it.',
+      'Le sultan ottoman ‘Abd al-Hamid II fit imprimer le Sahih d’al-Bukhari à Bulaq, au Caire, d’après la copie d’al-Yunini, vérifiée par des savants d’al-Azhar : l’édition Sultaniyya. Elle garde dans les marges les symboles d’al-Yunini pour les différences entre copies, que le lecteur peut donc encore voir, et beaucoup d’éditions actuelles reposent sur elle.',
+      'أمر السلطان العثماني عبد الحميد الثاني بطبع صحيح البخاري في بولاق بالقاهرة عن النسخة اليونينية، وراجعه علماء من الأزهر، وهي الطبعة السلطانية. وأبقت في الحواشي رموز اليونيني لفروق الروايات، فما زال القارئ يراها، وعليها تقوم طبعات كثيرة متداولة اليوم.',
+      'El sultán otomano ‘Abd al-Hamid II hizo imprimir el Sahih de al-Bujari en Bulaq, en El Cairo, a partir de la copia de al-Yunini, revisada por sabios de al-Azhar: la edición Sultaniyya. Conserva en los márgenes los símbolos de al-Yunini para las diferencias entre copias, que el lector todavía puede ver, y muchas ediciones actuales se basan en ella.',
+    ),
+    l: 'tradition',
+    r: ['book:sultaniyya'],
+  },
+  {
+    id: 'today',
+    when: t('Today', 'Aujourd’hui', 'اليوم', 'Hoy'),
+    title: t('The chain is still alive', 'La chaîne est toujours vivante', 'السند ما زال متصلًا', 'La cadena sigue viva'),
+    text: t(
+      'Teachers still read the whole Sahih to their students and give them a licence (ijazah) that lists every teacher back to al-Bukhari, name by name. Photographs of old manuscripts are published, critical editions compare them, and online collections give each hadith its number, chain and grade. Translations reviewed by scholars, such as those of HadeethEnc.com, explain each hadith in many languages. This site links every hadith to its source so you can check it yourself.',
+      'Des maîtres lisent encore le Sahih entier à leurs élèves et leur donnent une licence (ijaza) qui cite chaque maître jusqu’à al-Bukhari, nom par nom. Des photographies de manuscrits anciens sont publiées, des éditions critiques les comparent, et des collections en ligne donnent à chaque hadith son numéro, sa chaîne et son degré. Des traductions revues par des savants, comme celles de HadeethEnc.com, expliquent chaque hadith en de nombreuses langues. Ce site relie chaque hadith à sa source pour que vous puissiez vérifier vous-même.',
+      'ما زال الشيوخ يقرؤون الصحيح كاملًا على طلابهم ويمنحونهم إجازة تذكر كل شيخ إلى البخاري اسمًا اسمًا. وتُنشر صور المخطوطات القديمة، وتقابل بينها الطبعات المحققة، وتعطي المكتبات الرقمية كل حديث رقمه وإسناده وحكمه. وتشرح ترجماتٌ يراجعها العلماء، مثل موسوعة الأحاديث النبوية المترجمة، كل حديث بلغات كثيرة. وهذا الموقع يربط كل حديث بمصدره لتتحقق بنفسك.',
+      'Hay maestros que todavía leen el Sahih entero a sus alumnos y les dan una licencia (iyaza) que cita a cada maestro hasta al-Bujari, nombre por nombre. Se publican fotografías de manuscritos antiguos, las ediciones críticas los comparan y las colecciones en línea dan a cada hadiz su número, su cadena y su grado. Traducciones revisadas por sabios, como las de HadeethEnc.com, explican cada hadiz en muchos idiomas. Este sitio enlaza cada hadiz con su fuente para que puedas comprobarlo tú mismo.',
+    ),
+    l: 'tradition',
+    r: ['book:hadeethenc'],
+  },
 ]
+
+/** One hadith from the Prophet ﷺ to today: Yahya ibn Sa‘id’s students, checked in each book’s own chain. */
+export interface RoadStudent {
+  name: L4
+  place: L4
+  r: Ref[]
+}
+
+export const ROAD_STUDENTS: RoadStudent[] = [
+  { name: t('Malik ibn Anas', 'Malik ibn Anas', 'مالك بن أنس', 'Malik ibn Anas'), place: t('Madinah, d. 179 AH', 'Médine, m. 179 H', 'المدينة، ت 179هـ', 'Medina, m. 179 H'), r: ['bukhari:54', 'bukhari:5070', 'muslim:1907', 'nasai:75'] },
+  { name: t('Sufyan ibn ‘Uyaynah', 'Sufyan ibn ‘Uyayna', 'سفيان بن عيينة', 'Sufyan ibn ‘Uyayna'), place: t('Makkah, d. 198 AH', 'La Mecque, m. 198 H', 'مكة، ت 198هـ', 'La Meca, m. 198 H'), r: ['bukhari:1', 'muslim:1907'] },
+  { name: t('Sufyan al-Thawri', 'Sufyan ath-Thawri', 'سفيان الثوري', 'Sufyan az-Zawri'), place: t('Kufa, d. 161 AH', 'Koufa, m. 161 H', 'الكوفة، ت 161هـ', 'Kufa, m. 161 H'), r: ['bukhari:2529', 'abudawud:2201'] },
+  { name: t('Hammad ibn Zayd', 'Hammad ibn Zayd', 'حماد بن زيد', 'Hammad ibn Zayd'), place: t('Basra, d. 179 AH', 'Bassora, m. 179 H', 'البصرة، ت 179هـ', 'Basora, m. 179 H'), r: ['bukhari:3898', 'bukhari:6953', 'muslim:1907'] },
+  { name: t('‘Abd al-Wahhab al-Thaqafi', '‘Abd al-Wahhab ath-Thaqafi', 'عبد الوهاب الثقفي', '‘Abd al-Wahhab az-Zaqafi'), place: t('Basra, d. 194 AH', 'Bassora, m. 194 H', 'البصرة، ت 194هـ', 'Basora, m. 194 H'), r: ['bukhari:6689', 'muslim:1907', 'tirmidhi:1647'] },
+  { name: t('al-Layth ibn Sa‘d', 'al-Layth ibn Sa‘d', 'الليث بن سعد', 'al-Layth ibn Sa‘d'), place: t('Egypt, d. 175 AH', 'Égypte, m. 175 H', 'مصر، ت 175هـ', 'Egipto, m. 175 H'), r: ['muslim:1907', 'ibnmajah:4227'] },
+  { name: t('‘Abdullah ibn al-Mubarak', '‘Abdullah ibn al-Mubarak', 'عبد الله بن المبارك', '‘Abdullah ibn al-Mubarak'), place: t('Marw (Khurasan), d. 181 AH', 'Marw (Khorassan), m. 181 H', 'مرو (خراسان)، ت 181هـ', 'Marw (Jorasán), m. 181 H'), r: ['muslim:1907', 'nasai:75'] },
+  { name: t('Yazid ibn Harun', 'Yazid ibn Harun', 'يزيد بن هارون', 'Yazid ibn Harun'), place: t('Wasit (Iraq), d. 206 AH', 'Wasit (Irak), m. 206 H', 'واسط (العراق)، ت 206هـ', 'Wasit (Irak), m. 206 H'), r: ['muslim:1907', 'ibnmajah:4227'] },
+  { name: t('Abu Khalid al-Ahmar', 'Abu Khalid al-Ahmar', 'أبو خالد الأحمر', 'Abu Jalid al-Ahmar'), place: t('Kufa, d. about 190 AH', 'Koufa, m. vers 190 H', 'الكوفة، ت نحو 190هـ', 'Kufa, m. hacia 190 H'), r: ['muslim:1907', 'nasai:3794'] },
+  { name: t('Hafs ibn Ghiyath', 'Hafs ibn Ghiyath', 'حفص بن غياث', 'Hafs ibn Ghiyaz'), place: t('Kufa, a judge, d. 194/195 AH', 'Koufa, juge, m. 194/195 H', 'الكوفة، قاضٍ، ت 194/195هـ', 'Kufa, juez, m. 194/195 H'), r: ['muslim:1907'] },
+]
+
+/** Where the six books record it, each through its own chain. */
+export const ROAD_BOOKS: Ref[] = ['bukhari:1', 'muslim:1907', 'abudawud:2201', 'tirmidhi:1647', 'nasai:75', 'ibnmajah:4227']
+
+export const ROAD_WHY: L4 = t(
+  'Ten of Yahya’s students, living in Madinah, Makkah, Kufa, Basra, Egypt, Wasit and Khurasan, passed it to different people. Six authors, working separately, wrote it down through different lines, and the text agrees; the few small differences, such as “intention” or “intentions”, are recorded as they are. Al-Bukhari alone placed it in seven chapters, through five different students of Yahya. To slip a change into this hadith, a forger would have had to reach every one of these lines at once.',
+  'Dix élèves de Yahya, vivant à Médine, La Mecque, Koufa, Bassora, en Égypte, à Wasit et au Khorassan, l’ont transmis à des personnes différentes. Six auteurs, travaillant séparément, l’ont écrit par des lignes différentes, et le texte concorde ; les rares petites différences, comme « l’intention » ou « les intentions », sont consignées telles quelles. Al-Bukhari à lui seul l’a placé dans sept chapitres, par cinq élèves différents de Yahya. Pour glisser un changement dans ce hadith, un faussaire aurait dû atteindre toutes ces lignes à la fois.',
+  'عشرة من تلاميذ يحيى، في المدينة ومكة والكوفة والبصرة ومصر وواسط وخراسان، رووه لأناس مختلفين. ودوّنه ستة مصنفين كلٌّ على حدة من طرق مختلفة، فاتفق المتن، والفروق اليسيرة مثل «بالنية» و«بالنيات» مدوّنة كما هي. وأخرجه البخاري وحده في سبعة مواضع من طريق خمسة من تلاميذ يحيى. فلو أراد واضع أن يدسّ فيه تغييرًا للزمه أن يبلغ هذه الطرق كلها معًا.',
+  'Diez alumnos de Yahya, que vivían en Medina, La Meca, Kufa, Basora, Egipto, Wasit y Jorasán, lo transmitieron a personas distintas. Seis autores, trabajando por separado, lo escribieron por líneas distintas, y el texto concuerda; las pocas diferencias pequeñas, como «la intención» o «las intenciones», constan tal como son. Solo al-Bujari lo puso en siete capítulos, a través de cinco alumnos distintos de Yahya. Para colar un cambio en este hadiz, un falsificador habría tenido que alcanzar todas estas líneas a la vez.',
+)
+
+/** How many narrated it from Yahya: the numbers reported, and Ibn Hajar’s own doubt about them. */
+export const ROAD_COUNT: HsPoint = {
+  id: 'count',
+  title: t('How many? An honest count', 'Combien ? Un compte honnête', 'كم عددهم؟ عدٌّ أمين', '¿Cuántos? Una cuenta honesta'),
+  text: t(
+    'How many narrated it from Yahya? Al-Naqqash reported 250, Ibn Mandah listed more than 300 names, and al-Harawi spoke of 700. Ibn Hajar did not repeat these numbers blindly: he traced the routes himself and wrote that he could not complete a hundred. He also explains that the first links are single, so the hadith is not mass-transmitted (mutawatir) from the Prophet ﷺ himself, only from Yahya onward. The scholars said this openly; they did not inflate their own evidence.',
+    'Combien l’ont transmis de Yahya ? An-Naqqash parla de 250, Ibn Manda en cita plus de 300 noms, et al-Harawi parla de 700. Ibn Hajar ne reprit pas ces chiffres à l’aveugle : il suivit lui-même les voies et écrivit qu’il n’arrivait pas à en compléter cent. Il explique aussi que les premiers maillons sont uniques : le hadith n’est donc pas de transmission massive (mutawatir) depuis le Prophète ﷺ lui-même, seulement à partir de Yahya. Les savants l’ont dit ouvertement ; ils n’ont pas gonflé leurs propres preuves.',
+    'كم رواه عن يحيى؟ حكى النقاش أنهم مئتان وخمسون، وسرد ابن منده أسماءهم فجاوز الثلاثمئة، وذُكر عن الهروي أنهم سبعمئة. ولم يسلّم ابن حجر بهذه الأعداد، بل قال إنه تتبّع طرقه فما قدر على تكميل المئة. وبيّن أن أول السند فرد، فليس الحديث متواترًا عن النبي ﷺ، وإنما تواتر عن يحيى بن سعيد. قالها العلماء صريحة، ولم يضخّموا أدلتهم.',
+    '¿Cuántos lo transmitieron de Yahya? An-Naqqash habló de 250, Ibn Manda enumeró más de 300 nombres y al-Harawi habló de 700. Ibn Hayar no repitió estas cifras a ciegas: siguió él mismo las vías y escribió que no lograba completar cien. Explica también que los primeros eslabones son únicos, de modo que el hadiz no es de transmisión masiva (mutawatir) desde el Profeta ﷺ mismo, sino solo a partir de Yahya. Los sabios lo dijeron abiertamente; no inflaron sus propias pruebas.',
+  ),
+  l: 'tradition',
+  r: ['book:fathbari'],
+}
+
+/** HadeethEnc.com page for this hadith (id 4560), translated and explained in each site language. */
+export const ROAD_HADEETHENC = (lang: string) => `https://hadeethenc.com/${lang}/browse/hadith/4560`
 
 /** The five conditions of an authentic (sahih) hadith, as defined by Ibn al-Salah. */
 export const CONDITIONS: HsPoint[] = [
@@ -354,5 +453,7 @@ export const HADITH_SCIENCE_QUOTES: (Supplication & { where: string })[] = [
 /** References with no quote, for the checker. */
 export const HADITH_SCIENCE_REFS: { where: string; r: Ref[] }[] = [
   ...[...TIMELINE, ...CONDITIONS, ...SAFEGUARDS, ...OBJECTIONS].map((p) => ({ where: `hadith/${p.id}`, r: p.r.filter((r) => !r.startsWith('book:')) })),
+  ...ROAD_STUDENTS.map((s, i) => ({ where: `hadith/road/${i}`, r: s.r })),
+  { where: 'hadith/road/books', r: ROAD_BOOKS },
   { where: 'hadith/compare', r: COMPARE_REFS },
 ]

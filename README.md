@@ -4,7 +4,7 @@
 
 **Live Demo (GitHub Pages):** [https://bosaj.github.io/prophets-family-tree/](https://bosaj.github.io/prophets-family-tree/)  
 **Mirror (Vercel):** [https://shajara-prophets.vercel.app](https://shajara-prophets.vercel.app)  
-**Status:** v2.14.1 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
+**Status:** v2.15.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
 
 [![CI](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml/badge.svg)](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml)
 [![Pages](https://github.com/Bosaj/prophets-family-tree/actions/workflows/deploy.yml/badge.svg)](https://bosaj.github.io/prophets-family-tree/)
@@ -33,7 +33,7 @@
 - **Dual Timeline (`/timeline`)** — the chronological sequence of the Prophets anchored on Qur'anic synchronisms with toggles for Hijri (BH / AH) and historical BCE/CE epochs.
 - **Interactive Relational Highlighting** — bidirectional focus between canvas relationship lines and the floating legend (parent, descendant, sacred marriage, sibling, cousin, legal guardianship).
 - **Profiles (`/p/:id`)** — comprehensive dossiers for each Prophet: mission, people, scripture, lifespan, family links, miracles, and key Qur'anic passages.
-- **Live Qur'an Sheet** — every verse reference opens the Uthmani text, translation (Saheeh International / Hamidullah / al-Tafsir al-Muyassar), and Mishary Alafasy's audio recitation streaming live from the Al Quran Cloud API. The few verses quoted inside the data are checked word for word against the Mushaf in CI.
+- **Live Qur'an Sheet** — every verse reference opens the Uthmani text, translation (QuranEnc.com: Saheeh International / Rachid Maach / Isa Garcia, shown unchanged with their version and footnotes; al-Tafsir al-Muyassar in Arabic), and Mishary Alafasy's audio recitation streaming live from the Al Quran Cloud API. The few verses quoted inside the data are checked word for word against the Mushaf in CI.
 - **Al-Mi‘raj** — the stations of the seven heavens (Sahih al-Bukhari 3207) and the Ulul ‘Azm messengers of firm resolve.
 - **Multi-lingual & RTL** — instant switching between Arabic, English, French and Spanish with bespoke typography (Reem Kufi, Amiri, Sora) and responsive layouts. Spanish covers the interface, every page added in 2.5.0 and the prophets' main texts; older long texts show in English until translated.
 - **Offline PWA** — installable Progressive Web App with offline caching for visited routes. Pages load as separate chunks behind a static splash, so the first screen paints fast with no layout shift.
