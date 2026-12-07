@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { ExternalLink, Pause, Play, X } from 'lucide-react'
-import { useI18n } from '../i18n'
-import { arabicDigits, audioUrl, loadPassage, type Passage } from '../lib/quran'
+import { tx, useI18n } from '../i18n'
+import { arabicDigits, audioUrl, loadPassage, type Passage, type TranslationSource } from '../lib/quran'
 import { parseRef, refLabel, refUrl } from '../data/sources'
 
 /** Modal sheet that shows a Qur'an passage, loaded live, with translation and recitation. */
@@ -100,6 +100,7 @@ export function VerseSheet({ refId, onClose }: { refId: string | null; onClose: 
                       {a.translation}
                     </p>
                   )}
+                  {a.footnotes && <p className="mt-2 whitespace-pre-line text-xs leading-relaxed text-ink-3">{a.footnotes}</p>}
                   <div className="mt-3 flex items-center gap-2">
                     <button type="button" onClick={() => play(i)} className="ref" aria-pressed={playing === i}>
                       {playing === i ? <Pause className="size-3" aria-hidden="true" /> : <Play className="size-3" aria-hidden="true" />}
@@ -119,7 +120,7 @@ export function VerseSheet({ refId, onClose }: { refId: string | null; onClose: 
 
         <footer className="flex shrink-0 flex-wrap items-center justify-between gap-3 border-t border-white/10 px-5 py-3 text-xs text-ink-3">
           <span>
-            {t('translation')} · {t('recitation')}
+            {state?.data ? <TranslationCredit source={state.data.source} /> : t('translation')} · {t('recitation')}
           </span>
           {url && (
             <a href={url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-gold hover:text-gold-2">
@@ -129,5 +130,20 @@ export function VerseSheet({ refId, onClose }: { refId: string | null; onClose: 
         </footer>
       </div>
     </dialog>
+  )
+}
+
+/** Who translated the verses and, for QuranEnc.com, the version, as its terms ask. */
+export function TranslationCredit({ source }: { source: TranslationSource }) {
+  const { t, lang } = useI18n()
+  if (!source.quranEnc) return <>{t('translation')}</>
+  return (
+    <>
+      {tx(lang, 'Translation', 'Traduction', 'الترجمة', 'Traducción')}: {source.name} ·{' '}
+      <a href={source.quranEnc.url} target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-2">
+        QuranEnc.com
+      </a>{' '}
+      <bdi>v{source.quranEnc.version}</bdi>
+    </>
   )
 }

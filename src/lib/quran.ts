@@ -1,8 +1,26 @@
 import type { Lang } from '../data/types'
 import { parseRef } from '../data/sources'
 
-/** Translation shown under the Uthmani text, per site language (Arabic gets al-Tafsir al-Muyassar). */
+/** Translation shown under the Uthmani text, per site language (Arabic gets al-Tafsir al-Muyassar).
+ *  For en/fr/es these are the fallback used when QuranEnc.com cannot be reached. */
 export const TRANSLATION: Record<Lang, string> = { en: 'en.sahih', fr: 'fr.hamidullah', ar: 'ar.muyassar', es: 'es.cortes' }
+const FALLBACK_NAME: Record<Lang, string> = { en: 'Saheeh International', fr: 'Muhammad Hamidullah', ar: 'التفسير الميسّر', es: 'Julio Cortés' }
+
+/**
+ * Reviewed translations from QuranEnc.com. Their terms: keep the text unchanged (footnote marks included),
+ * name QuranEnc.com and show the version, which is read live so a new release shows at once.
+ */
+export const QURANENC: Partial<Record<Lang, { key: string; name: string }>> = {
+  en: { key: 'english_saheeh', name: 'Saheeh International' },
+  fr: { key: 'french_rashid', name: 'Rachid Maach' },
+  es: { key: 'spanish_garcia', name: 'Isa Garcia' },
+}
+
+export interface TranslationSource {
+  name: string
+  /** Set when the translation comes from QuranEnc.com. */
+  quranEnc?: { key: string; version: string; url: string }
+}
 
 export interface Ayah {
   surah: number
@@ -11,16 +29,55 @@ export interface Ayah {
   number: number
   arabic: string
   translation: string
+  /** QuranEnc footnotes for this verse, as published. */
+  footnotes?: string
 }
 
 export interface Passage {
   surahName: string
   surahNameEn: string
   ayahs: Ayah[]
+  source: TranslationSource
 }
 
 const MAX_AYAHS = 12
 const cache = new Map<string, Promise<Passage>>()
+const versions = new Map<string, Promise<string>>()
+
+const QE = 'https://quranenc.com/api/v1'
+
+function json<T>(fetcher: typeof fetch, url: string): Promise<T> {
+  return fetcher(url).then((r) => {
+    if (!r.ok) throw new Error(`HTTP ${r.status}`)
+    return r.json() as Promise<T>
+  })
+}
+
+/** The current version of a QuranEnc translation, read from its list. */
+function quranEncVersion(lang: Lang, key: string, fetcher: typeof fetch): Promise<string> {
+  const hit = versions.get(key)
+  if (hit) return hit
+  const job = json<{ translations: { key: string; version: string }[] }>(fetcher, `${QE}/translations/list/${lang}`).then((d) => {
+    const v = d.translations.find((x) => x.key === key)?.version
+    if (!v) throw new Error('unknown translation')
+    return v
+  })
+  job.catch(() => versions.delete(key))
+  versions.set(key, job)
+  return job
+}
+
+/** QuranEnc translations of verses a..b of surah s; rejects if any verse is missing. */
+function quranEncAyahs(key: string, s: number, ayahs: number[], fetcher: typeof fetch) {
+  return Promise.all(
+    ayahs.map((a) =>
+      json<{ result: { translation: string; footnotes: string } }>(fetcher, `${QE}/translation/aya/${key}/${s}/${a}`).then(({ result }) => {
+        if (!result?.translation) throw new Error('empty translation')
+        return { translation: result.translation, footnotes: result.footnotes?.trim() || undefined }
+      }),
+    ),
+  )
+}
 
 export const audioUrl = (number: number) => `https://cdn.islamic.network/quran/audio/128/ar.alafasy/${number}.mp3`
 
@@ -44,26 +101,34 @@ export function loadPassage(ref: string, lang: Lang, fetcher: typeof fetch = fet
   if (hit) return hit
   const limit = Math.min(p.to - p.a + 1, MAX_AYAHS)
   const url = `https://api.alquran.cloud/v1/surah/${p.s}/editions/quran-uthmani,${TRANSLATION[lang]}?offset=${p.a - 1}&limit=${limit}`
-  const job = fetcher(url)
-    .then((r) => {
-      if (!r.ok) throw new Error(`HTTP ${r.status}`)
-      return r.json() as Promise<{ data: ApiEdition[] }>
-    })
-    .then(({ data }) => {
-      const [uth, tr] = data
-      if (!uth || !tr) throw new Error('missing edition')
-      return {
-        surahName: uth.name,
-        surahNameEn: uth.englishName,
-        ayahs: uth.ayahs.map((a, i) => ({
-          surah: p.s,
-          ayah: a.numberInSurah,
-          number: a.number,
-          arabic: stripBasmala(a.text, p.s, a.numberInSurah),
-          translation: tr.ayahs[i]?.text ?? '',
-        })),
-      }
-    })
+  const base = json<{ data: ApiEdition[] }>(fetcher, url)
+  const qe = QURANENC[lang]
+  const reviewed = qe
+    ? Promise.all([
+        quranEncVersion(lang, qe.key, fetcher),
+        quranEncAyahs(qe.key, p.s, Array.from({ length: limit }, (_, i) => p.a + i), fetcher),
+      ]).catch(() => null)
+    : Promise.resolve(null)
+  const job = Promise.all([base, reviewed]).then(([{ data }, enc]): Passage => {
+    const [uth, tr] = data
+    if (!uth || !tr) throw new Error('missing edition')
+    return {
+      surahName: uth.name,
+      surahNameEn: uth.englishName,
+      ayahs: uth.ayahs.map((a, i) => ({
+        surah: p.s,
+        ayah: a.numberInSurah,
+        number: a.number,
+        arabic: stripBasmala(a.text, p.s, a.numberInSurah),
+        translation: enc ? enc[1][i]!.translation : (tr.ayahs[i]?.text ?? ''),
+        footnotes: enc ? enc[1][i]!.footnotes : undefined,
+      })),
+      source:
+        enc && qe
+          ? { name: qe.name, quranEnc: { key: qe.key, version: enc[0], url: `https://quranenc.com/${lang}/browse/${qe.key}/${p.s}` } }
+          : { name: FALLBACK_NAME[lang] },
+    }
+  })
   job.catch(() => cache.delete(key))
   cache.set(key, job)
   return job

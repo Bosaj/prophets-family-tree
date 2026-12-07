@@ -163,6 +163,53 @@ describe('Qur’an loader', () => {
     expect(p.ayahs[0]!.arabic).toBe('ٱقْرَأْ بِٱسْمِ رَبِّكَ')
     expect(p.ayahs[0]!.translation).toMatch(/Recite/)
   })
+
+  it('shows the QuranEnc translation unchanged, with its translator, version and footnotes', async () => {
+    const fake = (async (url: string) => {
+      if (url.startsWith('https://api.alquran.cloud'))
+        return new Response(
+          JSON.stringify({
+            data: [
+              { name: 'سُورَةُ الإِخۡلَاصِ', englishName: 'Al-Ikhlaas', ayahs: [{ number: 6222, numberInSurah: 1, text: 'قُلۡ هُوَ ٱللَّهُ أَحَدٌ' }] },
+              { name: '', englishName: '', ayahs: [{ number: 6222, numberInSurah: 1, text: 'Fallback text' }] },
+            ],
+          }),
+        )
+      if (url === 'https://quranenc.com/api/v1/translations/list/es') return new Response(JSON.stringify({ translations: [{ key: 'spanish_garcia', version: '9.9.9' }] }))
+      if (url === 'https://quranenc.com/api/v1/translation/aya/spanish_garcia/112/1')
+        return new Response(JSON.stringify({ result: { translation: '1. Di: Él es Dios, Uno[1].', footnotes: '[1] Nota.' } }))
+      return new Response('', { status: 404 })
+    }) as typeof fetch
+    const p = await loadPassage('112:1', 'es', fake)
+    expect(p.ayahs[0]!.translation).toBe('1. Di: Él es Dios, Uno[1].')
+    expect(p.ayahs[0]!.footnotes).toBe('[1] Nota.')
+    expect(p.source).toEqual({ name: 'Isa Garcia', quranEnc: { key: 'spanish_garcia', version: '9.9.9', url: 'https://quranenc.com/es/browse/spanish_garcia/112' } })
+  })
+
+  it('lets the live site reach every API the Qur’an sheet uses (CSP connect-src)', async () => {
+    const { readFileSync } = await import('node:fs')
+    const vercel = JSON.parse(readFileSync('vercel.json', 'utf8')) as { headers: { headers: { key: string; value: string }[] }[] }
+    const csp = vercel.headers.flatMap((h) => h.headers).find((h) => h.key === 'Content-Security-Policy')!.value
+    const connect = csp.split(';').find((d) => d.trim().startsWith('connect-src'))!
+    for (const origin of ['https://api.alquran.cloud', 'https://quranenc.com']) expect(connect).toContain(origin)
+  })
+
+  it('falls back to the alquran.cloud translation when QuranEnc cannot be reached', async () => {
+    const fake = (async (url: string) => {
+      if (!url.startsWith('https://api.alquran.cloud')) return new Response('', { status: 503 })
+      return new Response(
+        JSON.stringify({
+          data: [
+            { name: 'x', englishName: 'x', ayahs: [{ number: 6223, numberInSurah: 2, text: 'ٱللَّهُ ٱلصَّمَدُ' }] },
+            { name: '', englishName: '', ayahs: [{ number: 6223, numberInSurah: 2, text: 'Allah, el Eterno' }] },
+          ],
+        }),
+      )
+    }) as typeof fetch
+    const p = await loadPassage('112:2', 'fr', fake)
+    expect(p.ayahs[0]!.translation).toBe('Allah, el Eterno')
+    expect(p.source).toEqual({ name: 'Muhammad Hamidullah' })
+  })
 })
 
 describe('classroom poster SVG/PDF exporter (#13)', () => {

@@ -67,6 +67,20 @@ export function Sources() {
             · <a className="inline-flex items-center gap-1 text-gold hover:text-gold-2" href="https://sunnah.com" target="_blank" rel="noopener noreferrer">sunnah.com <ExternalLink className="size-3" aria-hidden="true" /></a>{' '}
             · <a className="inline-flex items-center gap-1 text-gold hover:text-gold-2" href="https://github.com/fawazahmed0/hadith-api" target="_blank" rel="noopener noreferrer">hadith-api <ExternalLink className="size-3" aria-hidden="true" /></a>
           </li>
+          <li className="glass rounded-2xl px-5 py-3 text-ink-2">
+            <a className="inline-flex items-center gap-1 text-gold hover:text-gold-2" href="https://quranenc.com" target="_blank" rel="noopener noreferrer">QuranEnc.com <ExternalLink className="size-3" aria-hidden="true" /></a>{' '}
+            · <a className="inline-flex items-center gap-1 text-gold hover:text-gold-2" href="https://hadeethenc.com" target="_blank" rel="noopener noreferrer">HadeethEnc.com <ExternalLink className="size-3" aria-hidden="true" /></a>{' '}
+            · <a className="inline-flex items-center gap-1 text-gold hover:text-gold-2" href="https://islamhouse.com" target="_blank" rel="noopener noreferrer">IslamHouse.com <ExternalLink className="size-3" aria-hidden="true" /></a>
+            <p className="mt-1.5 text-sm text-ink-3">
+              {tx(
+                lang,
+                'The English, French and Spanish translations of the Qur’an are shown unchanged from QuranEnc.com, with the translator and the version number. The hadith page links to HadeethEnc.com for explanations.',
+                'Les traductions anglaise, française et espagnole du Coran sont reprises sans changement de QuranEnc.com, avec le traducteur et le numéro de version. La page sur le hadith renvoie à HadeethEnc.com pour les explications.',
+                'تُعرض ترجمات معاني القرآن بالإنجليزية والفرنسية والإسبانية كما هي من موسوعة القرآن الكريم، مع اسم المترجم ورقم الإصدار. وتحيل صفحة الحديث إلى موسوعة الأحاديث النبوية المترجمة للشرح.',
+                'Las traducciones inglesa, francesa y española del Corán se muestran sin cambios de QuranEnc.com, con el traductor y el número de versión. La página del hadiz enlaza con HadeethEnc.com para las explicaciones.',
+              )}
+            </p>
+          </li>
         </ul>
       </section>
 

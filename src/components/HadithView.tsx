@@ -1,8 +1,8 @@
-import { ArrowDown, BookMarked, HelpCircle, Landmark, ListChecks, ScrollText, ShieldCheck } from 'lucide-react'
+import { ArrowDown, ArrowRight, BookMarked, ExternalLink, GitFork, HelpCircle, Landmark, ListChecks, ScrollText, ShieldCheck } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { useI18n } from '../i18n'
 import type { L4 } from '../data/types'
-import { CHAIN, CHAIN_TEXT, COMPARE, COMPARE_REFS, CONDITIONS, GRADES, OBJECTIONS, SAFEGUARDS, TIMELINE, type HsPoint } from '../data/hadithScience'
+import { CHAIN, CHAIN_TEXT, COMPARE, COMPARE_REFS, CONDITIONS, GRADES, OBJECTIONS, ROAD_BOOKS, ROAD_COUNT, ROAD_HADEETHENC, ROAD_STUDENTS, ROAD_WHY, SAFEGUARDS, TIMELINE, type HsPoint } from '../data/hadithScience'
 import { DuaCard } from './DuasView'
 import { A, LevelChip, q, RefChip } from './ui'
 
@@ -34,7 +34,19 @@ const UI = {
     'Cada uno lo oyó del que está encima. Los libros de transmisores registran dónde vivió cada uno, cuándo murió y a quién conoció, de modo que cada eslabón puede comprobarse. Los primeros eslabones son únicos: solo ‘Umar, luego ‘Alqama, luego at-Taymi. Los sabios lo aceptaron porque cada uno es conocido por su precisión; desde Yahya ibn Sa‘id lo transmitieron muchos, y las copias posteriores pueden compararse.',
   ),
   history: t('How the hadith were collected', 'Comment les hadiths ont été rassemblés', 'كيف جُمع الحديث', 'Cómo se reunieron los hadices'),
-  historyLead: t('From the Prophet’s lifetime to the great collections and the books on narrators.', 'Du vivant du Prophète aux grands recueils et aux livres sur les transmetteurs.', 'من حياة النبي ﷺ إلى دواوين السنة وكتب الرجال.', 'De la vida del Profeta a las grandes colecciones y los libros sobre los transmisores.'),
+  historyLead: t('From the Prophet’s lifetime to the great collections, the printed books and today.', 'Du vivant du Prophète aux grands recueils, aux livres imprimés et à aujourd’hui.', 'من حياة النبي ﷺ إلى دواوين السنة والكتب المطبوعة واليوم.', 'De la vida del Profeta a las grandes colecciones, los libros impresos y hoy.'),
+  road: t('From the Prophet ﷺ to your screen', 'Du Prophète ﷺ jusqu’à votre écran', 'من النبي ﷺ إلى شاشتك', 'Del Profeta ﷺ a tu pantalla'),
+  roadLead: t(
+    'Follow one hadith, the first of al-Bukhari: a single line for four generations, then a whole tree. Every name below can be checked in the book linked to it.',
+    'Suivez un seul hadith, le premier d’al-Bukhari : une seule ligne pendant quatre générations, puis tout un arbre. Chaque nom ci-dessous peut être vérifié dans le livre qui lui est lié.',
+    'تتبّع حديثًا واحدًا، أول حديث في البخاري: سند فرد أربعة أجيال، ثم شجرة كاملة. وكل اسم هنا يمكن التحقق منه في الكتاب المرتبط به.',
+    'Sigue un solo hadiz, el primero de al-Bujari: una sola línea durante cuatro generaciones y después todo un árbol. Cada nombre de abajo puede comprobarse en el libro enlazado.',
+  ),
+  oneLine: t('One line', 'Une seule ligne', 'سند فرد', 'Una sola línea'),
+  spread: t('Then it spread: ten of Yahya’s students in the six books', 'Puis il s’est répandu : dix élèves de Yahya dans les six livres', 'ثم انتشر: عشرة من تلاميذ يحيى في الكتب الستة', 'Después se difundió: diez alumnos de Yahya en los seis libros'),
+  sixBooks: t('Written down separately in the six books', 'Écrit séparément dans les six livres', 'دُوّن مستقلًّا في الكتب الستة', 'Escrito por separado en los seis libros'),
+  explain: t('Read this hadith with an explanation in your language', 'Lire ce hadith avec une explication dans votre langue', 'اقرأ هذا الحديث مع شرحه', 'Lee este hadiz con una explicación en tu idioma'),
+  explainBy: t('on HadeethEnc.com, by the IslamHouse team', 'sur HadeethEnc.com, par l’équipe d’IslamHouse', 'في موسوعة الأحاديث النبوية المترجمة', 'en HadeethEnc.com, del equipo de IslamHouse'),
   tests: t('How a hadith is tested', 'Comment un hadith est vérifié', 'كيف يُفحص الحديث', 'Cómo se comprueba un hadiz'),
   testsLead: t('A report is called authentic (sahih) only when it passes five tests.', 'Un récit n’est dit authentique (sahih) que s’il passe cinq tests.', 'لا يُسمّى الحديث صحيحًا إلا إذا اجتاز خمسة شروط.', 'Un relato solo se llama auténtico (sahih) si pasa cinco pruebas.'),
   grades: t('The grades', 'Les degrés', 'درجات الحديث', 'Los grados'),
@@ -62,6 +74,7 @@ const UI = {
 
 const JUMP: { id: string; label: L4 }[] = [
   { id: 'what', label: UI.what },
+  { id: 'road', label: UI.road },
   { id: 'history', label: UI.history },
   { id: 'tests', label: UI.tests },
   { id: 'safe', label: UI.safe },
@@ -159,6 +172,57 @@ export function HadithView() {
             <p className="mt-5 leading-relaxed text-pretty text-ink-2">{pick(UI.chainNote)}</p>
           </div>
         </div>
+      </Section>
+
+      <Section id="road" icon={<GitFork aria-hidden="true" className="size-6" />} title={pick(UI.road)} lead={pick(UI.roadLead)}>
+        <p className="text-xs font-semibold uppercase tracking-wider text-gold">{pick(UI.oneLine)}</p>
+        <ol className="mt-3 flex flex-wrap items-center gap-x-1.5 gap-y-2">
+          {CHAIN.slice(0, 5).map((c, i) => (
+            <li key={i} className="flex items-center gap-1.5">
+              <span className={`rounded-full border px-3 py-1 text-sm ${i === 0 ? 'border-gold/50 bg-gold/10 text-gold-2' : 'border-white/10 bg-white/[0.03] text-ink'}`}>{pick(c.name)}</span>
+              {i < 4 && <ArrowRight aria-hidden="true" className="size-3.5 shrink-0 text-gold/60 rtl:rotate-180" />}
+            </li>
+          ))}
+        </ol>
+        <div aria-hidden="true" className="my-4 flex justify-center">
+          <ArrowDown className="size-5 text-gold/60" />
+        </div>
+        <h3 className="text-lg font-semibold text-ink text-balance">{pick(UI.spread)}</h3>
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {ROAD_STUDENTS.map((s, i) => (
+            <li key={i} className="flex min-w-0 flex-col">
+              <div className="flex-1 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
+                <p className="font-semibold text-ink">{pick(s.name)}</p>
+                <p className="mt-0.5 text-xs text-ink-3">{pick(s.place)}</p>
+                <div className="mt-2.5 flex flex-wrap gap-1.5">
+                  {s.r.map((r) => (
+                    <RefChip key={r} r={r} />
+                  ))}
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <h3 className="mt-8 text-lg font-semibold text-ink text-balance">{pick(UI.sixBooks)}</h3>
+        <div className="mt-3 flex flex-wrap gap-1.5">
+          {ROAD_BOOKS.map((r) => (
+            <RefChip key={r} r={r} />
+          ))}
+        </div>
+        <p className="mt-5 max-w-3xl leading-relaxed text-pretty text-ink-2">{pick(ROAD_WHY)}</p>
+        <div className="mt-6">
+          <Card p={ROAD_COUNT} />
+        </div>
+        <a
+          href={ROAD_HADEETHENC(lang)}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-2xl border border-gold/30 bg-gold/[0.06] px-4 py-3 text-sm text-ink-2 transition-colors hover:border-gold/60 hover:text-ink"
+        >
+          <span className="font-semibold text-gold-2">{pick(UI.explain)}</span>
+          <span>{pick(UI.explainBy)}</span>
+          <ExternalLink aria-hidden="true" className="size-3.5 shrink-0" />
+        </a>
       </Section>
 
       <Section id="history" icon={<Landmark aria-hidden="true" className="size-6" />} title={pick(UI.history)} lead={pick(UI.historyLead)}>

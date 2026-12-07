@@ -62,6 +62,11 @@ export default defineConfig({
             options: { cacheName: 'quran-api', expiration: { maxEntries: 300 } },
           },
           {
+            urlPattern: ({ url }) => url.origin === 'https://quranenc.com' && url.pathname.startsWith('/api/'),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'quranenc-api', expiration: { maxEntries: 600 } },
+          },
+          {
             urlPattern: ({ url }) => /\/(img|nature|scriptures)\//.test(url.pathname),
             handler: 'CacheFirst',
             options: { cacheName: 'scenes', expiration: { maxEntries: 80 } },

@@ -13,7 +13,7 @@ Accuracy is the product. Every fact, relationship and quotation carries a **sour
 ## Rules
 1. A source level is never upgraded. Weak reports are shown with their real grade (for example "city of knowledge", carrying the Khaybar gate).
 2. The Qur'an brackets ﴿ ﴾ are reserved for text of the Mushaf. Hadith wording uses « ».
-3. Verses in the Qur'an sheet stream live from the Al Quran Cloud API; any verse typed in the data must match the Mushaf letter for letter.
+3. Verses in the Qur'an sheet stream live from the Al Quran Cloud API; any verse typed in the data must match the Mushaf letter for letter. The English, French and Spanish translations come from QuranEnc.com and are shown unchanged, with the translator, the version number (read live) and the translator's footnotes, as QuranEnc's terms ask; Al Quran Cloud's translations are used only when QuranEnc cannot be reached.
 4. No images or figures of the Prophets. Heights the texts do not give are marked *illustrative* and drawn as pillars.
 5. Linking a verse to a scientific discovery is presented as an interpretation, with the paper's DOI, never as proof.
 6. Every photo is credited: Wikimedia Commons author and licence, or "generated for Shajara".
@@ -22,6 +22,8 @@ Accuracy is the product. Every fact, relationship and quotation carries a **sour
 9. Names and details that come only from later reports are attributed to them (the name Ridwan, Musa’s father-in-law as Shu‘ayb, the cave spider, Nuh’s son Yam).
 10. Health claims say what the hadith says and what studies show, never “proven” or “cures”; scientific links are “a reading of modern authors” and may be disputed.
 11. Where the four schools differ on how to pray or fast, the page gives the Maliki practice followed in Morocco and says the others are valid.
+
+12. Chains of narrators shown on the hadith page were read in the Arabic text of each book (for example the ten students of Yahya ibn Sa‘id in al-Bukhari, Muslim 1907 and the Sunan). Numbers the scholars themselves doubted are shown with that doubt (Ibn Hajar on the 250, 300 or 700 narrators).
 
 **Outside books and PDFs** (sira books, du‘a booklets) are used as checklists only: every text shown comes from the Qur’an or the hadith collection it cites, author-composed du‘as are not shown as the Prophet’s, and a book’s own prose is not copied.
 

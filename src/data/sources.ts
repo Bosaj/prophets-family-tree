@@ -52,8 +52,32 @@ export const BOOKS: Record<string, L3> = {
   khatib: {
     en: "Al-Khatib al-Baghdadi, al-Kifayah fi ‘Ilm al-Riwayah and Tarikh Baghdad",
     fr: "Al-Khatib al-Baghdadi, al-Kifaya fi ‘Ilm ar-Riwaya et Tarikh Baghdad",
-    ar: "الخطيب البغدادي، الكفاية في علم الرواية وتاريخ بغداد",
-    es: "Al-Jatib al-Bagdadi, al-Kifaya fi ‘Ilm ar-Riwaya y Tarij Bagdad",
+    ar: "ابن حجر، هدي الساري (مقدمة فتح الباري)",
+    es: "Ibn Hayar, Hady as-Sari (introducción de Fath al-Bari)",
+  },
+  fathbari: {
+    en: "Ibn Hajar al-‘Asqalani, Fath al-Bari, commentary on Sahih al-Bukhari, hadith 1",
+    fr: "Ibn Hajar al-‘Asqalani, Fath al-Bari, commentaire du Sahih d’al-Bukhari, hadith 1",
+    ar: "ابن حجر العسقلاني، فتح الباري شرح صحيح البخاري، الحديث الأول",
+    es: "Ibn Hayar al-‘Asqalani, Fath al-Bari, comentario del Sahih de al-Bujari, hadiz 1",
+  },
+  sultaniyya: {
+    en: "Sahih al-Bukhari, the Sultaniyya edition (Bulaq, Cairo, 1311–1313 AH), printed from the copy of al-Yunini",
+    fr: "Sahih al-Bukhari, l’édition Sultaniyya (Bulaq, Le Caire, 1311–1313 H), imprimée d’après la copie d’al-Yunini",
+    ar: "صحيح البخاري، الطبعة السلطانية (بولاق، القاهرة، 1311–1313هـ) عن النسخة اليونينية",
+    es: "Sahih al-Bujari, la edición Sultaniyya (Bulaq, El Cairo, 1311–1313 H), impresa a partir de la copia de al-Yunini",
+  },
+  hadeethenc: {
+    en: "HadeethEnc.com, the Encyclopedia of Translated Prophetic Hadiths (IslamHouse)",
+    fr: "HadeethEnc.com, l’Encyclopédie des hadiths prophétiques traduits (IslamHouse)",
+    ar: "موسوعة الأحاديث النبوية المترجمة، من القائمين على موقع دار الإسلام",
+    es: "HadeethEnc.com, la Enciclopedia de hadices proféticos traducidos (IslamHouse)",
+  },
+  quranenc: {
+    en: "QuranEnc.com, the Encyclopedia of the Translated Meanings of the Qur’an (versioned translations)",
+    fr: "QuranEnc.com, l’Encyclopédie des traductions du sens du Coran (traductions versionnées)",
+    ar: "موسوعة القرآن الكريم: ترجمات معاني القرآن، مع رقم إصدار كل ترجمة",
+    es: "QuranEnc.com, la Enciclopedia de las traducciones del significado del Corán (traducciones con versión)",
   },
   motzki: {
     en: "Harald Motzki, The Origins of Islamic Jurisprudence (Brill, 2002)",

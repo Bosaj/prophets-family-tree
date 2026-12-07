@@ -4,6 +4,17 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.15.0] — 2026-12-07
+### Added
+- **From the Prophet ﷺ to your screen** (`/hadith#road`): the first hadith of al-Bukhari followed as a tree. One line for four generations (‘Umar, ‘Alqamah, al-Taymi, Yahya ibn Sa‘id), then ten of Yahya’s students in seven cities, each linked to the places where the six books record his line: Malik (al-Bukhari 54, 5070; Muslim 1907; al-Nasa’i 75), Sufyan ibn ‘Uyaynah (al-Bukhari 1), Sufyan al-Thawri (al-Bukhari 2529; Abu Dawud 2201), Hammad ibn Zayd (al-Bukhari 3898, 6953), ‘Abd al-Wahhab al-Thaqafi (al-Bukhari 6689; al-Tirmidhi 1647), al-Layth ibn Sa‘d and Yazid ibn Harun (Ibn Majah 4227), Ibn al-Mubarak (al-Nasa’i 75), Abu Khalid al-Ahmar (al-Nasa’i 3794) and Hafs ibn Ghiyath (Muslim 1907). Every chain was read in the Arabic text of each book.
+- **An honest count:** the numbers reported for Yahya’s students (250, more than 300, 700) and Ibn Hajar’s own doubt about them in Fath al-Bari, and his note that the hadith is single at its start, so it is not mutawatir from the Prophet ﷺ himself.
+- **The timeline now reaches today:** al-Firabri, Abu Dharr al-Harawi and Karimah al-Marwaziyyah; al-Yunini comparing the copies letter by letter; Ibn Hajar’s Fath al-Bari; the Sultaniyya edition printed at Bulaq (1311–1313 AH) from al-Yunini’s copy; and the living chains (ijazah), critical editions and online collections of today.
+- **QuranEnc.com translations:** the English (Saheeh International), French (Rachid Maach) and Spanish (Isa Garcia) translations of the Qur’an now come unchanged from QuranEnc.com, with the translator, the version number read live and the translator’s footnotes. If QuranEnc cannot be reached, the previous translations from Al Quran Cloud are shown. Arabic keeps al-Tafsir al-Muyassar. The site’s security policy now allows quranenc.com, with a test that fails if an API the Qur’an sheet uses is missing from it.
+- **HadeethEnc.com:** the hadith page links to the explanation of the first hadith in the reader’s language. QuranEnc, HadeethEnc and IslamHouse are credited on the sources page.
+
+### Fixed
+- The Arabic and Spanish names of Ibn Hajar’s Hady al-Sari in the book list showed another book (al-Khatib’s al-Kifaya).
+
 ## [2.14.1] — 2026-11-21
 ### Fixed
 - **Person pages, family cards:** on a phone the source chips under a family card (for example Maryam on ‘Imran’s page) spilled out of the card and sat on the next one. Each card now grows to hold its chips.
