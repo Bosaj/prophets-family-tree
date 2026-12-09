@@ -31,11 +31,12 @@ Shajara follows [Semantic Versioning](https://semver.org/): content corrections 
 | [v2.14.1](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.14.1) | 2026-11-21 | Family cards no longer spill on phones; phone check in the full Chromium engine; wiki up to date |
 | [v2.15.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.0) | 2026-12-07 | One hadith followed from the Prophet ﷺ to today (`/hadith#road`); timeline to the printed books and today; QuranEnc.com translations with version and footnotes; HadeethEnc.com explanations |
 | [v2.15.1](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.1) | 2026-12-07 | Qur’an du‘as all load on `/duas`: requests to alquran.cloud stay under its 12-a-second limit, and a refused one is tried again (#51) |
+| [v2.15.2](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.2) | 2026-12-09 | Moroccan Hijri calendar updated with the start of Rajab 1448 (`2026-12-11`) per Ministry of Habous announcement (#53) |
 
 There is no v2.1.0: work planned under that number shipped in v2.2.0.
 
 ## Every month
-- [ ] Add the new Moroccan Hijri month to `MOROCCO_STARTS` after the Ministry’s announcement. A daily workflow opens the issue from day 28 (next: Rajab 1448, around 10 December 2026).
+- [ ] Add the new Moroccan Hijri month to `MOROCCO_STARTS` after the Ministry’s announcement. A daily workflow opens the issue from day 28 (next: Sha‘ban 1448, around 8 January 2027).
 
 ## Later
 - [ ] Hadith quotes on the Sahaba and angel cards copied from the sources and checked like the supplications
