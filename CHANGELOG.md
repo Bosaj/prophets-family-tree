@@ -4,6 +4,12 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.15.2] — 2026-12-09
+
+### Fixed
+
+- Moroccan Hijri calendar (`MOROCCO_STARTS`): recorded the start of **Rajab 1448** as **Friday, 11 December 2026** following the Ministry of Habous and Islamic Affairs announcement of 9 December 2026 (crescent not sighted on 29 Jumada al-Akhirah; Jumada al-Akhirah completed 30 days) (#53).
+
 ## [2.15.1] — 2026-12-07
 
 ### Fixed

@@ -70,6 +70,18 @@ export const MOROCCO_STARTS: { y: number; m: number; start: string; source: L4 }
       es: 'Ministerio de Habous y Asuntos Islámicos, comunicado del 10 nov. 2026',
     },
   },
+  // Crescent not seen on the evening of 29 Jumada al-Akhirah (9 December 2026): Jumada al-Akhirah completes 30 days, announced by the Ministry that evening.
+  {
+    y: 1448,
+    m: 7,
+    start: '2026-12-11',
+    source: {
+      en: 'Ministry of Habous and Islamic Affairs, announcement of 9 Dec 2026',
+      fr: 'Ministère des Habous et des Affaires islamiques, communiqué du 9 déc. 2026',
+      ar: 'بلاغ وزارة الأوقاف والشؤون الإسلامية، 9 دجنبر 2026',
+      es: 'Ministerio de Habous y Asuntos Islámicos, comunicado del 9 dic. 2026',
+    },
+  },
 ]
 
 export type MoroccoStatus = 'official' | 'pending' | 'estimate'
