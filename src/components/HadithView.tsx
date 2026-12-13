@@ -46,7 +46,7 @@ const UI = {
   spread: t('Then it spread: ten of Yahya’s students in the six books', 'Puis il s’est répandu : dix élèves de Yahya dans les six livres', 'ثم انتشر: عشرة من تلاميذ يحيى في الكتب الستة', 'Después se difundió: diez alumnos de Yahya en los seis libros'),
   sixBooks: t('Written down separately in the six books', 'Écrit séparément dans les six livres', 'دُوّن مستقلًّا في الكتب الستة', 'Escrito por separado en los seis libros'),
   explain: t('Read this hadith with an explanation in your language', 'Lire ce hadith avec une explication dans votre langue', 'اقرأ هذا الحديث مع شرحه', 'Lee este hadiz con una explicación en tu idioma'),
-  explainBy: t('on HadeethEnc.com, by the IslamHouse team', 'sur HadeethEnc.com, par l’équipe d’IslamHouse', 'في موسوعة الأحاديث النبوية المترجمة', 'en HadeethEnc.com, del equipo de IslamHouse'),
+  explainBy: t('on HadeethEnc.com, by the IslamHouse team', 'sur HadeethEnc.com, par l’équipe d’IslamHouse', 'في موسوعة الأحاديث النبوية المترجمة، HadeethEnc.com', 'en HadeethEnc.com, del equipo de IslamHouse'),
   tests: t('How a hadith is tested', 'Comment un hadith est vérifié', 'كيف يُفحص الحديث', 'Cómo se comprueba un hadiz'),
   testsLead: t('A report is called authentic (sahih) only when it passes five tests.', 'Un récit n’est dit authentique (sahih) que s’il passe cinq tests.', 'لا يُسمّى الحديث صحيحًا إلا إذا اجتاز خمسة شروط.', 'Un relato solo se llama auténtico (sahih) si pasa cinco pruebas.'),
   grades: t('The grades', 'Les degrés', 'درجات الحديث', 'Los grados'),

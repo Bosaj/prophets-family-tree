@@ -13,7 +13,7 @@ Accuracy is the product. Every fact, relationship and quotation carries a **sour
 ## Rules
 1. A source level is never upgraded. Weak reports are shown with their real grade (for example "city of knowledge", carrying the Khaybar gate).
 2. The Qur'an brackets ﴿ ﴾ are reserved for text of the Mushaf. Hadith wording uses « ».
-3. Verses in the Qur'an sheet stream live from the Al Quran Cloud API; any verse typed in the data must match the Mushaf letter for letter. The English, French and Spanish translations come from QuranEnc.com and are shown unchanged, with the translator, the version number (read live) and the translator's footnotes, as QuranEnc's terms ask; Al Quran Cloud's translations are used only when QuranEnc cannot be reached.
+3. Verses in the Qur'an sheet stream live from the Al Quran Cloud API; any verse typed in the data must match the Mushaf letter for letter. The English, French and Spanish translations come from QuranEnc.com and are shown unchanged, with the translator, the version number (read live) and the translator's footnotes, as QuranEnc's terms ask; Al Quran Cloud's translations are used only when QuranEnc cannot be reached. For offline reading each verse is cached at its version, and cached verses of older versions are deleted when QuranEnc releases a new one (the conditions IslamHouse confirmed on 11 December 2026).
 4. No images or figures of the Prophets. Heights the texts do not give are marked *illustrative* and drawn as pillars.
 5. Linking a verse to a scientific discovery is presented as an interpretation, with the paper's DOI, never as proof.
 6. Every photo is credited: Wikimedia Commons author and licence, or "generated for Shajara".

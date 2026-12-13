@@ -38,7 +38,7 @@ const ALLOWED = [
   /^(Sahih|Sunan|Musnad|Jami|Hasan|Muwatta|Sahifat|Hady)\b/,
   /^[A-Z][a-z]+ [a-z]+( [a-z]+)?( \/ [A-Z][a-z]+ [a-z]+( [a-z]+)?)*$/, // Latin binomials
   /^[A-Z][a-z]+ \([A-Z][a-z]+( [a-z]+)?( \/ [A-Z][a-z]+)*\)$/, // Lepidoptera (Autographa gamma)
-  /عليه السلام|Ctrl K|Oussama EL HADJI|GitHub|Shajara|Ulul ‘Azm|Azazil|New York|Salman|Selim|Abraham|Yam \(Kan‘an\)|Hamidullah|Motzki|Brill|Muhammad ﷺ/,
+  /عليه السلام|Ctrl K|Oussama EL HADJI|GitHub|Shajara|Ulul ‘Azm|Azazil|New York|Salman|Selim|Abraham|Yam \(Kan‘an\)|Hamidullah|Motzki|HadeethEnc\.com|QuranEnc\.com|Brill|Muhammad ﷺ/,
 ]
 const allowed = (s) => ALLOWED.some((re) => re.test(s))
 

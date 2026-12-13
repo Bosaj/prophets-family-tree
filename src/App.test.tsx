@@ -116,6 +116,14 @@ describe('App', () => {
     expect(screen.getByRole('heading', { level: 3, name: 'The chain is still alive' })).toBeInTheDocument()
   })
 
+  it('names HadeethEnc.com on the hadith link in every language, as IslamHouse asks (#55)', async () => {
+    for (const lang of ['en', 'fr', 'es', 'ar'] as const) {
+      const view = await renderAt('/hadith', lang)
+      expect(document.querySelector(`a[href="https://hadeethenc.com/${lang}/browse/hadith/4560"]`)).toHaveTextContent('HadeethEnc.com')
+      view.unmount()
+    }
+  })
+
   it('shows the Prophet’s supplications through his life on the page about Islam', async () => {
     await renderAt('/islam')
     expect(screen.getByText('اللَّهُمَّ الرَّفِيقَ الأَعْلَى')).toBeInTheDocument()
