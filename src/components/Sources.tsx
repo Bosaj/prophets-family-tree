@@ -74,10 +74,10 @@ export function Sources() {
             <p className="mt-1.5 text-sm text-ink-3">
               {tx(
                 lang,
-                'The English, French and Spanish translations of the Qur’an are shown unchanged from QuranEnc.com, with the translator and the version number. The hadith page links to HadeethEnc.com for explanations.',
-                'Les traductions anglaise, française et espagnole du Coran sont reprises sans changement de QuranEnc.com, avec le traducteur et le numéro de version. La page sur le hadith renvoie à HadeethEnc.com pour les explications.',
-                'تُعرض ترجمات معاني القرآن بالإنجليزية والفرنسية والإسبانية كما هي من موسوعة القرآن الكريم، مع اسم المترجم ورقم الإصدار. وتحيل صفحة الحديث إلى موسوعة الأحاديث النبوية المترجمة للشرح.',
-                'Las traducciones inglesa, francesa y española del Corán se muestran sin cambios de QuranEnc.com, con el traductor y el número de versión. La página del hadiz enlaza con HadeethEnc.com para las explicaciones.',
+                'The English, French and Spanish translations of the Qur’an are shown unchanged from QuranEnc.com, with the translator and the version number. Hadith cited on this site that HadeethEnc.com also holds carry a HadeethEnc.com link to their translation and explanation.',
+                'Les traductions anglaise, française et espagnole du Coran sont reprises sans changement de QuranEnc.com, avec le traducteur et le numéro de version. Les hadiths cités ici que HadeethEnc.com contient aussi portent un lien HadeethEnc.com vers leur traduction et leur explication.',
+                'تُعرض ترجمات معاني القرآن بالإنجليزية والفرنسية والإسبانية كما هي من موسوعة القرآن الكريم، مع اسم المترجم ورقم الإصدار. والأحاديث المذكورة هنا الموجودة في موسوعة الأحاديث النبوية المترجمة (HadeethEnc.com) مقرونة برابط إلى ترجمتها وشرحها.',
+                'Las traducciones inglesa, francesa y española del Corán se muestran sin cambios de QuranEnc.com, con el traductor y el número de versión. Los hadices citados aquí que también están en HadeethEnc.com llevan un enlace HadeethEnc.com a su traducción y explicación.',
               )}
             </p>
           </li>
