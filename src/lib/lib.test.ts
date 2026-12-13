@@ -1,6 +1,6 @@
 import { buildLayout, lineage, relativesOf, type LayoutFilterOptions } from './layout'
 import { parsePath, hrefOf } from './router'
-import { loadPassage, retry, throttle } from './quran'
+import { dropOldQuranEnc, loadPassage, QURANENC_CACHE, retry, throttle } from './quran'
 import { fold, search } from '../components/Search'
 import { people } from '../data/people'
 
@@ -176,7 +176,7 @@ describe('Qur’an loader', () => {
           }),
         )
       if (url === 'https://quranenc.com/api/v1/translations/list/es') return new Response(JSON.stringify({ translations: [{ key: 'spanish_garcia', version: '9.9.9' }] }))
-      if (url === 'https://quranenc.com/api/v1/translation/aya/spanish_garcia/112/1')
+      if (url === 'https://quranenc.com/api/v1/translation/aya/spanish_garcia/112/1?v=9.9.9')
         return new Response(JSON.stringify({ result: { translation: '1. Di: Él es Dios, Uno[1].', footnotes: '[1] Nota.' } }))
       return new Response('', { status: 404 })
     }) as typeof fetch
@@ -184,6 +184,64 @@ describe('Qur’an loader', () => {
     expect(p.ayahs[0]!.translation).toBe('1. Di: Él es Dios, Uno[1].')
     expect(p.ayahs[0]!.footnotes).toBe('[1] Nota.')
     expect(p.source).toEqual({ name: 'Isa Garcia', quranEnc: { key: 'spanish_garcia', version: '9.9.9', url: 'https://quranenc.com/es/browse/spanish_garcia/112' } })
+  })
+
+  it('asks for QuranEnc verses at the version it shows, so a cached verse never sits next to a newer number (#55)', async () => {
+    const urls: string[] = []
+    const fake = (async (url: string) => {
+      urls.push(url)
+      if (url.startsWith('https://api.alquran.cloud'))
+        return new Response(
+          JSON.stringify({
+            data: [
+              { name: 'x', englishName: 'x', ayahs: [{ number: 6224, numberInSurah: 3, text: 'لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ' }] },
+              { name: '', englishName: '', ayahs: [{ number: 6224, numberInSurah: 3, text: 'Fallback' }] },
+            ],
+          }),
+        )
+      if (url === 'https://quranenc.com/api/v1/translations/list/fr') return new Response(JSON.stringify({ translations: [{ key: 'french_rashid', version: '1.0.4' }] }))
+      if (url === 'https://quranenc.com/api/v1/translation/aya/french_rashid/112/3?v=1.0.4')
+        return new Response(JSON.stringify({ result: { translation: 'Il n’a jamais engendré, n’a pas été engendré non plus,', footnotes: '' } }))
+      return new Response('', { status: 404 })
+    }) as typeof fetch
+    const p = await loadPassage('112:3', 'fr', fake)
+    expect(urls).toContain('https://quranenc.com/api/v1/translation/aya/french_rashid/112/3?v=1.0.4')
+    expect(p.source.quranEnc?.version).toBe('1.0.4')
+    expect(p.ayahs[0]!.translation).toMatch(/^Il n’a jamais engendré/)
+  })
+
+  it('removes cached QuranEnc verses of older versions, and only those (#55)', async () => {
+    const keys = [
+      'https://quranenc.com/api/v1/translation/aya/english_saheeh/112/1?v=1.1.1',
+      'https://quranenc.com/api/v1/translation/aya/english_saheeh/112/1',
+      'https://quranenc.com/api/v1/translation/aya/english_saheeh/112/2?v=1.1.2',
+      'https://quranenc.com/api/v1/translation/aya/french_rashid/112/1?v=1.0.0',
+    ]
+    const left = new Set(keys)
+    const opened: string[] = []
+    const store = {
+      open: async (name: string) => {
+        opened.push(name)
+        return {
+          keys: async () => [...left].map((u) => new Request(u)),
+          delete: async (r: Request) => left.delete(r.url),
+        }
+      },
+    } as unknown as CacheStorage
+    expect(await dropOldQuranEnc('english_saheeh', '1.1.2', store)).toBe(2)
+    expect(opened).toEqual([QURANENC_CACHE])
+    expect([...left]).toEqual([keys[2], keys[3]])
+    expect(await dropOldQuranEnc('english_saheeh', '1.1.2', store)).toBe(0)
+  })
+
+  it('serves the QuranEnc version list network-first and verses from the versioned cache', async () => {
+    const { readFileSync } = await import('node:fs')
+    const config = readFileSync('vite.config.ts', 'utf8')
+    const list = config.indexOf("'/api/v1/translations/list/'")
+    const verses = config.indexOf(`cacheName: '${QURANENC_CACHE}'`)
+    expect(list).toBeGreaterThan(-1)
+    expect(verses).toBeGreaterThan(list)
+    expect(config.slice(list, verses)).toContain("handler: 'NetworkFirst'")
   })
 
   it('lets the live site reach every API the Qur’an sheet uses (CSP connect-src)', async () => {

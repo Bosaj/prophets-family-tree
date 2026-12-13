@@ -115,11 +115,41 @@ function quranEncVersion(lang: Lang, key: string, fetcher: typeof fetch): Promis
   return job
 }
 
-/** QuranEnc translations of verses a..b of surah s; rejects if any verse is missing. */
-function quranEncAyahs(key: string, s: number, ayahs: number[], fetcher: typeof fetch) {
+/** Cache the service worker keeps QuranEnc verses in (see runtimeCaching in vite.config.ts). */
+export const QURANENC_CACHE = 'quranenc-api'
+
+/**
+ * URL of one QuranEnc verse. The version is in the query (the API ignores it), so the offline
+ * cache keeps one copy per version: a new release is a new URL, fetched fresh, and the text
+ * shown always belongs to the version number shown next to it (issue #55).
+ */
+export const quranEncAyahUrl = (key: string, s: number, a: number, version: string) =>
+  `${QE}/translation/aya/${key}/${s}/${a}?v=${encodeURIComponent(version)}`
+
+const swept = new Set<string>()
+
+/**
+ * Deletes cached verses of `key` that belong to another version, as QuranEnc asks
+ * (refresh the cache when a new version is released). Runs once per translation and visit.
+ */
+export async function dropOldQuranEnc(key: string, version: string, store: CacheStorage | undefined = globalThis.caches) {
+  if (!store || swept.has(`${key}@${version}`)) return 0
+  swept.add(`${key}@${version}`)
+  const cache = await store.open(QURANENC_CACHE)
+  const prefix = `/api/v1/translation/aya/${key}/`
+  let dropped = 0
+  for (const req of await cache.keys()) {
+    const url = new URL(req.url)
+    if (url.pathname.startsWith(prefix) && url.searchParams.get('v') !== version && (await cache.delete(req))) dropped++
+  }
+  return dropped
+}
+
+/** QuranEnc translations of verses a..b of surah s at `version`; rejects if any verse is missing. */
+function quranEncAyahs(key: string, s: number, ayahs: number[], version: string, fetcher: typeof fetch) {
   return Promise.all(
     ayahs.map((a) =>
-      json<{ result: { translation: string; footnotes: string } }>(fetcher, `${QE}/translation/aya/${key}/${s}/${a}`).then(({ result }) => {
+      json<{ result: { translation: string; footnotes: string } }>(fetcher, quranEncAyahUrl(key, s, a, version)).then(({ result }) => {
         if (!result?.translation) throw new Error('empty translation')
         return { translation: result.translation, footnotes: result.footnotes?.trim() || undefined }
       }),
@@ -152,10 +182,12 @@ export function loadPassage(ref: string, lang: Lang, fetcher: typeof fetch = fet
   const base = retry(() => alquranTurn(() => json<{ data: ApiEdition[] }>(fetcher, url)), ALQURAN_RETRIES, ALQURAN_RETRY_MS)
   const qe = QURANENC[lang]
   const reviewed = qe
-    ? Promise.all([
-        quranEncVersion(lang, qe.key, fetcher),
-        quranEncAyahs(qe.key, p.s, Array.from({ length: limit }, (_, i) => p.a + i), fetcher),
-      ]).catch(() => null)
+    ? quranEncVersion(lang, qe.key, fetcher)
+        .then((version) => {
+          void dropOldQuranEnc(qe.key, version).catch(() => undefined)
+          return Promise.all([version, quranEncAyahs(qe.key, p.s, Array.from({ length: limit }, (_, i) => p.a + i), version, fetcher)] as const)
+        })
+        .catch(() => null)
     : Promise.resolve(null)
   const job = Promise.all([base, reviewed]).then(([{ data }, enc]): Passage => {
     const [uth, tr] = data

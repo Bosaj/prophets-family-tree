@@ -4,6 +4,13 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.15.3] — 2026-12-13
+
+### Fixed
+
+- **QuranEnc.com translations offline:** the service worker kept verses and the version list in one cache and refreshed them separately, so after a new QuranEnc release a cached verse could show its old text next to the new version number, and old texts were never removed. The version list is now asked from the network first (last copy when offline), each verse is requested at the version shown next to it, and cached verses of older versions are deleted. This follows the conditions IslamHouse gave on 11 December 2026: the text unchanged, QuranEnc.com with the translation name and version beside it, and the cache refreshed with each new version (#55).
+- **HadeethEnc.com credit in Arabic:** the hadith page link now names HadeethEnc.com in Arabic too, as in the other languages (#55).
+
 ## [2.15.2] — 2026-12-09
 
 ### Fixed

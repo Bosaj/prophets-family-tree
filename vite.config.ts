@@ -62,6 +62,14 @@ export default defineConfig({
             options: { cacheName: 'quran-api', expiration: { maxEntries: 300 } },
           },
           {
+            // The version list decides which cached verses are current (QuranEnc asks that the cache
+            // follow each new release), so ask the network first; offline, use the last copy (#55).
+            urlPattern: ({ url }) => url.origin === 'https://quranenc.com' && url.pathname.startsWith('/api/v1/translations/list/'),
+            handler: 'NetworkFirst',
+            options: { cacheName: 'quranenc-versions', networkTimeoutSeconds: 4, expiration: { maxEntries: 10 } },
+          },
+          {
+            // Verses: one URL per version (?v=), old versions removed by dropOldQuranEnc in src/lib/quran.ts.
             urlPattern: ({ url }) => url.origin === 'https://quranenc.com' && url.pathname.startsWith('/api/'),
             handler: 'StaleWhileRevalidate',
             options: { cacheName: 'quranenc-api', expiration: { maxEntries: 600 } },
