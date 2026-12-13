@@ -116,6 +116,17 @@ describe('App', () => {
     expect(screen.getByRole('heading', { level: 3, name: 'The chain is still alive' })).toBeInTheDocument()
   })
 
+  it('joins a HadeethEnc.com link to each cited hadith it explains, honest about the language (#57)', async () => {
+    const view = await renderAt('/hadith')
+    const he = document.querySelector<HTMLAnchorElement>('a.ref-he[href="https://hadeethenc.com/en/browse/hadith/4560"]')!
+    expect(he).not.toBeNull()
+    expect(he.getAttribute('aria-label')).toMatch(/^Sahih Muslim \u20661907\u2069: translation and explanation on HadeethEnc\.com$/)
+    expect(he.previousElementSibling).toHaveAttribute('href', 'https://sunnah.com/muslim:1907')
+    view.unmount()
+    await renderAt('/hadith', 'fr')
+    for (const a of document.querySelectorAll<HTMLAnchorElement>('a.ref-he')) expect(['fr', 'en']).toContain(a.hreflang)
+  })
+
   it('names HadeethEnc.com on the hadith link in every language, as IslamHouse asks (#55)', async () => {
     for (const lang of ['en', 'fr', 'es', 'ar'] as const) {
       const view = await renderAt('/hadith', lang)

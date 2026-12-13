@@ -1,9 +1,10 @@
 import { createContext, useContext, type AnchorHTMLAttributes, type ReactNode } from 'react'
-import { BookOpen, ExternalLink, ScrollText } from 'lucide-react'
+import { BookOpen, ExternalLink, Languages, ScrollText } from 'lucide-react'
 import { navigate, withBase } from '../lib/router'
-import { useI18n } from '../i18n'
+import { tx, useI18n } from '../i18n'
 import { LEVEL_TEXT } from '../i18n/strings'
 import { parseRef, refLabel, refUrl } from '../data/sources'
+import { hadeethEncLink } from '../lib/hadeethenc'
 
 /** Public asset prefix: '/' on Vercel, '/prophets-family-tree/' on GitHub Pages. */
 export const ASSET = import.meta.env.BASE_URL
@@ -156,12 +157,34 @@ export function RefChip({ r }: { r: Ref }) {
   }
   const url = refUrl(r)
   if (url) {
-    return (
+    const chip = (
       <a className="ref" href={url} target="_blank" rel="noopener noreferrer">
         <ScrollText aria-hidden="true" className="size-3" />
         <bdi>{label}</bdi>
         <ExternalLink aria-hidden="true" className="size-2.5 opacity-60" />
       </a>
+    )
+    const explained = hadeethEncLink(r, lang)
+    if (!explained) return chip
+    const inEnglish = explained.lang !== lang
+    const what =
+      tx(
+        lang,
+        `${label}: translation and explanation on HadeethEnc.com`,
+        `${label} : traduction et explication sur HadeethEnc.com`,
+        `${label}: ترجمته وشرحه في موسوعة الأحاديث النبوية المترجمة، HadeethEnc.com`,
+        `${label}: traducción y explicación en HadeethEnc.com`,
+      ) + (inEnglish ? tx(lang, '', ' (en anglais)', '', ' (en inglés)') : '')
+    // Source chip and its HadeethEnc.com link stay together, as IslamHouse asks for the source with each hadith.
+    return (
+      <span className="ref-pair">
+        {chip}
+        <a className="ref ref-he" href={explained.href} hrefLang={explained.lang} target="_blank" rel="noopener noreferrer" title={what} aria-label={what}>
+          <Languages aria-hidden="true" className="size-3" />
+          <bdi>HadeethEnc.com</bdi>
+          {inEnglish && <span className="opacity-70">· EN</span>}
+        </a>
+      </span>
     )
   }
   return (

@@ -4,6 +4,17 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.16.0] — 2026-12-13
+
+### Added
+
+- **HadeethEnc.com links on hadith:** 152 of the 374 hadith cited on the site now carry a joined **HadeethEnc.com** link to their translation and explanation by IslamHouse (148 HadeethEnc entries). HadeethEnc numbers its hadith its own way, so a pair is kept only when the HadeethEnc entry lists that book and number in its reference **and** the Arabic wording of the cited hadith holds at least half of HadeethEnc's wording. 16 pairs whose wording differs were left out. The link opens in the reader's language, else in English (marked EN). The 56 entries HadeethEnc has only in Arabic are linked for Arabic readers only (#57).
+- `npm run map:hadeethenc` (`scripts/hadeethenc-map.mjs`) rebuilds `src/data/hadeethenc.ts` from the HadeethEnc API (4 requests a second) and the hadith API.
+
+### Changed
+
+- The sources page says which hadith link to HadeethEnc.com.
+
 ## [2.15.3] — 2026-12-13
 
 ### Fixed

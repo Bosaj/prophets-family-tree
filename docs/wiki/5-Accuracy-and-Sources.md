@@ -22,6 +22,7 @@ Accuracy is the product. Every fact, relationship and quotation carries a **sour
 9. Names and details that come only from later reports are attributed to them (the name Ridwan, Musa’s father-in-law as Shu‘ayb, the cave spider, Nuh’s son Yam).
 10. Health claims say what the hadith says and what studies show, never “proven” or “cures”; scientific links are “a reading of modern authors” and may be disputed.
 11. Where the four schools differ on how to pray or fast, the page gives the Maliki practice followed in Morocco and says the others are valid.
+12. A hadith chip carries a **HadeethEnc.com** link (IslamHouse's translated and explained hadith) only when HadeethEnc lists that book and number in its reference **and** the Arabic wording of the cited hadith holds at least half of HadeethEnc's wording (word pairs). `npm run map:hadeethenc` rebuilds `src/data/hadeethenc.ts`; pairs left out are listed for review. The link opens in the reader's language, else in English (marked EN); entries HadeethEnc has only in Arabic are linked for Arabic readers only.
 
 12. Chains of narrators shown on the hadith page were read in the Arabic text of each book (for example the ten students of Yahya ibn Sa‘id in al-Bukhari, Muslim 1907 and the Sunan). Numbers the scholars themselves doubted are shown with that doubt (Ibn Hajar on the 250, 300 or 700 narrators).
 

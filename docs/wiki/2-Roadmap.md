@@ -33,6 +33,7 @@ Shajara follows [Semantic Versioning](https://semver.org/): content corrections 
 | [v2.15.1](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.1) | 2026-12-07 | Qur’an du‘as all load on `/duas`: requests to alquran.cloud stay under its 12-a-second limit, and a refused one is tried again (#51) |
 | [v2.15.2](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.2) | 2026-12-09 | Moroccan Hijri calendar updated with the start of Rajab 1448 (`2026-12-11`) per Ministry of Habous announcement (#53) |
 | [v2.15.3](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.3) | 2026-12-13 | QuranEnc offline cache follows each new version, so a verse never shows next to another version’s number; HadeethEnc.com named on the Arabic hadith link (#55) |
+| [v2.16.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.16.0) | 2026-12-13 | 152 cited hadith joined to their translation and explanation on HadeethEnc.com (IslamHouse), matched by the book number HadeethEnc lists and by the Arabic wording (#57) |
 
 There is no v2.1.0: work planned under that number shipped in v2.2.0.
 
