@@ -1,4 +1,4 @@
-import { ArrowRight, BookOpen, ChevronDown, Compass, GitBranch, Hourglass, Leaf, Ruler, ShieldCheck } from 'lucide-react'
+import { ArrowRight, BookOpen, ChevronDown, Compass, GitBranch, Globe2, Hourglass, Leaf, Ruler, ShieldCheck } from 'lucide-react'
 import { Suspense, lazy } from 'react'
 import { useI18n } from '../i18n'
 import { LEVEL_TEXT } from '../i18n/strings'
@@ -145,7 +145,7 @@ export function Home() {
         </div>
       </Section>
 
-      {/* STATURE & STORIES TEASERS */}
+      {/* STATURE, STORIES AND PEOPLES TEASERS */}
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="grid gap-6 md:grid-cols-2">
           <div className="glass-strong relative flex flex-col justify-between overflow-hidden rounded-3xl p-6 transition-all hover:border-gold/40 sm:p-8">
@@ -184,6 +184,26 @@ export function Home() {
             <div className="mt-6">
               <A href="/stories" className="btn btn-ghost text-sm">
                 {t('navStories')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
+              </A>
+            </div>
+          </div>
+
+          <div className="glass-strong relative flex flex-col justify-between overflow-hidden rounded-3xl p-6 transition-all hover:border-gold/40 sm:p-8 md:col-span-2">
+            <div>
+              <div className="flex items-center gap-3">
+                <span className="flex size-11 items-center justify-center rounded-2xl border border-gold/30 bg-gold/10 text-gold-2">
+                  <Globe2 className="size-5" />
+                </span>
+                <div>
+                  <p className="kicker">{t('peoplesKicker')}</p>
+                  <h3 className="text-xl font-bold text-ink sm:text-2xl">{t('peoplesTitle')}</h3>
+                </div>
+              </div>
+              <p className="mt-4 max-w-3xl text-sm leading-relaxed text-ink-2">{t('peoplesLead')}</p>
+            </div>
+            <div className="mt-6">
+              <A href="/peoples" className="btn btn-ghost text-sm">
+                {t('navPeoples')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
               </A>
             </div>
           </div>

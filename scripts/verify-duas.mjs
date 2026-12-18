@@ -15,6 +15,7 @@ import { FAST_QUOTES, FAST_REFS } from '../src/data/fasting.ts'
 import { SALAT_MORE_QUOTES, SALAT_MORE_REFS } from '../src/data/salatMore.ts'
 import { HISN_QUOTES, HISN_QURAN_REFS } from '../src/data/hisn.ts'
 import { DUA_ADAB_QUOTES } from '../src/data/duaAdab.ts'
+import { NATION_QUOTES, NATION_REFS } from '../src/data/nations.ts'
 import { HADITH_SCIENCE_QUOTES, HADITH_SCIENCE_REFS } from '../src/data/hadithScience.ts'
 
 const BASES = ['https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1', 'https://raw.githubusercontent.com/fawazahmed0/hadith-api/1']
@@ -102,6 +103,7 @@ const items = [
   ...DUA_ADAB_QUOTES,
   // 2.13.0: how the hadith were preserved
   ...HADITH_SCIENCE_QUOTES,
+  ...NATION_QUOTES,
 ]
 const refsOnly = [
   ...DAY_PARTS.flatMap((p) => p.guide.map((g, i) => ({ where: `day/${p.id}/${i}`, r: g.r }))),
@@ -126,6 +128,7 @@ refsOnly.push(
   ...FAST_REFS,
   ...SALAT_MORE_REFS,
   ...HADITH_SCIENCE_REFS,
+  ...NATION_REFS,
   ...HISN_QURAN_REFS,
 )
 

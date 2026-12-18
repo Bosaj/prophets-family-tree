@@ -52,8 +52,14 @@ export const BOOKS: Record<string, L3> = {
   khatib: {
     en: "Al-Khatib al-Baghdadi, al-Kifayah fi ‘Ilm al-Riwayah and Tarikh Baghdad",
     fr: "Al-Khatib al-Baghdadi, al-Kifaya fi ‘Ilm ar-Riwaya et Tarikh Baghdad",
-    ar: "ابن حجر، هدي الساري (مقدمة فتح الباري)",
-    es: "Ibn Hayar, Hady as-Sari (introducción de Fath al-Bari)",
+    ar: "الخطيب البغدادي، الكفاية في علم الرواية وتاريخ بغداد",
+    es: "Al-Jatib al-Baghdadi, al-Kifaya fi ‘Ilm ar-Riwaya y Tarij Baghdad",
+  },
+  khaldun: {
+    en: "Ibn Khaldun, al-Muqaddimah (third preface, on climate and colour)",
+    fr: "Ibn Khaldun, al-Muqaddima (troisième préambule, sur le climat et la couleur)",
+    ar: "ابن خلدون، المقدمة (المقدمة الثالثة في المعتدل من الأقاليم وتأثير الهواء في ألوان البشر)",
+    es: "Ibn Jaldún, al-Muqaddima (tercer preámbulo, sobre el clima y el color)",
   },
   fathbari: {
     en: "Ibn Hajar al-‘Asqalani, Fath al-Bari, commentary on Sahih al-Bukhari, hadith 1",

@@ -4,6 +4,22 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.17.0] — 2026-12-18
+
+### Added
+
+- **Peoples and nations** (`/peoples`): the 20 peoples the Qur’an and the authentic hadith speak of, from the people of Nuh to Quraysh, the Ansar and the Rum. For each one: the prophets sent to them, where they lived, what they worshipped, what they did, how it ended, and their link with Islam when a text gives one. Every statement shows its level and its references (#59).
+- **What the page starts from:** peoples and tribes are made to know one another (49:13), languages and colours are signs (30:22), every nation had a warner (35:24), and many peoples are known to Allah alone (14:9), so the page is not a list of every people that ever lived. It also says why skin colour is no “curse of Ham”.
+- **History kept apart:** what archaeologists and historians say (UNESCO, the annals of Sargon II, the Merneptah stela, Christian Robin on Himyar, Encyclopaedia Iranica and others) sits in its own block with a link to the source. The page says that the tombs seen at al-Hijr are Nabataean, and that the 2021 article linking Tall el-Hammam to Sodom was retracted in 2025.
+- **Peoples on the map** (`/map?people=all`, or one people such as `/map?people=ad`): 16 approximate areas, drawn dashed. The peoples whose place is unknown or disputed are listed on the page and left off the map.
+- Each prophet’s “Sent to” card links to his people.
+- 6 more cited hadith carry a HadeethEnc.com link (158 of 388).
+
+### Fixed
+
+- The source label of al-Khatib al-Baghdadi’s books named Ibn Hajar’s Hady al-Sari in Arabic and Spanish.
+- Words left in English on the map in every language: the kind of site, the number of stops on a route, “Coordinates” and “Zoom”.
+
 ## [2.16.0] — 2026-12-13
 
 ### Added

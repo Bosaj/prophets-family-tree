@@ -20,6 +20,7 @@ import {
   AlertTriangle,
   ShieldCheck,
   SlidersHorizontal,
+  Users,
 } from 'lucide-react'
 import type L from 'leaflet'
 import { tx, useI18n } from '../i18n'
@@ -34,12 +35,24 @@ import {
   type SiteSourceLevel,
   type SiteSourceText,
 } from '../data/archaeologySites'
+import { nationById, NATIONS, type Nation } from '../data/nations'
 import { buildMapPosterSvg, downloadSvgPoster, printPosterAsPdf } from '../lib/posterExport'
 import { hrefOf } from '../lib/router'
 import { A, FactText, q, Scene, WithQuran } from './ui'
 
+/** Peoples whose place can be given, drawn as approximate areas (`/map?people=all` or `?people=<id>`). */
+const MAPPED_NATIONS = NATIONS.filter((n) => n.map)
+const NATION_COLOR = '#a78bfa'
+
 type MapStyle = 'satellite' | 'dark' | 'terrain'
 type SiteCategory = 'all' | 'sanctuary' | 'mountain' | 'well' | 'city'
+
+const SITE_TYPE: Record<Exclude<SiteCategory, 'all'>, Record<'en' | 'fr' | 'ar' | 'es', string>> = {
+  sanctuary: { en: 'Sanctuary', fr: 'Sanctuaire', ar: 'مقام مقدس', es: 'Santuario' },
+  mountain: { en: 'Mountain', fr: 'Montagne', ar: 'جبل', es: 'Montaña' },
+  well: { en: 'Spring or well', fr: 'Source ou puits', ar: 'عين أو بئر', es: 'Manantial o pozo' },
+  city: { en: 'City', fr: 'Ville', ar: 'مدينة', es: 'Ciudad' },
+}
 
 export interface SacredSitePin {
   id: string
@@ -1294,7 +1307,7 @@ function declutterLabels(root: HTMLElement | null) {
   }
 }
 
-export function TopographyMap({ focus }: { focus?: string }) {
+export function TopographyMap({ focus, people }: { focus?: string; people?: string }) {
   const { t, pick, lang } = useI18n()
   const [filtersOpen, setFiltersOpen] = useState(false)
   const mapContainer = useRef<HTMLDivElement>(null)
@@ -1307,8 +1320,11 @@ export function TopographyMap({ focus }: { focus?: string }) {
   const [selectedRouteId, setSelectedRouteId] = useState<string | null>(null)
   const [siteCategory, setSiteCategory] = useState<SiteCategory>('all')
   const [activeEra, setActiveEra] = useState<string>('all')
-  const [showSites, setShowSites] = useState(true)
-  const [showRoutes, setShowRoutes] = useState(true)
+  // A link to the peoples opens their layer alone, so the areas are not hidden under sites and routes.
+  const [showSites, setShowSites] = useState(!people)
+  const [showRoutes, setShowRoutes] = useState(!people)
+  const [showNations, setShowNations] = useState(Boolean(people))
+  const [selectedNationId, setSelectedNationId] = useState<string | null>(people && nationById.get(people)?.map ? people : null)
   const [showRouteList, setShowRouteList] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
   const [mapReady, setMapReady] = useState(false)
@@ -1338,7 +1354,8 @@ export function TopographyMap({ focus }: { focus?: string }) {
     ? (selectedDetail?.id === selectedId ? selectedDetail : byId.get(selectedId))
     : undefined
   const selectedRoute = useMemo(() => ROUTES.find((r) => r.id === selectedRouteId), [selectedRouteId])
-  const drawerOpen = Boolean(selectedPerson || selectedSite || selectedRoute)
+  const selectedNation = selectedNationId ? nationById.get(selectedNationId) : undefined
+  const drawerOpen = Boolean(selectedPerson || selectedSite || selectedRoute || selectedNation)
 
   // Filtered sacred sites according to category
   const filteredSites = useMemo(() => {
@@ -1535,10 +1552,45 @@ export function TopographyMap({ focus }: { focus?: string }) {
       if (layersRef.current.routesGroup) {
         map.removeLayer(layersRef.current.routesGroup)
       }
+      if (layersRef.current.nationsGroup) {
+        map.removeLayer(layersRef.current.nationsGroup)
+      }
 
       const markersGroup = Leaflet.layerGroup()
       const sitesGroup = Leaflet.layerGroup()
       const routesGroup = Leaflet.layerGroup()
+      const nationsGroup = Leaflet.layerGroup()
+
+      // 0. Peoples: approximate areas, under everything else
+      if (showNations) {
+        MAPPED_NATIONS.forEach((n) => {
+          const { lat, lng, km } = n.map!
+          const isSelected = selectedNationId === n.id
+          const area = Leaflet.circle([lat, lng], {
+            radius: km * 1000,
+            color: NATION_COLOR,
+            weight: isSelected ? 3 : 2,
+            dashArray: '6, 6',
+            fillColor: NATION_COLOR,
+            fillOpacity: isSelected ? 0.3 : 0.14,
+          })
+          area.on('click', () => selectNation(n))
+          area.addTo(nationsGroup)
+
+          // The name sits above the centre, where a prophet's pin often stands
+          const label = Leaflet.marker([lat, lng], {
+            keyboard: true,
+            title: pick(n.name),
+            icon: Leaflet.divIcon({
+              className: 'nation-label',
+              iconSize: [0, 0],
+              html: `<div class="map-pin-label" data-priority="${isSelected ? 4 : 3}" style="position:absolute;bottom:18px;transform:translateX(-50%);white-space:nowrap;border-radius:999px;padding:3px 9px;background:#1b1436e6;border:1px dashed ${NATION_COLOR};color:#ddd6fe;font-weight:600;font-size:${lang === 'ar' ? '13px' : '11px'};font-family:${lang === 'ar' ? "'Reem Kufi Variable', serif" : 'inherit'}">${pick(n.name)}</div>`,
+            }),
+          })
+          label.on('click', () => selectNation(n))
+          label.addTo(nationsGroup)
+        })
+      }
 
       // 1. Draw Routes and Waypoints
       if (showRoutes) {
@@ -1667,6 +1719,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
             setSelectedSite(site)
             setSelectedId(null)
             setSelectedRouteId(null)
+            setSelectedNationId(null)
             map.flyTo([site.lat, site.lng], Math.max(map.getZoom(), 8), { duration: 1 })
           })
           marker.bindTooltip(
@@ -1735,11 +1788,13 @@ export function TopographyMap({ focus }: { focus?: string }) {
           setSelectedId(p.id)
           setSelectedSite(null)
           setSelectedRouteId(null)
+          setSelectedNationId(null)
           map.flyTo([lat, lng], Math.max(map.getZoom(), 7), { duration: 1.2 })
         })
         marker.addTo(markersGroup)
       })
 
+      nationsGroup.addTo(map)
       markersGroup.addTo(map)
       sitesGroup.addTo(map)
       routesGroup.addTo(map)
@@ -1748,11 +1803,12 @@ export function TopographyMap({ focus }: { focus?: string }) {
       layersRef.current.markersGroup = markersGroup
       layersRef.current.sitesGroup = sitesGroup
       layersRef.current.routesGroup = routesGroup
+      layersRef.current.nationsGroup = nationsGroup
     })
     return () => {
       cancelled = true
     }
-  }, [activeProphetIds, selectedId, selectedSite, selectedRouteId, filteredSites, showSites, showRoutes, mapReady, lang, selectedRoute])
+  }, [activeProphetIds, selectedId, selectedSite, selectedRouteId, filteredSites, showSites, showRoutes, showNations, selectedNationId, mapReady, lang, selectedRoute])
 
   // Center on initial focus if provided
   useEffect(() => {
@@ -1767,10 +1823,40 @@ export function TopographyMap({ focus }: { focus?: string }) {
     }
   }, [focus, mapReady])
 
+  const flyToNation = (n: Nation, duration = 1.2) => {
+    if (!n.map || !mapInstance.current) return
+    // Zoom so the area is roughly 200 to 300 pixels across, which also fits a phone
+    const zoom = Math.max(4, Math.min(8, Math.round(Math.log2(15000 / n.map.km))))
+    // Keep the area clear of its drawer: under it on a phone, beside it on a wider screen
+    const map = mapInstance.current
+    const size = map.getSize()
+    const point = map.project([n.map.lat, n.map.lng], zoom)
+    const side = document.documentElement.dir === 'rtl' ? -1 : 1
+    const centre = size.x < 640 ? point.add([0, size.y * 0.25]) : point.add([side * 200, 0])
+    map.flyTo(map.unproject(centre, zoom), zoom, { duration })
+  }
+
+  const selectNation = (n: Nation) => {
+    setSelectedNationId(n.id)
+    setSelectedId(null)
+    setSelectedSite(null)
+    setSelectedRouteId(null)
+    setSearchQuery('')
+    flyToNation(n)
+  }
+
+  // Opened from the peoples page: go to that people, or to the whole region.
+  useEffect(() => {
+    if (!people || !mapReady) return
+    const n = nationById.get(people)
+    if (n) flyToNation(n, 1.5)
+  }, [people, mapReady])
+
   const flyToProphet = (p: Person | PersonSummary) => {
     setSelectedId(p.id)
     setSelectedSite(null)
     setSelectedRouteId(null)
+    setSelectedNationId(null)
     setSearchQuery('')
     if (p.topography?.mapCoordinates && mapInstance.current) {
       mapInstance.current.flyTo(
@@ -1785,6 +1871,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
     setSelectedSite(site)
     setSelectedId(null)
     setSelectedRouteId(null)
+    setSelectedNationId(null)
     setSearchQuery('')
     if (mapInstance.current) {
       mapInstance.current.flyTo([site.lat, site.lng], 8, { duration: 1.2 })
@@ -1795,6 +1882,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
     setSelectedRouteId(r.id)
     setSelectedId(null)
     setSelectedSite(null)
+    setSelectedNationId(null)
     setShowRouteList(false)
     setSearchQuery('')
 
@@ -1817,6 +1905,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
     setSelectedId(null)
     setSelectedSite(null)
     setSelectedRouteId(null)
+    setSelectedNationId(null)
     if (mapInstance.current) {
       mapInstance.current.flyTo([27.0, 39.5], 5, { duration: 1 })
     }
@@ -1899,6 +1988,25 @@ export function TopographyMap({ focus }: { focus?: string }) {
             <span>{t('missionRoute')}</span>
             <span className="ms-1.5 rounded-full bg-emerald-400/30 px-1.5 py-0.2 text-[0.65rem] font-bold">
               {ROUTES.length}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            aria-pressed={showNations}
+            onClick={() => {
+              setShowNations((v) => !v)
+              setSelectedNationId(null)
+            }}
+            className={`rounded-full px-3 py-1 font-medium transition-colors ${
+              showNations ? 'bg-violet-400/20 text-violet-200' : 'text-ink-2 hover:text-ink'
+            }`}
+            title={tx(lang, 'Show or hide the peoples', 'Afficher ou masquer les peuples', 'إظهار الأقوام أو إخفاؤهم', 'Mostrar u ocultar los pueblos')}
+          >
+            <Users className="me-1 inline size-3" />
+            <span>{t('mapPeoples')}</span>
+            <span className="ms-1.5 rounded-full bg-violet-400/30 px-1.5 py-0.2 text-[0.65rem] font-bold">
+              {MAPPED_NATIONS.length}
             </span>
           </button>
 
@@ -2024,7 +2132,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
                       className="flex w-full items-center justify-between rounded-lg px-2 py-1 text-start text-xs text-ink hover:bg-sky-400/15 transition-colors"
                     >
                       <span className="font-semibold text-sky-200">{(s.name[lang] ?? s.name.en)}</span>
-                      <span className="text-[0.65rem] uppercase text-ink-3">{s.type}</span>
+                      <span className="text-[0.65rem] uppercase text-ink-3">{SITE_TYPE[s.type][lang]}</span>
                     </button>
                   ))}
                 </div>
@@ -2188,7 +2296,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
                   <span className="rounded-full bg-white/5 px-2 py-0.5 text-gold-2">
                     {r.period[lang] ?? r.period.en}
                   </span>
-                  <span>{r.stops.length} waypoints</span>
+                  <span>{tx(lang, `${r.stops.length} stops`, `${r.stops.length} étapes`, `المحطات: ${r.stops.length}`, `${r.stops.length} etapas`)}</span>
                 </div>
               </button>
             ))}
@@ -2257,7 +2365,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
                 <Waypoints className="size-3.5" />
                 <span>{t('routeWaypoints')}</span>
               </div>
-              <span className="text-ink-3 text-[0.7rem]">{selectedRoute.stops.length} stations</span>
+              <span className="text-ink-3 text-[0.7rem]">{selectedRoute.stops.length}</span>
             </div>
 
             {selectedRoute.stops.map((stop, idx) => {
@@ -2317,6 +2425,40 @@ export function TopographyMap({ focus }: { focus?: string }) {
         </aside>
       )}
 
+      {/* Selected People Drawer */}
+      {selectedNation && !selectedPerson && !selectedSite && !selectedRoute && (
+        <aside className="glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[60vh] flex-col rounded-3xl border border-violet-400/40 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-auto sm:max-h-[75vh] sm:w-[400px]">
+          <div className="flex items-start justify-between gap-3">
+            <div className="min-w-0">
+              <span className="rounded-full bg-violet-400/20 px-2.5 py-0.5 text-[0.7rem] font-semibold text-violet-200">{q(pick(selectedNation.fateLabel))}</span>
+              <h3 className="mt-2 text-lg font-bold text-ink sm:text-xl">{q(pick(selectedNation.name))}</h3>
+              {lang !== 'ar' && (
+                <p lang="ar" className="ar-name text-2xl font-bold text-gold">
+                  {selectedNation.name.ar}
+                </p>
+              )}
+            </div>
+            <button
+              type="button"
+              aria-label={t('close')}
+              onClick={() => setSelectedNationId(null)}
+              className="rounded-full p-1 text-ink-3 hover:bg-white/10 hover:text-ink"
+            >
+              <X className="size-4" />
+            </button>
+          </div>
+          <div className="mt-4 min-h-0 flex-1 space-y-4 overflow-y-auto pe-1 text-sm">
+            <FactText fact={selectedNation.place} />
+            {selectedNation.worship && <FactText fact={selectedNation.worship} />}
+            <FactText fact={selectedNation.end} />
+            <p className="text-xs text-ink-3">{tx(lang, 'The area is approximate.', 'La zone est approximative.', 'المنطقة تقريبية.', 'La zona es aproximada.')}</p>
+          </div>
+          <A href={`/peoples#${selectedNation.id}`} className="btn btn-gold mt-4 justify-center text-sm">
+            {tx(lang, 'Read their story', 'Lire leur histoire', 'اقرأ قصتهم', 'Leer su historia')}
+          </A>
+        </aside>
+      )}
+
       {/* Selected Sacred Site Drawer */}
       {selectedSite && !selectedPerson && (
         <aside className="glass-strong absolute inset-x-3 bottom-3 z-[1100] flex flex-col rounded-3xl border border-sky-400/30 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-6 sm:w-[380px]">
@@ -2324,7 +2466,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
             <div>
               <div className="flex flex-wrap items-center gap-1.5">
                 <span className="rounded-full bg-sky-400/20 px-2.5 py-0.5 text-[0.65rem] font-bold text-sky-200 uppercase tracking-wider">
-                  {selectedSite.type}
+                  {SITE_TYPE[selectedSite.type][lang]}
                 </span>
                 {(() => {
                   const meta = resolveWaypointSource(selectedSite)
@@ -2398,7 +2540,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
 
           <div className="mt-4 flex items-center justify-between rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs text-ink-3">
             <span>
-              <span className="font-medium text-ink-2">Coordinates:</span> {selectedSite.lat.toFixed(4)}° N, {selectedSite.lng.toFixed(4)}° E
+              <span className="font-medium text-ink-2">{tx(lang, 'Coordinates:', 'Coordonnées :', 'الإحداثيات:', 'Coordenadas:')}</span> {selectedSite.lat.toFixed(4)}° N, {selectedSite.lng.toFixed(4)}° E
             </span>
             <button
               type="button"
@@ -2409,7 +2551,7 @@ export function TopographyMap({ focus }: { focus?: string }) {
               }}
               className="flex items-center gap-1 text-sky-300 hover:text-sky-200 font-medium"
             >
-              <span>Zoom</span>
+              <span>{tx(lang, 'Zoom in', 'Zoomer', 'تكبير', 'Acercar')}</span>
               <Maximize2 className="size-3" />
             </button>
           </div>

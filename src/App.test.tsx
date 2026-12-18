@@ -1,8 +1,9 @@
-import { render, screen, waitFor } from '@testing-library/react'
+import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { I18nProvider } from './i18n'
 import App from './App'
 import { navigate } from './lib/router'
+import { NATIONS } from './data/nations'
 
 const renderAt = async (path: string, lang: 'en' | 'fr' | 'ar' | 'es' = 'en') => {
   navigate(path, { replace: true })
@@ -78,6 +79,27 @@ describe('App', () => {
     await renderAt('/map')
     expect(screen.getByText('Satellite')).toBeInTheDocument()
     expect(screen.getByText('Terrain')).toBeInTheDocument()
+  })
+
+  it('renders the peoples page, every people with its fate, place and sources', async () => {
+    await renderAt('/peoples')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Peoples and nations')
+    for (const n of NATIONS) expect(document.getElementById(n.id)).toHaveTextContent(n.place.t.en)
+    expect(screen.getByText('And Sam, Ham and Yafith?')).toBeInTheDocument()
+    // Ya’juj and Ma’juj have no place, so no link to the map
+    expect(within(document.getElementById('yajuj')!).queryByText('On the map')).toBeNull()
+    expect(within(document.getElementById('ad')!).getByText('On the map').closest('a')).toHaveAttribute('href', '/map?people=ad')
+  })
+
+  it('opens the map on one people, and a profile links to his people', async () => {
+    const view = await renderAt('/map?people=thamud')
+    expect(screen.getByRole('button', { name: /Peoples/ })).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByText('Read their story').closest('a')).toHaveAttribute('href', '/peoples#thamud')
+    await userEvent.click(screen.getByRole('button', { name: 'Close' }))
+    expect(screen.queryByText('Read their story')).toBeNull()
+    view.unmount()
+    await renderAt('/p/salih')
+    await waitFor(() => expect(document.querySelector('a[href="/peoples#thamud"]')).toHaveTextContent('Thamud'))
   })
 
   it('leaving the map while Leaflet is still loading does not touch the removed map', async () => {
