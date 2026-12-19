@@ -79,7 +79,7 @@ export const NATION_ERAS: { id: NationEra; title: L4; lead: L4 }[] = [
     lead: t(
       'From Yusuf in Egypt to ‘Isa, most of the prophets named in the Qur’an came to these peoples.',
       'De Yusuf en Égypte à ‘Issa, la plupart des prophètes nommés dans le Coran vinrent à ces peuples.',
-      'من يوسف في مصر إلى عيسى، بُعث أكثر الأنبياء المذكورين في القرآن في هذه الأقوام.',
+      'من يوسف في مصر إلى عيسى، كان أكثر الأنبياء المذكورين في القرآن مبعوثين إلى هذه الأقوام.',
       'De Yusuf en Egipto a ‘Isa, la mayoría de los profetas nombrados en el Corán vinieron a estos pueblos.',
     ),
   },
@@ -99,13 +99,13 @@ export const NATION_ERAS: { id: NationEra; title: L4; lead: L4 }[] = [
     lead: t(
       'His own tribe, the people who welcomed him, and the empire to the north. He himself was sent to all of humankind.',
       'Sa propre tribu, ceux qui l’accueillirent, et l’empire du nord. Lui-même fut envoyé à toute l’humanité.',
-      'قبيلته، ومن آووه ونصروه، والإمبراطورية في الشمال. أما هو فأُرسل إلى الناس كافة.',
+      'قبيلته، ومن آووه ونصروه، ودولة الروم في الشمال. أما هو فأُرسل إلى الناس كافة.',
       'Su propia tribu, quienes lo acogieron y el imperio del norte. Él mismo fue enviado a toda la humanidad.',
     ),
   },
   {
     id: 'unplaced',
-    title: t('Named, but their place is not known', 'Nommés, mais leur lieu est inconnu', 'مذكورون ومكانهم غير معلوم', 'Nombrados, pero su lugar se desconoce'),
+    title: t('Named, but their place is not known', 'Nommés, mais leur lieu est inconnu', 'أقوام مذكورون، ومكانهم غير معلوم', 'Nombrados, pero su lugar se desconoce'),
     lead: t(
       'The Qur’an gives the lesson and not the address. These peoples are not drawn on the map.',
       'Le Coran donne la leçon, pas l’adresse. Ces peuples ne sont pas dessinés sur la carte.',
@@ -188,7 +188,7 @@ export const NATIONS: Nation[] = [
       t(
         'Al-Ahqaf, “the sand dunes”, says the Qur’an. The commentators place it in the south of Arabia, between Yemen and Oman. The exact site is not known.',
         'Al-Ahqaf, « les dunes de sable », dit le Coran. Les commentateurs le placent au sud de l’Arabie, entre le Yémen et Oman. Le lieu exact n’est pas connu.',
-        'الأحقاف كما في القرآن، وهي الرمال المستطيلة، ويجعلها المفسرون في جنوب الجزيرة بين اليمن وعُمان، ولا يُعرف الموضع بعينه.',
+        'الأحقاف، كما سمّاها القرآن، وهي الرمال المستطيلة. ويجعلها المفسرون في جنوب الجزيرة بين اليمن وعُمان، ولا يُعرف الموضع بعينه.',
         'Al-Ahqaf, «las dunas de arena», dice el Corán. Los comentaristas lo sitúan en el sur de Arabia, entre Yemen y Omán. El lugar exacto no se conoce.',
       ),
       '46:21',
@@ -237,7 +237,7 @@ export const NATIONS: Nation[] = [
       t(
         'The Prophet ﷺ said: I was given victory by the east wind, and ‘Ad were destroyed by the west wind.',
         'Le Prophète ﷺ a dit : J’ai reçu la victoire par le vent d’est, et ‘Ad furent détruits par le vent d’ouest.',
-        'الصبا الريح الشرقية، ونُصر بها النبي ﷺ يوم الخندق، والدبور الريح الغربية.',
+        'الصَّبا هي الريح الشرقية، وبها نُصر النبي ﷺ يوم الخندق، والدَّبور هي الريح الغربية.',
         'El Profeta ﷺ dijo: Se me dio la victoria con el viento del este, y ‘Ad fueron destruidos con el viento del oeste.',
       ),
       ['bukhari:3205', 'muslim:900'],
@@ -247,7 +247,7 @@ export const NATIONS: Nation[] = [
       t(
         '“Iram of the pillars” (89:7): some commentators take it as another name of ‘Ad or of one of their tribes, others as a city. Ibn Kathir rejected the tales of a city of gold and silver.',
         '« Iram aux piliers » (89:7) : des commentateurs y voient un autre nom de ‘Ad ou d’une de leurs tribus, d’autres une ville. Ibn Kathir rejeta les récits d’une cité d’or et d’argent.',
-        'إرم ذات العماد (الفجر 7): قيل هي عاد نفسها أو قبيلة منهم، وقيل مدينة. وردّ ابن كثير ما يُحكى من أنها مدينة من ذهب وفضة.',
+        'إرم ذات العماد (الفجر 7): قيل هي عاد نفسها أو قبيلة منها، وقيل مدينة. وردّ ابن كثير ما يُحكى من أنها مدينة من ذهب وفضة.',
         '«Iram la de las columnas» (89:7): unos comentaristas la entienden como otro nombre de ‘Ad o de una de sus tribus, otros como una ciudad. Ibn Kazir rechazó los relatos de una ciudad de oro y plata.',
       ),
       '89:6-8',
@@ -258,7 +258,7 @@ export const NATIONS: Nation[] = [
         text: t(
           'In the 1990s the ruins of Shisr, in Oman, were presented as “Ubar” and linked to Iram. Most scholars do not accept this.',
           'Dans les années 1990, les ruines de Shisr, à Oman, furent présentées comme « Ubar » et reliées à Iram. La plupart des chercheurs ne l’acceptent pas.',
-          'في تسعينيات القرن العشرين قيل إن آثار شِصر في عُمان هي «أوبار» ورُبطت بإرم، ولا يقبل ذلك أكثر الباحثين.',
+          'في تسعينيات القرن العشرين قيل إن آثار شِصر في عُمان هي «أوبار»، ورُبط بينها وبين إرم، ولا يقبل ذلك أكثر الباحثين.',
           'En los años 1990 las ruinas de Shisr, en Omán, se presentaron como «Ubar» y se vincularon a Iram. La mayoría de los investigadores no lo acepta.',
         ),
         source: t('Wikipedia, Iram of the Pillars', 'Wikipédia (en anglais), Iram of the Pillars', 'ويكيبيديا (بالإنجليزية)، إرم ذات العماد', 'Wikipedia (en inglés), Iram of the Pillars'),
@@ -277,7 +277,7 @@ export const NATIONS: Nation[] = [
       t(
         'Al-Hijr, in the north-west of Arabia. The Prophet ﷺ passed there with his companions and called it the land of those who had wronged themselves.',
         'Al-Hijr, au nord-ouest de l’Arabie. Le Prophète ﷺ y passa avec ses compagnons et parla des demeures de ceux qui s’étaient fait du tort à eux-mêmes.',
-        'الحِجر في شمال غرب الجزيرة، وقد مرّ به النبي ﷺ مع أصحابه وذكر أنها مساكن الذين ظلموا.',
+        'الحِجر في شمال غرب الجزيرة، وقد مرّ به النبي ﷺ مع أصحابه، وذكر أنه مساكن الذين ظلموا أنفسهم.',
         'Al-Hiyr, en el noroeste de Arabia. El Profeta ﷺ pasó por allí con sus compañeros y habló de las moradas de quienes se habían hecho daño a sí mismos.',
       ),
       'bukhari:3379',
@@ -333,7 +333,7 @@ export const NATIONS: Nation[] = [
         text: t(
           'The decorated tombs seen at al-Hijr (Hegra) today are Nabataean. They were cut mostly from the 1st century BCE to the 1st century CE, so they are not taken for the homes of Salih’s people.',
           'Les tombes décorées que l’on voit aujourd’hui à al-Hijr (Hégra) sont nabatéennes. Elles datent surtout du Iᵉʳ siècle av. J.-C. au Iᵉʳ siècle apr. J.-C. ; on ne les prend donc pas pour les maisons du peuple de Salih.',
-          'المقابر المزخرفة الظاهرة اليوم في الحِجر نبطية، نُحت أكثرها بين القرن الأول قبل الميلاد والقرن الأول بعده، فلا تُعدّ بيوت قوم صالح.',
+          'المقابر المزخرفة الظاهرة اليوم في الحِجر نبطية، نُحت أكثرها بين القرن الأول قبل الميلاد والقرن الأول بعده، فلا تُعدّ بيوتًا لقوم صالح.',
           'Las tumbas decoradas que se ven hoy en al-Hiyr (Hegra) son nabateas. Se tallaron sobre todo entre el siglo I a. C. y el siglo I d. C., por lo que no se consideran las casas del pueblo de Salih.',
         ),
         source: t('UNESCO, Hegra Archaeological Site', 'UNESCO, site archéologique de Hégra', 'اليونسكو، موقع الحِجر الأثري', 'UNESCO, sitio arqueológico de Hegra'),
@@ -372,9 +372,9 @@ export const NATIONS: Nation[] = [
       'quran',
       t(
         'Statues, because they had found their fathers doing so. With the star, the moon and the sun, Ibrahim showed them that what sets is not a god.',
-        'Des statues, parce qu’ils avaient trouvé leurs pères faisant ainsi. Par l’étoile, la lune et le soleil, Ibrahim leur montra que ce qui se couche n’est pas un dieu.',
+        'Des statues, parce qu’ils avaient vu leurs pères en faire autant. Par l’étoile, la lune et le soleil, Ibrahim leur montra que ce qui se couche n’est pas un dieu.',
         'التماثيل، لأنهم وجدوا آباءهم كذلك يفعلون. وبيّن لهم إبراهيم بالكوكب والقمر والشمس أن ما يأفل ليس إلهًا.',
-        'Estatuas, porque hallaron a sus padres haciéndolo. Con la estrella, la luna y el sol, Ibrahim les mostró que lo que se pone no es un dios.',
+        'Estatuas, porque vieron a sus padres hacer lo mismo. Con la estrella, la luna y el sol, Ibrahim les mostró que lo que se pone no es un dios.',
       ),
       '26:70-74',
       '21:52',
@@ -384,7 +384,7 @@ export const NATIONS: Nation[] = [
       'quran',
       t(
         'When he broke their idols, they threw him into the fire. A king argued with him about his Lord and was left without an answer.',
-        'Quand il brisa leurs idoles, ils le jetèrent au feu. Un roi disputa avec lui au sujet de son Seigneur et resta sans réponse.',
+        'Quand il brisa leurs idoles, ils le jetèrent au feu. Un roi argumenta contre lui au sujet de son Seigneur et resta sans réponse.',
         'لما كسر أصنامهم ألقوه في النار، وحاجّه ملك في ربه فبُهت.',
         'Cuando rompió sus ídolos, lo arrojaron al fuego. Un rey discutió con él sobre su Señor y se quedó sin respuesta.',
       ),
@@ -397,7 +397,7 @@ export const NATIONS: Nation[] = [
       t(
         'Their plot failed. Lut believed in Ibrahim, and both left for the land Allah had blessed. The Qur’an does not tell how the others ended.',
         'Leur complot échoua. Lut crut en Ibrahim, et tous deux partirent pour la terre qu’Allah avait bénie. Le Coran ne raconte pas la fin des autres.',
-        'خاب كيدهم، وآمن لوط لإبراهيم، ونجّاهما الله إلى الأرض المباركة، ولم يفصّل القرآن نهاية الباقين.',
+        'خاب كيدهم، وآمن لوط لإبراهيم، ونجّاهما الله إلى الأرض المباركة. ولم يفصّل القرآن مصير الباقين.',
         'Su plan fracasó. Lut creyó en Ibrahim, y ambos partieron a la tierra que Allah había bendecido. El Corán no cuenta cómo acabaron los demás.',
       ),
       '21:70-71',
@@ -450,7 +450,7 @@ export const NATIONS: Nation[] = [
       t(
         'Men approached men instead of women, an indecency no people before them had committed. They cut off the road, and did wrong openly in their gatherings.',
         'Les hommes approchaient les hommes au lieu des femmes, une turpitude qu’aucun peuple avant eux n’avait commise. Ils coupaient la route et faisaient le mal ouvertement dans leurs assemblées.',
-        'أتوا الرجال شهوة من دون النساء، فاحشة ما سبقهم بها أحد، وقطعوا السبيل، وأتوا المنكر في ناديهم.',
+        'أتوا الرجال شهوة من دون النساء، وهي فاحشة ما سبقهم بها أحد، وقطعوا السبيل، وأتوا المنكر في ناديهم.',
         'Los hombres se acercaban a los hombres en lugar de a las mujeres, una indecencia que ningún pueblo anterior había cometido. Cortaban el camino y hacían el mal abiertamente en sus reuniones.',
       ),
       '7:80-81',
@@ -469,16 +469,16 @@ export const NATIONS: Nation[] = [
       '7:83-84',
     ),
     fate: 'destroyed',
-    fateLabel: t('Overturned', 'Renversées', 'القلب والحجارة', 'Volcadas'),
+    fateLabel: t('Overturned', 'Renversées', 'قُلبت قراهم', 'Volcadas'),
     history: [
       {
         text: t(
           'No ruin is established as their town. A 2021 article said that an explosion in the sky destroyed Tall el-Hammam, in Jordan, and suggested a link with Sodom. The journal retracted it in April 2025.',
           'Aucune ruine n’est établie comme leur ville. Un article de 2021 disait qu’une explosion dans le ciel avait détruit Tall el-Hammam, en Jordanie, et suggérait un lien avec Sodome. La revue l’a rétracté en avril 2025.',
-          'لم يثبت أن أثرًا بعينه هو مدينتهم. ونُشر سنة 2021 بحث يقول إن انفجارًا في الجو دمّر تل الحمام في الأردن وربطه بسدوم، ثم سحبته المجلة في أبريل 2025.',
+          'لم يثبت أن أثرًا بعينه هو مدينتهم. ونُشر سنة 2021م بحث يقول إن انفجارًا في الجو دمّر تل الحمام في الأردن، وربط ذلك بسدوم، ثم سحبته المجلة في أبريل 2025م.',
           'Ninguna ruina está establecida como su ciudad. Un artículo de 2021 decía que una explosión en el cielo destruyó Tall el-Hammam, en Jordania, y sugería un vínculo con Sodoma. La revista lo retractó en abril de 2025.',
         ),
-        source: t('Retraction Watch, 23 April 2025', 'Retraction Watch, 23 avril 2025 (en anglais)', 'موقع تتبع البحوث المسحوبة، 23 أبريل 2025 (بالإنجليزية)', 'Retraction Watch, 23 de abril de 2025 (en inglés)'),
+        source: t('Retraction Watch, 23 April 2025', 'Retraction Watch, 23 avril 2025 (en anglais)', 'موقع تتبع البحوث المسحوبة، 23 أبريل 2025م (بالإنجليزية)', 'Retraction Watch, 23 de abril de 2025 (en inglés)'),
         url: 'https://retractionwatch.com/2025/04/23/sodom-comet-paper-to-be-retracted-two-years-after-editors-note-acknowledging-concerns/',
       },
     ],
@@ -511,7 +511,7 @@ export const NATIONS: Nation[] = [
       t(
         'Traders who lived in comfort, they cheated in measure and weight. They sat on every road to threaten those who believed.',
         'Commerçants vivant dans l’aisance, ils trichaient sur la mesure et le poids. Ils se postaient sur chaque route pour menacer ceux qui croyaient.',
-        'كانوا أهل تجارة وخير، فنقصوا المكيال والميزان، وقعدوا بكل صراط يوعدون من آمن.',
+        'كانوا أهل تجارة وسعة عيش، فنقصوا المكيال والميزان، وقعدوا بكل صراط يوعدون من آمن.',
         'Comerciantes que vivían con holgura, hacían trampa en la medida y el peso. Se apostaban en cada camino para amenazar a los que creían.',
       ),
       '11:84-85',
@@ -535,10 +535,10 @@ export const NATIONS: Nation[] = [
         text: t(
           'At the oasis of Qurayyah, in this region, potters made painted ware from the 17th–15th centuries BCE and sent it as far as the southern Levant. It used to be called “Midianite pottery”.',
           'À l’oasis de Qurayyah, dans cette région, des potiers fabriquaient une céramique peinte dès les XVIIᵉ–XVᵉ siècles av. J.-C. et l’envoyaient jusqu’au sud du Levant. On l’appelait « poterie madianite ».',
-          'في واحة قُريّة بهذه المنطقة صُنع فخار ملوّن منذ القرون 17–15 قبل الميلاد، ووصل إلى جنوب الشام، وكان يُسمى «الفخار المديني».',
+          'في واحة قُريّة بهذه المنطقة صُنع فخار ملوّن منذ ما بين القرنين السابع عشر والخامس عشر قبل الميلاد، ووصل إلى جنوب الشام، وكان يُسمى «الفخار المديني».',
           'En el oasis de Qurayyah, en esta región, se hacía cerámica pintada desde los siglos XVII–XV a. C., que llegaba hasta el sur del Levante. Se la llamaba «cerámica madianita».',
         ),
-        source: t('Biblical Archaeology Society, Dating Qurayyah’s Pottery', 'Biblical Archaeology Society, Dating Qurayyah’s Pottery (en anglais)', 'جمعية الآثار الكتابية، تأريخ فخار قُريّة (بالإنجليزية)', 'Biblical Archaeology Society, Dating Qurayyah’s Pottery (en inglés)'),
+        source: t('Biblical Archaeology Society, Dating Qurayyah’s Pottery', 'Biblical Archaeology Society, Dating Qurayyah’s Pottery (en anglais)', 'جمعية آثار الكتاب المقدس، تأريخ فخار قُريّة (بالإنجليزية)', 'Biblical Archaeology Society, Dating Qurayyah’s Pottery (en inglés)'),
         url: 'https://library.biblicalarchaeology.org/sidebar/dating-qurayyahs-pottery/',
       },
     ],
@@ -566,7 +566,7 @@ export const NATIONS: Nation[] = [
       t(
         'Al-Aykah means dense trees. Ibn Kathir reports that they worshipped a tree of this name.',
         'Al-Aykah signifie des arbres touffus. Ibn Kathir rapporte qu’ils adoraient un arbre de ce nom.',
-        'الأيكة الشجر الملتف، وذكر ابن كثير أنها شجرة كانوا يعبدونها.',
+        'الأيكة هي الشجر الملتف، وذكر ابن كثير أنها شجرة كانوا يعبدونها.',
         'Al-Aykah significa árboles espesos. Ibn Kazir transmite que adoraban un árbol de ese nombre.',
       ),
       'book:ibnkathir',
@@ -639,15 +639,15 @@ export const NATIONS: Nation[] = [
       '40:28',
     ),
     fate: 'mixed',
-    fateLabel: t('The army drowned, some believed', 'L’armée noyée, certains crurent', 'غرق الجيش وآمن بعضهم', 'El ejército ahogado, algunos creyeron'),
+    fateLabel: t('The army drowned, some believed', 'L’armée noyée, certains crurent', 'غرق الجند، وآمن بعض القوم', 'El ejército ahogado, algunos creyeron'),
     quote: q(
       'misr-kindness',
       'إِنَّكُمْ سَتَفْتَحُونَ مِصْرَ وَهِيَ أَرْضٌ يُسَمَّى فِيهَا الْقِيرَاطُ فَإِذَا فَتَحْتُمُوهَا فَأَحْسِنُوا إِلَى أَهْلِهَا فَإِنَّ لَهُمْ ذِمَّةً وَرَحِمًا',
       t(
-        'The Prophet ﷺ said: You will open Egypt, a land where the qirat is spoken of. When you open it, be good to its people, for they have a covenant and a tie of kinship.',
-        'Le Prophète ﷺ a dit : Vous ouvrirez l’Égypte, une terre où l’on parle de qirat. Quand vous l’aurez ouverte, soyez bons envers ses habitants, car ils ont un pacte et un lien de parenté.',
-        'أوصى النبي ﷺ بأهل مصر خيرًا، والرحم من جهة هاجر أم إسماعيل كما ذكر الشراح.',
-        'El Profeta ﷺ dijo: Abriréis Egipto, una tierra donde se habla del qirat. Cuando la abráis, sed buenos con su gente, pues tienen un pacto y un lazo de parentesco.',
+        'The Prophet ﷺ said: You will conquer Egypt, a land where the qirat is spoken of. When you conquer it, be good to its people, for they have a covenant and a tie of kinship.',
+        'Le Prophète ﷺ a dit : Vous conquerrez l’Égypte, une terre où l’on parle de qirat. Quand vous l’aurez conquise, soyez bons envers ses habitants, car ils ont un pacte et un lien de parenté.',
+        'أوصى النبي ﷺ بأهل مصر خيرًا. والرحم المذكورة من جهة هاجر أم إسماعيل، كما ذكر الشرّاح.',
+        'El Profeta ﷺ dijo: Conquistaréis Egipto, una tierra donde se habla del qirat. Cuando la conquistéis, sed buenos con su gente, pues tienen un pacto y un lazo de parentesco.',
       ),
       ['muslim:2543'],
     ),
@@ -675,7 +675,7 @@ export const NATIONS: Nation[] = [
       t(
         'Allah alone, the faith of Ibrahim, Isma‘il and Ishaq, with the Torah as guidance and light. While Musa was away, some worshipped a calf.',
         'Allah seul, la foi d’Ibrahim, d’Ismaïl et d’Ishaq, avec la Torah pour guide et lumière. En l’absence de Moussa, certains adorèrent un veau.',
-        'الله وحده، دين إبراهيم وإسماعيل وإسحاق، ومعهم التوراة هدى ونور. وعبد بعضهم العجل حين غاب موسى.',
+        'عبدوا الله وحده على دين إبراهيم وإسماعيل وإسحاق، ومعهم التوراة فيها هدى ونور. وعبد بعضهم العجل حين غاب موسى.',
         'Solo a Allah, la fe de Ibrahim, Isma‘il e Ishaq, con la Torá como guía y luz. Mientras Musa estaba ausente, algunos adoraron un becerro.',
       ),
       '2:133',
@@ -687,7 +687,7 @@ export const NATIONS: Nation[] = [
       t(
         'Saved from Pharaoh when the sea parted, they received a covenant, a Scripture and many prophets. The Qur’an recalls these favours to them, and blames those who broke the covenant.',
         'Sauvés de Pharaon quand la mer s’ouvrit, ils reçurent une alliance, une Écriture et de nombreux prophètes. Le Coran leur rappelle ces bienfaits et blâme ceux qui rompirent l’alliance.',
-        'نجّاهم الله من فرعون وفرق بهم البحر، وآتاهم الميثاق والكتاب وكثرة الأنبياء. ويذكّرهم القرآن بهذه النعم ويذم من نقض الميثاق.',
+        'نجّاهم الله من فرعون وفرق بهم البحر، وأخذ ميثاقهم، وآتاهم الكتاب، وبعث فيهم أنبياء كثيرين. ويذكّرهم القرآن بهذه النعم، ويذم من نقض الميثاق.',
         'Salvados de Faraón cuando el mar se abrió, recibieron un pacto, una Escritura y muchos profetas. El Corán les recuerda estos favores y censura a quienes rompieron el pacto.',
       ),
       '2:47-50',
@@ -726,7 +726,7 @@ export const NATIONS: Nation[] = [
           'أقدم نص معروف خارج الكتب المقدسة يذكر إسرائيل هو لوح الفرعون مرنبتاح نحو سنة 1208 قبل الميلاد، وكُتب فيه الاسم على أنه اسم قوم.',
           'El texto más antiguo conocido, fuera de las Escrituras, que nombra a Israel es la estela del faraón Merneptah, de hacia 1208 a. C. Escribe el nombre como el de un pueblo.',
         ),
-        source: t('Biblical Archaeology Society, The Merneptah Stela', 'Biblical Archaeology Society, The Merneptah Stela (en anglais)', 'جمعية الآثار الكتابية، لوح مرنبتاح (بالإنجليزية)', 'Biblical Archaeology Society, The Merneptah Stela (en inglés)'),
+        source: t('Biblical Archaeology Society, The Merneptah Stela', 'Biblical Archaeology Society, The Merneptah Stela (en anglais)', 'جمعية آثار الكتاب المقدس، لوح مرنبتاح (بالإنجليزية)', 'Biblical Archaeology Society, The Merneptah Stela (en inglés)'),
         url: 'https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/',
       },
     ],
@@ -743,7 +743,7 @@ export const NATIONS: Nation[] = [
         'The Qur’an names no place. Tradition speaks of Ba‘labakk, in Lebanon.',
         'Le Coran ne nomme aucun lieu. La tradition parle de Ba‘labakk, au Liban.',
         'لم يذكر القرآن موضعهم، وتذكر الروايات أنهم أهل بعلبك في لبنان.',
-        'El Corán no nombra ningún lugar. La tradición habla de Ba‘labakk, en Líbano.',
+        'El Corán no nombra ningún lugar. La tradición habla de Ba‘labakk, en el Líbano.',
       ),
       'book:qisas',
     ),
@@ -851,8 +851,8 @@ export const NATIONS: Nation[] = [
       'hadith',
       t(
         'Yemen. Asked whether Saba’ was a land or a woman, the Prophet ﷺ said it was a man who had ten sons: six settled to the south, in Yemen, and four to the north, towards Sham.',
-        'Le Yémen. Interrogé si Saba’ était une terre ou une femme, le Prophète ﷺ répondit que c’était un homme qui eut dix fils : six s’établirent au sud, au Yémen, et quatre au nord, vers le Sham.',
-        'اليمن. وسُئل النبي ﷺ عن سبأ: أرض أم امرأة؟ فأخبر أنه رجل وُلد له عشرة، تيامن منهم ستة وتشاءم أربعة.',
+        'Le Yémen. Quand on lui demanda si Saba’ était une terre ou une femme, le Prophète ﷺ répondit que c’était un homme qui eut dix fils : six s’établirent au sud, au Yémen, et quatre au nord, vers le Sham.',
+        'اليمن. وسُئل النبي ﷺ عن سبأ: أرض أم امرأة؟ فأخبر أنه رجل وُلد له عشرة، تيامن منهم ستة، أي سكنوا اليمن، وتشاءم أربعة، أي سكنوا الشام.',
         'Yemen. Cuando le preguntaron si Saba’ era una tierra o una mujer, el Profeta ﷺ dijo que era un hombre que tuvo diez hijos: seis se establecieron al sur, en Yemen, y cuatro al norte, hacia Sham.',
       ),
       'tirmidhi:3222',
@@ -932,7 +932,7 @@ export const NATIONS: Nation[] = [
         'A power greater than Quraysh, to whom they are given as a warning. The Qur’an says that they denied the messengers, without naming what they worshipped.',
         'Une puissance plus grande que Quraysh, à qui ils sont donnés en avertissement. Le Coran dit qu’ils traitèrent les messagers de menteurs, sans nommer ce qu’ils adoraient.',
         'كانوا أقوى من قريش، فذُكروا لهم تحذيرًا. وأخبر القرآن أنهم كذبوا الرسل، ولم يذكر ما كانوا يعبدون.',
-        'Un poder mayor que Quraysh, a quienes se ponen como advertencia. El Corán dice que desmintieron a los mensajeros, sin nombrar lo que adoraban.',
+        'Un poder mayor que Quraysh, para quienes sirven de advertencia. El Corán dice que desmintieron a los mensajeros, sin nombrar lo que adoraban.',
       ),
       '44:37',
       '50:14',
@@ -943,10 +943,10 @@ export const NATIONS: Nation[] = [
     note: f(
       'tradition',
       t(
-        'Ibn Kathir notes that the Qur’an blames his people and not Tubba‘ himself, whom reports describe as a believer.',
-        'Ibn Kathir note que le Coran blâme son peuple et non Tubba‘ lui-même, que des récits décrivent comme croyant.',
-        'ذكر ابن كثير أن القرآن ذمّ قومه ولم يذمه هو، وفي الأخبار أنه كان مؤمنًا.',
-        'Ibn Kazir señala que el Corán censura a su pueblo y no al propio Tubba‘, a quien los relatos describen como creyente.',
+        'Ibn Kathir reports from Ka‘b that Allah blamed his people and not Tubba‘ himself, whom other reports describe as a righteous man.',
+        'Ibn Kathir rapporte de Ka‘b qu’Allah a blâmé son peuple et non Tubba‘ lui-même, que d’autres récits décrivent comme un homme vertueux.',
+        'نقل ابن كثير عن كعب أن الله ذمّ قومه ولم يذمه، وفي أخبار أخرى أنه كان رجلًا صالحًا.',
+        'Ibn Kazir transmite de Ka‘b que Allah censuró a su pueblo y no al propio Tubba‘, a quien otros relatos describen como un hombre justo.',
       ),
       'book:ibnkathir',
     ),
@@ -958,7 +958,7 @@ export const NATIONS: Nation[] = [
           'بين سنتي 380 و384م كفّ ملوك حِمير عن ذكر الآلهة القديمة في نقوشهم، ولم يذكروا إلا إلهًا واحدًا هو رب السماء، وكان هذا الدين الجديد قريبًا من اليهودية.',
           'Entre 380 y 384 los reyes de Himyar dejaron de invocar a los antiguos dioses en sus inscripciones y nombraron solo a uno, el Señor del Cielo. Esta nueva religión era cercana al judaísmo.',
         ),
-        source: t('Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021)', 'Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021) (en anglais)', 'كريستيان روبان، اليهودية في مملكة حِمير القديمة (2021) (بالإنجليزية)', 'Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021) (en inglés)'),
+        source: t('Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021)', 'Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021, en anglais)', 'كريستيان روبان، اليهودية في مملكة حِمير القديمة (2021م، بالإنجليزية)', 'Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021, en inglés)'),
         url: 'https://books.openbookpublishers.com/10.11647/obp.0219/ch7.xhtml',
       },
     ],
@@ -994,9 +994,9 @@ export const NATIONS: Nation[] = [
       'hadith',
       t(
         'A king killed a boy for his faith, and the people said: we believe in the Lord of the boy. The king had trenches dug and filled with fire for whoever would not turn back.',
-        'Un roi tua un garçon pour sa foi, et les gens dirent : nous croyons au Seigneur du garçon. Le roi fit creuser des fossés remplis de feu pour qui ne reniait pas.',
+        'Un roi tua un garçon pour sa foi, et les gens dirent : nous croyons au Seigneur du garçon. Le roi fit creuser des fossés remplis de feu pour quiconque ne reniait pas sa foi.',
         'قتل ملك غلامًا لإيمانه، فقال الناس: آمنا برب الغلام، فأمر بالأخاديد فخُدّت وأُضرمت فيها النيران لمن لم يرجع عن دينه.',
-        'Un rey mató a un muchacho por su fe, y la gente dijo: creemos en el Señor del muchacho. El rey mandó cavar fosos llenos de fuego para quien no renegara.',
+        'Un rey mató a un muchacho por su fe, y la gente dijo: creemos en el Señor del muchacho. El rey mandó cavar fosos llenos de fuego para quien no renegara de su fe.',
       ),
       'muslim:3005',
       '85:4-7',
@@ -1021,7 +1021,7 @@ export const NATIONS: Nation[] = [
           'في سنة 523م بطش يوسف ملك حِمير بنجران وقتل كثيرًا من نصاراها، ويرى كثير من الكتّاب أنهم أصحاب الأخدود.',
           'En 523 Yusuf, rey de Himyar, aplastó Najrán y mató a muchos de sus cristianos. Muchos autores ven aquí a la gente del Foso.',
         ),
-        source: t('Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021)', 'Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021) (en anglais)', 'كريستيان روبان، اليهودية في مملكة حِمير القديمة (2021) (بالإنجليزية)', 'Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021) (en inglés)'),
+        source: t('Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021)', 'Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021, en anglais)', 'كريستيان روبان، اليهودية في مملكة حِمير القديمة (2021م، بالإنجليزية)', 'Christian Robin, The Judaism of the Ancient Kingdom of Himyar (2021, en inglés)'),
         url: 'https://books.openbookpublishers.com/10.11647/obp.0219/ch7.xhtml',
       },
     ],
@@ -1062,7 +1062,7 @@ export const NATIONS: Nation[] = [
       t(
         'Traders, with one caravan in winter and one in summer, fed and kept safe by the Lord of the House. Most of them fought their own Prophet ﷺ for years.',
         'Commerçants, avec une caravane en hiver et une en été, nourris et protégés par le Seigneur de la Maison. La plupart combattirent leur propre Prophète ﷺ pendant des années.',
-        'تجار لهم رحلة الشتاء والصيف، أطعمهم رب البيت وآمنهم. وقاتل أكثرهم النبي ﷺ وهو منهم سنين.',
+        'كانوا تجارًا لهم رحلة الشتاء والصيف، أطعمهم رب البيت وآمنهم. وقاتل أكثرهم النبي ﷺ سنين وهو منهم.',
         'Comerciantes, con una caravana en invierno y otra en verano, alimentados y protegidos por el Señor de la Casa. La mayoría combatió durante años a su propio Profeta ﷺ.',
       ),
       '106:1-4',
@@ -1071,10 +1071,10 @@ export const NATIONS: Nation[] = [
     end: f(
       'hadith',
       t(
-        'In the 8th year of the Hijra, Makkah opened. The idols fell and Quraysh entered Islam.',
-        'En l’an 8 de l’Hégire, La Mecque s’ouvrit. Les idoles tombèrent et Quraysh entra dans l’islam.',
-        'فُتحت مكة سنة ثمان من الهجرة، فسقطت الأصنام ودخلت قريش في الإسلام.',
-        'En el año 8 de la Hégira, La Meca se abrió. Los ídolos cayeron y Quraysh entró en el islam.',
+        'In the 8th year of the Hijrah, Makkah was conquered. The idols fell and Quraysh entered Islam.',
+        'En l’an 8 de l’Hégire, La Mecque fut conquise. Les idoles tombèrent et Quraysh entra dans l’islam.',
+        'فُتحت مكة سنة ثمانٍ من الهجرة، فسقطت الأصنام ودخلت قريش في الإسلام.',
+        'En el año 8 de la Hégira, La Meca fue conquistada. Los ídolos cayeron y Quraysh entró en el islam.',
       ),
       'bukhari:4287',
       '110:1-3',
@@ -1091,7 +1091,7 @@ export const NATIONS: Nation[] = [
     prophets: ['muhammad'],
     place: f(
       'quran',
-      t('Yathrib, which became al-Madinah.', 'Yathrib, devenue Médine.', 'يثرب، وصارت المدينة.', 'Yazrib, que pasó a ser Medina.'),
+      t('Yathrib, which became al-Madinah.', 'Yathrib, devenue Médine.', 'يثرب، التي صارت المدينة المنورة.', 'Yazrib, que pasó a ser Medina.'),
       '33:13',
       '9:100',
     ),
@@ -1119,7 +1119,7 @@ export const NATIONS: Nation[] = [
     end: f(
       'quran',
       t(
-        'They entered Islam before the Hijra and gave the Prophet ﷺ a home. Allah Himself named them Ansar, the helpers.',
+        'They entered Islam before the Hijrah and gave the Prophet ﷺ a home. Allah Himself named them Ansar, the helpers.',
         'Ils entrèrent dans l’islam avant l’Hégire et donnèrent un foyer au Prophète ﷺ. Allah Lui-même les nomma Ansar, les auxiliaires.',
         'دخلوا في الإسلام قبل الهجرة وآووا النبي ﷺ، والله هو الذي سمّاهم الأنصار.',
         'Entraron en el islam antes de la Hégira y dieron un hogar al Profeta ﷺ. Allah mismo los llamó Ansar, los auxiliares.',
@@ -1141,7 +1141,7 @@ export const NATIONS: Nation[] = [
       'tradition',
       t(
         'The Roman empire of the East, ruled from Constantinople. It was beaten in “the nearest land”, which the commentators read as Sham.',
-        'L’empire romain d’Orient, gouverné depuis Constantinople. Il fut vaincu sur « la terre la plus proche », que les commentateurs lisent comme le Sham.',
+        'L’empire romain d’Orient, gouverné depuis Constantinople. Il fut vaincu sur « la terre la plus proche », que les commentateurs identifient au Sham.',
         'دولة الروم الشرقية وعاصمتها القسطنطينية. وغُلبت في أدنى الأرض، وهي الشام عند المفسرين.',
         'El imperio romano de Oriente, gobernado desde Constantinopla. Fue vencido en «la tierra más cercana», que los comentaristas entienden como Sham.',
       ),
@@ -1173,7 +1173,7 @@ export const NATIONS: Nation[] = [
       t(
         'Heraclius received the Prophet’s ﷺ letter, questioned Abu Sufyan and recognised the signs of a prophet. When his nobles rushed to the doors at the idea of following him, he let the matter go.',
         'Héraclius reçut la lettre du Prophète ﷺ, interrogea Abu Sufyan et reconnut les signes d’un prophète. Quand ses nobles se ruèrent vers les portes à l’idée de le suivre, il abandonna l’affaire.',
-        'وصل كتاب النبي ﷺ إلى هرقل، فسأل أبا سفيان وعرف علامات النبوة، فلما نفر عظماء الروم إلى الأبواب من فكرة اتباعه ترك الأمر.',
+        'وصل كتاب النبي ﷺ إلى هرقل، فسأل أبا سفيان وعرف علامات النبوة. فلما عرض على عظماء الروم اتباعه نفروا إلى الأبواب، فترك الأمر.',
         'Heraclio recibió la carta del Profeta ﷺ, interrogó a Abu Sufyan y reconoció los signos de un profeta. Cuando sus nobles corrieron a las puertas ante la idea de seguirlo, dejó el asunto.',
       ),
       'bukhari:7',
@@ -1205,7 +1205,7 @@ export const NATIONS: Nation[] = [
       t(
         'Unknown. Rass means a well. The commentators give several places, and none is certain.',
         'Inconnu. Rass signifie un puits. Les commentateurs donnent plusieurs lieux, et aucun n’est certain.',
-        'غير معلوم. والرس البئر، وذكر المفسرون مواضع متعددة لا يُجزم بشيء منها.',
+        'غير معلوم. والرسّ هو البئر، وذكر المفسرون مواضع متعددة لا يُجزم بشيء منها.',
         'Desconocido. Rass significa un pozo. Los comentaristas dan varios lugares, y ninguno es seguro.',
       ),
       '25:38',
@@ -1252,7 +1252,7 @@ export const NATIONS: Nation[] = [
       t(
         'Three messengers came to them, and they threatened to stone them. A man came running from the far end of the town to defend them.',
         'Trois messagers vinrent à eux, et ils menacèrent de les lapider. Un homme accourut du bout de la cité pour les défendre.',
-        'جاءهم ثلاثة مرسلين فهددوهم بالرجم، وجاء رجل من أقصى المدينة يسعى ينصرهم.',
+        'جاءهم ثلاثة مرسلين فهددوهم بالرجم، وجاء رجل من أقصى المدينة يسعى لنصرتهم.',
         'Tres mensajeros vinieron a ellos, y amenazaron con lapidarlos. Un hombre llegó corriendo desde el extremo de la ciudad para defenderlos.',
       ),
       '36:13-21',
@@ -1261,7 +1261,7 @@ export const NATIONS: Nation[] = [
       'quran',
       t(
         'A single blast. The man who believed entered Paradise, wishing his people knew.',
-        'Un seul cri. L’homme qui avait cru entra au Paradis, souhaitant que son peuple sache.',
+        'Un seul cri. L’homme qui avait cru entra au Paradis, en souhaitant que son peuple le sache.',
         'صيحة واحدة فإذا هم خامدون. ودخل الرجل المؤمن الجنة وهو يتمنى لو يعلم قومه.',
         'Un solo estruendo. El hombre que creyó entró en el Paraíso, deseando que su pueblo lo supiera.',
       ),
@@ -1309,7 +1309,7 @@ export const NATIONS: Nation[] = [
       t(
         'Writers of each century have pointed at a living people. Neither the Qur’an nor an authentic hadith does so.',
         'Les auteurs de chaque siècle ont désigné un peuple vivant. Ni le Coran ni un hadith authentique ne le font.',
-        'عيّن كتّاب كل قرن قومًا من الأحياء، ولم يعيّنهم القرآن ولا حديث صحيح.',
+        'في كل قرن زعم كتّاب أنهم قوم بعينهم من أهل زمانهم، ولم يعيّنهم القرآن ولا حديث صحيح.',
         'Autores de cada siglo han señalado a un pueblo vivo. Ni el Corán ni un hadiz auténtico lo hacen.',
       ),
       '18:94',
@@ -1352,7 +1352,7 @@ export const NATION_PRINCIPLES: { id: string; title: L4; text: L4; r: Ref[] }[] 
     text: t(
       'After Nuh, ‘Ad and Thamud came peoples whom none knows but Allah, and messengers whose story was not told. So this page is not a list of every people that ever lived.',
       'Après Nuh, ‘Ad et Thamud vinrent des peuples que nul ne connaît sauf Allah, et des messagers dont l’histoire n’a pas été racontée. Cette page n’est donc pas la liste de tous les peuples qui ont existé.',
-      'بعد قوم نوح وعاد وثمود أمم لا يعلمهم إلا الله، ورسل لم تُقصّ علينا أخبارهم. فليست هذه الصفحة قائمة بكل أمة عاشت.',
+      'بعد قوم نوح وعاد وثمود أمم لا يعلمها إلا الله، ورسل لم تُقصّ علينا أخبارهم. فليست هذه الصفحة إحصاءً لكل أمة عاشت.',
       'Después de Nuh, ‘Ad y Zamud hubo pueblos que nadie conoce salvo Allah, y mensajeros cuya historia no se contó. Por eso esta página no es una lista de todos los pueblos que han existido.',
     ),
     r: ['14:9', '40:78'],
@@ -1406,7 +1406,7 @@ export const SONS_OF_NUH: { title: L4; facts: (Fact & { t: L4 })[] } = {
         'A report in al-Tirmidhi calls them fathers of the Arabs, the Abyssinians and the Rum. Al-Tirmidhi called it hasan; Ahmad Shakir and al-Albani graded it weak.',
         'Un récit chez at-Tirmidhi en fait les pères des Arabes, des Abyssins et des Rum. At-Tirmidhi l’a dit hasan ; Ahmad Shakir et al-Albani l’ont jugé faible.',
         'في جامع الترمذي أنهم آباء العرب والحبش والروم. حسّنه الترمذي، وضعّفه أحمد شاكر والألباني.',
-        'Un relato en at-Tirmidi los llama padres de los árabes, los abisinios y los Rum. At-Tirmidi lo calificó de hasan; Ahmad Shakir y al-Albani, de débil.',
+        'Un relato en at-Tirmidhi los llama padres de los árabes, los abisinios y los Rum. At-Tirmidhi lo calificó de hasan; Ahmad Shakir y al-Albani, de débil.',
       ),
       'tirmidhi:3931',
     ),
@@ -1415,7 +1415,7 @@ export const SONS_OF_NUH: { title: L4; facts: (Fact & { t: L4 })[] } = {
       t(
         'Later tales made dark skin a curse on Ham and his children. No verse and no authentic hadith says this. Ibn Khaldun rejected it in his Muqaddimah and explained skin colour by climate.',
         'Des récits tardifs firent de la peau noire une malédiction sur Ham et ses enfants. Aucun verset ni hadith authentique ne le dit. Ibn Khaldun l’a rejeté dans sa Muqaddima et a expliqué la couleur par le climat.',
-        'وجعلت حكايات متأخرة سواد اللون دعوة على حام وذريته، ولم يرد ذلك في آية ولا حديث صحيح. وردّه ابن خلدون في مقدمته وعلّل اللون بالهواء والإقليم.',
+        'وزعمت حكايات متأخرة أن سواد اللون من دعوة على حام وذريته، ولم يرد ذلك في آية ولا حديث صحيح. وردّه ابن خلدون في مقدمته، وعلّل اللون بالهواء والإقليم.',
         'Relatos tardíos hicieron de la piel oscura una maldición sobre Ham y sus hijos. Ningún versículo ni hadiz auténtico lo dice. Ibn Jaldún lo rechazó en su Muqaddima y explicó el color por el clima.',
       ),
       'book:khaldun',

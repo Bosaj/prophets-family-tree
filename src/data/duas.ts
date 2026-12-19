@@ -40,7 +40,7 @@ export interface LifeMoment {
 
 export const LIFE_ERAS: { id: LifeEra; label: L4 }[] = [
   { id: 'makkah', label: t('Makkah', 'La Mecque', 'مكة', 'La Meca') },
-  { id: 'hijra', label: t('The Hijra', 'L’Hégire', 'الهجرة', 'La Hégira') },
+  { id: 'hijra', label: t('The Hijrah', 'L’Hégire', 'الهجرة', 'La Hégira') },
   { id: 'madinah', label: t('Madinah', 'Médine', 'المدينة', 'Medina') },
   { id: 'final', label: t('The last year', 'La dernière année', 'العام الأخير', 'El último año') },
 ]
@@ -79,7 +79,7 @@ export const LIFE_MOMENTS: LifeMoment[] = [
   {
     id: 'taif',
     era: 'makkah',
-    when: t('Ta’if, about three years before the Hijra', 'Ta’if, environ trois ans avant l’Hégire', 'الطائف، قبل الهجرة بنحو ثلاث سنين', 'Ta’if, unos tres años antes de la Hégira'),
+    when: t('Ta’if, about three years before the Hijrah', 'Ta’if, environ trois ans avant l’Hégire', 'الطائف، قبل الهجرة بنحو ثلاث سنين', 'Ta’if, unos tres años antes de la Hégira'),
     title: t('Mercy for the people who hurt him', 'Miséricorde pour ceux qui l’ont blessé', 'الرحمة بمن آذاه', 'Misericordia para quienes lo hirieron'),
     story: t(
       'He went to the chiefs of Ta’if to call them to Allah, and they turned him away. He walked off in grief, and came to himself only at Qarn al-Tha‘alib. Jibril brought the angel of the mountains, who offered to crush the town between its two mountains. He refused, and said:',
@@ -121,7 +121,7 @@ export const LIFE_MOMENTS: LifeMoment[] = [
     when: t('The cave of Thawr, 1 AH / 622 CE', 'La grotte de Thawr, 1 H / 622', 'غار ثور، سنة 1 هـ / 622 م', 'La cueva de Zawr, 1 H / 622'),
     title: t('Two in the cave, and Allah the third', 'Deux dans la grotte, et Allah le troisième', 'اثنان في الغار والله ثالثهما', 'Dos en la cueva, y Allah el tercero'),
     story: t(
-      'On the Hijra, he hid in the cave of Thawr with Abu Bakr while the Quraysh searched for them. Abu Bakr said: “If one of them looked down at his feet, he would see us.” He answered:',
+      'On the Hijrah, he hid in the cave of Thawr with Abu Bakr while the Quraysh searched for them. Abu Bakr said: “If one of them looked down at his feet, he would see us.” He answered:',
       'Pendant l’Hégire, il se cacha dans la grotte de Thawr avec Abu Bakr pendant que Quraysh les cherchait. Abu Bakr dit : « Si l’un d’eux regardait sous ses pieds, il nous verrait. » Il répondit :',
       'في الهجرة اختبأ مع أبي بكر في غار ثور وقريش تطلبهما، فقال أبو بكر: لو أن أحدهم نظر تحت قدميه لأبصرنا، فقال:',
       'Durante la Hégira se escondió con Abu Bakr en la cueva de Zawr mientras Quraysh los buscaba. Abu Bakr dijo: «Si uno de ellos mirara bajo sus pies, nos vería». Él respondió:',

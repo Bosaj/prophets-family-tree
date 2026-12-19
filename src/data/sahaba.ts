@@ -82,7 +82,7 @@ export const SAHABA_ERAS: {
     description: t(
       'Complete panoramic view from Prophet Muhammad ﷺ across 14 centuries to the modern era.',
       'Vue panoramique complète depuis le Prophète ﷺ à travers 14 siècles jusqu’à l’époque moderne.',
-      'مشهد بانورامي شامل من النبي ﷺ وآل بيته وصحابته وخلفائه عبر 14 قرناً إلى العصر الحديث.'
+      'مشهد شامل للنبي ﷺ وآل بيته وصحابته والخلفاء من بعده، عبر 14 قرنًا إلى العصر الحديث.'
     ),
     badgeColor: '#eab308',
   },
@@ -112,7 +112,7 @@ export const SAHABA_ERAS: {
     description: t(
       'The Noble Household of the Prophet ﷺ: Sayyidah Fatimah, Sayyiduna Ali, Al-Hasan, and Al-Husayn.',
       'La noble famille du Prophète ﷺ : Sayyida Fatima, Ali, Al-Hassan et Al-Hussein.',
-      'النبي الخاتم ﷺ وأهل بيته الأطهار: السيدة فاطمة الزهراء، الإمام علي، والسبطان الحسن والحسين.'
+      'النبي الخاتم ﷺ وأهل بيته الأطهار: السيدة فاطمة الزهراء والإمام علي والسبطان الحسن والحسين.'
     ),
     badgeColor: '#f59e0b',
   },
@@ -122,7 +122,7 @@ export const SAHABA_ERAS: {
     description: t(
       'Great commanders, scholars, and early converts (Hamzah, Bilal, Salman, Khalid, Ibn Abbas).',
       'Grands commandants et savants parmi les premiers musulmans (Hamza, Bilal, Salman, Khalid).',
-      'أبطال الإسلام وسادته: حمزة، بلال، سلمان الفارسي، خالد بن الوليد، وابن عباس.'
+      'أبطال الإسلام وسادته: حمزة وبلال وسلمان الفارسي وخالد بن الوليد وابن عباس.'
     ),
     badgeColor: '#a855f7',
   },
@@ -130,9 +130,9 @@ export const SAHABA_ERAS: {
     id: 'hadith_scholars',
     label: t('Hadith Masters & Preservers', 'Maîtres du Hadith & Transmetteurs', 'أئمة الحديث وحفظة السنة'),
     description: t(
-      'The greatest narrators and Hadith compilers: Abu Hurairah, Imam al-Bukhari, and Imam Muslim.',
-      'Les plus illustres rapporteurs et compilateurs : Abou Hourayra, l’Imam al-Bukhari et l’Imam Muslim.',
-      'أعظم رواة ومدوني الحديث النبوي الشريف: راوية الإسلام أبو هريرة، وأمير المؤمنين في الحديث الإمام البخاري، والإمام الحجة مسلم بن الحجاج.'
+      'The greatest narrators and Hadith compilers: Abu Hurayrah, Imam al-Bukhari, and Imam Muslim.',
+      'Les plus illustres rapporteurs et compilateurs : Abou Hurayra, l’Imam al-Bukhari et l’Imam Muslim.',
+      'أعظم رواة الحديث النبوي الشريف ومدوّنيه: راوية الإسلام أبو هريرة، وأمير المؤمنين في الحديث الإمام البخاري، والإمام الحجة مسلم بن الحجاج.'
     ),
     badgeColor: '#06b6d4',
   },
@@ -172,7 +172,7 @@ export const SAHABA_ERAS: {
     description: t(
       'Conquerors of Constantinople and custodians of the Two Holy Mosques (699–1342 AH / 1299–1924 CE).',
       'Conquérants de Constantinople et gardiens des Lieux Saints (699–1342 H / 1299–1924).',
-      'سلاطين بني عثمان وخلفاء المسلمين الذين فتحوا القسطنطينية وحفظوا مقدسات الأمة لأكثر من 600 عام.'
+      'سلاطين بني عثمان وخلفاء المسلمين الذين فتحوا القسطنطينية وحفظوا مقدسات الأمة قرونًا.'
     ),
     badgeColor: '#ec4899',
   },
@@ -227,10 +227,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'The final messenger sent by God Almighty to all humanity, who brought the Holy Qur\'an, established the first Islamic state in Madinah, united Arabia upon pure monotheism (Tawhid), and whose pristine Sunnah and ethics transformed world history.',
       'L’ultime messager envoyé à l’humanité entière, ayant révélé le Noble Coran, unifié l’Arabie sous le Tawhid et établi les bases spirituelles et morales de la civilisation islamique.',
-      'نبي الرحمة والهدى وخاتم رسل الله، بعثه الله هادياً ومبشراً ونذيراً وداعياً إلى الله بإذنه وسراجاً منيراً، أخرج الناس من الظلمات إلى النور، وأرسى دعائم دولة العدل والرحمة بالمدينة المنورة.'
+      'نبي الرحمة والهدى وخاتم رسل الله، بعثه الله هاديًا ومبشرًا ونذيرًا وداعيًا إلى الله بإذنه وسراجًا منيرًا، أخرج الناس من الظلمات إلى النور، وأرسى دعائم دولة العدل والرحمة بالمدينة المنورة.'
     ),
     achievements: [
-      t('Delivery of the final revelation: The Holy Qur\'an', 'Transmission du Coran sacré', 'تبليغ الرسالة العظمى وإنزال القرآن الكريم المحفوظ بحفظ الله'),
+      t('Delivery of the final revelation: The Holy Qur\'an', 'Transmission du Coran sacré', 'تبليغ الرسالة العظمى والقرآن الكريم المحفوظ بحفظ الله'),
       t('Establishment of the Constitution of Madinah (first pluralistic civil charter)', 'Constitution de Médine (première charte plurielle)', 'إرساء صحيفة المدينة النبوية (أول وثيقة دستورية للحقوق والتعايش)'),
       t('Farewell Pilgrimage and universal declaration of human equality', 'Pèlerinage d’Adieu et sermon universel', 'خطبة حجة الوداع وإعلان المساواة الإنسانية وحرمة الدماء والأموال'),
     ],
@@ -250,15 +250,15 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     },
     lineage: t(
       'Daughter of Prophet Muhammad ﷺ and Sayyidah Khadijah bint Khuwaylid; wife of Ali ibn Abi Talib; mother of Al-Hasan, Al-Husayn, and Zaynab.',
-      'Fille du Prophète ﷺ et de Khadija bint Khouwaylid; épouse de Ali ibn Abi Talib; mère d’Al-Hassan et Al-Hussein.',
+      'Fille du Prophète ﷺ et de Khadija bint Khuwaylid; épouse de Ali ibn Abi Talib; mère d’Al-Hassan et Al-Hussein.',
       'بنت رسول الله ﷺ وأمها خديجة بنت خويلد رضي الله عنها، زوجة أمير المؤمنين علي بن أبي طالب، وأم سيدي شباب أهل الجنة الحسن والحسين والسيدة زينب.'
     ),
     fatherId: 'prophet_muhammad',
-    burialPlace: t('Jannat al-Baqi\', Madinah', 'Jannat al-Baqi, Médine', 'جنة البقيع الطاهر بالمدينة المنورة'),
+    burialPlace: t('Jannat al-Baqi\', Madinah', 'Jannat al-Baqi, Médine', 'جنة البقيع بالمدينة المنورة'),
     biography: t(
       'The beloved youngest daughter of the Prophet ﷺ, termed "Umm Abiha" (the mother of her father) for her tender care. The sole child through whom the continuous biological lineage of the Prophet ﷺ survived down through the centuries via Al-Hasan and Al-Husayn.',
       'La fille bien-aimée du Prophète ﷺ, surnommée « Oumm Abiha » (la mère de son père). Seule enfant par laquelle la descendance biologique du Prophète ﷺ a subsisté à travers Al-Hassan et Al-Hussein.',
-      'بضعة رسول الله ﷺ وقرة عينه، الملقبة بـ "أم أبيها" لبرّها ورعايتها لرسول الله ﷺ، ومنها وحدها انحدر النسل النبوي الشريف والمبارك إلى يوم القيامة عبر ولديها الحسن والحسين.'
+      'بضعة رسول الله ﷺ وقرة عينه، الملقبة بـ «أم أبيها» لبرّها ورعايتها لرسول الله ﷺ، ومنها وحدها انحدر النسل النبوي الشريف والمبارك إلى يوم القيامة عبر ولديها الحسن والحسين.'
     ),
     achievements: [
       t('Preservation of the direct Prophetic lineage (Ahl al-Bayt)', 'Préservation de la descendance prophétique', 'استمرار النسل النبوي الشريف الطاهر في الأمة إلى قيام الساعة'),
@@ -296,11 +296,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     burialPlace: t('Najaf, Iraq', 'Nadjaf, Irak', 'النجف الأشرف، العراق'),
     biography: t(
       'First male youth to accept Islam, hero of Badr, Uhud, and Khaybar. Renowned for supreme legal jurisprudence, courage, eloquence and justice. Fourth Rightly Guided Caliph whose governance was marked by scrupulous equality and profound wisdom.',
-      'Premier jeune homme à embrasser l’Islam, héros de Badr et Khaybar. Réputé pour sa science juridique immense, son éloquence et sa justice rigoureuse. Quatrième calife bien guidé.',
+      'Premier jeune homme à embrasser l’islam, héros de Badr et Khaybar. Réputé pour sa science juridique immense, son éloquence et sa justice rigoureuse. Quatrième calife bien guidé.',
       'فارس الإسلام الأول وبطل بدر وأحد وخيبر، وأول من أسلم من الفتيان. قاضي الأمة وحكيمها، ذو البلاغة العالية والشجاعة النادرة والعدل الصارم، ورابع الخلفاء الراشدين المهديين.'
     ),
     achievements: [
-      t('The banner was given to him at Khaybar and the fortress was opened at his hands (Sahih al-Bukhari 3701); the story of him carrying the gate is weak', 'L’étendard lui fut confié à Khaybar et la forteresse fut ouverte par lui (Sahih al-Bukhari 3701) ; le récit où il porte la porte est faible', 'أُعطي الراية يوم خيبر وفُتح على يديه (صحيح البخاري 3701)، وأما حمله باب الحصن فرواية ضعيفة'),
+      t('The banner was given to him at Khaybar and the fortress was taken at his hands (Sahih al-Bukhari 3701); the story of him carrying the gate is weak', 'L’étendard lui fut confié à Khaybar et la forteresse fut prise par lui (Sahih al-Bukhari 3701) ; le récit où il porte la porte est faible', 'أُعطي الراية يوم خيبر وفُتح على يديه (صحيح البخاري 3701)، وأما حمله باب الحصن فرواية ضعيفة'),
       t('A judge and scholar whom Umar consulted often (the saying "Without Ali, Umar would have perished" is reported without an authentic chain)', 'Juge et savant souvent consulté par Umar (la parole « Sans Ali, Umar aurait péri » est rapportée sans chaîne authentique)', 'قاضٍ وعالم كان عمر يستشيره كثيرًا (وقول «لولا علي لهلك عمر» لا يصح إسناده)'),
       t('Codification of Arabic grammar foundation through Abu al-Aswad ad-Du\'ali', 'Fondation des règles de grammaire arabe', 'وضع اللبنة الأولى لعلم النحو لحفظ اللسان العربي والقرآن'),
     ],
@@ -331,17 +331,17 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     lineage: t(
       'Al-Hasan ibn Ali ibn Abi Talib and Fatimah az-Zahra bint Muhammad ﷺ. Eldest grandson of the Prophet ﷺ.',
       'Al-Hassan fils de Ali ibn Abi Talib et de Fatima bint Mouhammad ﷺ. Petit-fils aîné du Prophète ﷺ.',
-      'الحسن بن علي بن أبي طالب بن عبد المطلب، وأمه سيدة نساء أهل الجنة فاطمة الزهراء، السبط الأكبر لرسول الله ﷺ وشبيهه خلقاً وخُلقاً.'
+      'الحسن بن علي بن أبي طالب بن عبد المطلب، وأمه سيدة نساء أهل الجنة فاطمة الزهراء، السبط الأكبر لرسول الله ﷺ وشبيهه خلقًا وخُلقًا.'
     ),
     fatherId: 'ali_ibn_abi_talib',
-    burialPlace: t('Jannat al-Baqi\', Madinah', 'Jannat al-Baqi, Médine', 'البقيع الغرقد بالمدينة المنورة إلى جوار أمه فاطمة'),
+    burialPlace: t('Jannat al-Baqi\', Madinah', 'Jannat al-Baqi, Médine', 'بقيع الغرقد بالمدينة المنورة إلى جوار أمه فاطمة'),
     biography: t(
       'The 5th Rightly Guided Caliph who completed the exact 30-year period of the Prophetic Caliphate. In 41 AH, he voluntarily abdicated political power in the "Year of Unity" (\'Am al-Jama\'ah) to unite the Muslim Ummah and prevent bloodshed, precisely fulfilling the miraculous prophecy of his grandfather ﷺ.',
       '5e Calife Bien Guidé ayant complété exactement les 30 années du califat prophétique. En 41 H, il renonça pacifiquement au pouvoir lors de l’« Année du Rassemblement » pour éviter l’effusion de sang entre musulmans.',
-      'خامس الخلفاء الراشدين الذي أكمل مدة ثلاثين سنة من الخلافة النبوية. تنازل طواعية عن الخلافة لمعاوية في عام 41 هـ المسمى "عام الجماعة" حقناً لدماء المسلمين وجمعاً لكلمتهم، مصداقاً لنبوءة جده المصطفى ﷺ.'
+      'خامس الخلفاء الراشدين الذي أكمل مدة ثلاثين سنة من الخلافة النبوية. تنازل طوعًا عن الخلافة لمعاوية سنة 41 هـ، وهي سنة «عام الجماعة»، حقنًا لدماء المسلمين وجمعًا لكلمتهم، كما أخبر جده المصطفى ﷺ.'
     ),
     achievements: [
-      t('Voluntary abdication to unify the Ummah in \'Am al-Jama\'ah (41 AH)', 'Pacification de l’Oumma en 41 H', 'إخماد الفتنة الكبرى وتوحيد الأمة في عام الجماعة (41 هـ) حقناً للدماء'),
+      t('Voluntary abdication to unify the Ummah in \'Am al-Jama\'ah (41 AH)', 'Pacification de l’Oumma en 41 H', 'إخماد الفتنة الكبرى وتوحيد الأمة في عام الجماعة (41 هـ) حقنًا للدماء'),
       t('Completion of the 30-year Rightly Guided Caliphate ordained in Hadith', 'Achèvement des 30 ans de califat prophétique', 'تتميم الثلاثين سنة المنصوص عليها في الحديث النبوي الشريف'),
       t('Progenitor of the Hasanid Sharifi dynasties (Moroccan Alaouites, Jordanian Hashemites, Idrisids)', 'Ancêtre des dynasties chérifiennes', 'الأصل المبارك لجميع السلالات الحسينية والحسنية الشريفة الحاكمة في العالم الإسلامي'),
     ],
@@ -375,7 +375,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'The younger grandson of the Prophet ﷺ, called "the sweet basil of this world" alongside his brother. Stood heroically at Karbala on the Day of Ashura (61 AH) upholding the principles of justice, moral legitimacy, and integrity against tyrannical rule.',
       'Second petit-fils du Prophète ﷺ. Tombé en martyr héroïque à Karbala le jour d’Achoura (61 H) pour défendre la justice et la légitimité éthique.',
-      'ريحانة رسول الله ﷺ وسبطه الأكرم، وقف الموقف التاريخي الخالد في كربلاء يوم عاشوراء دفاعاً عن مبادئ الشورى والعدالة ورفضاً للحكم الجبري، فنال الشهادة العظمى.'
+      'ريحانة رسول الله ﷺ وسبطه الأكرم، وقف الموقف التاريخي الخالد في كربلاء يوم عاشوراء دفاعًا عن مبادئ الشورى والعدالة ورفضًا للحكم الجبري، فنال الشهادة العظمى.'
     ),
     achievements: [
       t('Eternal symbol of principled sacrifice and resistance against tyranny', 'Symbole éternel du refus de la tyrannie', 'الرمز الخالد للتضحية المبدئية والثبات على الحق ونصرة المظلومين'),
@@ -414,21 +414,21 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
       'Abdallah ibn Othman (Abou Qouhafa) ibn Amir ... at-Taymi al-Qourachi. Rejoint la lignée du Prophète à Mourrah.',
       'عبد الله بن عثمان (أبي قحافة) بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة القرشي التيمي، يلتقي مع النبي ﷺ في جده مرة بن كعب.'
     ),
-    burialPlace: t('Next to Prophet Muhammad ﷺ, Al-Masjid an-Nabawi, Madinah', 'Aux côtés du Prophète ﷺ, Médine', 'الحجرة النبوية الشريفة ملاصقاً لكتف رسول الله ﷺ بالمدينة'),
+    burialPlace: t('Next to Prophet Muhammad ﷺ, Al-Masjid an-Nabawi, Madinah', 'Aux côtés du Prophète ﷺ, Médine', 'الحجرة النبوية الشريفة بالمدينة، بجوار رسول الله ﷺ'),
     biography: t(
       'The foremost companion, first adult freeman to embrace Islam, companion of the Prophet ﷺ in the Cave of Thawr during the Hijrah. As the 1st Caliph, he saved the Islamic community during the Apostasy Wars (Hurub ar-Riddah) and ordered the first official compilation of the Qur\'an.',
-      'Premier homme libre à embrasser l’Islam, compagnon intime de l’Hégire dans la grotte de Thawr. Premier calife qui préserva l’unité de l’État islamique et ordonna la première compilation du Coran.',
-      'أفضل الأمة بعد نبيها وخليفته الأول، صدّق النبي يوم الإسراء والمعراج، وصاحبه في الغار وهجرته إلى المدينة. قاد الأمة بحزم رباني عقب وفاة النبي ﷺ، وأخمد حروب الردة وجمع القرآن الكريم.'
+      'Premier homme libre à embrasser l’islam, compagnon intime de l’Hégire dans la grotte de Thawr. Premier calife qui préserva l’unité de l’État islamique et ordonna la première compilation du Coran.',
+      'أفضل الأمة بعد نبيها وخليفته الأول، صدّق النبي ﷺ في خبر الإسراء والمعراج، وصحبه في الغار وفي الهجرة إلى المدينة. قاد الأمة بحزم بعد وفاة النبي ﷺ، وقضى على الردة، وأمر بجمع القرآن الكريم.'
     ),
     achievements: [
       t('Preserved Islamic unity during the Apostasy Wars (Hurub ar-Riddah)', 'Préservation de l’État lors des guerres de Riddah', 'تثبيت أركان الدولة الإسلامية وقمع الردة وتأمين الجزيرة العربية'),
       t('First unified compilation of the Holy Qur\'an overseen by Zayd ibn Thabit', 'Première compilation officielle du Coran', 'الأمر بالجمع الأول للمصحف الشريف في صحف موحدة بإشراف زيد بن ثابت'),
-      t('Initiated the opening campaigns toward the Levant and Mesopotamia', 'Lancement des premières expéditions de libération', 'إطلاق جيوش الفتح الإسلامي لتحرير بلاد الشام والعراق من الاستبداد البيزنطي والفارسي'),
+      t('Initiated the opening campaigns toward the Levant and Mesopotamia', 'Lancement des premières expéditions de libération', 'إرسال جيوش الفتح الإسلامي إلى الشام والعراق'),
     ],
     propheticPraise: {
       ar: '«لَوْ كُنْتُ مُتَّخِذًا خَلِيلًا مِنْ أُمَّتِي لَاتَّخَذْتُ أَبَا بَكْرٍ، وَلَكِنْ أُخُوَّةُ الْإِسْلَامِ وَمَوَدَّتُهُ»',
       en: '"If I were to take an intimate friend (Khalil) from my Ummah, I would have taken Abu Bakr; but there is the brotherhood and affection of Islam."',
-      fr: '« Si je devais prendre un ami intime parmi ma communauté, j’aurais choisi Abou Bakr; mais la fraternité de l’Islam demeure. »',
+      fr: '« Si je devais prendre un ami intime parmi ma communauté, j’aurais choisi Abou Bakr; mais la fraternité de l’islam demeure. »',
       hadithSource: 'Sahih al-Bukhari (3656), Sahih Muslim (2382)',
     },
     symbolColor: '#10b981',
@@ -437,7 +437,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   {
     id: 'umar_ibn_khattab',
     name: t('Umar ibn al-Khattab', 'Omar ibn al-Khattab', 'عمر بن الخطاب'),
-    title: t('Al-Faruq (The Discerner) & 2nd Rightly Guided Caliph', 'Al-Farouq & 2e Calife Bien Guidé', 'الفاروق وأمير المؤمنين وثاني الخلفاء الراشدين ومؤسس الدولة'),
+    title: t('Al-Faruq (The Discerner) & 2nd Rightly Guided Caliph', 'Al-Faruq & 2e Calife Bien Guidé', 'الفاروق وأمير المؤمنين وثاني الخلفاء الراشدين ومؤسس الدولة'),
     honorific: 'رضي الله عنه',
     era: 'rashidun',
     roleCategory: 'rashidun_caliph',
@@ -458,11 +458,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'The architect of the classical Islamic state institutions (Diwan, treasury, postal relays, judicial courts) and the Hijri calendar. Known for legendary justice, humility, and accountability. Personally entered and guaranteed the safety of Jerusalem in the Pact of Umar (637 CE).',
       'Fondateur des institutions administratives de l’État (Diwan, Trésor, justice indépendante) et du calendrier hégirien. Célèbre pour son équité légendaire et le Pacte de Jérusalem (637).',
-      'عملاق العدل والتأسيس الإداري، واضع التقويم الهجري ومؤسس الدواوين وبيت المال ونظام العسس والقضاء المستقل. حرر القدس الشريف وكتب لأهلها العهدة العمرية الخالدة.'
+      'إمام في العدل وتنظيم الدولة: وضع التقويم الهجري، وأنشأ الدواوين وبيت المال ونظام العسس، وعيّن القضاة. وتسلّم بيت المقدس صلحًا وكتب لأهله العهدة العمرية.'
     ),
     achievements: [
       t('Establishment of the Hijri Calendar starting from the Prophet\'s migration', 'Création du calendrier hégirien', 'تأسيس التقويم الهجري المعتمد على هجرة المصطفى ﷺ'),
-      t('The Pact of Umar (Al-Uhda al-Umariyyah) guaranteeing religious liberty in Jerusalem', 'Pacte d’Omar à Jérusalem garantissant la liberté religieuse', 'تحرير بيت المقدس وكتابة العهدة العمرية الضامنة لحرية الكنائس والعبادة'),
+      t('The Pact of Umar (Al-Uhda al-Umariyyah) guaranteeing religious liberty in Jerusalem', 'Pacte d’Omar à Jérusalem garantissant la liberté religieuse', 'فتح بيت المقدس صلحًا، وكتابة العهدة العمرية التي أمّنت أهله على كنائسهم وعبادتهم'),
       t('Institutionalization of state administration, public treasury, and social stipends', 'Création des registres publics (Diwan) et des pensions sociales', 'تدوين الدواوين وفرض الأعطيات وتأسيس بيت مال المسلمين والقضاء المالي'),
     ],
     propheticPraise: {
@@ -494,16 +494,16 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
       'Othman ibn Affan ibn Abi al-As ibn Oumayya ... al-Qourachi al-Oumawi.',
       'عثمان بن عفان بن أبي العاص بن أمية بن عبد شمس بن عبد مناف القرشي الأموي، يلتقي مع النبي ﷺ في جده عبد مناف.'
     ),
-    burialPlace: t('Jannat al-Baqi\', Madinah', 'Jannat al-Baqi, Médine', 'جنة البقيع الطاهر بالمدينة المنورة'),
+    burialPlace: t('Jannat al-Baqi\', Madinah', 'Jannat al-Baqi, Médine', 'جنة البقيع بالمدينة المنورة'),
     biography: t(
       'Called "Dhu an-Nurayn" for marrying two daughters of the Prophet ﷺ (Ruqayyah, then Umm Kulthum). Generous benefactor who bought the Well of Rumah and fully equipped the Army of Usrah. Commissioned the single definitive standardized codex of the Holy Qur\'an (Mushaf Uthmani) sent to major regional capitals.',
-      'Surnommé « Dhou an-Nourayn » pour avoir épousé deux filles du Prophète ﷺ. Il équipa l’armée de Tabouk et ordonna la standardisation universelle du Moushaf Othmani pour préserver le texte coranique.',
-      'الملقب بذي النورين لزواجه من ابنتي رسول الله ﷺ رقية ثم أم كلثوم. جهّز جيش العسرة في تبوك واشترى بئر رومة وجعلها وقفاً للمسلمين. صاحب المأثرة الكبرى في توحيد رسم المصحف الشريف (المصحف العثماني).'
+      'Surnommé « Dhou an-Nourayn » pour avoir épousé deux filles du Prophète ﷺ. Il équipa l’armée de Tabouk et ordonna la standardisation universelle du Mushaf Othmani pour préserver le texte coranique.',
+      'الملقب بذي النورين لزواجه من ابنتي رسول الله ﷺ رقية ثم أم كلثوم. جهّز جيش العسرة في تبوك واشترى بئر رومة وجعلها وقفًا للمسلمين. صاحب المأثرة الكبرى في توحيد رسم المصحف الشريف (المصحف العثماني).'
     ),
     achievements: [
-      t('Standardization and universal distribution of the Uthmanic Qur\'an codex', 'Standardisation universelle du Moushaf coranique', 'نسخ المصحف الإمام وتوحيد قراءة الأمة وإرسال النسخ الرسمية للأمصار'),
+      t('Standardization and universal distribution of the Uthmanic Qur\'an codex', 'Standardisation universelle du Mushaf coranique', 'نسخ المصحف الإمام وتوحيد قراءة الأمة وإرسال النسخ إلى الأمصار'),
       t('Construction of the first Islamic naval fleet under Muawiyah and Abdallah ibn Abi Sarh', 'Création de la première flotte navale musulmane', 'بناء أول أسطول بحري إسلامي وخوض معركة ذات الصواري في البحر الأبيض المتوسط'),
-      t('Generous endowment: Bought the Well of Rumah and funded the Army of Tabuk', 'Achat du puits de Rouma et équipement de l’armée de Tabouk', 'شراء بئر رومة وتجهيز جيش العسرة كاملاً في غزوة تبوك'),
+      t('Generous endowment: Bought the Well of Rumah and funded the Army of Tabuk', 'Achat du puits de Rouma et équipement de l’armée de Tabouk', 'شراء بئر رومة وتجهيز جيش العسرة كاملًا في غزوة تبوك'),
     ],
     propheticPraise: {
       ar: '«أَلَا أَسْتَحِي مِنْ رَجُلٍ تَسْتَحِي مِنْهُ الْمَلَائِكَةُ؟» وقال: «مَا ضَرَّ عُثْمَانَ مَا عَمِلَ بَعْدَ الْيَوْمِ»',
@@ -517,7 +517,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   {
     id: 'talhah_ibn_ubaydillah',
     name: t('Talhah ibn Ubaydillah', 'Talha ibn Oubaydillah', 'طلحة بن عبيد الله'),
-    title: t('The Living Martyr & Hero of Uhud', 'Le Martyr Vivant & Héros d’Ouhoud', 'طلحة الخير وشهيد يمشي على وجه الأرض وواقي النبي بأحد'),
+    title: t('The Living Martyr & Hero of Uhud', 'Le Martyr Vivant & Héros d’Ouhoud', 'طلحة الخير، شهيد يمشي على وجه الأرض، ووقى النبي ﷺ بنفسه يوم أحد'),
     honorific: 'رضي الله عنه',
     era: 'mubasharun',
     roleCategory: 'mubashar',
@@ -530,7 +530,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'One of the first eight to embrace Islam and one of the Ten Promised Paradise. At the Battle of Uhud, he shielded the Prophet ﷺ with his own body, receiving over seventy wounds and having his hand permanently paralyzed.',
       'L’un des huit premiers convertis et des Dix Promis au Paradis. À la bataille d’Ouhoud, il protégea le Prophète ﷺ de son propre corps et eut la main paralysée par les flèches.',
-      'أحد الثمانية السابقين إلى الإسلام وأحد العشرة المبشرين بالجنة. وقف سداً منيعاً أمام النبال دفاعاً عن رسول الله ﷺ في غزوة أحد حتى شُلّت يده الشريفة، فلقّبه النبي بـ "طلحة الخير" و"طلحة الفياض".'
+      'أحد الثمانية السابقين إلى الإسلام وأحد العشرة المبشرين بالجنة. وقف سدًا منيعًا أمام النبال دفاعًا عن رسول الله ﷺ في غزوة أحد حتى شُلّت يده، ويُروى أن النبي ﷺ لقّبه بـ «طلحة الخير» و«طلحة الفياض».'
     ),
     achievements: [
       t('Shielded Prophet Muhammad ﷺ at Uhud, sustaining 70+ wounds', 'Bouclier vivant du Prophète à Ouhoud', 'حماية رسول الله ﷺ ببدنه يوم أحد وتلقي الطعنات والسهام حتى شُلّت يده'),
@@ -547,8 +547,8 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   },
   {
     id: 'zubayr_ibn_awwam',
-    name: t('Az-Zubayr ibn al-Awwam', 'Az-Zoubayr ibn al-Awwam', 'الزبير بن العوام'),
-    title: t('The Disciple (Hawari) of the Messenger of Allah ﷺ', 'Le Disciple du Messager d’Allah ﷺ', 'حواري رسول الله ﷺ وابن عمته صفية وأول من سل سيفاً في الإسلام'),
+    name: t('Az-Zubayr ibn al-Awwam', 'Az-Zubayr ibn al-Awwam', 'الزبير بن العوام'),
+    title: t('The Disciple (Hawari) of the Messenger of Allah ﷺ', 'Le Disciple du Messager d’Allah ﷺ', 'حواري رسول الله ﷺ وابن عمته صفية وأول من سل سيفًا في الإسلام'),
     honorific: 'رضي الله عنه',
     era: 'mubasharun',
     roleCategory: 'mubashar',
@@ -556,21 +556,21 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
       birth: { ah: '28 BH', ce: '594 CE' },
       death: { ah: '36 AH', ce: '656 CE' },
     },
-    lineage: t('Az-Zubayr ibn al-Awwam ibn Khuwaylid al-Asadi al-Qurashi. Nephew of Sayyidah Khadijah and son of the Prophet\'s aunt Safiyyah.', 'Az-Zoubayr al-Asadi al-Qourachi.', 'الزبير بن العوام بن خويلد القرشي الأسدي، ابن عمة رسول الله ﷺ صفية بنت عبد المطلب وابن أخي أم المؤمنين خديجة.'),
+    lineage: t('Az-Zubayr ibn al-Awwam ibn Khuwaylid al-Asadi al-Qurashi. Nephew of Sayyidah Khadijah and son of the Prophet\'s aunt Safiyyah.', 'Az-Zubayr al-Asadi al-Qourachi.', 'الزبير بن العوام بن خويلد القرشي الأسدي، ابن عمة رسول الله ﷺ صفية بنت عبد المطلب وابن أخي أم المؤمنين خديجة.'),
     burialPlace: t('Basra, Iraq', 'Bassora, Irak', 'البصرة، العراق'),
     biography: t(
       'First to unsheathe a sword in defense of Islam. Renowned equestrian and courageous warrior present at Badr, Yarmouk, and the conquest of Egypt, where he scaled the fortress of Babylon to secure victory.',
-      'Premier homme à avoir dégainé son épée pour l’Islam. Valeureux cavalier à Badr, Yarmouk et lors de la conquête de la forteresse de Babylone en Égypte.',
-      'حواري رسول الله ﷺ وأول من جرّد سيفاً في سبيل الله في مكة، وفارس المسلمين في اليرموك وبدر، وصاحب المأثرة الكبرى في تسلق حصن بابليون لفتح مصر مع عمرو بن العاص.'
+      'Premier homme à avoir dégainé son épée pour l’islam. Valeureux cavalier à Badr, Yarmouk et lors de la conquête de la forteresse de Babylone en Égypte.',
+      'حواري رسول الله ﷺ وأول من جرّد سيفًا في سبيل الله في مكة، وفارس المسلمين في بدر واليرموك، وهو الذي تسلّق حصن بابليون عند فتح مصر مع عمرو بن العاص.'
     ),
     achievements: [
-      t('First Muslim to draw a sword for the defense of the faith in Makkah', 'Premier sabre tiré pour l’Islam', 'أول من سلّ سيفاً لحماية النبي ﷺ في بطحاء مكة'),
-      t('Decisive breach of Babylon fortress walls in the conquest of Egypt', 'Escalade décisive de la forteresse de Babylone en Égypte', 'تسلق حصن بابليون المنيع والتكبير على أبراجه مما أدى لفتح مصر'),
+      t('First Muslim to draw a sword for the defense of the faith in Makkah', 'Premier sabre tiré pour l’islam', 'أول من سلّ سيفًا لحماية النبي ﷺ في بطحاء مكة'),
+      t('Decisive breach of Babylon fortress walls in the conquest of Egypt', 'Escalade décisive de la forteresse de Babylone en Égypte', 'تسلق حصن بابليون المنيع والتكبير على أبراجه، فكان من أسباب فتح مصر'),
     ],
     propheticPraise: {
       ar: '«إِنَّ لِكُلِّ نَبِيٍّ حَوَارِيًّا، وَإِنَّ حَوَارِيَّ الزُّبَيْرُ»',
       en: '"Every prophet has a disciple (Hawari), and my disciple is Az-Zubayr."',
-      fr: '« Chaque prophète a un disciple intime (hawari), et mon disciple est Az-Zoubayr. »',
+      fr: '« Chaque prophète a un disciple intime (hawari), et mon disciple est Az-Zubayr. »',
       hadithSource: 'Sahih al-Bukhari (2846, 3719), Sahih Muslim (2415)',
     },
     symbolColor: '#38bdf8',
@@ -592,10 +592,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Renowned for arriving in Madinah penniless after migration, asking only "Show me the marketplace!", and building an enormous trading enterprise characterized by absolute honesty and monumental charity, regularly donating entire 700-camel caravans to the poor.',
       'Célèbre pour avoir débuté à Médine sans un sou en demandant « Montrez-moi le marché ! ». Il bâtit une fortune commerciale colossale vouée aux dons caritatifs et aux veuves des compagnons.',
-      'أحد الستة أصحاب الشورى، هاجر للمدينة فقيراً وقال: "دلوني على السوق"، فبارك الله في تجارته حتى تصدق بقوافل كاملة بلغت سبعمائة راحلة محملة بالبر والطعام لفقراء المدينة.'
+      'أحد الستة أصحاب الشورى، هاجر إلى المدينة فقيرًا وقال: «دلوني على السوق»، فبارك الله في تجارته حتى تصدق بقوافل كاملة بلغت سبعمائة راحلة محملة بالبر والطعام لفقراء المدينة.'
     ),
     achievements: [
-      t('Led the voluntary consultative council (Shura) in selecting the 3rd Caliph', 'Médiation magistrale du Conseil de Choura en 23 H', 'إدارة مجلس الشورى الستة بحيادية وحكمة تامة لاختيار الخليفة عثمان بن عفان'),
+      t('Led the voluntary consultative council (Shura) in selecting the 3rd Caliph', 'Médiation magistrale du Conseil de Choura en 23 H', 'إدارة الشورى بين الستة بحياد وحكمة لاختيار الخليفة، فاختير عثمان بن عفان'),
       t('Massive philanthropic endowments supporting Badr veterans and Prophet\'s widows', 'Grandes donations pour les veuves et vétérans de Badr', 'وقف أربعمائة دينار لكل من بقي من أهل بدر وتكفل بنفقات أمهات المؤمنين'),
     ],
     propheticPraise: {
@@ -610,7 +610,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   {
     id: 'sad_ibn_abi_waqqas',
     name: t('Sa\'d ibn Abi Waqqas', 'Saad ibn Abi Waqqas', 'سعد بن أبي وقاص'),
-    title: t('The Conqueror of Qadisiyyah & First Archer of Islam', 'Le Conquérant d’Al-Qadisiyya & Premier Archer de l’Islam', 'فارس القادسية وأول من رمى بسهم في الإسلام ومجاب الدعوة'),
+    title: t('The Conqueror of Qadisiyyah & First Archer of Islam', 'Le Conquérant d’Al-Qadisiyya & Premier Archer de l’islam', 'فارس القادسية وأول من رمى بسهم في الإسلام ومجاب الدعوة'),
     honorific: 'رضي الله عنه',
     era: 'mubasharun',
     roleCategory: 'mubashar',
@@ -622,12 +622,12 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     burialPlace: t('Jannat al-Baqi\', Madinah', 'Jannat al-Baqi, Médine', 'البقيع الطاهر بالمدينة المنورة'),
     biography: t(
       'First to shoot an arrow in the defense of Islam. Supreme commander at the historic Battle of Al-Qadisiyyah (15 AH) which crushed the Sasanian Persian Empire and liberated Iraq. Founder and first governor of Kufa.',
-      'Premier à avoir tiré une flèche pour l’Islam. Commandant en chef lors de la bataille décisive d’Al-Qadisiyya (15 H) contre l’empire perse sassanide. Fondateur de la ville de Koufa.',
-      'أول من رمى بسهم في سبيل الله ومجاب الدعوة بدعوة النبي له، قائد معركة القادسية التاريخية الفاصلة التي أنهت الإمبراطورية الفارسية الساسانية، وباني مدينة الكوفة بالعراق.'
+      'Premier à avoir tiré une flèche pour l’islam. Commandant en chef lors de la bataille décisive d’Al-Qadisiyya (15 H) contre l’empire perse sassanide. Fondateur de la ville de Koufa.',
+      'أول من رمى بسهم في سبيل الله ومجاب الدعوة بدعاء النبي ﷺ له، وقائد المسلمين في معركة القادسية التي كسرت قوة الدولة الساسانية، وباني مدينة الكوفة بالعراق.'
     ),
     achievements: [
       t('Supreme commander at the Battle of Al-Qadisiyyah (15 AH / 636 CE)', 'Commandement de la bataille d’Al-Qadisiyya', 'قيادة معركة القادسية وفتح المدائن عاصمة الإمبراطورية الساسانية'),
-      t('Founded the garrison city of Kufa in Iraq by order of Caliph Umar', 'Fondation de la ville de Koufa', 'تخطيط وبناء مدينة الكوفة لتكون معسكراً ومركزاً حضارياً جديداً'),
+      t('Founded the garrison city of Kufa in Iraq by order of Caliph Umar', 'Fondation de la ville de Koufa', 'تخطيط وبناء مدينة الكوفة لتكون معسكرًا ومركزًا حضاريًا جديدًا'),
     ],
     propheticPraise: {
       ar: '«ارْمِ فِدَاكَ أَبِي وَأُمِّي»، وقال: «اللَّهُمَّ اسْتَجِبْ لِسَعْدٍ إِذَا دَعَاكَ»',
@@ -654,10 +654,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Son of Zayd ibn Amr who rejected idol worship before Islam. Sa\'id embraced Islam very early with his wife Fatimah bint al-Khattab (in whose house Umar accepted Islam). Hero of the Battle of Yarmouk and the siege of Damascus.',
       'Fils de Zayd ibn Amr, hanif monothéiste pré-islamique. L’un des premiers croyants chez qui Omar découvrit le Coran. Combattant émérite à Yarmouk et gouverneur de Damas.',
-      'ابن زيد بن عمرو الذي كان حنيفاً على ملة إبراهيم قبل البعثة، وأحد أوائل السابقين للإسلام، كان في بيته سبب إسلام صهره الفاروق عمر. قاد سلاح الفرسان في اليرموك وشارك في فتح دمشق.'
+      'ابن زيد بن عمرو الذي كان حنيفًا على ملة إبراهيم قبل البعثة، ومن السابقين إلى الإسلام، وفي بيته كان سبب إسلام صهره عمر الفاروق. قاد الفرسان في اليرموك وشارك في فتح دمشق.'
     ),
     achievements: [
-      t('Cavalry command at the decisive Battle of Yarmouk', 'Commandement de cavalerie à Yarmouk', 'قيادة كتيبة الفرسان الملحمية في معركة اليرموك الحاسمة في بلاد الشام'),
+      t('Cavalry command at the decisive Battle of Yarmouk', 'Commandement de cavalerie à Yarmouk', 'قيادة كتيبة من الفرسان في معركة اليرموك الفاصلة'),
       t('First governor appointed over Damascus following its liberation', 'Premier gouverneur de Damas libérée', 'تولي أول ولاية إسلامية على مدينة دمشق العريقة بعد فتحها'),
     ],
     propheticPraise: {
@@ -685,10 +685,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Celebrated by the Prophet ﷺ as the "Trustee of this Nation" (Amin al-Ummah). Supreme commander of the Islamic armies during the liberation of Syria, Jordan, and Palestine. Renowned for supreme selflessness, humility, and military coordination alongside Khalid ibn al-Walid.',
       'Qualifié par le Prophète ﷺ d’« Homme de confiance de cette communauté ». Commandant suprême des armées de libération au Levant et modèle absolu d’humilité.',
-      'أمين الأمة بشهادة النبي ﷺ، وقائد جيوش الشام المظفرة في اليرموك ودمشق وفحل، جمع بين التواضع الجم والمهابة والشرف، استشهد في طاعون عمواس رافضاً ترك جنده.'
+      'أمين الأمة بشهادة النبي ﷺ، وقائد جيوش الشام المظفرة في اليرموك ودمشق وفحل، جمع بين التواضع الجم والمهابة والشرف، استشهد في طاعون عمواس رافضًا ترك جنده.'
     ),
     achievements: [
-      t('Supreme leadership of the Levant campaigns resulting in peaceful surrender of Jerusalem', 'Direction suprême de la campagne du Levant', 'القيادة العامة لجيوش الشام واستلام مفاتيح بيت المقدس سلمياً'),
+      t('Supreme leadership of the Levant campaigns resulting in peaceful surrender of Jerusalem', 'Direction suprême de la campagne du Levant', 'القيادة العامة لجيوش الشام واستلام مفاتيح بيت المقدس سلميًا'),
       t('Hero of Uhud who pulled the helmet rings from the Prophet\'s wounded cheek with his teeth', 'Dévouement suprême à Ouhoud', 'نزع حلقتي المغفر المغلغلتين في وجنة رسول الله ﷺ يوم أحد بأسنانه'),
     ],
     propheticPraise: {
@@ -720,10 +720,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'The heroic paternal uncle of the Prophet ﷺ. His conversion brought tremendous strength and protection to the vulnerable early Muslim community in Makkah. Fought heroically at Badr and achieved glorious martyrdom at Uhud.',
       'Oncle paternel et protecteur héroïque du Prophète ﷺ. Sa conversion donna un élan majeur aux musulmans opprimés à La Mecque. Tombé en martyr au pied du mont Ouhoud.',
-      'عم رسول الله ﷺ وأخوه من الرضاعة، أعز الله بإسلامه المسلمين في مكة المستضعفة، كان رامياً صنديداً وفارساً لا يُشق له غبار في بدر، استشهد في غزوة أحد فلقبه النبي بسيد الشهداء.'
+      'عم رسول الله ﷺ وأخوه من الرضاعة، أعز الله بإسلامه المستضعفين من المسلمين في مكة. كان راميًا ماهرًا وفارسًا لا يُشق له غبار، وشهد بدرًا، واستُشهد في غزوة أحد، وهو سيد الشهداء.'
     ),
     achievements: [
-      t('Historic public declaration of Islam in Makkah defending the Prophet ﷺ against Abu Jahl', 'Protection publique du Prophète à La Mecque', 'إعلان إسلامه الشجاع في دار الندوة ورد إهانة أبي جهل لرسول الله'),
+      t('Historic public declaration of Islam in Makkah defending the Prophet ﷺ against Abu Jahl', 'Protection publique du Prophète à La Mecque', 'إعلان إسلامه بشجاعة أمام قريش، وردّ إهانة أبي جهل لرسول الله ﷺ'),
       t('Decisive heroics in duels and melee at the Battle of Badr', 'Héros des duels de la bataille de Badr', 'المبارزة الحاسمة يوم بدر وقتال شيبة بن ربيعة وصناديد قريش'),
     ],
     propheticPraise: {
@@ -751,11 +751,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'One of the greatest undefeated military geniuses in all human history. Fought over 50 pitched battles without suffering a single defeat. Engineered the legendary 6-day desert march from Iraq to Syria and the tactical masterstroke of Yarmouk.',
       'Génie militaire invaincu de l’histoire universelle, vainqueur de plus de cinquante batailles. Auteur de la traversée audacieuse du désert irakien et de la victoire du Yarmouk.',
-      'القائد العسكري الفذ الذي لم يُهزم في أكثر من خمسين معركة قادها، خاض معارك اليمامة وحرر العراق والشام، وصاحب التكتيك العبقري في معركة اليرموك وعبور صحراء السماوة.'
+      'القائد العسكري الفذ الذي لم يُهزم في أكثر من خمسين معركة قادها، قاد معركة اليمامة وفتوح العراق والشام، وعُرف بخطته البارعة في اليرموك وبعبوره بادية السماوة.'
     ),
     achievements: [
       t('Mastermind of the historic victory at the Battle of Yarmouk (15 AH)', 'Stratège magistral de la victoire du Yarmouk', 'التخطيط والقيادة الميدانية العبقرية لمعركة اليرموك التي فتحت الشام'),
-      t('Undefeated commander who broke nine swords in personal combat at Mu\'tah', 'Neuf sabres brisés à la bataille de Mou’tah', 'تكسرت في يده تسعة أسياف في غزوة مؤتة دفاعاً عن جيش المسلمين'),
+      t('Undefeated commander who broke nine swords in personal combat at Mu\'tah', 'Neuf sabres brisés à la bataille de Mou’tah', 'تكسرت في يده تسعة أسياف في غزوة مؤتة دفاعًا عن جيش المسلمين'),
     ],
     propheticPraise: {
       ar: '«أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ حَتَّى فَتَحَ اللَّهُ عَلَيْهِمْ»',
@@ -769,7 +769,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   {
     id: "kab_ibn_malik",
     name: t("Ka‘b ibn Malik", "Ka‘b ibn Malik", "كعب بن مالك"),
-    title: t("The truthful one of Tabuk", "Le véridique de Tabuk", "الصادق يوم تبوك"),
+    title: t("The truthful one of Tabuk", "Le véridique de Tabouk", "الصادق يوم تبوك"),
     honorific: 'رضي الله عنه',
     era: 'sahaba_luminaries',
     roleCategory: 'sahabi_leader',
@@ -778,7 +778,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     },
     lineage: t("Ka‘b ibn Malik al-Ansari al-Khazraji, of Madinah.", "Ka‘b ibn Malik al-Ansari al-Khazraji, de Médine.", "كعب بن مالك الأنصاري الخزرجي، من أهل المدينة."),
     burialPlace: t("Madinah", "Médine", "المدينة المنورة"),
-    biography: t("A poet of Madinah who pledged at al-‘Aqabah and defended the Prophet ﷺ with his verses. He stayed behind from Tabuk without an excuse, refused to lie about it, and was forgiven after fifty days; the Qur’an tells of his repentance.", "Poète de Médine qui prêta serment à al-‘Aqaba et défendit le Prophète ﷺ par ses vers. Il resta en arrière lors de Tabuk sans excuse, refusa de mentir, et fut pardonné après cinquante jours ; le Coran raconte son repentir.", "شاعر من أهل المدينة شهد العقبة ونافح عن رسول الله ﷺ بشعره، وتخلّف عن تبوك بغير عذر فأبى أن يكذب، فتاب الله عليه بعد خمسين ليلة، ونزل في توبته قرآن."),
+    biography: t("A poet of Madinah who pledged at al-‘Aqabah and defended the Prophet ﷺ with his verses. He stayed behind from Tabuk without an excuse, refused to lie about it, and was forgiven after fifty days; the Qur’an tells of his repentance.", "Poète de Médine qui prêta serment à al-‘Aqaba et défendit le Prophète ﷺ par ses vers. Il resta en arrière lors de Tabouk sans excuse, refusa de mentir, et fut pardonné après cinquante jours ; le Coran raconte son repentir.", "شاعر من أهل المدينة شهد العقبة ونافح عن رسول الله ﷺ بشعره، وتخلّف عن تبوك بغير عذر فأبى أن يكذب، فتاب الله عليه بعد خمسين ليلة، ونزل في توبته قرآن."),
     achievements: [
       t("Present at the second pledge of al-‘Aqabah", "Présent au second serment d’al-‘Aqaba", "شهد بيعة العقبة الثانية"),
       t("One of the three whose repentance is in Surah al-Tawbah (9:118)", "L’un des trois dont le repentir est dans la sourate at-Tawba (9:118)", "أحد الثلاثة الذين خُلّفوا فتاب الله عليهم في سورة التوبة"),
@@ -857,12 +857,12 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
       birth: { ah: '42 BH', ce: '580 CE' },
       death: { ah: '20 AH', ce: '640 CE' },
     },
-    lineage: t('Bilal ibn Rabah al-Habashi (of Abyssinian origin).', 'Bilal al-Habachi.', 'بلال بن رباح الحبشي القرشي مولى أبي بكر الصديق.'),
+    lineage: t('Bilal ibn Rabah al-Habashi (of Abyssinian origin).', 'Bilal al-Habachi.', 'بلال بن رباح الحبشي، مولى أبي بكر الصديق.'),
     burialPlace: t('Bab as-Saghir Cemetery, Damascus, Syria', 'Cimetière Bab as-Saghir, Damas, Syrie', 'مقبرة باب الصغير بدمشق، سوريا'),
     biography: t(
       'Endured brutal torture beneath scorching boulders in Makkah repeating "Ahad, Ahad" (God is One). Purchased and emancipated by Abu Bakr. Appointed by the Prophet ﷺ as the first caller to prayer (Mu\'adhin) in Islam and climbed atop the Ka\'bah to proclaim the Adhan upon the conquest of Makkah.',
-      'Esclave affranchi par Abou Bakr ayant enduré les pires tortures en répétant « Ahad, Ahad » (Dieu est Unique). Premier muezzin de l’Islam ayant proclamé l’appel à la prière du haut de la Kaaba.',
-      'رمز الصبر والتوحيد الخالص، عُذب تحت صخور مكة الحارقة فكان ينادي "أحدٌ أحد". أعتقه أبو بكر، واختاره رسول الله ﷺ ليكون أول مؤذن للإسلام وصاحب الأذان فوق سطح الكعبة المشرفة يوم الفتح.'
+      'Esclave affranchi par Abou Bakr ayant enduré les pires tortures en répétant « Ahad, Ahad » (Dieu est Unique). Premier muezzin de l’islam ayant proclamé l’appel à la prière du haut de la Kaaba.',
+      'رمز الصبر والتوحيد الخالص، عُذب تحت صخور مكة الحارقة فكان ينادي «أحدٌ أحد». أعتقه أبو بكر، واختاره رسول الله ﷺ ليكون أول مؤذن في الإسلام، وأذّن فوق الكعبة المشرفة يوم الفتح.'
     ),
     achievements: [
       t('Ascended atop the Ka\'bah to proclaim the historic Adhan at the Conquest of Makkah (8 AH)', 'Appel historique à la prière au sommet de la Kaaba', 'رفع الأذان التاريخي الخالد من فوق ظهر الكعبة المشرفة يوم فتح مكة'),
@@ -880,7 +880,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   {
     id: 'salman_al_farsi',
     name: t('Salman al-Farsi', 'Salman al-Farsi', 'سلمان الفارسي'),
-    title: t('The Seeker of Truth & Strategist of the Trench', 'Le Chercheur de Vérité & Stratège de la Tranchée', 'الباحث عن الحقيقة وصاحب مشورة خندق المدينة وأهل البيت'),
+    title: t('The Seeker of Truth & Strategist of the Trench', 'Le Chercheur de Vérité & Stratège de la Tranchée', 'الباحث عن الحق وصاحب فكرة الخندق'),
     honorific: 'رضي الله عنه',
     era: 'sahaba_luminaries',
     roleCategory: 'sahabi_leader',
@@ -892,11 +892,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Spent decades traveling across the ancient world studying Zoroastrianism, Christianity, and ancient scriptures until finding Prophet Muhammad ﷺ in Madinah. Proposed digging the protective defensive Trench (Khandaq) in 5 AH, saving the city from the coalition army.',
       'Parcourut le monde antique en quête de la vérité avant de trouver le Prophète ﷺ à Médine. Il suggéra le creusement de la tranchée (Khandaq) qui sauva la cité musulmane de la coalition mecquoise.',
-      'عاش رحلة ملحمية بحثاً عن الدين الحق من فارس إلى الشام والجزيرة العربية، صاحب الفكرة العسكرية العبقرية بحفر الخندق حول المدينة المنورة في غزوة الأحزاب، مما شتت جيوش المشركين.'
+      'رحل من فارس إلى الشام ثم إلى جزيرة العرب بحثًا عن الدين الحق. وهو صاحب فكرة حفر الخندق حول المدينة في غزوة الأحزاب، فعجزت جيوش المشركين عن دخولها.'
     ),
     achievements: [
       t('Proposed digging the defensive trench (Al-Khandaq) in 5 AH', 'Stratégie du creusement de la tranchée', 'اقتراح حفر الخندق لحماية المدينة المنورة في غزوة الأحزاب (5 هـ)'),
-      t('Governor of Al-Mada\'in who wove palm leaves to earn his own bread despite his high office', 'Gouverneur exemplaire vivant du travail de ses mains', 'ولاية المدائن بنزاهة وزهد أسطوري، حيث كان يأكل من كسب يده بحياكة الخوص'),
+      t('Governor of Al-Mada\'in who wove palm leaves to earn his own bread despite his high office', 'Gouverneur exemplaire vivant du travail de ses mains', 'ولاية المدائن بنزاهة وزهد، وكان يأكل من عمل يده في نسج الخوص'),
     ],
     propheticPraise: {
       ar: 'وضع النبي ﷺ يده على سلمان ثم قال: «لَوْ كَانَ الْإِيمَانُ عِنْدَ الثُّرَيَّا لَنَالَهُ رِجَالٌ - أَوْ رَجُلٌ - مِنْ هَؤُلَاءِ»',
@@ -913,8 +913,8 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   // ==========================================
   {
     id: 'abu_hurairah',
-    name: t('Abu Hurairah ad-Dawsi', 'Abou Hourayra ad-Dawsi', 'أبو هريرة عبد الرحمن بن صخر الدوسي'),
-    title: t('The Foremost Preserver of Prophetic Sunnah & Narrator of Islam', 'Le Premier Mémorisateur de la Sunna & Rapporteur de l’Islam', 'راوية الإسلام الأول وحافظ الصحابة المكثر وصاحب رسول الله ﷺ'),
+    name: t('Abu Hurayrah ad-Dawsi', 'Abou Hurayra ad-Dawsi', 'أبو هريرة عبد الرحمن بن صخر الدوسي'),
+    title: t('The Foremost Preserver of Prophetic Sunnah & Narrator of Islam', 'Le Premier Mémorisateur de la Sunna & Rapporteur de l’islam', 'راوية الإسلام الأول وحافظ الصحابة المكثر وصاحب رسول الله ﷺ'),
     honorific: 'رضي الله عنه',
     era: 'hadith_scholars',
     roleCategory: 'hadith_master',
@@ -924,30 +924,30 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
       death: { ah: '59 AH', ce: '679 CE' },
     },
     lineage: t(
-      'Abd al-Rahman ibn Sakhr from the Yamani Azd tribe of Daws. In Jahiliyyah his name was Abd ash-Shams; the Prophet ﷺ named him Abd al-Rahman and nicknamed him Abu Hurairah ("Father of the Kitten") for his kindness to animals.',
-      'Abd ar-Rahman ibn Sakhr de la tribu yéménite de Daws. Surnommé Abou Hourayra (« Le père du chaton ») par le Prophète ﷺ en raison de sa bienveillance envers un petit chat.',
-      'عبد الرحمن بن صخر الدوسي، من قبيلة دَوْس اليمانية الأزدية العريقة. كان اسمه في الجاهلية عبد شمس فسمّاه رسول الله ﷺ عبد الرحمن، وكنّاه بـ "أبي هريرة" لهرّة صغيرة كان يحملها في كُمّه ويرعاها برحمة.'
+      'Abd al-Rahman ibn Sakhr from the Yamani Azd tribe of Daws. In Jahiliyyah his name was Abd ash-Shams; the Prophet ﷺ named him Abd al-Rahman and nicknamed him Abu Hurayrah ("Father of the Kitten") for his kindness to animals.',
+      'Abd ar-Rahman ibn Sakhr de la tribu yéménite de Daws. Surnommé Abou Hurayra (« Le père du chaton ») par le Prophète ﷺ en raison de sa bienveillance envers un petit chat.',
+      'عبد الرحمن بن صخر الدوسي، من قبيلة دَوْس اليمانية الأزدية العريقة. كان اسمه في الجاهلية عبد شمس فسمّاه رسول الله ﷺ عبد الرحمن، وكنّاه بـ «أبي هريرة» لهرّة صغيرة كان يحملها في كُمّه ويرعاها برحمة.'
     ),
     burialPlace: t('Jannat al-Baqi\', Madinah', 'Jannat al-Baqi, Médine', 'البقيع الطاهر بالمدينة المنورة'),
     hadithsNarrated: 5374,
     biography: t(
       'The most prolific narrator and custodian of the Prophetic Sunnah. Embraced Islam at the hands of At-Tufayl ibn Amr ad-Dawsi and arrived in Madinah in 7 AH during the Battle of Khaybar. For four consecutive years, he never separated from Prophet Muhammad ﷺ, living among Ahl as-Suffah in poverty, choosing hunger and devotion over trade and wealth solely to witness, memorize, and transmit the Prophet’s actions, legal verdicts, and spiritual teachings. When he complained of forgetting, the Prophet ﷺ performed the miraculous "Spreading of the Cloak" (Bast ar-Rida\'), after which he never forgot a single word. He divided every single night into three parts with his family to ensure continuous non-stop worship in his home.',
       'Le plus grand transmetteur et mémorisateur de la Sunna prophétique. Venu du Yémen en l’an 7 de l’Hégire (Khaybar), il vécut sur le banc de la mosquée (Ahl as-Souffa) dans un dénuement complet pour ne jamais quitter le Prophète ﷺ. Il reçut la bénédiction prophétique miraculeuse du manteau étendu lui conférant une mémoire infaillible. Il partageait la nuit en trois veilles avec sa maisonnée pour ne jamais interrompre la prière nocturne.',
-      'سيد الحُفّاظ وراوية الإسلام الذي حفظ للأمة معالم دينها وسنة نبيها ﷺ. أسلم عام خيبر (7 هـ) ولزم رسول الله ﷺ لزوم الظل، فكان من أهل الصُّفّة الزاهدين يؤثر الجوع والعلم على متاع الدنيا وتجارة الأسواق. خصه النبي ﷺ بكرامة وبركة إبساط الرداء فلم ينسَ حديثاً سمعه قط، وكان يجزئ الليل ثلاثة أجزاء بينه وبين زوجه وخادمه فلا تنقطع الصلاة والذكر من بيته لحظة واحدة، روى عنه أكثر من 800 من الصحابة والتابعين.'
+      'سيد الحُفّاظ وراوية الإسلام الذي حفظ للأمة معالم دينها وسنة نبيها ﷺ. أسلم عام خيبر (7 هـ) ولزم رسول الله ﷺ لزوم الظل، فكان من أهل الصُّفّة الزاهدين يؤثر الجوع والعلم على متاع الدنيا وتجارة الأسواق. بسط رداءه ثم ضمّه إليه بأمر النبي ﷺ، فلم ينسَ بعدها حديثًا سمعه منه، وكان يجزئ الليل ثلاثة أجزاء بينه وبين زوجه وخادمه فلا تنقطع الصلاة والذكر من بيته لحظة واحدة، روى عنه أكثر من 800 من الصحابة والتابعين.'
     ),
     achievements: [
-      t('Narrated 5,374 authentic Hadiths, constituting the foundational backbone of Islamic jurisprudence and ethical rulings', 'Transmission de 5 374 Hadiths constituant l’épine dorsale de la Sunna', 'رواية 5374 حديثاً شريفاً عن رسول الله ﷺ حفظت تفاصيل الشريعة والعبادات والأخلاق والمعاملات'),
+      t('Narrated 5,374 authentic Hadiths, constituting the foundational backbone of Islamic jurisprudence and ethical rulings', 'Transmission de 5 374 Hadiths constituant l’épine dorsale de la Sunna', 'رواية 5374 حديثًا شريفًا عن رسول الله ﷺ حفظت تفاصيل الشريعة والعبادات والأخلاق والمعاملات'),
       t('Trained and transmitted Hadith to over 800 Sahaba and senior Tabi\'in scholars', 'Formation de plus de 800 disciples parmi les compagnons et successeurs', 'تتلمذ على يديه أكثر من ثمانمائة من أعلام الصحابة وكبار التابعين (منهم ابن عباس وابن عمر وسعيد بن المسيب)'),
       t('Served as governor of Bahrain under Umar ibn al-Khattab and governor of Madinah under Muawiyah', 'Gouverneur de Bahreïn sous Omar puis de Médine sous Mouawiya', 'تولي ولاية البحرين في عهد الفاروق عمر وولاية المدينة المنورة في عهد معاوية بنزاهة وعدل'),
     ],
     propheticPraise: {
-      ar: '«قُلْتُ: يَا رَسُولَ اللَّهِ، إِنِّي أَسْمَعُ مِنْكَ حَدِيثًا كَثِيرًا أَنْسَاهُ؟ قَالَ: "ابْسُطْ رِدَاءَكَ"، فَبَسَطْتُ رِدَائِي، فَغَرَفَ بِيَدَيْهِ فِيهِ ثُمَّ قَالَ: "اضْمُمْهُ"، فَضَمَمْتُهُ فَمَا نَسِيتُ شَيْئًا بَعْدَهُ!» وقال: «لَقَدْ ظَنَنْتُ يَا أَبَا هُرَيْرَةَ أَنْ لَا يَسْأَلَنِي عَنْ هَذَا الْحَدِيثِ أَحَدٌ أَوَّلُ مِنْكَ لِمَا رَأَيْتُ مِنْ حِرْصِكَ عَلَى الْحَدِيثِ»',
-      en: '"I said: O Messenger of Allah, I hear many Hadiths from you but I forget them? He said: "Spread out your cloak." I spread it out, and he scooped into it with both hands, then said: "Fold it to your chest." I folded it, and by Allah, I never forgot anything after that!" And the Prophet ﷺ said: "I knew, O Abu Hurairah, that no one would ask me about this Hadith before you, because of the eagerness for knowledge I have observed in you."',
+      ar: '«قُلْتُ: يَا رَسُولَ اللَّهِ، إِنِّي أَسْمَعُ مِنْكَ حَدِيثًا كَثِيرًا أَنْسَاهُ؟ قَالَ: «ابْسُطْ رِدَاءَكَ»، فَبَسَطْتُ رِدَائِي، فَغَرَفَ بِيَدَيْهِ فِيهِ ثُمَّ قَالَ: «اضْمُمْهُ»، فَضَمَمْتُهُ فَمَا نَسِيتُ شَيْئًا بَعْدَهُ!» وقال: «لَقَدْ ظَنَنْتُ يَا أَبَا هُرَيْرَةَ أَنْ لَا يَسْأَلَنِي عَنْ هَذَا الْحَدِيثِ أَحَدٌ أَوَّلُ مِنْكَ لِمَا رَأَيْتُ مِنْ حِرْصِكَ عَلَى الْحَدِيثِ»',
+      en: '"I said: O Messenger of Allah, I hear many Hadiths from you but I forget them? He said: "Spread out your cloak." I spread it out, and he scooped into it with both hands, then said: "Fold it to your chest." I folded it, and by Allah, I never forgot anything after that!" And the Prophet ﷺ said: "I knew, O Abu Hurayrah, that no one would ask me about this Hadith before you, because of the eagerness for knowledge I have observed in you."',
       fr: '« J’ai dit : Ô Messager d’Allah, j’entends de toi de nombreux récits et je les oublie ? Il dit : "Étends ton manteau." Je l’étendis, il y versa de ses mains invisibles puis dit : "Serre-le contre toi." Je le fis, et par Allah, je n’ai plus jamais rien oublié ! »',
       hadithSource: 'Sahih al-Bukhari (119, 2047, 3648), Sahih Muslim (2492)',
     },
     works: [
-      t('The Primary Transmission of the Prophetic Hadith Corpus (5,374 Hadiths)', 'Corpus des 5 374 traditions prophétiques', 'المتون النبوية والأحاديث الصحيحة المسندة (5374 حديثاً)'),
+      t('The Primary Transmission of the Prophetic Hadith Corpus (5,374 Hadiths)', 'Corpus des 5 374 traditions prophétiques', 'المتون النبوية والأحاديث الصحيحة المسندة (5374 حديثًا)'),
     ],
     teachers: [
       t('Prophet Muhammad ﷺ', 'Le Prophète Mouhammad ﷺ', 'رسول الله محمد ﷺ'),
@@ -957,8 +957,8 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     ],
     students: [
       t('Said ibn al-Musayyib (Master of the Tabi\'in)', 'Saïd ibn al-Mousayyib', 'سعيد بن المسيب سيد التابعين وزوج ابنته'),
-      t('Urwah ibn az-Zubayr', 'Ourwah ibn az-Zoubayr', 'عروة بن الزبير فقيه المدينة'),
-      t('Hammam ibn Munabbih (compiler of the oldest extant Hadith manuscript)', 'Hammam ibn Mounabbih', 'همام بن منبه صاحب الصحيفة الصحيحة الأقدم تاريخياً'),
+      t('Urwah ibn az-Zubayr', 'Ourwah ibn az-Zubayr', 'عروة بن الزبير فقيه المدينة'),
+      t('Hammam ibn Munabbih (compiler of the oldest extant Hadith manuscript)', 'Hammam ibn Munabbih', 'همام بن منبه صاحب الصحيفة الصحيحة الأقدم تاريخيًا'),
       t('Abdallah ibn Abbas and Abdallah ibn Umar', 'Ibn Abbas et Ibn Omar', 'عبد الله بن عباس وعبد الله بن عمر رضي الله عنهما'),
     ],
     famousQuotes: [
@@ -969,17 +969,17 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
       },
     ],
     milestones: [
-      { yearAH: '7 AH', yearCE: '628 CE', title: t('Islam & Migration', 'Conversion & Émigration', 'إسلامه وهجرته في عام خيبر'), desc: t('Embraced Islam and joined the Prophet ﷺ in Madinah during Khaybar.', 'Conversion et installation à Médine.', 'القدوم إلى المدينة المنورة وملازمة النبي ﷺ لزوماً تاماً.') },
-      { yearAH: '8 AH', yearCE: '629 CE', title: t('Miracle of the Cloak', 'Miracle du Manteau', 'معجزة إبساط الرداء'), desc: t('Prophet ﷺ blessed his memory so he never forgot a single narration.', 'Bénédiction de la mémoire infaillible.', 'بسط ردائه ببركة دعاء النبي ﷺ ليزول عنه النسيان للأبد.') },
+      { yearAH: '7 AH', yearCE: '628 CE', title: t('Islam & Migration', 'Conversion & Émigration', 'إسلامه وهجرته في عام خيبر'), desc: t('Embraced Islam and joined the Prophet ﷺ in Madinah during Khaybar.', 'Conversion et installation à Médine.', 'القدوم إلى المدينة المنورة وملازمة النبي ﷺ لزومًا تامًا.') },
+      { yearAH: '8 AH', yearCE: '629 CE', title: t('Miracle of the Cloak', 'Miracle du Manteau', 'بركة بسط الرداء'), desc: t('Prophet ﷺ blessed his memory so he never forgot a single narration.', 'Bénédiction de la mémoire infaillible.', 'بسط رداءه ثم ضمّه إليه بأمر النبي ﷺ، فما نسي بعدها شيئًا سمعه منه.') },
       { yearAH: '21 AH', yearCE: '642 CE', title: t('Governor of Bahrain', 'Gouverneur de Bahreïn', 'ولاية البحرين في عهد عمر'), desc: t('Appointed by Caliph Umar to govern Bahrain with meticulous audit.', 'Nommé gouverneur par le calife Omar.', 'تولي الإمارة والقضاء مع الحساب المالي الدقيق.') },
-      { yearAH: '59 AH', yearCE: '679 CE', title: t('Passing in Madinah', 'Décès à Médine', 'وفاته بالمدينة المنورة'), desc: t('Passed away at age 78 and interred in Jannat al-Baqi\'.', 'Inhumé à Jannat al-Baqi à 78 ans.', 'وفاته بالبقيع الطاهر بعد أن أدى أمانة تبليغ السنة كاملة.') },
+      { yearAH: '59 AH', yearCE: '679 CE', title: t('Passing in Madinah', 'Décès à Médine', 'وفاته بالمدينة المنورة'), desc: t('Passed away at age 78 and interred in Jannat al-Baqi\'.', 'Inhumé à Jannat al-Baqi à 78 ans.', 'توفي بالمدينة ودُفن بالبقيع بعد أن أدى أمانة تبليغ السنة.') },
     ],
     symbolColor: '#06b6d4',
     tags: ['Ahl as-Suffah', 'Foremost Narrator', 'Baqi Burial', 'Hadith Preservation'],
   },
   {
     id: 'imam_bukhari',
-    name: t('Imam Muhammad ibn Ismail al-Bukhari', 'L’Imam al-Boukhari', 'الإمام محمد بن إسماعيل البخاري'),
+    name: t('Imam Muhammad ibn Ismail al-Bukhari', 'L’Imam al-Bukhari', 'الإمام محمد بن إسماعيل البخاري'),
     title: t('Commander of the Faithful in Hadith & Author of Sahih al-Bukhari', 'Commandeur des Croyants dans le Hadith & Auteur du Sahih', 'أمير المؤمنين في الحديث وإمام المحدثين وجامع أصح الكتب بعد كتاب الله'),
     honorific: 'رحمه الله',
     era: 'hadith_scholars',
@@ -991,28 +991,28 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     },
     lineage: t(
       'Abu Abdillah Muhammad ibn Ismail ibn Ibrahim ibn al-Mughirah ibn Bardizbah al-Ju\'fi al-Bukhari. His great-grandfather Bardizbah was a Persian Zoroastrian in Bukhara whose son Al-Mughirah embraced Islam under governor Yaman al-Ju\'fi.',
-      'Mouhammad ibn Ismaïl ibn Ibrahim ibn al-Moughira al-Boukhari.',
-      'أبو عبد الله محمد بن إسماعيل بن إبراهيم بن المغيرة بن بَرْدِزْبَه الجعفي البخاري. وجده الأكبر بردزبه كان مجوسياً فارسياً في بخارى، وأسلم المغيرة على يد والي بخارى يمان الجعفي فانتسب إليهم بالولاء.'
+      'Mouhammad ibn Ismaïl ibn Ibrahim ibn al-Moughira al-Bukhari.',
+      'أبو عبد الله محمد بن إسماعيل بن إبراهيم بن المغيرة بن بَرْدِزْبَه الجعفي البخاري. وجده الأكبر بردزبه كان مجوسيًا فارسيًا في بخارى، وأسلم المغيرة على يد والي بخارى يمان الجعفي فانتسب إليهم بالولاء.'
     ),
     burialPlace: t('Khartank (near Samarkand), Uzbekistan', 'Khartank (près de Samarcande), Ouzbékistan', 'ضريح الإمام البخاري بقرية خَرْتَنْك (قرب سمرقند)، أوزبكستان'),
     biography: t(
       'The undisputed "Commander of the Faithful in Hadith" whose compilation, Sahih al-Bukhari, is recognized unanimously across the Muslim world as the most authentic book after the Holy Qur\'an. Orphaned young, he lost his eyesight in early childhood; his pious mother prayed with intense tears until she saw Prophet Ibrahim (as) in a dream telling her: "Allah has restored your son\'s sight because of your fervent prayers," and he awoke fully sighted. Endowed with a legendary photographic memory, he memorized 70,000 hadiths as a young boy and over 600,000 as an adult. He spent 16 years traveling thousands of miles across Khurasan, Iraq, Hijaz, Syria, and Egypt. Before inscribing any single hadith into his Sahih, he took a ritual bath (ghusl), prayed two rak\'ahs of Istikharah, and rigorously verified that every transmitter in the chain had a proven physical meeting (Thubut al-Liqa\') with their teacher. In Baghdad, ten scholars tested him by scrambling 100 hadith isnads; he recited every single false match from memory and restored the correct isnad and text for all 100 without hesitation.',
       'Le maître incontesté du Hadith dont le Sahih est considéré unanimement comme le livre le plus authentique après le Coran. Devenu aveugle dans son enfance, sa vue lui fut miraculeusement rendue suite aux prières de sa mère. Doté d’une mémoire photographique prodigieuse, il mémorisa plus de 600 000 récits et voyagea 16 ans durant. Il ne transcrivit aucun Hadith sans avoir pris un bain rituel et accompli deux unités de prière d’Istikhara. À Bagdad, il déjoua l’examen public de 100 récits volontairement inversés en les restituant tous avec exactitude.',
-      'أمير المؤمنين في الحديث الذي أجمعت الأمة على تلقي كتابه "صحيح البخاري" بالقبول المطلق كأصح كتاب بعد كتاب الله تعالى. وُلد يتيماً في بخارى وكفّ بصره صغيراً، فبكت أمه ودعت الله بقلب محترق حتى رأت الخليل إبراهيم عليه السلام في المنام يبشرها بأن الله رد عليه بصره بكثرة بكائها، فأصبح مبصراً بإذن الله. تمتع بذاكرة فوتوغرافية خارقة، حفظ سبعين ألف حديث وهو صبي، وطاف بلاد الإسلام 16 عاماً مجاهداً صابراً. كان لا يكتب حديثاً في صحيحه حتى يغتسل ويصلي ركعتين استخارة، واشترط ثبوت اللقاء المباشر بين الرواة. اجتاز امتحان بغداد التاريخي حين قلب له عشرة من كبار العلماء مائة حديث إسناداً ومتناً، فردها جميعاً من حفظه وصححها دون تردد، مما أبهر علماء العراق وخراسان.'
+      'أمير المؤمنين في الحديث الذي أجمعت الأمة على تلقي كتابه «صحيح البخاري» بالقبول، وعدّته أصح كتاب بعد كتاب الله تعالى. نشأ يتيمًا في بخارى، وكُفّ بصره صغيرًا، فأكثرت أمه من البكاء والدعاء حتى رأت الخليل إبراهيم عليه السلام في المنام يبشرها بأن الله ردّ عليه بصره لكثرة بكائها، فأصبح مبصرًا بإذن الله. وكان ذا حافظة نادرة، حفظ سبعين ألف حديث وهو صبي، وطاف بلاد الإسلام 16 عامًا مجاهدًا صابرًا. كان لا يكتب حديثًا في صحيحه حتى يغتسل ويصلي ركعتين استخارة، واشترط ثبوت اللقاء المباشر بين الرواة. اجتاز امتحان بغداد التاريخي حين قلب له عشرة من كبار العلماء مائة حديث إسنادًا ومتنًا، فصححها جميعًا من حفظه دون تردد، فأبهر علماء العراق وخراسان.'
     ),
     achievements: [
-      t('Authored Sahih al-Bukhari: 7,275 narrations screened rigorously from over 600,000 hadiths over 16 years', 'Composition du Sahih al-Boukhari (sélection rigoureuse de 7 275 récits parmi 600 000)', 'تصنيف الجامع الصحيح المسند (7275 حديثاً بالمكرر و2602 بدون تكرار) مستخلصاً من 600 ألف حديث في 16 عاماً'),
-      t('Founded the modern science of biographical narrator evaluation (Ilm al-Rijal) through At-Tarikh al-Kabir', 'Fondation de la critique biographique des transmetteurs (Ilm ar-Rijal)', 'تأسيس علم الجرح والتعديل وتاريخ الرجال في مصنفه العظيم "التاريخ الكبير" الذي استوعب آلاف التراجم'),
-      t('Passed the historic Baghdad Examination: Corrected 100 deliberately swapped hadiths flawlessly from memory', 'Succès magistral au test public de Bagdad (100 récits inversés)', 'اجتياز امتحان بغداد الشهير بتصحيح مائة حديث مقلوب الإسناد والمتن ارتجالاً أمام الملأ'),
+      t('Authored Sahih al-Bukhari: 7,275 narrations screened rigorously from over 600,000 hadiths over 16 years', 'Composition du Sahih al-Bukhari (sélection rigoureuse de 7 275 récits parmi 600 000)', 'تصنيف الجامع الصحيح المسند (7275 حديثًا بالمكرر و2602 بدون تكرار) مستخلصًا من 600 ألف حديث في 16 عامًا'),
+      t('Founded the modern science of biographical narrator evaluation (Ilm al-Rijal) through At-Tarikh al-Kabir', 'Fondation de la critique biographique des transmetteurs (Ilm ar-Rijal)', 'تأسيس علم الجرح والتعديل وتاريخ الرجال في مصنفه العظيم «التاريخ الكبير» الذي استوعب آلاف التراجم'),
+      t('Passed the historic Baghdad Examination: Corrected 100 deliberately swapped hadiths flawlessly from memory', 'Succès magistral au test public de Bagdad (100 récits inversés)', 'اجتياز امتحان بغداد الشهير بتصحيح مائة حديث مقلوب الإسناد والمتن ارتجالًا أمام الملأ'),
     ],
     propheticPraise: {
       ar: '«قَالَ أَحْمَدُ بْنُ حَنْبَلٍ: مَا خَرَجَ مِنْ خُرَاسَانَ مِثْلُ مُحَمَّدِ بْنِ إِسْمَاعِيلَ الْبُخَارِيِّ»، وقال مسلم بن الحجاج حين قبّل بين عينيه: «دَعْنِي أُقَبِّلْ رِجْلَيْكَ يَا أُسْتَاذَ الْأُسْتَاذِينَ، وَسَيِّدَ الْمُحَدِّثِينَ، وَطَبِيبَ الْحَدِيثِ فِي عِلَلِهِ!»',
       en: 'Imam Ahmad ibn Hanbal said: "No one comparable to Muhammad ibn Ismail al-Bukhari has ever emerged from Khurasan." And Imam Muslim kissed him between his eyes saying: "Allow me to kiss your feet, O Teacher of Teachers, Master of Muhaddithin, and Physician of Hadith defects!"',
-      fr: 'L’Imam Ahmad ibn Hanbal déclara : « Il n’est jamais sorti du Khorassan d’homme semblable à Mouhammad ibn Ismaïl al-Boukhari. » Et l’Imam Muslim l’embrassa en disant : « Laisse-moi embrasser tes pieds, ô Maître des maîtres et Médecin des défauts du Hadith ! »',
+      fr: 'L’Imam Ahmad ibn Hanbal déclara : « Il n’est jamais sorti du Khorassan d’homme semblable à Mouhammad ibn Ismaïl al-Bukhari. » Et l’Imam Muslim l’embrassa en disant : « Laisse-moi embrasser tes pieds, ô Maître des maîtres et Médecin des défauts du Hadith ! »',
       hadithSource: 'Siyar A\'lam an-Nubala (12/436), Tarikh Baghdad (2/20)',
     },
     works: [
-      t('Al-Jami\' al-Musnad al-Sahih al-Mukhtasar (Sahih al-Bukhari)', 'Sahih al-Boukhari', 'الجامع المسند الصحيح المختصر من أمور رسول الله ﷺ وسننه وأيامه'),
+      t('Al-Jami\' al-Musnad al-Sahih al-Mukhtasar (Sahih al-Bukhari)', 'Sahih al-Bukhari', 'الجامع المسند الصحيح المختصر من أمور رسول الله ﷺ وسننه وأيامه'),
       t('Al-Adab al-Mufrad (Islamic Ethics & Conduct)', 'Al-Adab al-Moufrad', 'الأدب المفرد في الأخلاق والشمائل النبوية'),
       t('At-Tarikh al-Kabir & At-Tarikh al-Awsat', 'At-Tarikh al-Kabir', 'التاريخ الكبير والتاريخ الأوسط في تراجم الرواة'),
       t('Khalq Af\'al al-Ibad', 'Khalq Af’al al-Ibad', 'خلق أفعال العباد والرد على أهل البدع'),
@@ -1044,10 +1044,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
       },
     ],
     milestones: [
-      { yearAH: '194 AH', yearCE: '810 CE', title: t('Birth in Bukhara', 'Naissance à Boukhara', 'مولده في بخارى في شوال'), desc: t('Born into a pious scholarly family and memorized the Qur\'an.', 'Naissance d’une famille pieuse.', 'نشأته يتيماً وحفظه للقرآن الكريم.') },
+      { yearAH: '194 AH', yearCE: '810 CE', title: t('Birth in Bukhara', 'Naissance à Boukhara', 'مولده في بخارى في شوال'), desc: t('Born into a pious scholarly family and memorized the Qur\'an.', 'Naissance d’une famille pieuse.', 'نشأته يتيمًا وحفظه للقرآن الكريم.') },
       { yearAH: '210 AH', yearCE: '825 CE', title: t('Hajj & Beginning of Rihlah', 'Pèlerinage et Début des Voyages', 'الحج وبدء الرحلة في طلب الحديث'), desc: t('Traveled to Makkah with his mother and brother, staying in Hijaz to collect hadiths.', 'Départ pour La Mecque et 16 ans de voyages.', 'المجاورة في مكة والمدينة والشروع في سماع الحديث النبوي.') },
       { yearAH: '232 AH', yearCE: '846 CE', title: t('Completion of Sahih al-Bukhari', 'Achèvement du Sahih', 'إتمام تصنيف الجامع الصحيح'), desc: t('Completed the Sahih in 16 years and presented it to Ahmad ibn Hanbal and Ibn al-Madini.', 'Présentation du Sahih aux grands maîtres.', 'عرض الصحيح على أئمة العصر أحمد ويحيى وابن المديني فاستحسنوه وشهدوا بصحته.') },
-      { yearAH: '256 AH', yearCE: '870 CE', title: t('Passing in Khartank', 'Décès à Khartank', 'وفاته في ليلة عيد الفطر'), desc: t('Passed away on the eve of Eid al-Fitr in Khartank near Samarkand, surrounded by musk-scented soil.', 'Décès la veille de l’Aïd al-Fitr.', 'انتقاله إلى الرفيق الأعلى بقرية خرتنك وفاح من قبره ريح المسك أسابيع طوالاً.') },
+      { yearAH: '256 AH', yearCE: '870 CE', title: t('Passing in Khartank', 'Décès à Khartank', 'وفاته في ليلة عيد الفطر'), desc: t('Passed away on the eve of Eid al-Fitr in Khartank near Samarkand, surrounded by musk-scented soil.', 'Décès la veille de l’Aïd al-Fitr.', 'وفاته بقرية خرتنك، ويُروى أن ريح المسك فاحت من قبره أيامًا.') },
     ],
     symbolColor: '#06b6d4',
     tags: ['Amir al-Muminin fil-Hadith', 'Sahih al-Bukhari', 'Photographic Memory', 'Khartank'],
@@ -1072,12 +1072,12 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     burialPlace: t('Nishapur (Nasrabad), Khorasan (Iran)', 'Nishapour (Nasrabad), Khorassan (Iran)', 'نصراباد بمدينة نيسابور، خراسان (إيران)'),
     biography: t(
       'The celebrated author of Sahih Muslim and one of the two pre-eminent Hadith authorities in human history. Born in Nishapur into an ancient noble Arab clan, he began his Hadith studies at age twelve and undertook exhaustive scholarship across Iraq, Hijaz, Syria, and Egypt. Unlike many scholars, he was financially independent as a wealthy, scrupulous merchant of fine garments and textiles, never accepting political favors. In Nishapur, he forged a sublime bond of devotion with Imam al-Bukhari, championing him through hardships. He spent fifteen years refining Sahih Muslim from 300,000 narrations, creating an impeccably ordered work where all transmission variants (Turuq) of a single Hadith are clustered seamlessly in one chapter, avoiding fragmentation. His masterpiece is preceded by his world-renowned Introduction (Muqaddimah), the cornerstone of prophetic historiography and scientific isnad verification.',
-      'Auteur du prestigieux Sahih Muslim et l’un des plus grands savants de l’Islam. Issu de la tribu arabe de Qushayr, il commença ses études à 12 ans et parcourut l’Orient. Négociant aisé en tissus, il conserva une indépendance totale vis-à-vis du pouvoir. Disciple et fidèle défenseur d’Al-Bukhari, il passa 15 ans à polir son Sahih parmi 300 000 récits, offrant une œuvre à l’agencement thématique et structurel inégalé où toutes les voies de transmission d’un même hadith sont regroupées sans dispersion.',
-      'صاحب "صحيح مسلم" وأحد الجبلين الراسخين في حفظ سنة المصطفى ﷺ مع رفيقه البخاري. وُلد في نيسابور لأسرة عربية قشيرية عريقة، وبدأ السماع وهو في الثانية عشرة من عمره، وطاف العراق والحجاز والشام ومصر. كان تاجراً ميسوراً في بزّ الأقمشة والثياب الفاخرة، عفيف النفس زاهداً لم يدخل في أعطيات السلاطين ولا أطماع الدنيا. لازم الإمام البخاري في نيسابور ملازمة التلميذ البارّ ودافع عنه في محنته. ألّف صحيحه في خمسة عشر عاماً من بين 300 ألف حديث، وتميز صحيحه بحسن الترتيب وسياق طرق الحديث في موضع واحد دون تقطيع للمتون، ووضع في صدره "المقدمة" الشهيرة التي تعد أول وأعظم دستور منهجي في نقد أسانيد الحديث وعِلله.'
+      'Auteur du prestigieux Sahih Muslim et l’un des plus grands savants de l’islam. Issu de la tribu arabe de Qushayr, il commença ses études à 12 ans et parcourut l’Orient. Négociant aisé en tissus, il conserva une indépendance totale vis-à-vis du pouvoir. Disciple et fidèle défenseur d’Al-Bukhari, il passa 15 ans à polir son Sahih parmi 300 000 récits, offrant une œuvre à l’agencement thématique et structurel inégalé où toutes les voies de transmission d’un même hadith sont regroupées sans dispersion.',
+      'صاحب «صحيح مسلم» وأحد الجبلين الراسخين في حفظ سنة المصطفى ﷺ مع رفيقه البخاري. وُلد في نيسابور لأسرة عربية قشيرية عريقة، وبدأ السماع وهو في الثانية عشرة من عمره، وطاف العراق والحجاز والشام ومصر. كان تاجر بزّ ميسورًا، عفيف النفس زاهدًا، لا يقبل أعطيات السلاطين. لازم الإمام البخاري في نيسابور ملازمة التلميذ البارّ ودافع عنه في محنته. ألّف صحيحه في خمسة عشر عامًا من بين 300 ألف حديث، وتميز صحيحه بحسن الترتيب وسياق طرق الحديث في موضع واحد دون تقطيع للمتون، ووضع في صدره «المقدمة» الشهيرة التي تعد أول وأعظم دستور منهجي في نقد أسانيد الحديث وعِلله.'
     ),
     achievements: [
       t('Authored Sahih Muslim: 7,563 narrations organized with unmatched structural precision and variant clustering', 'Composition du Sahih Muslim (7 563 récits organisés avec une rigueur structurelle magistrale)', 'تصنيف المسند الصحيح (صحيح مسلم) المتميز بجمع طرق الحديث وألفاظه في مكان واحد دون تقطيع'),
-      t('Pioneered the scientific methodology of Hadith criticism in his legendary Introduction (Muqaddimah Sahih Muslim)', 'Rédaction de la Muqaddima fondatrice des sciences du Hadith', 'كتابة مقدمة صحيح مسلم التي أرست قواعد علم مصطلح الحديث والتمييز بين الثقات والمعلولين'),
+      t('Pioneered the scientific methodology of Hadith criticism in his legendary Introduction (Muqaddimah Sahih Muslim)', 'Rédaction de la Muqaddima fondatrice des sciences du Hadith', 'كتابة مقدمة صحيح مسلم التي أرست قواعد علم مصطلح الحديث والتمييز بين الثقات والضعفاء'),
       t('Model of ethical scholarly autonomy through self-sustained textile commerce', 'Modèle absolu d’indépendance financière par le commerce du tissu', 'الاستقلال المالي التام بالتجارة الحلال في الأقمشة دون قبول هدايا الحكام والولاة'),
     ],
     propheticPraise: {
@@ -1088,13 +1088,13 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     },
     works: [
       t('Al-Musnad al-Sahih (Sahih Muslim)', 'Sahih Muslim', 'المسند الصحيح المختصر بنقل العدل عن العدل إلى رسول الله ﷺ'),
-      t('Al-Muqaddimah fi Usul al-Hadith (The Foundational Introduction)', 'Al-Mouqaddima', 'مقدمة صحيح مسلم في أصول علم الرواية والنقد الحديثي'),
+      t('Al-Muqaddimah fi Usul al-Hadith (The Foundational Introduction)', 'Al-Muqaddima', 'مقدمة صحيح مسلم في أصول علم الرواية والنقد الحديثي'),
       t('Kitab al-Tamyiz (Principles of Hadith Discrepancy & Defects)', 'Kitab at-Tamyiz', 'كتاب التمييز في نقد روايات الحديث وبيان عللها'),
       t('Kitab al-Kuna wal-Asma\'', 'Kitab al-Kouna wal-Asma', 'كتاب الكُنى والأسماء لرجال الحديث'),
       t('Kitab al-Tabaqat', 'Kitab at-Tabaqat', 'كتاب طبقات التابعين ورواة الأثر'),
     ],
     teachers: [
-      t('Imam Muhammad ibn Ismail al-Bukhari (Greatest Teacher & Mentor)', 'L’Imam al-Boukhari', 'أمير المؤمنين في الحديث الإمام البخاري (شيخه وقدوته)'),
+      t('Imam Muhammad ibn Ismail al-Bukhari (Greatest Teacher & Mentor)', 'L’Imam al-Bukhari', 'أمير المؤمنين في الحديث الإمام البخاري (شيخه وقدوته)'),
       t('Imam Ahmad ibn Hanbal', 'L’Imam Ahmad ibn Hanbal', 'الإمام أحمد بن حنبل الشيباني'),
       t('Ishaq ibn Rahwayh', 'Ishaq ibn Rahwayh', 'الإمام إسحاق بن راهويه'),
       t('Yahya ibn Ma\'in', 'Yahya ibn Ma’in', 'الإمام يحيى بن معين'),
@@ -1104,7 +1104,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
       t('Imam Abu Isa at-Tirmidhi', 'L’Imam at-Tirmidhi', 'الإمام الحافظ أبو عيسى الترمذي'),
       t('Abu Bakr ibn Khuzaymah (Imam al-A\'immah)', 'Ibn Khouzayma', 'الإمام أبو بكر بن خزيمة إمام الأئمة'),
       t('Abu Hatim ar-Razi', 'Abou Hatim ar-Razi', 'الإمام أبو حاتم الرازي إمام الجرح والتعديل'),
-      t('Ibrahim ibn Muhammad ibn Sufyan (Transmitter of Sahih Muslim)', 'Ibrahim ibn Soufyan', 'إبراهيم بن محمد بن سفيان الفاشاني راوية الصحيح'),
+      t('Ibrahim ibn Muhammad ibn Sufyan (Transmitter of Sahih Muslim)', 'Ibrahim ibn Sufyan', 'إبراهيم بن محمد بن سفيان النيسابوري راوية الصحيح'),
     ],
     famousQuotes: [
       {
@@ -1120,9 +1120,9 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     ],
     milestones: [
       { yearAH: '204 or 206 AH', yearCE: 'c. 820 CE', title: t('Birth in Nishapur', 'Naissance à Nishapour', 'مولده في نيسابور بخراسان'), desc: t('Born into the noble Arab clan of Qushayr.', 'Naissance au sein de la tribu arabe de Qouchayr.', 'نشأ في بيت علم وفضل بمدينة نيسابور عاصمة العلم بخراسان.') },
-      { yearAH: '218 AH', yearCE: '833 CE', title: t('Began Hadith Studies at 14', 'Début des études à 14 ans', 'الشروع في سماع الحديث وهو ابن أربع عشرة سنة'), desc: t('Undertook foundational study in Nishapur and early travels.', 'Premières études et voyages en Orient.', 'بدء طلب العلم والرحلة إلى مراكز العلم الكبرى.') },
-      { yearAH: '250 AH', yearCE: '864 CE', title: t('Meeting Al-Bukhari in Nishapur', 'Rencontre avec Al-Boukhari', 'ملازمة الإمام البخاري في نيسابور'), desc: t('Formed an unbreakable bond of loyalty with Imam al-Bukhari.', 'Alliance intellectuelle et dévotion avec Al-Boukhari.', 'الملازمة التاريخية للإمام البخاري والدفاع عنه في نيسابور.') },
-      { yearAH: '261 AH', yearCE: '875 CE', title: t('Passing in Nishapur', 'Décès à Nishapour', 'وفاته بنصراباد في نيسابور'), desc: t('Passed away at age 57 and buried in Nasrabad cemetery in Nishapur.', 'Décès à 57 ans à Nishapour.', 'وفاته في شهر رجب ودفنه بمقبرة نصراباد بنيسابور تاركاً أصح كتاب مركب للأمة.') },
+      { yearAH: '218 AH', yearCE: '833 CE', title: t('First Hadith Studies', 'Premières études du hadith', 'أول سماعه للحديث'), desc: t('Undertook foundational study in Nishapur and early travels.', 'Premières études et voyages en Orient.', 'بدء طلب العلم والرحلة إلى مراكز العلم الكبرى.') },
+      { yearAH: '250 AH', yearCE: '864 CE', title: t('Meeting Al-Bukhari in Nishapur', 'Rencontre avec Al-Bukhari', 'ملازمة الإمام البخاري في نيسابور'), desc: t('Formed an unbreakable bond of loyalty with Imam al-Bukhari.', 'Alliance intellectuelle et dévotion avec Al-Bukhari.', 'الملازمة التاريخية للإمام البخاري والدفاع عنه في نيسابور.') },
+      { yearAH: '261 AH', yearCE: '875 CE', title: t('Passing in Nishapur', 'Décès à Nishapour', 'وفاته بنصراباد في نيسابور'), desc: t('Passed away at age 57 and buried in Nasrabad cemetery in Nishapur.', 'Décès à 57 ans à Nishapour.', 'وفاته في شهر رجب ودفنه بمقبرة نصراباد في نيسابور، وقد ترك للأمة ثاني أصح كتب الحديث.') },
     ],
     symbolColor: '#06b6d4',
     tags: ['Author of Sahih Muslim', 'Hadith Critic', 'Structural Precision', 'Nishapur'],
@@ -1146,12 +1146,12 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
       birth: { ah: '20 BH', ce: '602 CE' },
       death: { ah: '60 AH', ce: '680 CE' },
     },
-    lineage: t('Mu\'awiyah ibn Abi Sufyan (Sakhr) ibn Harb ibn Umayyah al-Qurashi al-Umawi.', 'Mouawiya ibn Abi Soufyan.', 'معاوية بن أبي سفيان (صخر) بن حرب بن أمية بن عبد شمس القرشي الأموي.'),
+    lineage: t('Mu\'awiyah ibn Abi Sufyan (Sakhr) ibn Harb ibn Umayyah al-Qurashi al-Umawi.', 'Mouawiya ibn Abi Sufyan.', 'معاوية بن أبي سفيان (صخر) بن حرب بن أمية بن عبد شمس القرشي الأموي.'),
     burialPlace: t('Damascus, Syria', 'Damas, Syrie', 'مقبرة باب الصغير، دمشق، سوريا'),
     biography: t(
       'Scribe of the Qur\'anic revelation for the Prophet ﷺ. Governor of the Levant for two decades before establishing the Umayyad Caliphate in Damascus following the historic treaty of reconciliation (\'Am al-Jama\'ah) with Sayyiduna Al-Hasan ibn Ali in 41 AH.',
       'Scribe de la Révélation coranique et gouverneur de Syrie. Fondateur du Califat omeyyade à Damas après l’accord de paix conclu avec Al-Hassan ibn Ali en 41 H.',
-      'أحد كتاب الوحي لرسول الله ﷺ، تولى إمارة الشام عشرين عاماً ثم أقام الدولة الأموية وجعل عاصمتها دمشق بعد صلح تاريخي مع سبط رسول الله الحسن بن علي في عام الجماعة (41 هـ).'
+      'أحد كتاب الوحي لرسول الله ﷺ، تولى إمارة الشام عشرين عامًا ثم أقام الدولة الأموية وجعل عاصمتها دمشق بعد صلح تاريخي مع سبط رسول الله الحسن بن علي في عام الجماعة (41 هـ).'
     ),
     achievements: [
       t('Founded the first Islamic regular postal network (Al-Barid) and unified central chancellery', 'Création du premier réseau postal d’État (Barid)', 'تأسيس نظام البريد الرسمي وديوان الخاتم لتأمين المراسلات الحكومية'),
@@ -1212,11 +1212,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Universally revered across the entire Islamic world as the Fifth Rightly Guided Caliph. Restored rigorous judicial justice, abolished wrongful taxes, emptied state prisons, and established such unmatched economic equity that zakat collectors could not find a single impoverished person across North Africa and the Levant to receive charity.',
       'Considéré universellement comme le cinquième calife bien guidé. Il restaura la justice intégrale, supprima les taxes injustes et instaura une prospérité où nul ne trouvait de pauvre pour recevoir la zakat.',
-      'حفيد الفاروق عمر وسيرته صورة طبق الأصل من جده، ساد في عهد القصير العدل المطلق والأمان، وأرجع المظالم والأموال إلى بيت المال، حتى فاض المال في عهده ولم يجد عمال الزكاة فقيراً يأخذ الصدقة.'
+      'من أحفاد عمر الفاروق، وسار على سيرته. ساد العدل والأمان في عهده القصير، وردّ المظالم إلى أهلها، وفاض المال حتى رُوي أن عمال الزكاة لم يجدوا فقيرًا يأخذها.'
     ),
     achievements: [
-      t('Commissioned the first official written compilation of the Hadith under Ibn Shihab az-Zuhri', 'Première codification officielle des Hadiths', 'الأمر بتدوين الحديث النبوي الشريف رسمياً على يد الإمام ابن شهاب الزهري'),
-      t('Eradication of poverty across the realm: Zakat distributors found zero eligible recipients', 'Élimination historique de la pauvreté', 'القضاء التام على الفقر في الأمة حتى لم يجد ولاة الزكاة من يقبل مال الصدقات'),
+      t('Commissioned the first official written compilation of the Hadith under Ibn Shihab az-Zuhri', 'Première codification officielle des Hadiths', 'الأمر بتدوين الحديث النبوي الشريف رسميًا على يد الإمام ابن شهاب الزهري'),
+      t('Eradication of poverty across the realm: Zakat distributors found zero eligible recipients', 'Élimination historique de la pauvreté', 'كثرة الخير في عهده حتى رُوي أن عمال الزكاة لم يجدوا من يقبلها'),
       t('Abolished punitive taxes on non-Arab converts (Mawali) and restored equality', 'Abolition des taxes indues et égalité absolue', 'إلغاء الجزية عن المهتدين الجدد وتحقيق المساواة التامة بين العرب والعجم'),
     ],
     symbolColor: '#f97316',
@@ -1229,7 +1229,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   {
     id: 'abdalrahman_i_cordoba',
     name: t('Abd al-Rahman I (Ad-Dakhil)', 'Abd al-Rahman Ier (L’Émigré)', 'عبد الرحمن الداخل (صقر قريش)'),
-    title: t('The Falcon of Quraysh & Founder of the Umayyad Realm in Al-Andalus', 'Le Faucon de Qouraych & Fondateur d’Al-Andalus', 'صقر قريش ومؤسس الدولة الأموية بالأندلس وباني جامع قرطبة'),
+    title: t('The Falcon of Quraysh & Founder of the Umayyad Realm in Al-Andalus', 'Le Faucon de Quraysh & Fondateur d’Al-Andalus', 'صقر قريش ومؤسس الدولة الأموية بالأندلس وباني جامع قرطبة'),
     era: 'cordoba',
     roleCategory: 'caliph_dynasty',
     reignDates: {
@@ -1244,8 +1244,8 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     burialPlace: t('Cordoba, Spain (Al-Andalus)', 'Cordoue, Espagne', 'قصر قرطبة، الأندلس (إسبانيا)'),
     biography: t(
       'Nicknamed "Saqr Quraysh" (Falcon of Quraysh) by his rival Caliph Al-Mansur for his incredible journey: surviving the Abbasid purge, escaping alone across North Africa, swimming the Euphrates, landing in Spain, and founding a brilliant independent dynasty in Cordoba that lasted for centuries.',
-      'Surnommé « Le Faucon de Qouraych » pour son épopée extraordinaire : ayant échappé aux Abbassides, il traversa seul l’Afrique du Nord, s’établit en Espagne et fonda l’émirat de Cordoue.',
-      'الملقب بـ "صقر قريش"، نجا بمفرده من ملاحقة العباسيين واجتاز الصحاري سباحة وتخفياً حتى وصل إلى الأندلس، فأسس بمفرده دولة إسلامية كبرى وبنى جامع قرطبة الكبير.'
+      'Surnommé « Le Faucon de Quraysh » pour son épopée extraordinaire : ayant échappé aux Abbassides, il traversa seul l’Afrique du Nord, s’établit en Espagne et fonda l’émirat de Cordoue.',
+      'الملقب بـ «صقر قريش»، نجا من ملاحقة العباسيين وعبر الفرات سباحة، ثم اجتاز البلاد متخفيًا حتى وصل إلى الأندلس، فأسس فيها دولة كبرى وبنى جامع قرطبة الكبير.'
     ),
     achievements: [
       t('Founded the independent Umayyad Emirate of Cordoba (Al-Andalus) in 756 CE', 'Fondation de l’Émirat omeyyade de Cordoue', 'تأسيس الدولة الأموية المستقلة بالأندلس بعد ملحمة لجوء دامت 6 سنوات'),
@@ -1273,11 +1273,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Proclaimed the Caliphate of Cordoba in 316 AH (929 CE), transforming Cordoba into the cultural, medical, and scientific capital of Europe, rivaling Baghdad and Constantinople. Built the palatial city of Madinat al-Zahra.',
       'Proclama le califat de Cordoue en 929. Sous son règne de cinquante ans, Cordoue devint le phare intellectuel et architectural de l’Occident. Il construisit la cité palatiale de Madinat al-Zahra.',
-      'أعلن قيام الخلافة في قرطبة عام 316 هـ، فصارت قرطبة في عهده عاصمة العلم والطب والفلسفة في أوروبا قاطبة، وقصدتها الوفود من ملوك أوروبا طلباً للصلح والعلم، وشيّد مدينة الزهراء الأسطورية.'
+      'أعلن قيام الخلافة في قرطبة عام 316 هـ، فصارت قرطبة في عهده عاصمة العلم والطب والفلسفة في أوروبا قاطبة، وقصدتها الوفود من ملوك أوروبا طلبًا للصلح والعلم، وشيّد مدينة الزهراء الأسطورية.'
     ),
     achievements: [
       t('Proclaimed the Caliphate of Cordoba, unifying Muslim Iberia', 'Proclamation du Califat de Cordoue (929)', 'إعلان خلافة قرطبة وتوحيد الأندلس وصد الأخطار الخارجية'),
-      t('Built the majestic palace city of Madinat al-Zahra', 'Construction de la cité de Madinat al-Zahra', 'بناء مدينة الزهراء الملكية كتحفة حضارية ومعمارية فريدة'),
+      t('Built the majestic palace city of Madinat al-Zahra', 'Construction de la cité de Madinat al-Zahra', 'بناء مدينة الزهراء، وهي تحفة معمارية فريدة'),
     ],
     symbolColor: '#14b8a6',
     tags: ['Caliph of Cordoba', 'Madinat al-Zahra', 'European Golden Age'],
@@ -1309,7 +1309,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'The real structural architect of the Abbasid Caliphate. Laid the physical and economic foundations of the empire and in 145 AH (762 CE) personally founded the Round City of Baghdad (Madinat as-Salam), which became the intellectual center of the world.',
       'Véritable architecte du Califat abbasside. Il fonda en 762 la Cité Ronde de Bagdad (Madinat as-Salam) qui devint le carrefour intellectuel et commercial du monde médiéval.',
-      'المؤسس الفعلي للإمبراطورية العباسية، عُرف بحزمه ودهائه وإدارته الحكيمة للمال العام، صاحب المأثرة الكبرى في تأسيس مدينة بغداد المدورة (مدينة السلام) عام 145 هـ على نهر دجلة.'
+      'المؤسس الفعلي للدولة العباسية، عُرف بحزمه ودهائه وحسن تدبيره للمال العام. أسس مدينة بغداد المدوّرة (مدينة السلام) على نهر دجلة سنة 145 هـ.'
     ),
     achievements: [
       t('Founded the Round City of Baghdad (Madinat as-Salam) in 762 CE', 'Fondation de la Cité Ronde de Bagdad', 'تخطيط وبناء عاصمة الدنيا بغداد على الطراز المعماري الدائري الفريد'),
@@ -1321,7 +1321,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   {
     id: 'harun_al_rashid',
     name: t('Harun al-Rashid', 'Haroun ar-Rachid', 'هارون الرشيد'),
-    title: t('The Zenith of the Islamic Golden Age & Patron of House of Wisdom', 'L’Apogée de l’Âge d’Or & Mécène de la Maison de la Sagesse', 'خليفة العصر الذهبي ورائد بيت الحكمة ومجاهد الملوك'),
+    title: t('The Zenith of the Islamic Golden Age & Patron of House of Wisdom', 'L’Apogée de l’Âge d’Or & Mécène de la Maison de la Sagesse', 'خليفة العصر الذهبي وراعي بيت الحكمة'),
     era: 'abbasid',
     roleCategory: 'caliph_dynasty',
     reignDates: {
@@ -1337,10 +1337,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Ruler at the apex of the Islamic Golden Age. Established the world-renowned House of Wisdom (Bayt al-Hikmah) in Baghdad, fostered unprecedented advances in medicine, astronomy, mathematics, and optics, and maintained high diplomatic relations with Emperor Charlemagne.',
       'Souverain de l’apogée de l’âge d’or islamique. Il développa la célèbre Maison de la Sagesse (Bayt al-Hikma) à Bagdad et échangea des présents somptueux avec l’empereur Charlemagne.',
-      'أشهر خلفاء بني العباس في التاريخ الإنساني، بلغت الدولة في عهده قمة المجد العلمي والثراء الحضاري، أسس مجمع "بيت الحكمة" في بغداد، وعُرف بأنه كان "يحج عاماً ويغزو عاماً".'
+      'أشهر خلفاء بني العباس، بلغت الدولة في عهده قمة المجد العلمي والثراء الحضاري، أسس مجمع «بيت الحكمة» في بغداد، وعُرف بأنه كان «يحج عامًا ويغزو عامًا».'
     ),
     achievements: [
-      t('Establishment and flourishing of Bayt al-Hikmah (House of Wisdom) in Baghdad', 'Essor magistral de la Maison de la Sagesse', 'تطوير بيت الحكمة كأكبر مجمع أكاديمي ومكتبة في العالم الوسيط'),
+      t('Establishment and flourishing of Bayt al-Hikmah (House of Wisdom) in Baghdad', 'Essor magistral de la Maison de la Sagesse', 'تطوير بيت الحكمة حتى صار من أكبر دور العلم والكتب في عصره'),
       t('Creation of the first public psychiatric and general hospitals (Bimaristans) in Baghdad', 'Fondation des premiers hôpitaux publics (Bimaristans)', 'بناء المستشفيات العامة والمجانية (البيمارستانات) والتعليم الطبي المتقدم'),
     ],
     symbolColor: '#6366f1',
@@ -1366,11 +1366,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'The intellectual caliph who financed astronomical observatories in Baghdad and Damascus, commissioned the measurement of the Earth\'s circumference on the plains of Sinjar, and generously patronized scholars like Al-Khwarizmi (father of Algebra) and Hunayn ibn Ishaq.',
       'Calife érudit qui finança la mesure du méridien terrestre, créa les observatoires de Bagdad et Damas et parraina les travaux d’Al-Khwarizmi (père de l’algèbre).',
-      'الخليفة المفكر الذي جعل الترجمة والبحث العلمي قضيته الأولى، موّل مرصدي بغداد ودمشق، وكلّف علماء الفلك بحساب محيط الكرة الأرضية في صحراء سنجار، ورعى الخوارزمي مخترع علم الجبر.'
+      'الخليفة المفكر الذي جعل الترجمة والبحث العلمي قضيته الأولى، موّل مرصدي بغداد ودمشق، وكلّف علماء الفلك بحساب محيط الكرة الأرضية في صحراء سنجار، ورعى الخوارزمي واضع علم الجبر.'
     ),
     achievements: [
-      t('Commissioned measurement of Earth\'s circumference with astonishing modern accuracy', 'Mesure scientifique de la circonférence de la Terre', 'قياس محيط الأرض بدرجة دقة مذهلة مقارنة بالقياسات الحديثة'),
-      t('Patron of Al-Khwarizmi, who developed Algebra and introduced decimal positional numerals', 'Parrainage d’Al-Khwarizmi et invention de l’Algèbre', 'رعاية العالم الفذ محمد بن موسى الخوارزمي ووضع أسس علم الجبر والأرقام الخوارزمية'),
+      t('Commissioned measurement of Earth\'s circumference with astonishing modern accuracy', 'Mesure scientifique de la circonférence de la Terre', 'قياس محيط الأرض بدقة تقارب القياسات الحديثة'),
+      t('Patron of Al-Khwarizmi, who developed Algebra and introduced decimal positional numerals', 'Parrainage d’Al-Khwarizmi et invention de l’Algèbre', 'رعاية العالم الفذ محمد بن موسى الخوارزمي الذي وضع أسس علم الجبر'),
     ],
     symbolColor: '#6366f1',
     tags: ['Earth Circumference', 'Al-Khwarizmi Algebra', 'Translation Movement'],
@@ -1410,7 +1410,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   {
     id: 'mehmed_ii_fatih',
     name: t('Mehmed II (Al-Fatih)', 'Mehmed II le Conquérant', 'محمد الثاني (الفاتح)'),
-    title: t('The Conqueror of Constantinople & Fulfiller of Prophetic Glad Tidings', 'Le Conquérant de Constantinople', 'فاتح القسطنطينية ومحقق بشارة النبي ﷺ وقاهر الإمبراطورية البيزنطية'),
+    title: t('The Conqueror of Constantinople', 'Le Conquérant de Constantinople', 'فاتح القسطنطينية'),
     era: 'ottoman',
     roleCategory: 'caliph_dynasty',
     reignDates: {
@@ -1424,9 +1424,9 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     lineage: t('Mehmed ibn Murad II ibn Mehmed I al-Uthmani. 7th Ottoman Sultan.', 'Fils de Mourad II.', 'محمد بن مراد الثاني بن محمد الأول بن بايزيد الأول العثماني.'),
     burialPlace: t('Fatih Mosque Complex, Istanbul, Turkey', 'Mosquée Fatih, Istanbul', 'جامع الفاتح، إسطنبول، تركيا'),
     biography: t(
-      'At age 21, he conquered Constantinople on 20 Jumada al-Ula 857 AH (29 May 1453 CE), transporting warships over land into the Golden Horn and deploying revolutionary giant cannons designed by Urban. Transformed the city into Istanbul, guaranteed religious freedom to the Greek Orthodox Patriarchate, and fulfilled the famous prophecy of Prophet Muhammad ﷺ.',
-      'À 21 ans, il conquit Constantinople le 29 mai 1453, réalisant la prophétie du Prophète ﷺ. Il accorda la liberté de culte aux chrétiens et transforma la ville en capitale cosmopolite de l’Empire.',
-      'فتح القسطنطينية وعمره 21 عاماً في 20 جمادى الأولى 857 هـ (1453 م) محققاً بشارة النبي ﷺ. أدار نقل السفن الحربية براً فوق التلال إلى القرن الذهبي، وأصدر فرماناً تاريخياً بحرية العبادة للمسيحيين.'
+      'At age 21, he conquered Constantinople on 20 Jumada al-Ula 857 AH (29 May 1453 CE), transporting warships over land into the Golden Horn and deploying revolutionary giant cannons designed by Urban. Made the city Istanbul and guaranteed religious freedom to the Greek Orthodox Patriarchate. Many saw in it the fulfilment of a hadith on the conquest of Constantinople, whose chain is disputed.',
+      'À 21 ans, il conquit Constantinople le 29 mai 1453. Beaucoup y virent la réalisation d’un hadith sur la conquête de la ville, dont la chaîne est discutée. Il accorda la liberté de culte aux chrétiens et transforma la ville en capitale cosmopolite de l’Empire.',
+      'فتح القسطنطينية وعمره 21 عامًا في 20 جمادى الأولى 857 هـ (1453 م)، ورأى كثيرون في ذلك تحقق حديث في فتحها، وفي إسناده خلاف. نقل السفن الحربية برًّا فوق التلال إلى القرن الذهبي، وأصدر فرمانًا يضمن للنصارى حرية العبادة.'
     ),
     achievements: [
       t('Conquest of Constantinople (1453 CE) ending the 1,100-year Byzantine Empire', 'Conquête historique de Constantinople (1453)', 'فتح القسطنطينية وإنهاء الإمبراطورية البيزنطية وتحويل المدينة إلى إسطنبول عاصمة الخلافة'),
@@ -1459,12 +1459,12 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     lineage: t('Selim ibn Bayezid II ibn Mehmed the Conqueror al-Uthmani.', 'Fils de Bayézid II.', 'سليم بن بايزيد الثاني بن محمد الفاتح العثماني.'),
     burialPlace: t('Yavuz Selim Mosque, Istanbul, Turkey', 'Mosquée Yavuz Selim, Istanbul', 'جامع ياووز سليم، إسطنبول، تركيا'),
     biography: t(
-      'In 923 AH (1517 CE), Selim I integrated Syria, Egypt, Palestine, and the Hejaz into the Ottoman realm. The last Abbasid caliph in Cairo, Al-Mutawakkil III, formally transferred the office of Caliphate to him, along with the Sacred Relics (Amanat Muqaddasa) of the Prophet ﷺ now housed in Topkapi Palace. He was the first to adopt the title "Servant of the Two Holy Mosques".',
-      'En 1517, il unifia le Hedjaz, l’Égypte et la Syrie. Le dernier calife abbassade Al-Moutawakkil III lui transféra officiellement le titre de Calife ainsi que les reliques sacrées du Prophète ﷺ (conservées à Topkapi).',
-      'وحّد مصر والشام والحجاز تحت راية واحدة عام 923 هـ (1517 م)، وتنازل له آخر الخلفاء العباسيين في القاهرة المتوكل على الله عن الخلافة والآثار النبوية الشريفة المحفوظة في قصر طوب قابي، ولُقب بـ "خادم الحرمين الشريفين".'
+      'In 923 AH (1517 CE), Selim I integrated Syria, Egypt, Palestine, and the Hejaz into the Ottoman realm. In the Ottoman tradition the last Abbasid caliph in Cairo, Al-Mutawakkil III, passed the Caliphate to him, with the relics of the Prophet ﷺ now kept in Topkapi Palace; historians debate that transfer. He was the first to adopt the title "Servant of the Two Holy Mosques".',
+      'En 1517, il unifia le Hedjaz, l’Égypte et la Syrie. Selon la tradition ottomane, le dernier calife abbasside Al-Moutawakkil III lui transmit le califat ainsi que les reliques du Prophète ﷺ (conservées à Topkapi) ; les historiens discutent ce transfert.',
+      'وحّد مصر والشام والحجاز تحت راية واحدة عام 923 هـ (1517 م)، ويُروى أن المتوكل على الله، آخر الخلفاء العباسيين في القاهرة، تنازل له عن الخلافة. ونُقلت الآثار النبوية الشريفة إلى قصر طوب قابي، ولُقب بـ «خادم الحرمين الشريفين».'
     ),
     achievements: [
-      t('Assumption of the official Universal Islamic Caliphate in 1517 CE', 'Transfert officiel du Califat aux Ottomans (1517)', 'انتقال الخلافة الإسلامية الكبرى رسمياً لآل عثمان والاعتراف العالمي بها'),
+      t('Assumption of the official Universal Islamic Caliphate in 1517 CE', 'Transfert officiel du Califat aux Ottomans (1517)', 'انتقال الخلافة الإسلامية الكبرى رسميًا لآل عثمان والاعتراف العالمي بها'),
       t('Safeguarded the Holy Relics (Sacred Mantle, Swords, Staff) of Prophet Muhammad ﷺ in Topkapi', 'Protection des reliques sacrées du Prophète à Topkapi', 'حفظ الأمانات النبوية الشريفة (بردة النبي، رايته، وسيوف الصحابة) في إسطنبول'),
     ],
     symbolColor: '#ec4899',
@@ -1490,10 +1490,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Reigned for 46 years over the zenith of Ottoman global power spanning three continents. Known in the East as "Al-Qanuni" (The Lawgiver) for codifying a comprehensive, unified legal system harmonious with the Shariah, and patron of master architect Mimar Sinan.',
       'Régna 46 ans sur l’apogée de l’Empire s’étendant sur trois continents. Surnommé « Le Législateur » pour avoir harmonisé le droit coutumier et la législation religieuse, et mécène du grand architecte Sinan.',
-      'أطول سلاطين بني عثمان حكماً (46 عاماً)، امتدت دولته في قارات العالم الثلاث، لُقّب بالقانوني لوضعه منظومة قوانين تشريعية متطورة التزمت بأحكام الشريعة، وشهد عهده روائع المعماري سنان كجامع السليمانية.'
+      'أطول سلاطين بني عثمان حكمًا (46 عامًا)، امتدت دولته في قارات العالم الثلاث، لُقّب بالقانوني لوضعه منظومة قوانين تشريعية متطورة التزمت بأحكام الشريعة، وشهد عهده روائع المعماري سنان كجامع السليمانية.'
     ),
     achievements: [
-      t('Codified the imperial Kanun legal code balancing administrative law with Shariah', 'Codification du droit impérial (Kanun)', 'تقنين القوانين العثمانية وضبط القضاء ومحاربة الرشوة والفساد الإداري'),
+      t('Codified the imperial Kanun legal code balancing administrative law with Shariah', 'Codification du droit impérial (Kanun)', 'تدوين القوانين العثمانية وضبط القضاء ومحاربة الرشوة والفساد الإداري'),
       t('Rebuilt the monumental defensive walls of the Old City of Jerusalem (Al-Quds)', 'Reconstruction monumentale des remparts de Jérusalem', 'تجديد وترميم أسوار مدينة القدس الشريف المحيطة بالمسجد الأقصى القائمة حتى اليوم'),
     ],
     symbolColor: '#ec4899',
@@ -1518,11 +1518,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Reigned during a perilous era of European imperial encirclement. Reinvigorated the spiritual leadership of the Caliphate worldwide, firmly rejected all Zionist attempts and financial offers to purchase or colonize Palestine, and built the historic Hejaz Railway connecting Damascus to Madinah.',
       'Souverain intègre qui défendit la Palestine face aux visées sionistes et aux pressions occidentales. Il fit bâtir le chemin de fer du Hedjaz reliant Damas à Médine pour faciliter le pèlerinage.',
-      'دافع بشراسة وبصيرة عن الأمة في مرحلة التكالب الاستعماري، رفض إغراءات وضغوط الصهيونية العالمية لبيع أو تفريط شبر واحد من أرض فلسطين والقدس، وشيّد خط سكة حديد الحجاز لربط الشام بالمدينة المنورة ومكة.'
+      'دافع عن الدولة في زمن الأطماع الاستعمارية، ورفض ما عُرض عليه مقابل التنازل عن أرض فلسطين، وأنشأ خط حديد الحجاز الذي وصل دمشق بالمدينة المنورة.'
     ),
     achievements: [
-      t('Built the Hejaz Railway (1900–1908) financed purely by voluntary Muslim donations worldwide', 'Construction du chemin de fer du Hedjaz', 'إنشاء خط حديد الحجاز بتمويل إسلامي شعبي تبرعي لخدمة حجاج بيت الله الحرام'),
-      t('Refused all monetary pressures to open Palestine to Zionist colonization: "I cannot sell even a handspan of soil"', 'Refus historique de céder la Palestine', 'الموقف التاريخي الخالد برفض بيع شبر واحد من فلسطين قائلاً: "عمل المشرط في جسدي أهون عليّ من أن أرى فلسطين قد بُترت من الدولة الإسلامية"'),
+      t('Built the Hejaz Railway (1900–1908) financed purely by voluntary Muslim donations worldwide', 'Construction du chemin de fer du Hedjaz', 'إنشاء خط حديد الحجاز بتبرعات المسلمين لخدمة حجاج بيت الله الحرام'),
+      t('Refused all monetary pressures to open Palestine to Zionist colonization: "I cannot sell even a handspan of soil"', 'Refus historique de céder la Palestine', 'الموقف التاريخي الخالد برفض بيع شبر واحد من فلسطين قائلًا: «عمل المشرط في جسدي أهون عليّ من أن أرى فلسطين قد بُترت من الدولة الإسلامية»'),
     ],
     symbolColor: '#ec4899',
     tags: ['Defender of Palestine', 'Hejaz Railway', 'Pan-Islamism'],
@@ -1586,7 +1586,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Patriarch of the Alaouite Dynasty of Morocco. When the Saadian dynasty declined, the people and tribes of Tafilalet came to him in 1631 CE pledging allegiance (Bay\'ah) due to his universally acknowledged noble Prophetic bloodline, deep piety, and moral authority.',
       'Fondateur de la dynastie alaouite régnante au Maroc. Les tribus du Tafilalet lui prêtèrent serment d’allégeance en 1631 pour sa piété et sa descendance prophétique directe.',
-      'مؤسس وجد الدولة العلوية الشريفة الحاكمة بالمغرب، بايعه أهل تافيلالت عام 1631 م لمكانته الدينية الرفيعة ونسبه الحسني الشريف الموصول بالنبي ﷺ، فكانت انطلاقة الدولة التي تحكم المغرب إلى اليوم.'
+      'جدّ الدولة العلوية الشريفة الحاكمة بالمغرب ومؤسسها، بايعه أهل تافيلالت عام 1631 م لمكانته الدينية الرفيعة ونسبه الحسني الشريف الموصول بالنبي ﷺ، فكانت انطلاقة الدولة التي تحكم المغرب إلى اليوم.'
     ),
     achievements: [
       t('Restored regional stability and initiated the Alaouite lineage that rules Morocco unbroken to this day', 'Fondation de la dynastie régnante au Maroc', 'تأسيس السلالة العلوية الشريفة المستمرة في حكم المملكة المغربية دون انقطاع منذ 4 قرون'),
@@ -1597,7 +1597,7 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
   {
     id: 'mohammed_v_morocco',
     name: t('King Mohammed V', 'Roi Mohammed V', 'الملك محمد الخامس'),
-    title: t('Father of Moroccan Independence & Hero of the Nation', 'Père de l’Indépendance du Maroc & Héros National', 'بطل التحرير والاستقلال ومحرر المغرب من الاستعمار'),
+    title: t('Father of Moroccan Independence & Hero of the Nation', 'Père de l’Indépendance du Maroc & Héros National', 'بطل الاستقلال ومحرر المغرب من الاستعمار'),
     era: 'alaouite_morocco',
     roleCategory: 'modern_monarch',
     reignDates: {
@@ -1613,11 +1613,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Revered monarch who stood courageously against French colonial authorities, refused anti-Jewish Vichy laws declaring Moroccan Jews equal citizens, was exiled to Madagascar in 1953 triggering the armed Moroccan resistance, and triumphantly returned in 1955 to declare complete independence.',
       'Souverain héroïque qui s’opposa au protectorat français, protégea les citoyens marocains juifs face à Vichy, fut exilé à Madagascar et revint triomphalement pour proclamer l’indépendance en 1955.',
-      'بطل التحرير والرمز الخالد للمقاومة الوطنية ضد الاستعمار الفرنسي والإسباني، رفض القوانين العنصرية لحكومة فيشي ضد اليهود المغاربة معلناً أنهم مواطنون كاملو الحقوق، ونُفي إلى مدغشقر فاندلعت ثورة الملك والشعب حتى عاد ظافراً وأعلن الاستقلال.'
+      'بطل التحرير والرمز الخالد للمقاومة الوطنية ضد الاستعمار الفرنسي والإسباني، رفض القوانين العنصرية لحكومة فيشي ضد اليهود المغاربة معلنًا أنهم مواطنون كاملو الحقوق، ونُفي إلى مدغشقر فاندلعت ثورة الملك والشعب حتى عاد ظافرًا وأعلن الاستقلال.'
     ),
     achievements: [
       t('Achieved complete independence of the Kingdom of Morocco in 1956', 'Proclamation de l’indépendance du Maroc en 1956', 'تحقيق الاستقلال التام للمملكة المغربية وإنهاء عهد الحماية عام 1956'),
-      t('Protected Moroccan Jews during WWII: "There are no Jewish citizens, only Moroccans"', 'Protection héroïque des citoyens de confession juive sous Vichy', 'حماية المواطنين المغاربة من الديانة اليهودية من محرقة النازية ورفض تسليمهم لحكومة فيشي'),
+      t('Protected Moroccan Jews during WWII: "There are no Jewish citizens, only Moroccans"', 'Protection héroïque des citoyens de confession juive sous Vichy', 'حماية اليهود المغاربة ورفض تطبيق قوانين فيشي العنصرية عليهم'),
     ],
     symbolColor: '#ef4444',
     tags: ['Hero of Independence', 'Protector of Minorities', 'Alaouite Monarch'],
@@ -1645,10 +1645,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Reigning King of Morocco and constitutional Amir al-Mu\'minin (Commander of the Faithful). Upholds the continuous 12-century Moroccan Islamic tradition of moderate, tolerant Maliki Islam, Sufi spiritual diplomacy across Africa (via the Mohammed VI Foundation of African Oulema), and leads the Al-Quds Committee protecting Jerusalem\'s religious heritage.',
       'Roi régnant du Maroc et Commandeur des Croyants. Porteur d’une légitimité religieuse et historique directe remontant au Prophète ﷺ. Président du Comité Al-Qods défendant le patrimoine de Jérusalem.',
-      'الملك الحالي للمملكة المغربية وأمير المؤمنين، سليل الدوحة النبوية الشريفة، يرعى ثوابت الأمة المغربية في إسلام الاعتدال والتسامح، ورئيس لجنة القدس المنبثقة عن منظمة التعاون الإسلامي لحماية المقدسات الإسلامية والمسيحية في بيت المقدس، ورائد التنمية الاقتصادية الشاملة في المغرب وإفريقيا.'
+      'الملك الحالي للمملكة المغربية وأمير المؤمنين، سليل الدوحة النبوية الشريفة، يرعى ثوابت الأمة المغربية في إسلام الاعتدال والتسامح، ورئيس لجنة القدس المنبثقة عن منظمة التعاون الإسلامي لحماية المقدسات الإسلامية والمسيحية في بيت المقدس، ورائد التنمية الاقتصادية الشاملة في المغرب وأفريقيا.'
     ),
     achievements: [
-      t('President of the Al-Quds Committee preserving Islamic and Christian heritage in Jerusalem (Bayt Mal Al-Quds)', 'Présidence du Comité Al-Qods préservant Jérusalem', 'رئاسة لجنة القدس ودعم صمود المقدسيين ميدانياً عبر وكالة بيت مال القدس الشريف'),
+      t('President of the Al-Quds Committee preserving Islamic and Christian heritage in Jerusalem (Bayt Mal Al-Quds)', 'Présidence du Comité Al-Qods préservant Jérusalem', 'رئاسة لجنة القدس ودعم صمود المقدسيين ميدانيًا عبر وكالة بيت مال القدس الشريف'),
       t('Established the Mohammed VI Foundation of African Oulema fostering moderation and countering extremism', 'Fondation Mohammed VI des Oulémas Africains', 'تأسيس مؤسسة محمد السادس للعلماء الأفارقة لنشر قيم التسامح ومحاربة التطرف'),
       t('Modern economic transformation: World-class infrastructure (Tanger Med Port, Noor Solar Complex, High-Speed Rail)', 'Transformations économiques majeures', 'قيادة النهضة التنموية الكبرى (ميناء طنجة المتوسط، محطة نور للطاقة الشمسية، والقطار فائق السرعة)'),
     ],
@@ -1682,11 +1682,11 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Grand Sharif and Emir of Makkah (1908–1916) and King of the Hejaz. Led the Great Arab Renaissance in 1916. He chose to be buried in the compound of Al-Aqsa Mosque in Jerusalem, cementing the historic Hashemite custody over the holy sites of Jerusalem.',
       'Grand Chérif de La Mecque et Roi du Hedjaz. Il initia la Grande Révolte arabe de 1916. Enterré selon son vœu sur l’esplanade d’Al-Aqsa à Jérusalem, scellant la tutelle hachémite sur les lieux saints.',
-      'أمير مكة وشريفها الأجل، قاد النهضة العربية الكبرى عام 1916 لجمع شمل العرب واستقلالهم، أوصى بأن يُدفن في رحاب المسجد الأقصى المبارك بالقدس، ليؤسس أمانة الوصاية الهاشمية على المقدسات المقدسة.'
+      'أمير مكة وشريفها الأجل، قاد الثورة العربية الكبرى سنة 1916م لجمع شمل العرب واستقلالهم، ودُفن بوصيته في رحاب المسجد الأقصى المبارك، وإليه ترجع الوصاية الهاشمية على مقدسات القدس.'
     ),
     achievements: [
       t('Historical establishment of the Hashemite Custodianship over Jerusalem Holy Sites', 'Tutelle historique hachémite sur les lieux saints de Jérusalem', 'تأسيس الوصاية التاريخية للأسرة الهاشمية على المسجد الأقصى وأوقاف القدس'),
-      t('Buried in the sacred grounds of Al-Aqsa Mosque in Jerusalem by unanimous public will', 'Inhumé au sein du complexe d’Al-Aqsa', 'الدفن في باحات المسجد الأقصى الشريف تقديراً لمواقفه المشرفة تجاه فلسطين'),
+      t('Buried in the sacred grounds of Al-Aqsa Mosque in Jerusalem by unanimous public will', 'Inhumé au sein du complexe d’Al-Aqsa', 'الدفن في باحات المسجد الأقصى الشريف تقديرًا لمواقفه المشرفة تجاه فلسطين'),
     ],
     symbolColor: '#8b5cf6',
     tags: ['Grand Sharif of Makkah', 'Al-Aqsa Burial', 'Hashemite Patriarch'],
@@ -1710,10 +1710,10 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Reigned over Jordan for nearly 47 turbulent years, building modern Jordan\'s educational and health infrastructure. Personally funded the historic re-gilding of the Dome of the Rock in Jerusalem in 1993 by selling his private family home in London.',
       'Régna 47 ans sur la Jordanie. Il finança personnellement la dorure complète du Dôme du Rocher à Jérusalem en vendant sa propre résidence familiale de Londres.',
-      'الملك الباني الذي قاد الأردن 47 عاماً بحكمة وشجاعة وسط عواصف الشرق الأوسط، موّل ترميم قبة الصخرة المشرفة في القدس بالذهب الخالص عام 1993 من ماله الخاص ببيع منزله الشخصي في لندن.'
+      'الملك الباني الذي قاد الأردن 47 عامًا بحكمة وشجاعة وسط عواصف الشرق الأوسط، موّل ترميم قبة الصخرة المشرفة في القدس بالذهب الخالص عام 1993 من ماله الخاص ببيع منزله الشخصي في لندن.'
     ),
     achievements: [
-      t('Funded the complete re-gilding of Jerusalem\'s Dome of the Rock with 80 kg of pure gold (1993)', 'Restauration complète en or du Dôme du Rocher', 'إعادة تذهيب قبة الصخرة المشرفة في القدس الشريف بثمانين كيلوغراماً من الذهب الخالص'),
+      t('Funded the complete re-gilding of Jerusalem\'s Dome of the Rock with 80 kg of pure gold (1993)', 'Restauration complète en or du Dôme du Rocher', 'إعادة تذهيب قبة الصخرة المشرفة في القدس الشريف بثمانين كيلوغرامًا من الذهب الخالص'),
       t('Built modern Jordan\'s comprehensive infrastructure, literacy, and medical networks', 'Développement de l’éducation et de la santé en Jordanie', 'بناء النهضة التعليمية والطبية الشاملة في الأردن وجعله واحة للأمن والاستقرار'),
     ],
     symbolColor: '#8b5cf6',
@@ -1743,12 +1743,12 @@ export const SAHABA_FIGURES: SahabaFigure[] = [
     biography: t(
       'Current reigning King of the Hashemite Kingdom of Jordan and 41st direct descendant of Prophet Muhammad ﷺ. Official Custodian of the Islamic and Christian Holy Sites in Jerusalem (Al-Quds). Author of the Amman Message (2004) promoting interfaith dialogue, compassion, and rejecting all violent extremism.',
       'Roi régnant de Jordanie et 41e descendant direct du Prophète ﷺ. Gardien officiel des lieux saints musulmans et chrétiens de Jérusalem. Initiateur du Message d’Amman (2004) pour la paix interreligieuse.',
-      'الملك الحالي للمملكة الأردنية الهاشمية والسليل الـ 41 لرسول الله ﷺ، صاحب الوصاية الهاشمية المعترف بها دولياً على المسجد الأقصى والمقدسات الإسلامية والمسيحية في القدس، ورائد مبادرة "رسالة عمّان" التاريخية لتعزيز التسامح ونبذ التطرف والغلو.'
+      'الملك الحالي للمملكة الأردنية الهاشمية والسليل الحادي والأربعون لرسول الله ﷺ، صاحب الوصاية الهاشمية المعترف بها دوليًا على المسجد الأقصى والمقدسات الإسلامية والمسيحية في القدس، ورائد مبادرة «رسالة عمّان» التاريخية لتعزيز التسامح ونبذ التطرف والغلو.'
     ),
     achievements: [
       t('Direct Custodianship over the Holy Sites of Jerusalem (Al-Aqsa Mosque & Church of Holy Sepulchre)', 'Tutelle légale sur les lieux saints de Jérusalem', 'مواصلة الوصاية التاريخية والقانونية الهاشمية على المسجد الأقصى وكنيسة القيامة في القدس'),
-      t('Launched the landmark "Amman Message" (2004) endorsed by 500+ global Islamic authorities', 'Lancement du Message d’Amman pour la tolérance (2004)', 'إطلاق "رسالة عمّان" العالمية التي حظيت بإجماع كبار علماء المسلمين لنبذ الغلو وتكريس الوسطية'),
-      t('Restoration of the Pulpit of Salahuddin (Minbar Salah ad-Din) installed in Al-Aqsa', 'Reconstitution fidèle du Minbar de Saladin', 'إعادة بناء منبر صلاح الدين الأيوبي التاريخي وتركيبه في محراب المسجد الأقصى الشريف'),
+      t('Launched the landmark "Amman Message" (2004) endorsed by 500+ global Islamic authorities', 'Lancement du Message d’Amman pour la tolérance (2004)', 'إطلاق «رسالة عمّان» العالمية التي حظيت بإجماع كبار علماء المسلمين لنبذ الغلو وترسيخ الوسطية'),
+      t('Restoration of the Pulpit of Salahuddin (Minbar Salah ad-Din) installed in Al-Aqsa', 'Reconstitution fidèle du Minbar de Saladin', 'إعادة بناء منبر صلاح الدين الأيوبي التاريخي ووضعه في مكانه بالمسجد الأقصى الشريف'),
     ],
     symbolColor: '#8b5cf6',
     tags: ['Jerusalem Custodian', 'Amman Message', 'Current Hashemite Monarch'],

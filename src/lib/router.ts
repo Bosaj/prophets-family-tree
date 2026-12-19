@@ -3,8 +3,9 @@ import { useSyncExternalStore } from 'react'
 export type Route =
   | { name: 'home' }
   | { name: 'tree'; focus?: string }
-  | { name: 'map'; focus?: string; people?: string }
+  | { name: 'map'; focus?: string; people?: string; spread?: string }
   | { name: 'peoples' }
+  | { name: 'peoplesToday' }
   | { name: 'timeline' }
   | { name: 'stature' }
   | { name: 'stories' }
@@ -51,9 +52,11 @@ export function parsePath(path: string, search = ''): Route {
     const params = new URLSearchParams(search)
     const focus = params.get('focus')
     const people = params.get('people')
-    return { name: 'map', ...(focus && { focus }), ...(people && { people }) }
+    const spread = params.get('spread')
+    return { name: 'map', ...(focus && { focus }), ...(people && { people }), ...(spread && { spread }) }
   }
   if (p === '/peoples') return { name: 'peoples' }
+  if (p === '/peoples/today') return { name: 'peoplesToday' }
   if (p === '/timeline') return { name: 'timeline' }
   if (p === '/stature') return { name: 'stature' }
   if (p === '/stories') return { name: 'stories' }
@@ -93,10 +96,13 @@ export const hrefOf = (r: Route): string => {
       sub = r.focus ? `/tree?focus=${r.focus}` : '/tree'
       break
     case 'map':
-      sub = r.focus ? `/map?focus=${r.focus}` : r.people ? `/map?people=${r.people}` : '/map'
+      sub = r.focus ? `/map?focus=${r.focus}` : r.people ? `/map?people=${r.people}` : r.spread ? `/map?spread=${r.spread}` : '/map'
       break
     case 'peoples':
       sub = '/peoples'
+      break
+    case 'peoplesToday':
+      sub = '/peoples/today'
       break
     case 'timeline':
       sub = '/timeline'

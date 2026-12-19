@@ -29,8 +29,8 @@ export function StatureView() {
     switch (unit) {
       case 'cubits':
         return cubits
-          ? `${cubits} ${tx(lang, 'cubits', 'coudées', 'ذراعاً', 'codos')}`
-          : `${(meters / 0.5).toFixed(1)} ${tx(lang, 'cubits', 'coudées', 'ذراعاً', 'codos')}`
+          ? `${cubits} ${tx(lang, 'cubits', 'coudées', 'ذراعًا', 'codos')}`
+          : `${(meters / 0.5).toFixed(1)} ${tx(lang, 'cubits', 'coudées', 'ذراعًا', 'codos')}`
       case 'imperial': {
         const totalInches = meters * 39.3701
         const feet = Math.floor(totalInches / 12)
@@ -58,7 +58,7 @@ export function StatureView() {
           </span>
         </h1>
         <p className="mt-4 text-sm sm:text-base text-ink-3 leading-relaxed">
-          {tx(lang, 'Allah created Adam sixty cubits tall (~30 meters). The stature of humankind gradually decreased over ancient epochs until reaching the modern baseline, to be gloriously restored in Paradise.', 'Allah créa Adam d’une stature de 60 coudées (~30 mètres). La taille des hommes a décru au fil des millénaires pour se stabiliser à l’époque prophétique, avant d’être restaurée au Paradis.', 'خلق الله آدم عليه السلام طوله ستون ذراعاً، ولم يزل الخلق ينقص بعده عبر الأجيال حتى استقر على ما هو عليه اليوم، وسيعود أهل الجنة إلى هيئة آدم وكماله.', 'Allah creó a Adán de sesenta codos de alto (unos 30 metros). La estatura humana fue disminuyendo con las épocas hasta la actual, y será restaurada en el Paraíso.')}
+          {tx(lang, 'Allah created Adam sixty cubits tall (~30 meters). The stature of humankind gradually decreased over ancient epochs until reaching the modern baseline, to be gloriously restored in Paradise.', 'Allah créa Adam d’une stature de 60 coudées (~30 mètres). La taille des hommes a décru au fil des millénaires pour se stabiliser à l’époque prophétique, avant d’être restaurée au Paradis.', 'خلق الله آدم عليه السلام طوله ستون ذراعًا، ولم يزل الخلق ينقص بعده عبر الأجيال حتى استقر على ما هو عليه اليوم، وسيعود أهل الجنة إلى هيئة آدم وكماله.', 'Allah creó a Adán de sesenta codos de alto (unos 30 metros). La estatura humana fue disminuyendo con las épocas hasta la actual, y será restaurada en el Paraíso.')}
         </p>
       </div>
 
@@ -102,7 +102,7 @@ export function StatureView() {
               <span>{tx(lang, 'Interactive Silhouette & Prehistoric Scale Stage', 'Silhouettes à l’échelle', 'مسرح مقارنة الظلال والقامة الحقيقية مع الكائنات والديناصورات', 'Siluetas a escala')}</span>
             </div>
             <p className="mt-1 text-xs sm:text-sm text-ink-3">
-              {tx(lang, 'Direct standing scale comparison between Adam (30m), ancient giants, prophets, dinosaurs (Sauropod & T-Rex), and megafauna.', 'Comparaison à l’échelle entre Adam (30 m), les peuples anciens, les prophètes, des dinosaures (sauropode et T-Rex) et de grands animaux.', 'قارن طول قامة آدم عليه السلام (30 متراً) وقوم عاد وثمود وموسى عليه السلام جنباً إلى جنب مع كائنات الأرض والديناصورات المنقرضة على أرضية واحدة وبظلال واقعية', 'Comparación a escala entre Adán (30 m), los pueblos antiguos, los profetas, dinosaurios (saurópodo y T-Rex) y grandes animales.')}
+              {tx(lang, 'Direct standing scale comparison between Adam (30m), ancient giants, prophets, dinosaurs (Sauropod & T-Rex), and megafauna.', 'Comparaison à l’échelle entre Adam (30 m), les peuples anciens, les prophètes, des dinosaures (sauropode et T-Rex) et de grands animaux.', 'قارن طول قامة آدم عليه السلام (30 مترًا) وقوم عاد وثمود وموسى عليه السلام جنبًا إلى جنب مع كائنات الأرض والديناصورات المنقرضة على أرضية واحدة وبظلال واقعية', 'Comparación a escala entre Adán (30 m), los pueblos antiguos, los profetas, dinosaurios (saurópodo y T-Rex) y grandes animales.')}
             </p>
           </div>
 
@@ -212,7 +212,7 @@ export function StatureView() {
                     x={130}
                     groundY={360}
                     active={selectedScaleId === 'adam_primordial'}
-                    label={tx(lang, 'Adam (30m / 60 cubits)', 'Adam (30 m / 60 coudées)', 'آدم (30م / 60 ذراعاً)', 'Adán (30 m / 60 codos)')}
+                    label={tx(lang, 'Adam (30m / 60 cubits)', 'Adam (30 m / 60 coudées)', 'آدم (30م / 60 ذراعًا)', 'Adán (30 m / 60 codos)')}
                   />
                 </g>
 
@@ -315,7 +315,7 @@ export function StatureView() {
                     x={180}
                     groundY={360}
                     active={selectedScaleId === 'sauropod_diplodocus'}
-                    label={tx(lang, 'Giant Sauropod (12m)', 'Grand sauropode (12 m)', 'سوروبود العملاق (12م / 24 ذراعاً)', 'Gran saurópodo (12 m)')}
+                    label={tx(lang, 'Giant Sauropod (12m)', 'Grand sauropode (12 m)', 'سوروبود العملاق (12م / 24 ذراعًا)', 'Gran saurópodo (12 m)')}
                   />
                 </g>
 
@@ -326,7 +326,7 @@ export function StatureView() {
                     x={390}
                     groundY={360}
                     active={selectedScaleId === 'people_of_ad'}
-                    label={tx(lang, 'People of ‘Ad (7.5m)', 'Peuple de ‘Ad (7,5 m)', 'قوم عاد (7.5م / 15 ذراعاً)', 'Pueblo de ‘Ad (7,5 m)')}
+                    label={tx(lang, 'People of ‘Ad (7.5m)', 'Peuple de ‘Ad (7,5 m)', 'قوم عاد (7.5م / 15 ذراعًا)', 'Pueblo de ‘Ad (7,5 m)')}
                   />
                 </g>
 
@@ -370,7 +370,7 @@ export function StatureView() {
                     x={830}
                     groundY={360}
                     active={selectedScaleId === 'african_elephant'}
-                    label={tx(lang, 'Elephant (3.5m)', 'Éléphant (3,5 m)', 'فيل إفريقي (3.5م)', 'Elefante (3,5 m)')}
+                    label={tx(lang, 'Elephant (3.5m)', 'Éléphant (3,5 m)', 'فيل أفريقي (3.5م)', 'Elefante (3,5 m)')}
                   />
                 </g>
 
@@ -429,7 +429,7 @@ export function StatureView() {
                     x={540}
                     groundY={360}
                     active={selectedScaleId === 'african_elephant'}
-                    label={tx(lang, 'African Elephant (3.5m)', 'Éléphant d’Afrique (3,5 m)', 'الفيل الإفريقي (3.5م)', 'Elefante africano (3,5 m)')}
+                    label={tx(lang, 'African Elephant (3.5m)', 'Éléphant d’Afrique (3,5 m)', 'الفيل الأفريقي (3.5م)', 'Elefante africano (3,5 m)')}
                   />
                 </g>
 
@@ -466,10 +466,10 @@ export function StatureView() {
         <div className="glass rounded-3xl p-6 lg:col-span-7 flex flex-col justify-between">
           <div className="mb-6 flex items-center justify-between border-b border-white/5 pb-4">
             <span className="text-xs font-semibold uppercase tracking-wider text-ink-3">
-              {tx(lang, 'Relative Height Chart (up to 30 meters)', 'Tailles comparées (jusqu’à 30 mètres)', 'مخطط الارتفاع النسبي (نسبة إلى 30 متراً)', 'Alturas comparadas (hasta 30 metros)')}
+              {tx(lang, 'Relative Height Chart (up to 30 meters)', 'Tailles comparées (jusqu’à 30 mètres)', 'مخطط الارتفاع النسبي (نسبة إلى 30 مترًا)', 'Alturas comparadas (hasta 30 metros)')}
             </span>
             <span className="text-xs font-mono text-gold-2">
-              {tx(lang, 'Max: 30.0m / 60 cubits', 'Max : 30,0 m / 60 coudées', 'الحد الأقصى: 30.0 م / 60 ذراعاً', 'Máx.: 30,0 m / 60 codos')}
+              {tx(lang, 'Max: 30.0m / 60 cubits', 'Max : 30,0 m / 60 coudées', 'الحد الأقصى: 30.0 م / 60 ذراعًا', 'Máx.: 30,0 m / 60 codos')}
             </span>
           </div>
 
@@ -550,7 +550,7 @@ export function StatureView() {
               </span>
               {activeScale.heightCubits && (
                 <span className="text-xs text-ink-2 block mt-1">
-                  ({activeScale.heightCubits} {tx(lang, 'cubits', 'coudées', 'ذراعاً شرعياً', 'codos')}) · {activeScale.scaleRatio}x {tx(lang, 'today’s height', 'la taille actuelle', 'طول اليوم', 'la estatura actual')}
+                  ({activeScale.heightCubits} {tx(lang, 'cubits', 'coudées', 'ذراعًا شرعيًا', 'codos')}) · {activeScale.scaleRatio}x {tx(lang, 'today’s height', 'la taille actuelle', 'طول اليوم', 'la estatura actual')}
                 </span>
               )}
             </div>

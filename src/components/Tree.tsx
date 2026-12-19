@@ -98,7 +98,7 @@ const TREE_EPOCHS: Array<{
   label: Record<Lang, string>
   dates: Record<Lang, string>
 }> = [
-  { id: 'pre_adam', target: 'pre_adam', label: { en: 'Before Adam', fr: 'Avant Adam', ar: 'ما قبل آدم', es: 'Antes de Adán' }, dates: { en: 'Primordial', fr: 'Primordial', ar: 'أزلي', es: 'Primordial' } },
+  { id: 'pre_adam', target: 'pre_adam', label: { en: 'Before Adam', fr: 'Avant Adam', ar: 'ما قبل آدم', es: 'Antes de Adán' }, dates: { en: 'Primordial', fr: 'Primordial', ar: 'بدء الخلق', es: 'Primordial' } },
   { id: 'primordial', target: 'adam', label: { en: 'Primordial', fr: 'Primordial', ar: 'عهد البدء', es: 'Primordial' }, dates: { en: '~4000+ BCE', fr: '~4000+ av. J.-C.', ar: '~4000+ ق.م', es: '~4000+ a. C.' } },
   { id: 'deluge', target: 'nuh', label: { en: 'The Deluge', fr: 'Le Déluge', ar: 'الطوفان', es: 'El Diluvio' }, dates: { en: '~3000 BCE', fr: '~3000 av. J.-C.', ar: '~3000 ق.م', es: '~3000 a. C.' } },
   { id: 'patriarchs', target: 'ibrahim', label: { en: 'Patriarchs', fr: 'Patriarches', ar: 'الخليل والآباء', es: 'Patriarcas' }, dates: { en: '~1900 BCE', fr: '~1900 av. J.-C.', ar: '~1900 ق.م', es: '~1900 a. C.' } },
@@ -757,7 +757,7 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
                     fontWeight="600"
                     letterSpacing="0.05em"
                   >
-                    {tx(lang, '⸻ Primordial Threshold · Adam & Humankind ⸻', '⸻ Le seuil : Adam et l’humanité ⸻', '⸻ حاجز البدء: نسل بني آدم ⸻', '⸻ El umbral: Adán y la humanidad ⸻')}
+                    {tx(lang, '⸻ Primordial Threshold · Adam & Humankind ⸻', '⸻ Le seuil : Adam et l’humanité ⸻', '⸻ من هنا يبدأ نسل آدم ⸻', '⸻ El umbral: Adán y la humanidad ⸻')}
                   </text>
 
                   {/* Quranic & Prophetic Principle: Creation of Angels from Light, Jinn from Fire, Adam from Clay */}
@@ -873,7 +873,7 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
                       fontWeight="bold"
                       className="font-sans"
                     >
-                      {tx(lang, 'Iblis / Satan (From Fire)', 'Iblis / Satan (de feu)', 'إبليس (خُلق من نار)', 'Iblis / Satanás (de fuego)')}
+                      {tx(lang, 'Iblis / Satan (From Fire)', 'Iblis / Satan (de feu)', 'إبليس (خُلق من نار)', 'Iblís / Satanás (de fuego)')}
                     </text>
                     <text
                       x={iblisX}
@@ -1640,7 +1640,7 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
                       </div>
                       <span className="rounded-full px-2 py-0.5 text-[10px] font-mono bg-gold/20 text-gold-2 border border-gold/30">
                         {scriptureBook.id === 'quran'
-                          ? tx(lang, '1 Preserved Text', '1 texte préservé', '١ نص موحد محفوظ', '1 texto preservado')
+                          ? tx(lang, '1 Preserved Text', '1 texte préservé', 'نص موحد محفوظ', '1 texto preservado')
                           : `${scriptureBook.versionsCount} ${tx(lang, 'traditions', 'traditions', 'روايات ومخطوطات', 'tradiciones')}`}
                       </span>
                     </div>
@@ -1887,7 +1887,7 @@ function TreePreAdamModal({ onClose, initialEntityId }: { onClose: () => void; i
                 {tx(lang, 'Primordial Prologue', 'Prologue', 'فصل تمهيدي في شجرة الأنبياء', 'Prólogo')}
               </span>
               <h2 className="text-xl sm:text-2xl font-bold text-ink mt-1">
-                {tx(lang, 'Before Adam: angels, Iblis, jinn, and the reports of Hinn, Binn & Nasnas', 'Avant Adam : anges, Iblis, djinns, et récits sur les Hinn, Binn et Nasnas', 'ما قبل آدم: الملائكة، وإبليس، والجن، وأخبار الحن والبن والنسناس', 'Antes de Adán: ángeles, Iblis, genios, y relatos sobre los Hinn, Binn y Nasnas')}
+                {tx(lang, 'Before Adam: angels, Iblis, jinn, and the reports of Hinn, Binn & Nasnas', 'Avant Adam : anges, Iblis, djinns, et récits sur les Hinn, Binn et Nasnas', 'ما قبل آدم: الملائكة، وإبليس، والجن، وأخبار الحن والبن والنسناس', 'Antes de Adán: ángeles, Iblís, genios, y relatos sobre los Hinn, Binn y Nasnas')}
               </h2>
             </div>
           </div>
@@ -1904,7 +1904,7 @@ function TreePreAdamModal({ onClose, initialEntityId }: { onClose: () => void; i
         {/* Scrollable Body with Custom Gold Scrollbar */}
         <div className="overflow-y-auto px-6 sm:px-8 py-6 space-y-6 flex-1">
           <p className="text-xs sm:text-sm text-ink-2 leading-relaxed bg-white/[0.02] p-4 rounded-2xl border border-white/5">
-            {tx(lang, 'Prophet Adam (peace be upon him) is the Father of Humankind, created directly from clay. Angels were created from light, and the jinn and Iblis from fire (Muslim 2996, Qur’an 15:27). The reports of Hinn, Binn and Nasnas come from old chronicles and the Isra’iliyyat, and are not established.', 'Le prophète Adam (paix sur lui) est le père de l’humanité, créé directement d’argile. Les anges furent créés de lumière, les djinns et Iblis de feu (Muslim 2996, Coran 15:27). Les récits sur les Hinn, Binn et Nasnas viennent de chroniques anciennes et des Isra’iliyyat, et ne sont pas établis.', 'آدم عليه السلام أبو البشر، خُلق مستقلًا من طين. وثبت في القرآن والسنة الصحيحة خلق الملائكة من نور وسجودهم لآدم، وخلق الجان وإبليس من نار (مسلم 2996، القرآن 15:27). أما أخبار الحن والبن والنسناس فمن كتب التاريخ القديمة والإسرائيليات، ولا تثبت.', 'El profeta Adán (la paz sea con él) es el padre de la humanidad, creado directamente de arcilla. Los ángeles fueron creados de luz, los genios e Iblis de fuego (Muslim 2996, Corán 15:27). Los relatos sobre los Hinn, Binn y Nasnas vienen de crónicas antiguas y de las Isra’iliyyat, y no están establecidos.')}
+            {tx(lang, 'Prophet Adam (peace be upon him) is the Father of Humankind, created directly from clay. Angels were created from light, and the jinn and Iblis from fire (Muslim 2996, Qur’an 15:27). The reports of Hinn, Binn and Nasnas come from old chronicles and the Isra’iliyyat, and are not established.', 'Le prophète Adam (paix sur lui) est le père de l’humanité, créé directement d’argile. Les anges furent créés de lumière, les djinns et Iblis de feu (Muslim 2996, Coran 15:27). Les récits sur les Hinn, Binn et Nasnas viennent de chroniques anciennes et des Isra’iliyyat, et ne sont pas établis.', 'آدم عليه السلام أبو البشر، خُلق مستقلًا من طين. وثبت في القرآن والسنة الصحيحة خلق الملائكة من نور وسجودهم لآدم، وخلق الجان وإبليس من نار (مسلم 2996، القرآن 15:27). أما أخبار الحن والبن والنسناس فمن كتب التاريخ القديمة والإسرائيليات، ولا تثبت.', 'El profeta Adán (la paz sea con él) es el padre de la humanidad, creado directamente de arcilla. Los ángeles fueron creados de luz, los genios e Iblís de fuego (Muslim 2996, Corán 15:27). Los relatos sobre los Hinn, Binn y Nasnas vienen de crónicas antiguas y de las Isra’iliyyat, y no están establecidos.')}
           </p>
 
           <div className="grid gap-4 sm:grid-cols-2">
@@ -2012,7 +2012,7 @@ function TreePreAdamModal({ onClose, initialEntityId }: { onClose: () => void; i
                           <h4 className="text-xs font-bold text-sky-200 uppercase tracking-wider flex items-center gap-1.5 mb-1">
                             <Sparkles className="size-3.5 text-gold" />
                             <span>
-                              {tx(lang, 'Great Archangels in the Qur’an & Sunnah & How They Look', 'Les grands anges dans le Coran et la Sunna, et leur description', 'أشهر الملائكة في القرآن والسنة ومظهرهم المهيب (كيف يبدون)', 'Los grandes ángeles en el Corán y la Sunna, y su descripción')}
+                              {tx(lang, 'Great Archangels in the Qur’an & Sunnah & How They Look', 'Les grands anges dans le Coran et la Sunna, et leur description', 'أشهر الملائكة في القرآن والسنة وما ورد في هيئاتهم', 'Los grandes ángeles en el Corán y la Sunna, y su descripción')}
                             </span>
                           </h4>
                           <p className="text-[0.72rem] text-ink-2">
@@ -2049,7 +2049,7 @@ function TreePreAdamModal({ onClose, initialEntityId }: { onClose: () => void; i
 
                               <div className="rounded-lg bg-white/[0.04] p-2.5 border border-white/5 text-[0.73rem] text-ink leading-relaxed">
                                 <strong className="text-gold block mb-1">
-                                  {tx(lang, 'Appearance in Qur’an & Sunnah (How They Look):', 'Description dans le Coran et la Sunna :', 'المظهر والهيئة في القرآن والسنة (كيف يبدون):', 'Descripción en el Corán y la Sunna:')}
+                                  {tx(lang, 'Appearance in Qur’an & Sunnah (How They Look):', 'Description dans le Coran et la Sunna :', 'الهيئة كما وردت في القرآن والسنة:', 'Descripción en el Corán y la Sunna:')}
                                 </strong>
                                 {q(pick(angel.appearance))}
                               </div>

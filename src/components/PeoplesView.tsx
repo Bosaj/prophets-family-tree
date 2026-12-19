@@ -5,6 +5,7 @@ import type { Fact, L4 } from '../data/types'
 import { coreById } from '../data/peopleCore'
 import { NATION_ERAS, NATION_PRINCIPLES, NATIONS, ORIGIN_QUOTES, SONS_OF_NUH, type Nation, type NationFate } from '../data/nations'
 import { DuaCard, QuranDua } from './DuasView'
+import { PeoplesTabs } from './peoplesShared'
 import { A, FactText, LevelChip, q, RefChip } from './ui'
 
 const t = (en: string, fr: string, ar: string, es: string): L4 => ({ en, fr, ar, es })
@@ -166,6 +167,7 @@ export function PeoplesView() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+      <PeoplesTabs current="peoples" />
       <header className="reveal mx-auto mb-10 max-w-2xl text-center">
         <p className="kicker inline-flex items-center justify-center gap-2">
           <Globe2 aria-hidden="true" className="size-3.5" /> {s('peoplesKicker')}

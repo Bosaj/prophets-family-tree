@@ -174,7 +174,7 @@ export function SalihinView() {
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder={tx(lang, 'Search names, stories, verses...', 'Rechercher noms, récits, versets…', 'ابحث في الأسماء والقصص...', 'Buscar nombres, relatos, versículos…')}
+            placeholder={tx(lang, 'Search names, stories, verses...', 'Rechercher noms, récits, versets…', 'ابحث في الأسماء والقصص…', 'Buscar nombres, relatos, versículos…')}
             className="w-full rounded-full border border-white/10 bg-night-surface/60 ps-9 pe-4 py-2 text-xs text-ink placeholder:text-ink-3 focus:border-gold/50 focus:outline-none"
           />
         </div>

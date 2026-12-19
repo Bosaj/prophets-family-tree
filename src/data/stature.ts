@@ -54,7 +54,7 @@ export const STATURE_SCALE_DATA: StatureComparison[] = [
     description: t(
       'Created directly by Allah’s Hand, sixty cubits (~30 meters / 98.4 ft) in height (Sahih al-Bukhari 3326). The hadith establishes that humanity has been steadily decreasing in stature since Adam until the modern era.',
       'Créé directement par la Main d’Allah, mesurant soixante coudées (~30 mètres) de haut (Sahih al-Bukhari 3326). Le hadith atteste que la taille humaine n’a cessé de décroître depuis.',
-      'خلقه الله بيده على طول ستين ذراعاً (نحو 30 متراً) (صحيح البخاري 3326). وثبت في الصحيحين أن الخلق لم يزل ينقص منذ عهد آدم حتى استقر على ما هو عليه اليوم.'
+      'خلقه الله بيده على طول ستين ذراعًا (نحو 30 مترًا) (صحيح البخاري 3326). وثبت في الصحيحين أن الخلق لم يزل ينقص منذ عهد آدم حتى استقر على ما هو عليه اليوم.'
     ),
     textRef: 'bukhari:3326',
     hadithText: t(
@@ -86,7 +86,7 @@ export const STATURE_SCALE_DATA: StatureComparison[] = [
   },
   {
     id: 'thamud_ancient',
-    name: t('The People of Thamud', 'Le Peuple de Thamoud', 'قوم ثمود (أصحاب الحِجر)'),
+    name: t('The People of Thamud', 'Le Peuple de Thamud', 'قوم ثمود (أصحاب الحِجر)'),
     era: t('After ‘Ad (Qur’an 7:74) — date unknown', 'Après ‘Ad (Coran 7:74) — date inconnue', 'بعد عاد (الأعراف 74) — والتاريخ غير معروف'),
     heightMeters: 4.0,
     heightCubits: 8,
@@ -138,7 +138,7 @@ export const STATURE_SCALE_DATA: StatureComparison[] = [
     description: t(
       'The stabilized average human stature today, corresponding to the moderate, balanced height exemplified by the Prophet Muhammad ﷺ (neither excessively tall nor short).',
       'La stature humaine moyenne contemporaine stabilisée, incarnée par la taille modérée et harmonieuse du Prophète Muhammad ﷺ.',
-      'المتوسط البشري المستقر للإنسان اليوم (نحو 175 سم)، وهو المقياس المتوازن الذي بُعث عليه النبي المصطفى ﷺ وسطاً لا بالطويل البائن ولا بالقصير.'
+      'المتوسط البشري المستقر للإنسان اليوم (نحو 175 سم)، وهو المقياس المتوازن الذي بُعث عليه النبي المصطفى ﷺ وسطًا لا بالطويل البائن ولا بالقصير.'
     ),
     textRef: 'bukhari:3551',
     hadithText: t(
@@ -159,7 +159,7 @@ export const STATURE_SCALE_DATA: StatureComparison[] = [
     description: t(
       'In Paradise, all human believers will be bodily resurrected and elevated to the original stature of Adam: sixty cubits tall, thirty-three years old, without hairiness, imperfection, or aging, glowing with celestial beauty.',
       'Au Paradis, tous les croyants ressusciteront à la stature originelle d’Adam : soixante coudées de hauteur, l’âge de trente-trois ans, d’une splendeur éclatante, sans vieillissement ni décrépitude.',
-      'يُبعث أهل الجنة على صورة أبيهم آدم في الطول والجمال: طولهم ستون ذراعاً، في سن ثلاثة وثلاثين سنة، جُرداً مُرداً كحل العينين، في كمال الحسن والشباب الدائم.'
+      'يُبعث أهل الجنة على صورة أبيهم آدم في الطول والجمال: طولهم ستون ذراعًا، في سن ثلاث وثلاثين سنة، جُردًا مُردًا كحل العينين، في كمال الحسن والشباب الدائم.'
     ),
     textRef: 'tirmidhi:2545',
     hadithText: t(
@@ -179,7 +179,7 @@ export const STATURE_SCALE_DATA: StatureComparison[] = [
     description: t(
       'One of the longest land animals ever discovered (reaching 24–27 meters in total length, with its head towering up to 12 meters). Placed next to Adam’s 30-meter stature, Adam stands more than double the vertical height of this massive sauropod.',
       'L’un des plus gigantesques dinosaures sauropodes découverts (24 à 27 m de longueur totale et une tête culminant à 12 m). Comparé à la stature de 30 mètres d’Adam, ce dernier le dépasse de plus du double en hauteur.',
-      'أحد أضخم الحيوانات البرية المكتشفة في تاريخ الأرض (يصل طوله إلى 26 متراً وارتفاع رأسه لنحو 12 متراً). وبمقارنته مع قامة آدم (30 متراً) يظهر أن آدم أطول منه بمرتين ونصف، مما يوضح عظمة خلق الله للأولين.'
+      'أحد أضخم الحيوانات البرية المكتشفة في تاريخ الأرض (يصل طوله إلى 26 مترًا وارتفاع رأسه إلى نحو 12 مترًا). وبمقارنته بقامة آدم (نحو 30 مترًا) يظهر أن آدم أطول منه بمرتين ونصف، مما يوضح عظمة خلق الله للأولين.'
     ),
   },
   {
@@ -193,7 +193,7 @@ export const STATURE_SCALE_DATA: StatureComparison[] = [
     description: t(
       'The tallest living land animal, reaching up to 5.5 metres (18 ft). Placed next to Adam’s sixty cubits, it reaches less than a fifth of his height.',
       'Le plus grand animal terrestre vivant, jusqu’à 5,5 mètres. À côté des soixante coudées d’Adam, elle n’atteint pas le cinquième de sa taille.',
-      'أطول كائن بري حي اليوم (نحو 5.5 متر)، ولا تبلغ خُمس طول آدم عليه السلام (ستين ذراعًا).'
+      'أطول كائن بري حي اليوم (نحو 5.5 أمتار)، ولا تبلغ خُمس طول آدم عليه السلام (ستين ذراعًا).'
     ),
   },
   {
@@ -212,7 +212,7 @@ export const STATURE_SCALE_DATA: StatureComparison[] = [
   },
   {
     id: 'african_elephant',
-    name: t('African Bush Elephant', 'Éléphant de savane d’Afrique', 'الفيل الإفريقي (أضخم ثدييات اليابسة)'),
+    name: t('African Bush Elephant', 'Éléphant de savane d’Afrique', 'الفيل الأفريقي (أضخم ثدييات اليابسة)'),
     era: t('Extant Modern Fauna', 'Faune terrestre moderne', 'الحياة البرية المعاصرة'),
     heightMeters: 3.5,
     heightCubits: 7,
@@ -221,7 +221,7 @@ export const STATURE_SCALE_DATA: StatureComparison[] = [
     description: t(
       'The largest living land mammal, reaching up to 3.5–4.0 meters at the shoulder. Modern humans reach less than half its shoulder height.',
       'Le plus grand mammifère terrestre vivant, atteignant 3,5 à 4 mètres au garrot. L’humain moderne atteint à peine le bas de son flanc.',
-      'أضخم الثدييات البرية على قيد الحياة اليوم، يصل ارتفاع كتفه إلى 3.5 متر، ويعادل تقريباً ضعف طول الإنسان المعاصر.'
+      'أضخم الثدييات البرية على قيد الحياة اليوم، يصل ارتفاع كتفه إلى 3.5 أمتار، وهو تقريبًا ضعف طول الإنسان المعاصر.'
     ),
   },
 ]
@@ -245,12 +245,12 @@ export const PROPHETIC_DESCRIPTIONS: PhysicalDescription[] = [
     complexion: t(
       'Luminous wheat-rose color, neither chalky pale nor tanned, radiating light like the full moon.',
       'Teint éclatant blanc rosé, ni trop pâle ni hâlé, rayonnant comme la pleine lune.',
-      'أزهر اللون، مشرباً بحمرة ناصعة، يتلألأ وجهه تلألؤ القمر ليلة البدر.'
+      'أزهر اللون، مشربًا بحمرة، يتلألأ وجهه تلألؤ القمر ليلة البدر.'
     ),
     hairAndBeard: t(
       'Wavy black hair, neither completely curly nor limp, resting between his earlobes and shoulders; thick, dense black beard.',
       'Cheveux noirs souples et ondulés descendant jusqu’aux lobes des oreilles ; barbe fournie et soignée.',
-      'رَجِل الشعر جعداً وسطاً يصل إلى شحمة أذنيه وإلى منكبيه، كثّ اللحية وسيم الوجه.'
+      'رَجِل الشعر، ليس بالجعد القطط ولا بالسبط، يبلغ شعره ما بين شحمة أذنيه ومنكبيه، كثّ اللحية وسيم الوجه.'
     ),
     physiqueAndBuild: t(
       'Broad between the shoulders, athletic chest and abdomen, powerful forearms, firm limbs, seal of prophecy between his shoulder blades.',
@@ -270,7 +270,7 @@ export const PROPHETIC_DESCRIPTIONS: PhysicalDescription[] = [
     comparisonWithModern: t(
       'Represents the pinnacle of natural human equilibrium: moderate stature, exceptional stamina, symmetrical build, and unparalleled luminous charisma.',
       'Incarne la perfection de l’équilibre humain : stature moyenne, endurance admirable et charisme pur.',
-      'يمثل كمال التوازن البشري والاعتدال الطبيعي في الطول والبنية والقوة والجمال، لا إفراط فيه ولا تفريط.'
+      'مثال الاعتدال والكمال البشري في الطول والبنية والقوة والجمال، لا إفراط فيه ولا تفريط.'
     ),
     authenticNarrations: [
       {
@@ -363,7 +363,7 @@ export const PROPHETIC_DESCRIPTIONS: PhysicalDescription[] = [
     id: 'isa_desc',
     prophetId: 'isa',
     name: t('Isa (Jesus)', 'Jésus (Isa)', 'عيسى المسيح عليه السلام'),
-    honorific: t('The Messiah, Word of Allah & Spirit from Him', 'Le Messie, Parole et Esprit d’Allah', 'المسيح كلمة الله وروحه'),
+    honorific: t('The Messiah, Word of Allah & Spirit from Him', 'Le Messie, Parole et Esprit d’Allah', 'المسيح، كلمة الله وروح منه'),
     statureCategory: t(
       'Medium height (marbū‘)',
       'Taille moyenne (marbū‘)',

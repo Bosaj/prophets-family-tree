@@ -60,7 +60,7 @@ const UI = {
     'The steps follow the hadith. The four Sunni schools differ on some details (what is obligatory or recommended, the hands, raising them); the notes give the Maliki practice followed in Morocco. Every authentic way is valid: follow the scholars of your country, and learn from someone who prays.',
     'Les étapes suivent les hadiths. Les quatre écoles sunnites divergent sur certains détails (obligatoire ou recommandé, les mains, leur élévation) ; les notes donnent la pratique malikite suivie au Maroc. Toute manière authentique est valable : suivez les savants de votre pays, et apprenez auprès de quelqu’un qui prie.',
     'الخطوات على ما ورد في الحديث، وتختلف المذاهب الأربعة في بعض التفاصيل (الواجب والمستحب، ووضع اليدين، ورفعهما)، وتذكر الحواشي ما عليه المالكية في المغرب. وكل صفة صحّت مجزئة، فاتبع علماء بلدك وتعلّم ممن يصلي.',
-    'Los pasos siguen los hadices. Las cuatro escuelas sunníes difieren en algunos detalles (lo obligatorio o recomendado, las manos, levantarlas); las notas dan la práctica malikí seguida en Marruecos. Toda forma auténtica es válida: sigue a los sabios de tu país y aprende de alguien que reza.',
+    'Los pasos siguen los hadices. Las cuatro escuelas suníes difieren en algunos detalles (lo obligatorio o recomendado, las manos, levantarlas); las notas dan la práctica malikí seguida en Marruecos. Toda forma auténtica es válida: sigue a los sabios de tu país y aprende de alguien que reza.',
   ),
   posture: t('Position', 'Position', 'الهيئة', 'Postura'),
   oneRakah: t('One rak‘ah, from the takbir to the salam', 'Une rak‘a, du takbir au salam', 'ركعة واحدة من التكبير إلى التسليم', 'Una rak‘a, del takbir al salam'),

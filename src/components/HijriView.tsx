@@ -4,6 +4,7 @@ import { useI18n } from '../i18n'
 import type { L4, Lang } from '../data/types'
 import { EID_STEPS, HIJRI_INTRO, KAHF, MONTHS, OCCASIONS, OTHER_COUNTRIES, SACRED_MONTHS_QUOTE, SACRED_NOTE } from '../data/hijri'
 import { diyanetDate, hijri, moroccoDate, nextOccurrence, solarToLunar, type HDate, type MoroccoStatus } from '../lib/hijri'
+import { arabicCount } from '../lib/arabicCount'
 import { dayTimes, PLACES } from '../lib/prayerTimes'
 import { usePlace } from '../lib/place'
 import { DuaCard } from './DuasView'
@@ -66,7 +67,7 @@ const UI = {
     'Fechas según Umm al-Qura. Ramadán, los Eid y ‘Arafa empiezan con el anuncio de cada país y pueden diferir un día.',
   ),
   today: t('Today', 'Aujourd’hui', 'اليوم', 'Hoy'),
-  inDays: t('in {n} days', 'dans {n} jours', 'بعد {n} يومًا', 'en {n} días'),
+  inDays: t('in {n} days', 'dans {n} jours', 'بعد {n}', 'en {n} días'),
   tomorrow: t('tomorrow', 'demain', 'غدًا', 'mañana'),
   eids: t('The two Eids', 'Les deux Aïds', 'العيدان', 'Los dos Eid'),
   kahfCalc: t('Solar years', 'Années solaires', 'سنوات شمسية', 'Años solares'),
@@ -325,7 +326,7 @@ export function HijriView() {
                 </div>
               </div>
               <span className="shrink-0 self-start rounded-full bg-gold/15 px-3 py-1 text-sm font-semibold text-gold sm:self-center">
-                {next!.days === 0 ? pick(UI.today) : next!.days === 1 ? pick(UI.tomorrow) : pick(UI.inDays).replace('{n}', String(next!.days))}
+                {next!.days === 0 ? pick(UI.today) : next!.days === 1 ? pick(UI.tomorrow) : pick(UI.inDays).replace('{n}', lang === 'ar' ? arabicCount(next!.days, { one: 'يوم', two: 'يومين', few: 'أيام', many: 'يومًا', other: 'يوم' }) : String(next!.days))}
               </span>
             </li>
           ))}

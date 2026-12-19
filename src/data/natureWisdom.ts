@@ -14,7 +14,7 @@ export const WHY_MENTIONED: Record<string, Wisdom> = {
   hudhud: {
     text: t(
       'A small bird brought a great king news of a people who worshipped the sun instead of Allah. Sulayman did not dismiss it, nor accept it blindly: “We will see whether you have told the truth or are a liar.” Truth can come from the humblest messenger, and news must be checked.',
-      'Un petit oiseau apporta à un grand roi la nouvelle d’un peuple qui adorait le soleil au lieu d’Allah. Sulayman ne l’écarta pas et ne l’accepta pas aveuglément : « Nous allons voir si tu dis la vérité ou si tu es menteur. » La vérité peut venir du plus humble messager, et une nouvelle doit être vérifiée.',
+      'Un petit oiseau apporta à un grand roi la nouvelle d’un peuple qui adorait le soleil au lieu d’Allah. Soulayman ne l’écarta pas et ne l’accepta pas aveuglément : « Nous allons voir si tu dis la vérité ou si tu es menteur. » La vérité peut venir du plus humble messager, et une nouvelle doit être vérifiée.',
       'جاء طائر صغير ملكًا عظيمًا بخبر قوم يسجدون للشمس من دون الله، فلم يردّه سليمان ولم يقبله دون تثبت: «سننظر أصدقت أم كنت من الكاذبين». فالحق قد يأتي على لسان أضعف الخلق، والخبر يُتثبّت منه.',
       'Un pequeño pájaro trajo a un gran rey la noticia de un pueblo que adoraba al sol en lugar de Allah. Sulayman no la descartó ni la aceptó a ciegas: «Veremos si dices la verdad o mientes». La verdad puede venir del mensajero más humilde, y las noticias deben comprobarse.',
     ),
@@ -24,8 +24,8 @@ export const WHY_MENTIONED: Record<string, Wisdom> = {
   namlah: {
     text: t(
       'One ant warned her whole colony so that Sulayman’s army would not crush them unaware. The prophet-king smiled and thanked Allah for His favour. A whole surah carries her name: care for one’s community, and gratitude that power does not make deaf. In the Sunnah, a prophet who burned an ant colony after one ant stung him was reproached: “Why not just the one ant?”',
-      'Une fourmi avertit toute sa colonie pour que l’armée de Sulayman ne l’écrase pas sans le savoir. Le roi-prophète sourit et remercia Allah de Son bienfait. Une sourate entière porte son nom : souci des siens, et gratitude que le pouvoir ne rend pas sourde. Dans la Sunna, un prophète qui brûla une fourmilière après la piqûre d’une seule fourmi fut repris : « Pourquoi pas seulement cette fourmi ? »',
-      'نبّهت نملة قومها لئلا يحطمهم جيش سليمان وهم لا يشعرون، فتبسم ضاحكًا وشكر نعمة ربه، وسُمّيت بها سورة كاملة: رعاية الجماعة، وشكرٌ لا تُصمّه القوة. وفي السنة عوتب نبي أحرق قرية نمل لأن نملة قرصته: «فهلّا نملة واحدة».',
+      'Une fourmi avertit toute sa colonie pour que l’armée de Soulayman ne l’écrase pas sans le savoir. Le roi-prophète sourit et remercia Allah de Son bienfait. Une sourate entière porte son nom : souci des siens, et gratitude que le pouvoir ne rend pas sourde. Dans la Sunna, un prophète qui brûla une fourmilière après la piqûre d’une seule fourmi fut repris : « Pourquoi pas seulement cette fourmi ? »',
+      'نبّهت نملة قومها لئلا يحطمهم جيش سليمان وهم لا يشعرون، فتبسم ضاحكًا وشكر نعمة ربه، وسُمّيت بها سورة كاملة: درس في رعاية الجماعة، وفي الشكر عند القوة. وفي السنة عوتب نبي أحرق قرية نمل لأن نملة قرصته: «فهلّا نملة واحدة».',
       'Una hormiga avisó a toda su colonia para que el ejército de Sulayman no la aplastara sin darse cuenta. El rey profeta sonrió y agradeció a Allah Su favor. Una sura entera lleva su nombre: cuidado de los suyos y gratitud que el poder no ensordece. En la Sunna, un profeta que quemó un hormiguero tras la picadura de una sola hormiga fue reprendido: «¿Por qué no solo esa hormiga?».',
     ),
     l: 'quran',
@@ -74,7 +74,7 @@ export const WHY_MENTIONED: Record<string, Wisdom> = {
   fil: {
     text: t(
       'An army with an elephant marched to destroy the Ka‘bah, and Allah turned its plan into ruin with flocks of birds. Allah protects His House, and the mightiest force is nothing against Him. Years later, when the Prophet’s ﷺ camel knelt at al-Hudaybiyah, he said she was held back by “the One who held back the elephant”.',
-      'Une armée accompagnée d’un éléphant marcha pour détruire la Ka‘ba, et Allah fit échouer son plan par des nuées d’oiseaux. Allah protège Sa Maison, et la plus grande force n’est rien face à Lui. Des années plus tard, quand la chamelle du Prophète ﷺ s’agenouilla à al-Hudaybiya, il dit qu’elle était retenue par « Celui qui a retenu l’éléphant ».',
+      'Une armée accompagnée d’un éléphant marcha pour détruire la Ka‘ba, et Allah fit échouer son plan par des nuées d’oiseaux. Allah protège Sa Maison, et la plus grande force n’est rien face à Lui. Des années plus tard, quand la chamelle du Prophète ﷺ s’agenouilla à al-Houdaybiya, il dit qu’elle était retenue par « Celui qui a retenu l’éléphant ».',
       'سار جيش معه فيل لهدم الكعبة، فجعل الله كيدهم في تضليل بطير أبابيل؛ فالله حافظ بيته، ولا تغني القوة شيئًا أمامه. ولما بركت ناقة النبي ﷺ بالحديبية قال: «حبسها حابس الفيل».',
       'Un ejército con un elefante marchó para destruir la Kaaba, y Allah desbarató su plan con bandadas de pájaros. Allah protege Su Casa, y la mayor fuerza no es nada ante Él. Años después, cuando la camella del Profeta ﷺ se arrodilló en al-Hudaybiya, dijo que la retenía «Quien retuvo al elefante».',
     ),
@@ -144,7 +144,7 @@ export const WHY_MENTIONED: Record<string, Wisdom> = {
   buraq: {
     text: t(
       'The Buraq is the mount of the Night Journey: a white animal, its stride reaching as far as its sight. The Qur’an tells of the journey from the Sacred Mosque to al-Aqsa; the hadith describes the mount. It shows the honour given to the Prophet ﷺ and that the journey was real.',
-      'Le Buraq est la monture du Voyage nocturne : un animal blanc dont le pas atteint aussi loin que porte son regard. Le Coran relate le voyage de la Mosquée sacrée à al-Aqsa ; le hadith décrit la monture. Il montre l’honneur fait au Prophète ﷺ et la réalité du voyage.',
+      'Le Bouraq est la monture du Voyage nocturne : un animal blanc dont le pas atteint aussi loin que porte son regard. Le Coran relate le voyage de la Mosquée sacrée à al-Aqsa ; le hadith décrit la monture. Il montre l’honneur fait au Prophète ﷺ et la réalité du voyage.',
       'البراق دابة الإسراء، أبيض، يضع حافره عند منتهى طرفه. ذكر القرآن الإسراء من المسجد الحرام إلى المسجد الأقصى، ووصفت السنة الدابة، وفي ذلك تكريم للنبي ﷺ وبيان أن الرحلة حقيقة.',
       'El Buraq es la montura del Viaje nocturno: un animal blanco cuyo paso llega tan lejos como su vista. El Corán relata el viaje de la Mezquita Sagrada a al-Aqsa; el hadiz describe la montura. Muestra el honor dado al Profeta ﷺ y que el viaje fue real.',
     ),
@@ -236,7 +236,7 @@ export const WHY_MENTIONED: Record<string, Wisdom> = {
     text: t(
       'The fly is the Qur’an’s measure of power: all false gods together could not create one, nor recover what it takes from them (22:73). Something that small shows the gap between the Creator and anything worshipped besides Him.',
       'La mouche est la mesure coranique de la puissance : tous les faux dieux réunis ne pourraient en créer une, ni reprendre ce qu’elle leur enlève (22:73). Une chose si petite montre l’écart entre le Créateur et tout ce qu’on adore en dehors de Lui.',
-      'الذباب مقياس القرآن للقدرة: لو اجتمعت الآلهة الباطلة لم تخلقه ولم تستنقذ ما يسلبها (22:73)، فهذا المخلوق الصغير يبين الفرق بين الخالق وما يُعبد من دونه.',
+      'الذباب مثلٌ ضربه القرآن للعجز عن الخلق: لو اجتمعت الآلهة الباطلة لم تخلقه ولم تستنقذ ما يسلبها (22:73)، فهذا المخلوق الصغير يبين الفرق بين الخالق وما يُعبد من دونه.',
       'La mosca es la medida coránica del poder: todos los falsos dioses juntos no podrían crear una, ni recuperar lo que les quita (22:73). Algo tan pequeño muestra la distancia entre el Creador y todo lo que se adora fuera de Él.',
     ),
     l: 'quran',
@@ -255,7 +255,7 @@ export const WHY_MENTIONED: Record<string, Wisdom> = {
   ghanam: {
     text: t(
       'Every prophet herded sheep (Bukhari 2262): guiding a flock teaches patience, gentleness and responsibility for the weak, the qualities of one who guides people. In the case of the flock that ate a field, Allah gave Sulayman understanding (21:79).',
-      'Tous les prophètes ont gardé des moutons (Bukhari 2262) : guider un troupeau forme à la patience, à la douceur et à la responsabilité envers les faibles, qualités de celui qui guide les hommes. Dans l’affaire du troupeau qui mangea un champ, Allah donna la compréhension à Sulayman (21:79).',
+      'Tous les prophètes ont gardé des moutons (Bukhari 2262) : guider un troupeau forme à la patience, à la douceur et à la responsabilité envers les faibles, qualités de celui qui guide les hommes. Dans l’affaire du troupeau qui mangea un champ, Allah donna la compréhension à Soulayman (21:79).',
       'ما من نبي إلا رعى الغنم (البخاري 2262)، فرعيها يربي الصبر والرفق والمسؤولية عن الضعيف، وهي صفات من يقود الناس، وفي قضية الغنم التي نفشت في الحرث فهّمها الله سليمان (21:79).',
       'Todos los profetas pastorearon ovejas (Bujari 2262): guiar un rebaño enseña paciencia, dulzura y responsabilidad por el débil, cualidades de quien guía a la gente. En el caso del rebaño que se comió un campo, Allah dio a Sulayman la comprensión (21:79).',
     ),
@@ -286,7 +286,7 @@ export const WHY_MENTIONED: Record<string, Wisdom> = {
     text: t(
       'The mustard seed is the Qur’an’s unit for the smallest deed: hidden in a rock, the heavens or the earth, Allah will bring it out (31:16), and it will be weighed on the Day of Judgement (21:47). No good deed is too small to do, and no sin too small to avoid.',
       'La graine de moutarde est l’unité coranique de la plus petite action : cachée dans un rocher, les cieux ou la terre, Allah la fera venir (31:16), et elle sera pesée au Jour du Jugement (21:47). Aucune bonne action n’est trop petite pour être faite, aucun péché trop petit pour être évité.',
-      'حبة الخردل وحدة القرآن لأصغر عمل، يأتي بها الله ولو في صخرة أو في السماوات أو في الأرض (31:16)، وتوزن يوم القيامة (21:47)، فلا يُحقر خير ولا يُستهان بذنب.',
+      'حبة الخردل مثل القرآن لأصغر عمل، يأتي بها الله ولو في صخرة أو في السماوات أو في الأرض (31:16)، وتوزن يوم القيامة (21:47)، فلا يُحقر خير ولا يُستهان بذنب.',
       'El grano de mostaza es la unidad coránica de la obra más pequeña: oculta en una roca, los cielos o la tierra, Allah la traerá (31:16), y se pesará en el Día del Juicio (21:47). Ninguna buena obra es demasiado pequeña, ningún pecado demasiado pequeño para evitarlo.',
     ),
     l: 'quran',

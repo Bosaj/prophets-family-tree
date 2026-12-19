@@ -4,7 +4,7 @@
 
 **Live Demo (GitHub Pages):** [https://bosaj.github.io/prophets-family-tree/](https://bosaj.github.io/prophets-family-tree/)  
 **Mirror (Vercel):** [https://shajara-prophets.vercel.app](https://shajara-prophets.vercel.app)  
-**Status:** v2.17.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
+**Status:** v2.18.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
 
 [![CI](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml/badge.svg)](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml)
 [![Pages](https://github.com/Bosaj/prophets-family-tree/actions/workflows/deploy.yml/badge.svg)](https://bosaj.github.io/prophets-family-tree/)
@@ -30,6 +30,7 @@
 - **What is Islam? (`/islam`)** — for readers who are not Muslim: one God, the prophets, the five pillars (what and why), the six articles of faith, and common questions, each with its verses.
 - **The Hijri calendar (`/hijri`)** — today's Hijri date live for your city (the day changes at Maghrib), in Saudi Arabia (Umm al-Qura), Morocco (from the Ministry of Habous announcements) and Turkey (Diyanet); who decides the month elsewhere; the twelve months and the Sunnah of each; the two Eids with a countdown; and the 300 / 309 years of the Cave (18:25).
 - **Peoples and nations (`/peoples`)** — the 20 peoples the Qur’an and the authentic hadith speak of: who was sent to them, where they lived, what they worshipped, what they did, how it ended and their link with Islam. What historians and archaeologists say is kept in its own block, with its source. 16 of them are drawn on the map as approximate areas (`/map?people=all`).
+- **Peoples of today and Islam (`/peoples/today`)** — 21 peoples, from the Arabs to the Hui of China: what they believed before, how Islam reached them, who kept another faith and what remains today. It opens on what the Qur’an asks (no compulsion, justice, a message for all), names trade, teachers, conquest, taxes, captivity and force as historians do, and links every statement to its source. One place and one date for each on the map (`/map?spread=all`), never a border.
 - **The beginning and the end (`/hour`)** — the beginning of creation, the signs of the Hour (each marked as past, seen today, or still to come, as the scholars read them), the ten great signs, and the end of the world and what follows. Every Arabic hadith is copied from its source and checked; where scholars differ, the page says so.
 - **Dual Timeline (`/timeline`)** — the chronological sequence of the Prophets anchored on Qur'anic synchronisms with toggles for Hijri (BH / AH) and historical BCE/CE epochs.
 - **Interactive Relational Highlighting** — bidirectional focus between canvas relationship lines and the floating legend (parent, descendant, sacred marriage, sibling, cousin, legal guardianship).

@@ -201,9 +201,12 @@ export function Home() {
               </div>
               <p className="mt-4 max-w-3xl text-sm leading-relaxed text-ink-2">{t('peoplesLead')}</p>
             </div>
-            <div className="mt-6">
+            <div className="mt-6 flex flex-wrap gap-3">
               <A href="/peoples" className="btn btn-ghost text-sm">
                 {t('navPeoples')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
+              </A>
+              <A href="/peoples/today" className="btn btn-ghost text-sm">
+                {t('peoplesTodayTitle')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
               </A>
             </div>
           </div>

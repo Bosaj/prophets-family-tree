@@ -52,7 +52,7 @@ export interface ScientificFact {
 export const SCIENCE_CATEGORIES: { id: ScienceCategory | 'all'; label: L3; icon: string }[] = [
   { id: 'all', label: t('All Scientific Facts', 'Tous les Faits Scientifiques', 'جميع الحقائق العلمية'), icon: '🌌' },
   { id: 'cosmology', label: t('Cosmology & Space', 'Cosmologie et Espace', 'الكون والفلك'), icon: '🔭' },
-  { id: 'embryology', label: t('Embryology & Human Genesis', 'Embryologie et Genèse Humaine', 'تخليق الأجنة'), icon: '🧬' },
+  { id: 'embryology', label: t('Embryology & Human Genesis', 'Embryologie et Genèse Humaine', 'علم الأجنة'), icon: '🧬' },
   { id: 'oceanography', label: t('Oceanography & Seas', 'Océanographie et Mers', 'علوم البحار والمحيطات'), icon: '🌊' },
   { id: 'geology', label: t('Geology & Mountains', 'Géologie et Montagnes', 'الجيولوجيا وتضاريس الأرض'), icon: '⛰️' },
   { id: 'physics_atmosphere', label: t('Atmosphere & Iron', 'Atmosphère et Métaux', 'الغلاف الجوي والمعادن'), icon: '⚡' },
@@ -65,7 +65,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
   {
     id: 'expanding_universe',
     category: 'cosmology',
-    title: t('The Expanding Universe', 'L’Univers en Expansion', 'اتساع السماء والكون المستمر'),
+    title: t('The Expanding Universe', 'L’Univers en Expansion', 'اتساع السماء وتمدد الكون'),
     subtitle: t(
       'Commentators read “We are its expander” (51:47) alongside the expansion of space measured by modern astrophysics.',
       'Les commentateurs lisent « Nous l’étendons » (51:47) à la lumière de l’expansion de l’espace mesurée par l’astrophysique moderne.',
@@ -82,17 +82,17 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     historicalContext: t(
       'Until the early 20th century, universal static equilibrium was the undisputed scientific orthodoxy. Isaac Newton and even Albert Einstein initially believed the cosmos was fixed, static, and immutable, prompting Einstein to introduce the "Cosmological Constant" (which he later called his greatest blunder) to prevent his equations from predicting cosmic expansion.',
       'Jusqu’au début du XXe siècle, le consensus scientifique professait un univers statique et éternel. Newton et même Einstein croyaient en un cosmos immuable, poussant ce dernier à inventer sa « constante cosmologique » pour masquer l’expansion.',
-      'ساد الاعتقاد في الحضارات القديمة وحتى مطلع القرن العشرين بأن الكون ثابت ساكن أزلي لا يتغير، لدرجة أن ألبرت أينشتاين أضاف "الثابت الكوني" في نسبيته العامة ليمنع معادلاته من التنبؤ بتمدد الكون، قبل أن يعترف لاحقاً بأنه أكبر خطأ في مسيرته.'
+      'ساد الاعتقاد في الحضارات القديمة وحتى مطلع القرن العشرين بأن الكون ثابت ساكن أزلي لا يتغير، حتى إن ألبرت أينشتاين أضاف «الثابت الكوني» في نسبيته العامة ليمنع معادلاته من التنبؤ بتمدد الكون، قبل أن يعترف لاحقًا بأنه أكبر خطأ في مسيرته.'
     ),
     modernDiscovery: t(
       'In 1929, Edwin Hubble observed galactic redshift through the 100-inch Hooker telescope at Mount Wilson, demonstrating that galaxies are receding from one another at speeds proportional to their distance. In 1998, high-z supernova search teams discovered that cosmic expansion is not only continuous, but accelerating under dark energy, awarded the 2011 Nobel Prize in Physics.',
       'En 1929, Edwin Hubble observa le décalage vers le rouge des galaxies lointaines, prouvant qu’elles s’éloignent à des vitesses proportionnelles à leur distance. En 1998, la découverte de l’accélération de cette expansion valut le prix Nobel de Physique 2011.',
-      'في عام 1929، اكتشف عالم الفلك إدوين هابل عبر تلسكوب مرصد ماونت ويلسون الانزياح نحو الأحمر للضوء الصادر عن المجرات، مبرهناً أن الكون في حالة اتساع وتمدد دائم، وأكدت أبحاث المستعرات العظمى سنة 1998 تسارع هذا التمدد وحازت جائزة نوبل للفيزياء عام 2011.'
+      'في عام 1929، اكتشف عالم الفلك إدوين هابل بتلسكوب مرصد ماونت ويلسون الانزياح نحو الأحمر للضوء الصادر عن المجرات، مبرهنًا أن الكون في حالة اتساع وتمدد دائم، وأكدت أبحاث المستعرات العظمى سنة 1998 تسارع هذا التمدد وحازت جائزة نوبل للفيزياء عام 2011.'
     ),
     scientificConsensus: t(
       'Space-time metric expansion is the bedrock of the standard Lambda-CDM cosmological model confirmed by COBE, WMAP, and Planck satellite data.',
       'L’expansion métrique de l’espace est le fondement du modèle cosmologique standard validé par Planck et WMAP.',
-      'حقيقة علمية يقينية مؤكدة ببيانات أقمار بلانك وWMAP وخرائط إشعاع الخلفية الكونية الميكروي.'
+      'حقيقة علمية تؤكدها بيانات المسبارين بلانك وWMAP وخرائط إشعاع الخلفية الكونية الميكروي.'
     ),
     papers: [
       {
@@ -158,7 +158,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     modernDiscovery: t(
       'Modern embryology describes the Carnegie stages: the zygote and blastocyst; around days 15–24, implantation and an embryo some compare to a leech (‘alaqah); around days 24–32, the somites, some compare to tooth marks (mudghah); around week 7, cartilage and bone begin to form; in week 8, the muscles. These matches are modern authors’ readings and are debated.',
       'L’embryologie moderne décrit les stades de Carnegie : le zygote et le blastocyste ; vers les jours 15–24, l’implantation et un embryon que certains comparent à une sangsue (‘alaqa) ; vers les jours 24–32, les somites, que certains comparent à des marques de dents (mudgha) ; vers la 7e semaine, le cartilage et l’os ; à la 8e, les muscles. Ces rapprochements sont des lectures d’auteurs modernes et sont débattus.',
-      'يصف علم الأجنة الحديث مراحل كارنيغي: اللاقحة والكيسة الأريمية، ثم نحو الأيام ١٥–٢٤ الانغراس وجنينًا يشبّهه بعضهم بالعلقة، ثم نحو الأيام ٢٤–٣٢ الكتل البدنية التي يشبّهها بعضهم بآثار الأسنان في المضغة، ثم نحو الأسبوع السابع تكوّن الغضروف والعظم، وفي الثامن العضلات. وهذه المقابلات قراءات لمؤلفين معاصرين وفيها خلاف.'
+      'يصف علم الأجنة الحديث مراحل كارنيغي: اللاقحة والكيسة الأريمية، ثم نحو الأيام 15–24 الانغراس وجنينًا يشبّهه بعضهم بالعلقة، ثم نحو الأيام 24–32 الكتل البدنية التي يشبّهها بعضهم بآثار الأسنان في المضغة، ثم نحو الأسبوع السابع تكوّن الغضروف والعظم، وفي الثامن العضلات. وهذه المقابلات قراءات لمؤلفين معاصرين وفيها خلاف.'
     ),
     scientificConsensus: t(
       'Reviewed by Professor Keith L. Moore (anatomist, University of Toronto), who said the modern terms match the Qur’anic sequence; other scholars dispute this reading.',
@@ -213,12 +213,12 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     historicalContext: t(
       'Until submersibles and bathyscaphes reached deep ocean trenches in the 20th century, humans believed the sea was uniformly lit near the top and simply uniform water below. The concept that deep oceans harbor massive subsurface waves (internal waves hundreds of meters tall) breaking between stratified density layers was completely unknown in antiquity.',
       'Jusqu’à l’avènement des bathyscaphes au XXe siècle, nul ne soupçonnait l’existence de vagues internes géantes enfouies sous la surface, ni l’extinction totale des photons dès 200–1000 m.',
-      'لم يكن باستطاعة إنسان الغوص إلى أعماق تزيد عن 20-30 متراً دون معدات، وكان يُظن أن أمواج البحر سطحية فقط. ولم تُكتشف الأمواج الداخلية الضخمة التي تتحرك في باطن البحر اللجي على الحد الفاصل بين طبقات الكثافة المختلفة إلا بأجهزة قياس المحيطات الحديثة.'
+      'لم يكن باستطاعة إنسان الغوص إلى أعماق تزيد على 20-30 مترًا دون معدات، وكان يُظن أن أمواج البحر سطحية فقط. ولم تُكتشف الأمواج الداخلية الضخمة التي تتحرك في باطن البحر اللجي على الحد الفاصل بين طبقات الكثافة المختلفة إلا بأجهزة قياس المحيطات الحديثة.'
     ),
     modernDiscovery: t(
       'Oceanographers discovered "Internal Waves" at the pycnocline/thermocline boundary between water masses of different densities. These submarine waves can reach amplitudes over 100 meters, concealed beneath calm surface waves ("waves upon waves"). Simultaneously, optical oceanography confirmed that seawater absorbs solar spectrum wavelengths sequentially: red is absorbed within 10 m, yellow in 50 m, green in 100 m, blue in 200 m, leaving absolute pitch-black aphotic darkness below 1,000 m ("darknesses upon darknesses").',
       'L’océanographie a mis en évidence les « ondes internes » à l’interface pycnocline, hautes de dizaines de mètres sous les vagues de surface. De plus, l’absorption spectrale sélective éteint les couleurs jusqu’à l’obscurité totale sous 200 m.',
-      'كشفت أبحاث علم المحيطات الفيزيائي عن ظاهرة الأمواج الداخلية (Internal Waves) التي تنشأ في أعماق البحار على السطح الفاصل بين طبقتين مائيتين مختلفتي الكثافة، ويعلوها موج السطح وتحتها ظلام دامس ناتج عن الامتصاص التدريجي لأطياف الضوء السبعة حتى ينعدم الضوء كلياً في المنطقة العميقة.'
+      'كشفت أبحاث علم المحيطات الفيزيائي عن ظاهرة الأمواج الداخلية (Internal Waves) التي تنشأ في أعماق البحار على السطح الفاصل بين طبقتين مائيتين مختلفتي الكثافة، ويعلوها موج السطح وتحتها ظلام دامس ناتج عن الامتصاص التدريجي لأطياف الضوء السبعة حتى ينعدم الضوء كليًا في المنطقة العميقة.'
     ),
     scientificConsensus: t(
       'Universally recognized in physical oceanography. Documented extensively by satellite radar altimetry and oceanographic deep mooring arrays.',
@@ -235,7 +235,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
         keyFinding: t(
           'Documented massive internal oceanic waves exceeding 200 m height propagating beneath the sea surface.',
           'Observation d’ondes océaniques internes géantes de plus de 200 m de haut sous la surface.',
-          'توثيق وجود أمواج محيطية عملاقة في باطن البحر يتجاوز ارتفاعها 200 متر تتحرك تحت سطح الماء.'
+          'توثيق وجود أمواج محيطية عملاقة في باطن البحر يتجاوز ارتفاعها 200 متر وتتحرك تحت سطح الماء.'
         ),
       },
       {
@@ -273,7 +273,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     historicalContext: t(
       'To the naked eye, adjacent marine bodies appear to merge immediately into a uniform liquid. Ancient sailors had no knowledge that surface tension, salinity gradients, and density variations create an invisible physical dynamic boundary (pycnocline/halocline) preventing wholesale rapid homogenization.',
       'À l’œil nu, les masses d’eau adjacentes semblent se confondre instantanément. L’existence d’un plan d’eau frontal préservant salinité et faune distinctes était inconnu des marins antiques.',
-      'كان الإنسان يرى المياه تلتقي فيظن أنها تختلط مباشرة وتتمازج تماماً. ولم يكن لأحد دراية بأن الفروق في الكثافة والملوحة والحرارة تنشئ حواجز هيدروديناميكية ملموسة تسمى الجبهات المائية (Oceanic Fronts).'
+      'كان الإنسان يرى المياه تلتقي فيظن أنها تختلط مباشرة وتتمازج تمامًا. ولم يكن لأحد دراية بأن الفروق في الكثافة والملوحة والحرارة تنشئ حواجز هيدروديناميكية ملموسة تسمى الجبهات المائية (Oceanic Fronts).'
     ),
     modernDiscovery: t(
       'Physical oceanographers in the Strait of Gibraltar and major estuaries demonstrated that the Atlantic and Mediterranean waters maintain distinct temperature, salinity, and biological profiles for hundreds of nautical miles. Similarly, estuaries feature a "pycnocline zone" with a distinct circulation cell called "halocline barrier" (the Qur\'an\'s "barzakh and hijran mahjura") where fresh river water flows seaward over the denser saltwater wedge without immediate mixing.',
@@ -316,11 +316,11 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
   {
     id: 'mountain_roots',
     category: 'geology',
-    title: t('Mountains as Pegs with Deep Crustal Roots', 'Les Montagnes comme Piquets Enracinés', 'الجبال أوتاداً وجذور القشرة الصخرية'),
+    title: t('Mountains as Pegs with Deep Crustal Roots', 'Les Montagnes comme Piquets Enracinés', 'الجبال أوتادًا وجذور القشرة الصخرية'),
     subtitle: t(
       'The Qur’an calls mountains “pegs” (78:7); geophysics finds that large mountain belts have deep crustal roots (Airy isostasy).',
       'La théorie de l’isostasie démontre que les montagnes possèdent des racines profondes ancrées dans le manteau lithosphérique.',
-      'الجبال كأوتاد الخيمة تمتلك جذوراً عميقة في طبقة الوشاح تصل إلى أضعاف ارتفاعها الظاهر لتثبيت القشرة الأرضية.'
+      'الجبال كأوتاد الخيمة تمتلك جذورًا عميقة في طبقة الوشاح تصل إلى أضعاف ارتفاعها الظاهر لتثبيت القشرة الأرضية.'
     ),
     quranRefs: ['78:6-7', '21:31', '31:10', '16:15'],
     quranVerseText: {
@@ -338,7 +338,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     modernDiscovery: t(
       'Geophysicists found the Mohorovičić discontinuity (Moho). Under plains the crust is about 30–35 km thick; under great ranges (Himalaya, Alps, Rockies) it sinks into a “root” up to 70–80 km deep. As with an iceberg, the visible part is only a fraction, and the deep root balances the mountain by buoyancy (isostasy); some authors link this to “lest it shake with you”.',
       'Les géophysiciens ont découvert la discontinuité de Mohorovičić (Moho). Sous les plaines, la croûte mesure environ 30–35 km ; sous les grandes chaînes (Himalaya, Alpes, Rocheuses), elle s’enfonce en une « racine » jusqu’à 70–80 km. Comme pour un iceberg, la partie visible n’est qu’une fraction, et la racine équilibre la montagne par flottaison (isostasie) ; certains auteurs rapprochent cela de « afin qu’elle ne vacille pas avec vous ».',
-      'اكتشف الجيوفيزيائيون انقطاع موهوروفيتشيتش؛ فسمك القشرة تحت السهول نحو ٣٠–٣٥ كم، وتحت السلاسل العظيمة تغوص «جذور» حتى ٧٠–٨٠ كم، والظاهر منها جزء يسير كجبل الجليد، والجذر يوازن الجبل بالطفو (التوازن الأيزوستاتي)، وربط بعض المؤلفين ذلك بقوله ﴿أَن تَمِيدَ بِكُمْ﴾.'
+      'اكتشف الجيوفيزيائيون انقطاع موهوروفيتشيتش؛ فسمك القشرة تحت السهول نحو 30–35 كم، وتحت السلاسل العظيمة تغوص «جذور» حتى 70–80 كم، والظاهر منها جزء يسير كجبل الجليد، والجذر يوازن الجبل بالطفو (التوازن الأيزوستاتي)، وربط بعض المؤلفين ذلك بقوله ﴿أَن تَمِيدَ بِكُمْ﴾.'
     ),
     scientificConsensus: t(
       'Airy-Heiskanen isostasy is universally taught in all university geophysics and plate tectonics curricula.',
@@ -367,7 +367,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
         keyFinding: t(
           'Seismic images mapped the Indian continental plate dipping deep beneath Tibet as an immense crustal peg.',
           'Images sismiques démontrant l’enfoncement profond de la plaque indienne sous le Tibet comme un piquet colossal.',
-          'تصوير سيزمي ثلاثي الأبعاد يُثبت غوص صفيحة الهند تحت التبت كوتد ضخم يرسخ السلسلة الجبلية.'
+          'تصوير زلزالي ثلاثي الأبعاد يُثبت غوص صفيحة الهند تحت التبت كوتد ضخم يرسخ السلسلة الجبلية.'
         ),
       },
     ],
@@ -393,7 +393,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     historicalContext: t(
       'Ancient metallurgists viewed iron as an indigenous ore originating from native earth sediments, like stone and clay. No human could fathom that the iron inside Earth\'s core and our blood hemoglobin was forged in cosmic thermonuclear furnaces billions of miles outside the solar system.',
       'Les forgerons antiques considéraient le fer comme un minerai terrestre indigène. Personne n’imaginait que le fer de notre sang et du noyau terrestre provenait d’étoiles géantes disparues.',
-      'كان القدماء يظنون أن الحديد معدن أرضي نبت وتكون في طبقات الأرض كالحجارة والصلصال، ولم يخطر ببال بشر أن الحديد لم يُخلق على كوكب الأرض بل أنزل إليها إنزالاً من الفضاء الخارجي.'
+      'كان القدماء يظنون أن الحديد معدن أرضي تكوّن في طبقات الأرض كالحجارة والصلصال، ولم يخطر ببال بشر أن الحديد لم يُخلق على كوكب الأرض بل أنزل إليها إنزالًا من الفضاء الخارجي.'
     ),
     modernDiscovery: t(
       'Nuclear astrophysics shows that planets never reach the temperatures needed to form iron (Fe-56): it forms in massive stars late in their lives and in supernova explosions, which scattered it into the cloud from which the Earth formed. Many commentators read “We sent down” as “We created and gave”; some modern authors link it to this stellar origin.',
@@ -403,7 +403,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     scientificConsensus: t(
       'Stellar nucleosynthesis and cosmic abundance of iron is undisputed in modern astrophysics (Burbidge et al., Hoyle).',
       'La nucléosynthèse stellaire du fer est un pilier incontestable de l’astrophysique contemporaine.',
-      'حقيقة فلكية وفيزيائية معتمدة حائزة على إجماع مجتمع الفيزياء الفلكية العالمي.'
+      'حقيقة فلكية وفيزيائية مجمع عليها بين علماء الفيزياء الفلكية.'
     ),
     papers: [
       {
@@ -453,7 +453,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     historicalContext: t(
       'Ancient physiology (Aristotle and medieval medicine) believed the heart or liver was the universal sensorium of pain. People assumed that burning deeper into internal organs produced more intense pain, unaware that deep 3rd-degree burns destroy cutaneous sensory nerves, rendering burned tissue painless.',
       'Aristote croyait que le cœur était le centre unique des sensations. L’Antiquité ignorait que la destruction des couches épidermiques et dermiques abolit la sensation nociceptive.',
-      'كان الشائع في الطب القديم أن القلب هو مركز الإحساس بالألم، وأن تعمق الحرق في الأحشاء الداخلية يزيد الألم شدة. ولم يكن معلوماً أن الحروق العميقة من الدرجة الثالثة تدمر النهايات العصبية فيفقد المصاب الإحساس بالألم تماماً.'
+      'كان الشائع في الطب القديم أن القلب هو مركز الإحساس بالألم، وأن تعمق الحرق في الأحشاء الداخلية يزيد الألم شدة. ولم يكن معلومًا أن الحروق العميقة من الدرجة الثالثة تدمر النهايات العصبية فيفقد المصاب الإحساس بالألم تمامًا.'
     ),
     modernDiscovery: t(
       'Skin neuroscience shows that many pain receptors (free nerve endings, TRPV1 channels) lie in the epidermis and dermis. Full-thickness burns destroy these endings, so the burned area loses feeling; some authors link this to “We will replace them with other skins so they may taste the punishment”.',
@@ -566,14 +566,14 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     quranVerseText: {
       ar: 'فَمَن يُرِدِ اللَّهُ أَن يَهْدِيَهُ يَشْرَحْ صَدْرَهُ لِلْإِسْلَامِ ۖ وَمَن يُرِدْ أَن يُضِلَّهُ يَجْعَلْ صَدْرَهُ ضَيِّقًا حَرَجًا كَأَنَّمَا يَصَّعَّدُ فِي السَّمَاءِ',
       en: 'So whoever Allah wants to guide - He expands his breast to [contain] Islam; and whoever He wants to misguide - He makes his breast tight and constricted as though he were climbing into the sky.',
-      fr: 'Et puis, quiconque Allah veut guider, Il lui ouvre la poitrine à l’Islam. Et quiconque Il veut égarer, Il rend sa poitrine étroite et gênée, comme s’il s’efforçait de monter vers le ciel.',
+      fr: 'Et puis, quiconque Allah veut guider, Il lui ouvre la poitrine à l’islam. Et quiconque Il veut égarer, Il rend sa poitrine étroite et gênée, comme s’il s’efforçait de monter vers le ciel.',
       surahName: t('Al-An\'am (The Cattle)', 'Al-An\'am (Les Bestiaux)', 'الأنعام'),
       ayah: '6:125',
     },
     historicalContext: t(
       'In the 7th-century Arabian desert, mountains reached at most 2,000–3,000 meters, where acute hypobaric hypoxia does not induce suffocating chest constriction. Ancient beliefs assumed the sky was pure, divine ether where breathing would be effortless. No human had ever ascended into the stratosphere in aircraft or balloons to experience barometric pressure drop.',
       'Dans l’Antiquité, on imaginait l’éther céleste pur et vivifiant. Personne n’avait expérimenté la chute barométrique au-delà de 3000–8000 m causant l’hypoxie et la dyspnée sévère.',
-      'لم يكن الإنسان في عصر الرسالة قادراً على الارتفاع في طبقات الجو، وكان المعتقد السائد أن الهواء في السماء أصفى وأسهل تنفساً. ولم تكن أعراض نقص الضغط الجوي ونقص التأكسج الحاد (Hypoxia) معروفة قبل عصر الطيران والمناطيد.'
+      'لم يكن الإنسان في عصر الرسالة قادرًا على الارتفاع في طبقات الجو، وكان المعتقد السائد أن الهواء في السماء أصفى وأسهل تنفسًا. ولم تكن أعراض نقص الضغط الجوي ونقص التأكسج الحاد (Hypoxia) معروفة قبل عصر الطيران والمناطيد.'
     ),
     modernDiscovery: t(
       'Aviation medicine proved that as altitude increases, atmospheric barometric pressure drops exponentially (from 760 mmHg at sea level down to less than 250 mmHg above 8,000 m). This sudden drop in partial pressure of oxygen ($pO_2$) impairs pulmonary alveolar gas diffusion, inducing hypobaric hypoxia, chest tightness, severe dyspnea, and pulmonary vasoconstriction ("tight and constricted as though he were climbing into the sky").',
@@ -615,7 +615,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
         book: 'Bukhari',
         number: '5688',
         text: t(
-          'Narrated Aisha: The Prophet ﷺ said: "Indeed, in the black seed (Habbah Sawda) there is healing for every disease, except death (as-Saam)."',
+          'Narrated Aisha: The Prophet ﷺ said: "Indeed, in the black seed (Habbah Sawdah) there is healing for every disease, except death (as-Saam)."',
           'Aïcha rapporte que le Prophète ﷺ a dit : « La graine noire est un remède contre tout mal, sauf la mort. »',
           'قَالَتْ عَائِشَةُ رَضِيَ اللَّهُ عَنْهَا: سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ: «إِنَّ فِي الْحَبَّةِ السَّوْدَاءِ شِفَاءً مِنْ كُلِّ دَاءٍ إِلَّا السَّامَ»، قُلْتُ: وَمَا السَّامُ؟ قَالَ: «الْمَوْتُ».'
         ),
@@ -624,7 +624,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     historicalContext: t(
       'In ancient herbal traditions, seeds were used haphazardly without understanding active chemical constituents. Declaring a single botanical seed as having systemic therapeutic properties against virtually every chronic pathology appeared medically hyperbolic until modern molecular pharmacology.',
       'Dans l’Antiquité, les graines étaient utilisées empiriquement. Proclamer qu’une graine unique possède un potentiel curatif universel semblait irrationnel avant l’isolement de ses principes actifs.',
-      'كانت النباتات الطبية في القديم توصف عشوائياً دون فهم لآليات عملها الجزيئية. وكان تصريح النبي ﷺ بأن هذه الحبة الصغيرة فيها شفاء من كل داء مثار دهشة، حتى حلل الطب الحديث مركباتها الكيميائية الحيوية.'
+      'كانت النباتات الطبية في القديم توصف عشوائيًا دون فهم لآليات عملها الجزيئية. وكان إخبار النبي ﷺ بأن هذه الحبة الصغيرة فيها شفاء من كل داء مثار دهشة، حتى حلل الطب الحديث مركباتها الكيميائية الحيوية.'
     ),
     modernDiscovery: t(
       'Pharmacology identified thymoquinone and related compounds (dithymoquinone, thymohydroquinone, nigellidine). Many studies, mostly in the laboratory and in animals, describe antioxidant, anti-inflammatory, antimicrobial and immunomodulating effects; trials in people are still limited. Scholars read the hadith as a great blessing in the seed, not as a replacement for medicine.',
@@ -633,8 +633,8 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     ),
     scientificConsensus: t(
       'Extensively documented in global biomedical and phytotherapy research (indexed in PubMed).',
-      'Validé par des centaines d’essais in vitro, précliniques et cliniques indexés dans PubMed.',
-      'مثبت بآلاف التجارب المخبرية والسريرية المفهرسة في كبرى المجلات الطبية العالمية.'
+      'Largement étudiée en recherche biomédicale et en phytothérapie (articles indexés dans PubMed).',
+      'مدروسة على نطاق واسع في الأبحاث الطبية وأبحاث التداوي بالأعشاب (المفهرسة في PubMed).'
     ),
     papers: [
       {
@@ -695,17 +695,17 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     historicalContext: t(
       'Ancient civilizations considered honey primarily as a luxury sweetener. While applied on wounds empirically in folk remedies, its biochemical mechanisms as a sterile, non-perishable natural medicine capable of killing drug-resistant pathogens were unknown.',
       'Le miel était jadis un édulcorant précieux, employé parfois empiriquement sur les plaies, mais sans compréhension de son action antibactérienne active.',
-      'كان العسل في العصور القديمة يُعرف كغذاء حلو ومُحلٍّ طبيعي، واستخدم في بعض الضمادات دون دراية علمية بخصائصه الكيميائية والمطهرة التي تمنع تعفنه لمئات السنين.'
+      'كان العسل في العصور القديمة يُعرف غذاءً حلوًا ومُحلّيًا طبيعيًا، واستُخدم في بعض الضمادات دون دراية علمية بخصائصه الكيميائية والمطهرة التي تمنع تعفنه لمئات السنين.'
     ),
     modernDiscovery: t(
       'Microbiology describes several antibacterial mechanisms in honey: high sugar and low water content that dry out bacteria; acidity (pH 3.2–4.5); hydrogen peroxide produced by glucose oxidase; the bee peptide defensin-1; and, in some honeys, methylglyoxal and flavonoids. Because it acts on several pathways at once, bacteria find it hard to become resistant.',
       'La microbiologie décrit plusieurs mécanismes antibactériens du miel : sa forte teneur en sucre et sa faible teneur en eau, qui dessèchent les bactéries ; son acidité (pH 3,2–4,5) ; le peroxyde d’hydrogène produit par la glucose oxydase ; la défensine-1 des abeilles ; et, dans certains miels, le méthylglyoxal et les flavonoïdes. Agissant par plusieurs voies à la fois, il est difficile pour les bactéries d’y devenir résistantes.',
-      'تصف الميكروبيولوجيا عدة آليات مضادة للبكتيريا في العسل: تركيز السكر العالي وقلة الماء اللذان يجففان البكتيريا، والحموضة (٣٫٢–٤٫٥)، وبيروكسيد الهيدروجين الناتج عن إنزيم أكسيداز الغلوكوز، وببتيد ديفينسين-١، والميثيل غليوكسال والفلافونويدات في بعض الأنواع. ولأنه يعمل بعدة طرق معًا يصعب على البكتيريا أن تقاومه.'
+      'تصف الميكروبيولوجيا عدة آليات مضادة للبكتيريا في العسل: تركيز السكر العالي وقلة الماء اللذان يجففان البكتيريا، والحموضة (3.2–4.5)، وبيروكسيد الهيدروجين الناتج عن إنزيم أكسيداز الغلوكوز، وببتيد ديفينسين-1، والميثيل غليوكسال والفلافونويدات في بعض الأنواع. ولأنه يعمل بعدة طرق معًا يصعب على البكتيريا أن تقاومه.'
     ),
     scientificConsensus: t(
       'Clinical adoption of medical-grade honey in modern wound dressings and gastroenterology.',
-      'Intégration du miel médical dans les pansements chirurgicaux et le traitement des plaies rebelles.',
-      'معتمد طبياً في بروتوكولات علاج الحروق وقرح الفراش واضطرابات الجهاز الهضمي في كبرى المستشفيات العالمية.'
+      'Le miel de qualité médicale est utilisé dans des pansements modernes pour certaines plaies.',
+      'يُستعمل العسل الطبي في ضمادات حديثة لبعض الجروح.'
     ),
     papers: [
       {
@@ -729,7 +729,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
         keyFinding: t(
           'Clinical trial demonstrating honey accelerates recovery from acute bacterial diarrhea and gastroenteritis.',
           'Essai clinique prouvant que le miel accélère la guérison des gastro-entérites bactériennes aiguës.',
-          'تجربة سريرية تؤكد تسريع العسل لشفاء النزلات المعوية والإسهال البكتيري مصداقاً للحديث النبوي.'
+          'تجربة سريرية تؤكد تسريع العسل لشفاء النزلات المعوية والإسهال البكتيري مصداقًا للحديث النبوي.'
         ),
       },
     ],
@@ -753,13 +753,13 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
       ar: 'إِنَّ اللَّهَ لَا يَسْتَحْيِي أَن يَضْرِبَ مَثَلًا مَّا بَعُوضَةً فَمَا فَوْقَهَا ۚ فَأَمَّا الَّذِينَ آمَنُوا فَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِن رَّبِّهِمْ',
       en: 'Indeed, Allah is not timid to present an example — that of a mosquito or what is above it. And those who have believed know that it is the truth from their Lord.',
       fr: 'Certes, Allah ne se gêne point de citer en exemple n’importe quoi : un moustique ou quoi que ce soit au-dessus. Quant à ceux qui croient, ils savent bien qu’il s’agit de la vérité venant de la part de leur Seigneur.',
-      surahName: t('Al-Baqarah (The Cow)', 'Al-Baqarah (La Vache)', 'البقرة'),
+      surahName: t('Al-Baqarah (The Cow)', 'Al-Baqara (La Vache)', 'البقرة'),
       ayah: '2:26',
     },
     historicalContext: t(
       'When the Qur’an cited small insects (such as the spider in Surah al-Ankabut and the fly in Surah al-Hajj), polytheists mocked, asking why divine revelation would deign to mention such an insignificant, fragile pest. Surah al-Baqarah (2:26) was revealed, stating that size is no barrier to profound divine craftsmanship, challenging mankind to contemplate the mosquito and the living beings that exist upon it.',
       'Lorsque le Coran cita de petites créatures (l’araignée ou la mouche), les contradicteurs ricanèrent en demandant pourquoi l’Écriture divine mentionnerait un insecte si méprisable. Le verset 2:26 proclama que la petitesse recèle des abîmes de perfection créatrice.',
-      'لما ضرب الله المثل بالذباب والعنكبوت في القرآن عجب المشركون وقالوا مستهزئين: «ما يريد الله بذكر هذه الخسائس الحقيرة؟ أيذكر رب السماوات ذبابة أو عنكبوتاً؟» فأنزل الله تعالى ﴿إِنَّ اللَّهَ لَا يَسْتَحْيِي أَن يَضْرِبَ مَثَلًا مَّا بَعُوضَةً فَمَا فَوْقَهَا﴾ مبيناً أن صغر الجرم يخفي في طياته معجزات خلقية تحار فيها عقول البشر.'
+      'لما ضرب الله المثل بالذباب والعنكبوت في القرآن عجب المشركون وقالوا مستهزئين: «ما يريد الله بذكر هذه الأشياء الحقيرة؟ أيذكر رب السماوات ذبابة أو عنكبوتًا؟» فأنزل الله تعالى ﴿إِنَّ اللَّهَ لَا يَسْتَحْيِي أَن يَضْرِبَ مَثَلًا مَّا بَعُوضَةً فَمَا فَوْقَهَا﴾ مبينًا أن صغر الجرم يخفي في طياته معجزات خلقية تحار فيها عقول البشر.'
     ),
     modernDiscovery: t(
       'Electron microscopy and entomology revealed many details of the mosquito: some water mites (such as Arrenurus) live attached to its body and feed on it; its compound eyes have many lenses; its circulation has a dorsal vessel and extra pumps; its proboscis is made of six stylets that cut, hold apart and suck, with saliva that stops clotting; and it senses body heat and CO2.',
@@ -769,7 +769,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
     scientificConsensus: t(
       'Universal biological validation of ectoparasitic mite colonization upon mosquitoes, and biomimetic adoption of mosquito fascicle mechanics in modern painless medical micro-needles.',
       'Confirmation entomologique absolue du parasitisme acarien sur les moustiques et biomimétisme de la trompe du moustique pour les micro-aiguilles médicales indolores.',
-      'إجماع علماء الحشرات والطب على وجود طفيليات تعيش على ظهر البعوضة، واعتماد خرطوم البعوضة كنموذج رائد في تقنية الإبر الطبية الدقيقة غير المؤلمة (Biomimetic microneedles).'
+      'إجماع علماء الحشرات والطب على وجود طفيليات تعيش على ظهر البعوضة، واعتماد خرطوم البعوضة نموذجًا في تقنية الإبر الطبية الدقيقة غير المؤلمة (Biomimetic microneedles).'
     ),
     papers: [
       {
@@ -781,7 +781,7 @@ export const SCIENTIFIC_FACTS: ScientificFact[] = [
         keyFinding: t(
           'Documented specialized Arrenurus water mites attaching and living ectoparasitically upon mosquito bodies ("creatures living on the mosquito").',
           'Démonstration scientifique des acariens aquatiques Arrenurus vivant fixés en parasites sur le corps du moustique.',
-          'توثيق علمي دقيق لحشرة حلم الماء التي تعيش متطفلة فوق ظهر وصدر البعوضة مصداقاً لقوله تعالى ﴿فَمَا فَوْقَهَا﴾.'
+          'توثيق علمي دقيق لحلم الماء الذي يعيش متطفلًا على ظهر البعوضة وصدرها مصداقًا لقوله تعالى ﴿فَمَا فَوْقَهَا﴾.'
         ),
       },
       {

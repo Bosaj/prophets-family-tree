@@ -18,7 +18,7 @@ const PRE_ADAM: Record<string, Fields> = {
     caution: 'Solo su creación de fuego antes del hombre está en el Corán. Los «dos mil años» y los ángeles que los expulsaron vienen de relatos, no del Corán ni de un hadiz auténtico.',
   },
   iblis: {
-    name: 'Iblis (Shaytan)',
+    name: 'Iblís (Shaytan)',
     era: 'Antes y durante la creación de Adán',
     subTitle: 'De los genios; se negó por soberbia a postrarse ante Adán y se convirtió en enemigo declarado de la humanidad',
     nature: 'Creado de fuego sin humo; según los relatos alcanzó un alto rango por su adoración y luego cayó en la soberbia',
