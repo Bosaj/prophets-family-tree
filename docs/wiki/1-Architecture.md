@@ -97,5 +97,5 @@ flowchart TD
 
 **Performance.** Every page is a lazy-loaded chunk; a static splash in `index.html` paints at once and is removed after the first page renders, and the footer waits inside the same `Suspense`, so nothing shifts (CLS 0). The service worker (vite-plugin-pwa, `autoUpdate` with `skipWaiting` and `clientsClaim`) precaches the app, so it works offline; images are cached at runtime. See [[Languages, offline and updates|7-Languages-Offline-Updates]].
 
-**Fonts.** Reem Kufi, Amiri and Sora for the interface; the author's Arabic name in the footer uses Bouazzi Maghribi (Mohamed Gallah, MIT), subset to the letters of the name.
+**Fonts.** Reem Kufi, Amiri and Sora for the interface. Readers can choose another typeface for Arabic: `src/lib/arabicFont.ts` keeps the choice, `src/arabic-fonts.css` holds the typefaces and sets `--font-arabic`, `--font-arabic-read` and `--font-arabic-mushaf` under `html[data-ar-font]`. Never name an Arabic typeface in a component: use `--font-naskh` and the like, or `arabicStack()` for a canvas. The choices are Noto Naskh Arabic, Scheherazade New, Amiri, Cairo and Tajawal (all SIL Open Font License); the author's Arabic name in the footer uses Bouazzi Maghribi (Mohamed Gallah, MIT), subset to the letters of the name.
 

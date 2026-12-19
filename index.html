@@ -25,6 +25,9 @@
         if (l !== 'ar' && l !== 'fr' && l !== 'en' && l !== 'es') { var n = (navigator.language || '').toLowerCase(); l = n.indexOf('fr') === 0 ? 'fr' : n.indexOf('es') === 0 ? 'es' : n.indexOf('en') === 0 ? 'en' : 'ar' }
         document.documentElement.lang = l
         document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr'
+        // the Arabic typeface the reader chose (src/lib/arabicFont.ts)
+        var f = JSON.parse(localStorage.getItem('shajara:ar-font') || 'null')
+        if (/^(naskh|scheherazade|amiri|cairo|tajawal)$/.test(f)) document.documentElement.dataset.arFont = f
       } catch (e) {}
       if (/^\/(prophets-family-tree\/?)?$/.test(location.pathname)) document.getElementById('hero').rel = 'preload'
     </script>
@@ -34,7 +37,7 @@
       .shell { position: fixed; inset: 0; z-index: 100; display: grid; transition: opacity 0.35s ease; place-items: center; overflow: hidden; color: #f4efe4;
         background: radial-gradient(70% 60% at 50% 45%, rgb(64 52 140 / 0.25), transparent 70%), #04050d; }
       .shell img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; }
-      .shell h1 { position: relative; margin: 0; padding: 0 1rem; text-align: center; font-family: 'Reem Kufi Variable', serif; font-weight: 700;
+      .shell h1 { position: relative; margin: 0; padding: 0 1rem; text-align: center; font-family: var(--font-arabic, 'Reem Kufi Variable'), serif; font-weight: 700;
         font-size: clamp(3.6rem, 2rem + 8vw, 8.5rem); line-height: 1.2;
         color: #f1d18e; text-shadow: 0 8px 40px rgb(233 198 123 / 0.25); }
       .shell p { position: absolute; bottom: 12vh; width: 100%; text-align: center; letter-spacing: 0.3em; font: 300 0.9rem/1 system-ui, sans-serif; color: #c3bdd2; text-transform: uppercase; }

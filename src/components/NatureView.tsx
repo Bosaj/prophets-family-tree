@@ -1541,7 +1541,7 @@ export function NatureView() {
           </span>
         </div>
         <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-ink">
-          <span className="ar-name gold-text block mb-1">{t('natureTitle')}</span>
+          <span className="ar-name gold-text block mb-[calc(0.25rem-0.43em)]">{t('natureTitle')}</span>
           <span className="text-base sm:text-xl font-light text-ink-2">{t('natureLead')}</span>
         </h1>
       </div>

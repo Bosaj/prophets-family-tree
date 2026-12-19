@@ -21,6 +21,7 @@ import {
 } from 'lucide-react'
 import { useI18n, tx } from '../i18n'
 import '../data/es/sahaba.es'
+import { arabicStack, useArabicFont } from '../lib/arabicFont'
 import { labelScale, nodeBoxes, placeLabels, textWidth, type LabelRequest } from '../lib/labelLayout'
 import { EdgeLabel } from './EdgeLabel'
 import { SAHABA_STORIES, type StoryPoint } from '../data/sahabaStories'
@@ -648,6 +649,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
     })
   }, [filteredFigures])
 
+  const arabicFont = useArabicFont()
   // Space taken by every node (orb, Arabic name, Latin name, date pill), so relation names never cover them.
   const nodeObstacles = useMemo(
     () =>
@@ -657,12 +659,13 @@ export function SahabaTree({ focus }: { focus?: string }) {
         const r = nodeRadius(fig)
         const big = fig.roleCategory === 'prophet'
         const date = formatDeathDate(fig.lifeDates.death, lang)
-        const rows = [{ y: r + 20, size: big ? 20 : 15, w: textWidth(fig.name.ar, `700 ${big ? 20 : 15}px "Reem Kufi Variable", serif`) }]
+        const rows = [{ y: r + 20, size: big ? 20 : 15, w: textWidth(fig.name.ar, `700 ${big ? 20 : 15}px ${arabicStack()}, serif`) }]
         if (lang !== 'ar') rows.push({ y: r + 35, size: 10.5, w: textWidth(pick(fig.name), '500 10.5px "Sora Variable", sans-serif') })
         if (date) rows.push({ y: r + (lang !== 'ar' ? 48 : 34) + 7.5, size: 15, w: Math.max(68, date.length * 6.5 + 16) })
         return nodeBoxes(c.x, c.y, r, rows)
       }),
-    [lang, pick],
+    // arabicStack reads the typeface
+    [lang, pick, arabicFont],
   )
 
   const labelK = labelScale(view.k)
@@ -703,7 +706,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
                 {tx(lang, 'Tree of Companions, Caliphs, Hadith Masters & Living Prophetic Dynasties', 'Arbre des Compagnons, des califes, des maîtres du hadith et des dynasties prophétiques actuelles', 'شجرة الصحابة والخلافة وحفظة الحديث والسلالات النبوية إلى اليوم', 'Árbol de los Compañeros, los califas, los maestros del hadiz y las dinastías proféticas actuales')}
               </span>
             </div>
-            <h1 className="ar-name text-3xl sm:text-5xl font-extrabold tracking-tight text-ink mb-3 gold-text">
+            <h1 className="ar-name text-3xl sm:text-5xl font-extrabold tracking-tight text-ink mb-[calc(0.75rem-0.43em)] gold-text">
               {tx(lang, 'Tree of Sahaba, Caliphs, Hadith Masters & Prophetic Lineage to Present', 'Arbre des Sahaba, Califes, Maîtres du Hadith & Descendance Prophétique', 'شجرة الصحابة والخلفاء وأئمة الحديث وسلالات النبي ﷺ', 'Árbol de los Sahaba, califas, maestros del hadiz y linaje profético hasta hoy')}
             </h1>
             <p className="text-sm sm:text-base text-ink-2 leading-relaxed">
@@ -1117,7 +1120,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
                     <text
                       y={r + 20}
                       textAnchor="middle"
-                      fontFamily="Reem Kufi Variable, serif"
+                      fontFamily="var(--font-naskh)"
                       fontSize={isProphet ? 20 : 15}
                       fill={isProphet ? '#fbe6b0' : isAhlulBayt ? '#fef08a' : isHadithMaster ? '#67e8f9' : '#ffffff'}
                       fontWeight={700}
@@ -1131,7 +1134,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
                       <text
                         y={r + 35}
                         textAnchor="middle"
-                        fontFamily="Sora Variable, Reem Kufi Variable, sans-serif"
+                        fontFamily="var(--font-sans)"
                         fontSize={10.5}
                         fill="#cbd5e1"
                         fontWeight={500}
@@ -1159,7 +1162,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
                           textAnchor="middle"
                           fontSize="8.5"
                           fill={isProphet ? '#fde047' : isHadithMaster ? '#7dd3fc' : '#94a3b8'}
-                          fontFamily="Sora Variable, Reem Kufi Variable, sans-serif"
+                          fontFamily="var(--font-sans)"
                           fontWeight={600}
                         >
                           {dateText}
@@ -1233,7 +1236,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
       {viewMode === 'timeline' && (
         <div data-testid="sahaba-timeline" className="relative rounded-3xl border border-white/10 bg-night-2 p-6 sm:p-10 shadow-2xl">
           <div className="mb-8 pb-4 border-b border-white/10">
-            <h2 className="ar-name text-2xl font-bold text-ink gold-text mb-1">
+            <h2 className="ar-name text-2xl font-bold text-ink gold-text mb-[calc(0.25rem-0.43em)]">
               {tx(lang, 'Chronological Timeline of Companions, Caliphs & Hadith Masters', 'Chronologie des Compagnons, des califes et des maîtres du hadith', 'الخط الزمني الموثق للصحابة والخلفاء وأئمة الحديث', 'Cronología de los Compañeros, los califas y los maestros del hadiz')}
             </h2>
             <p className="text-xs text-ink-3">

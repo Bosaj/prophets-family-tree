@@ -27,6 +27,7 @@ import '../data/es/scriptures.es'
 import type { Key } from '../i18n/strings'
 import { buildLayout, lineage, type TreeNode, type LayoutFilterOptions, type TreeEdge } from '../lib/layout'
 import { relationLabel } from '../lib/relations'
+import { arabicStack, useArabicFont } from '../lib/arabicFont'
 import { labelScale, nodeBoxes, placeLabels, textWidth, type LabelRequest } from '../lib/labelLayout'
 import { EdgeLabel } from './EdgeLabel'
 import { treeParent } from '../data/links'
@@ -423,13 +424,14 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
   }
   const pillWidth = (date: string) => Math.max(88, Math.min(220, date.length * 7.5 + 24))
 
+  const arabicFont = useArabicFont()
   // Space taken by every node (orb, scripture badge, names, date pill), so relation names never cover them.
   const nodeObstacles = useMemo(
     () =>
       layout.nodes.flatMap((n) => {
         const r = nodeRadius(n)
         const size = n.person.kind === 'prophet' ? 22 : 16
-        const rows = [{ y: r + 24, size, w: textWidth(n.person.name.ar, `600 ${size}px "Reem Kufi Variable", serif`) }]
+        const rows = [{ y: r + 24, size, w: textWidth(n.person.name.ar, `600 ${size}px ${arabicStack()}, serif`) }]
         if (lang !== 'ar') {
           const latin = pick(n.person.name)
           rows.push({ y: r + 44, size: 12, w: textWidth(latin, '400 12px "Sora Variable", sans-serif') + latin.length * 0.4 })
@@ -440,8 +442,8 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
         const badge = SCRIPTURES_BY_PROPHET.has(n.id) ? [{ x0: bx - 14, y0: -r - 22, x1: bx + 14, y1: -r + 6 }] : []
         return nodeBoxes(n.x, n.y, r, rows, badge)
       }),
-    // dateLabelOf only reads pick and lang
-    [layout, lang, pick],
+    // dateLabelOf only reads pick and lang; arabicStack reads the typeface
+    [layout, lang, pick, arabicFont],
   )
 
   // Relation names are collected while the lines are drawn, then placed off the nodes and drawn above them.
@@ -1050,7 +1052,7 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
                           fontSize="6.5"
                           fontWeight="700"
                           fill="#ffffff"
-                          fontFamily="Sora Variable, Reem Kufi Variable, sans-serif"
+                          fontFamily="var(--font-sans)"
                         >
                           {scriptureBook.id === 'quran' ? '١' : scriptureBook.versionsCount}
                         </text>
@@ -1060,7 +1062,7 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
                   <text
                     y={r + 24}
                     textAnchor="middle"
-                    fontFamily="Reem Kufi Variable, serif"
+                    fontFamily="var(--font-naskh)"
                     fontSize={prophet ? 22 : 16}
                     fill={prophet ? '#fbe6b0' : spouse ? '#ff758f' : child ? '#d7f0fa' : '#c9d0f5'}
                     fontWeight={600}
@@ -1072,7 +1074,7 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
                     <text
                       y={r + 44}
                       textAnchor="middle"
-                      fontFamily="Sora Variable, Reem Kufi Variable, sans-serif"
+                      fontFamily="var(--font-sans)"
                       fontSize={12}
                       fill="#c3bdd2"
                       letterSpacing={0.4}
@@ -1098,7 +1100,7 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
                         textAnchor="middle"
                         fontSize="9.5"
                         fill={prophet ? '#f6e3b4' : spouse ? '#ff85a1' : '#cbd5e1'}
-                        fontFamily="Sora Variable, Reem Kufi Variable, sans-serif"
+                        fontFamily="var(--font-sans)"
                         fontWeight={500}
                         letterSpacing="0.2"
                       >

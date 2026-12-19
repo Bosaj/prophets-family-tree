@@ -42,7 +42,7 @@ export function EdgeLabel({
         fontSize={lang === 'ar' ? 11 : 10.5}
         fontWeight={600}
         fill={active ? '#fde68a' : '#ece4cf'}
-        fontFamily={lang === 'ar' ? 'Reem Kufi Variable, serif' : 'Sora Variable, Reem Kufi Variable, sans-serif'}
+        fontFamily={lang === 'ar' ? 'var(--font-naskh)' : 'var(--font-sans)'}
       >
         {text}
       </text>

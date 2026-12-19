@@ -39,6 +39,7 @@ import {
 import { nationById, NATIONS, type Nation } from '../data/nations'
 import { PEOPLES_TODAY, peopleTodayById, type PeopleToday } from '../data/peoplesToday'
 import { buildMapPosterSvg, downloadSvgPoster, printPosterAsPdf } from '../lib/posterExport'
+import { useArabicFont } from '../lib/arabicFont'
 import { coordText, mapRef } from '../lib/mapRef'
 import { bringNear, loopWorld } from '../lib/worldLoop'
 import { hrefOf } from '../lib/router'
@@ -1607,7 +1608,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
             icon: Leaflet.divIcon({
               className: 'nation-label',
               iconSize: [0, 0],
-              html: `<div class="map-pin-label" data-priority="${isSelected ? 4 : 3}" style="position:absolute;bottom:18px;transform:translateX(-50%);white-space:nowrap;border-radius:999px;padding:3px 9px;background:#1b1436e6;border:1px dashed ${NATION_COLOR};color:#ddd6fe;font-weight:600;font-size:${lang === 'ar' ? '13px' : '11px'};font-family:${lang === 'ar' ? "'Reem Kufi Variable', serif" : 'inherit'}">${pick(n.name)}</div>`,
+              html: `<div class="map-pin-label" data-priority="${isSelected ? 4 : 3}" style="position:absolute;bottom:18px;transform:translateX(-50%);white-space:nowrap;border-radius:999px;padding:3px 9px;background:#1b1436e6;border:1px dashed ${NATION_COLOR};color:#ddd6fe;font-weight:600;font-size:${lang === 'ar' ? '13px' : '11px'};font-family:${lang === 'ar' ? 'var(--font-naskh)' : 'inherit'}">${pick(n.name)}</div>`,
             }),
           })
           label.on('click', () => selectNation(n))
@@ -1628,7 +1629,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
             icon: Leaflet.divIcon({
               className: 'spread-pin',
               iconSize: [size, size],
-              html: `<div style="position:relative;width:${size}px;height:${size}px;border-radius:50%;background:${hex};border:2px solid #080b1c;box-shadow:0 0 0 2px ${hex}66"></div><div class="map-pin-label" data-priority="${isSelected ? 4 : 3}" style="position:absolute;bottom:${size + 5}px;left:50%;transform:translateX(-50%);white-space:nowrap;border-radius:999px;padding:3px 9px;background:#06201ee6;border:1px solid ${SPREAD_COLOR};color:#ccfbf1;font-weight:600;font-size:${lang === 'ar' ? '13px' : '11px'};font-family:${lang === 'ar' ? "'Reem Kufi Variable', serif" : 'inherit'}">${pick(p.name)} · ${pick(p.point.date)}</div>`,
+              html: `<div style="position:relative;width:${size}px;height:${size}px;border-radius:50%;background:${hex};border:2px solid #080b1c;box-shadow:0 0 0 2px ${hex}66"></div><div class="map-pin-label" data-priority="${isSelected ? 4 : 3}" style="position:absolute;bottom:${size + 5}px;left:50%;transform:translateX(-50%);white-space:nowrap;border-radius:999px;padding:3px 9px;background:#06201ee6;border:1px solid ${SPREAD_COLOR};color:#ccfbf1;font-weight:600;font-size:${lang === 'ar' ? '13px' : '11px'};font-family:${lang === 'ar' ? 'var(--font-naskh)' : 'inherit'}">${pick(p.name)} · ${pick(p.point.date)}</div>`,
             }),
           })
           pin.on('click', () => selectSpread(p))
@@ -1686,7 +1687,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                   background: #080b1c;
                   border: 2px solid ${selectedRoute.color};
                   color: #ffffff;
-                  font-family: 'Sora Variable', 'Reem Kufi Variable', ui-sans-serif, system-ui;
+                  font-family: var(--font-sans);
                   font-size: 11px;
                   font-weight: 800;
                   box-shadow: 0 0 14px ${selectedRoute.color};
@@ -1810,7 +1811,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
               padding: 2px 8px;
               border-radius: 12px;
               color: #fbe6b0;
-              font-family: ${lang === 'ar' ? "'Reem Kufi Variable', serif" : 'inherit'};
+              font-family: ${lang === 'ar' ? 'var(--font-naskh)' : 'inherit'};
               font-size: ${lang === 'ar' ? '13px' : '12px'};
               font-weight: 600;
               white-space: nowrap;
@@ -1861,6 +1862,12 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
       cancelled = true
     }
   }, [activeProphetIds, selectedId, selectedSite, selectedRouteId, filteredSites, showSites, showRoutes, showNations, selectedNationId, showSpread, selectedSpreadId, showProphets, mapReady, lang, selectedRoute])
+
+  // Another Arabic typeface changes the width of the names
+  const arabicFont = useArabicFont()
+  useEffect(() => {
+    if (mapReady) declutterLabels(mapContainer.current)
+  }, [arabicFont, mapReady])
 
   // Center on initial focus if provided
   useEffect(() => {

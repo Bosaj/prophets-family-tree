@@ -6,6 +6,7 @@ import type { Route } from '../lib/router'
 import type { Lang } from '../data/types'
 import type { Key } from '../i18n/strings'
 import { A } from './ui'
+import { ArabicFontMenu } from './ArabicFontMenu'
 import { Logo } from './Logo'
 import { PlaceClock } from './PlaceClock'
 
@@ -99,6 +100,7 @@ export function Header({ route, onSearch }: { route: Route; onSearch: () => void
             <span className="sr-only 2xl:not-sr-only">{t('search')}</span>
             <kbd aria-hidden="true" className="hidden rounded border border-white/15 px-1.5 text-[0.62rem] text-ink-3 min-[1680px]:inline">Ctrl K</kbd>
           </button>
+          <ArabicFontMenu />
           <LanguageMenu />
         </div>
       </div>
@@ -212,10 +214,12 @@ function LanguageMenu() {
         aria-label={`${LANG_NAMES[lang]} — ${t('language')}`}
         className="flex h-9 items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-2.5 min-[1280px]:px-3 text-xs min-[1280px]:text-sm text-ink-2 transition-all hover:border-gold/50 hover:bg-white/10 hover:text-ink focus:outline-none focus:ring-2 focus:ring-gold/40"
       >
-        <Languages className="size-3.5 min-[1280px]:size-4 text-gold" aria-hidden="true" />
-        <span className="font-medium text-ink">{LANG_NAMES[lang]}</span>
+        <Languages className="size-3.5 min-[1280px]:size-4 text-gold max-[22rem]:hidden" aria-hidden="true" />
+        {/* Small phones and the narrowest desktop bar have no room for the whole name */}
+        {lang !== 'ar' && <span className="font-medium text-ink min-[26rem]:hidden lg:inline xl:hidden">{lang.toUpperCase()}</span>}
+        <span className={`font-medium text-ink ${lang === 'ar' ? '' : 'hidden min-[26rem]:inline lg:hidden xl:inline'}`}>{LANG_NAMES[lang]}</span>
         <ChevronDown
-          className={`size-3 text-ink-3 transition-transform duration-200 ${open ? 'rotate-180 text-gold' : ''}`}
+          className={`size-3 text-ink-3 transition-transform duration-200 max-[22rem]:hidden ${open ? 'rotate-180 text-gold' : ''}`}
           aria-hidden="true"
         />
       </button>
@@ -244,7 +248,7 @@ function LanguageMenu() {
                     : 'text-ink-2 hover:bg-white/10 hover:text-ink'
                 }`}
               >
-                <span className={l === 'ar' ? 'font-bold font-["Reem_Kufi_Variable",_serif] text-base' : ''}>
+                <span className={l === 'ar' ? 'font-bold font-naskh text-base' : ''}>
                   {LANG_NAMES[l]}
                 </span>
                 {isSelected && <Check className="size-4 text-gold" aria-hidden="true" />}

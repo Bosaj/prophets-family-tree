@@ -54,6 +54,8 @@ export default defineConfig({
         clientsClaim: true,
         cleanupOutdatedCaches: true,
         globPatterns: ['**/*.{js,css,html,svg,woff2}'],
+        // The other Arabic typefaces (400 KB) are kept for offline only once a reader has chosen them
+        globIgnores: ['**/node_modules/**/*', '**/{noto-naskh-arabic,scheherazade-new,cairo,tajawal,amiri-arabic-700}-*.woff2'],
         navigateFallback: `${cleanBase}index.html`,
         runtimeCaching: [
           {
@@ -73,6 +75,11 @@ export default defineConfig({
             urlPattern: ({ url }) => url.origin === 'https://quranenc.com' && url.pathname.startsWith('/api/'),
             handler: 'StaleWhileRevalidate',
             options: { cacheName: 'quranenc-api', expiration: { maxEntries: 600 } },
+          },
+          {
+            urlPattern: ({ url }) => /\.woff2$/.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'arabic-fonts', expiration: { maxEntries: 20 } },
           },
           {
             urlPattern: ({ url }) => /\/(img|nature|scriptures)\//.test(url.pathname),

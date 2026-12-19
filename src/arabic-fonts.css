@@ -1,0 +1,117 @@
+/* The typefaces a reader can choose for Arabic (src/lib/arabicFont.ts). All are under the SIL Open Font License.
+   A browser downloads one only when it is chosen, or when the menu shows its sample. size-adjust brings the
+   letters of each to about the height of Reem Kufi, so a choice does not make the text look smaller. */
+@font-face {
+  font-family: 'Shajara Naskh';
+  src: url('@fontsource-variable/noto-naskh-arabic/files/noto-naskh-arabic-arabic-wght-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 108%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Shajara Scheherazade';
+  src: url('@fontsource/scheherazade-new/files/scheherazade-new-arabic-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 118%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Shajara Scheherazade';
+  src: url('@fontsource/scheherazade-new/files/scheherazade-new-arabic-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 118%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Shajara Amiri';
+  src: url('@fontsource/amiri/files/amiri-arabic-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 114%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Shajara Amiri';
+  src: url('@fontsource/amiri/files/amiri-arabic-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 114%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Shajara Cairo';
+  src: url('@fontsource-variable/cairo/files/cairo-arabic-wght-normal.woff2') format('woff2');
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 104%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Shajara Tajawal';
+  src: url('@fontsource/tajawal/files/tajawal-arabic-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 114%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Shajara Tajawal';
+  src: url('@fontsource/tajawal/files/tajawal-arabic-500-normal.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 114%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Shajara Tajawal';
+  src: url('@fontsource/tajawal/files/tajawal-arabic-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 114%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+
+:root {
+  /* Arabic in the interface, and the names */
+  --font-arabic: 'Reem Kufi Variable';
+  /* Hadith and supplications */
+  --font-arabic-read: 'Amiri';
+  /* The Qur'an */
+  --font-arabic-mushaf: 'Amiri Quran';
+}
+html[data-ar-font='naskh'] {
+  --font-arabic: 'Shajara Naskh', 'Reem Kufi Variable';
+  --font-arabic-read: 'Shajara Naskh', 'Amiri';
+  --font-arabic-mushaf: 'Shajara Naskh', 'Amiri Quran';
+}
+html[data-ar-font='scheherazade'] {
+  --font-arabic: 'Shajara Scheherazade', 'Reem Kufi Variable';
+  --font-arabic-read: 'Shajara Scheherazade', 'Amiri';
+  --font-arabic-mushaf: 'Shajara Scheherazade', 'Amiri Quran';
+}
+html[data-ar-font='amiri'] {
+  --font-arabic: 'Shajara Amiri', 'Reem Kufi Variable';
+  --font-arabic-read: 'Shajara Amiri', 'Amiri';
+}
+html[data-ar-font='cairo'] {
+  --font-arabic: 'Shajara Cairo', 'Reem Kufi Variable';
+  --font-arabic-read: 'Shajara Cairo', 'Amiri';
+}
+html[data-ar-font='tajawal'] {
+  --font-arabic: 'Shajara Tajawal', 'Reem Kufi Variable';
+  --font-arabic-read: 'Shajara Tajawal', 'Amiri';
+}
+/* Amiri keeps Amiri Quran for the Qur'an: the same design, made for the Mushaf. Cairo and Tajawal lack signs of the
+   Mushaf (the small meem and waw, the pause marks), so the Qur'an stays in Amiri Quran with them. */

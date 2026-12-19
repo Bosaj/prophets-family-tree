@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @import 'leaflet/dist/leaflet.css';
+@import './arabic-fonts.css';
 
 /* Maghribi script for the author's Arabic name in the footer. Subset to the letters of أسامة الحاجي (5.6 KB).
    Bouazzi Maghribi by Mohamed Gallah, MIT licence: src/assets/fonts/BouazziMaghribi-LICENSE.txt */
@@ -12,16 +13,17 @@
 }
 
 @theme {
-  --font-sans: 'Sora Variable', 'Reem Kufi Variable', system-ui, sans-serif;
-  --font-display: 'Reem Kufi Variable', 'Sora Variable', serif;
-  /* One Arabic typeface for the site: Reem Kufi. Qur'an verses (Amiri Quran), quoted hadith and supplications
-     (Amiri) and the author's name (Bouazzi Maghribi) keep their own. Every stack ends in Reem Kufi so Arabic never falls back to a system font. */
-  --font-naskh: 'Reem Kufi Variable', serif;
+  --font-sans: 'Sora Variable', var(--font-arabic), system-ui, sans-serif;
+  --font-display: var(--font-arabic), 'Sora Variable', serif;
+  /* One Arabic typeface for the site: Reem Kufi, unless the reader chose another (arabic-fonts.css). Qur'an verses
+     (Amiri Quran) and quoted hadith and supplications (Amiri) have their own; the author's name (Bouazzi Maghribi)
+     never changes. Every stack ends in Reem Kufi so Arabic never falls back to a system font. */
+  --font-naskh: var(--font-arabic), serif;
   /* Supplications and hadith quoted in Arabic keep the naskh style of Amiri, like the Qur'an keeps Amiri Quran. */
-  --font-hadith: 'Amiri', 'Reem Kufi Variable', serif;
-  --font-serif: ui-serif, Georgia, Cambria, 'Reem Kufi Variable', serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Reem Kufi Variable', monospace;
-  --font-quran: 'Amiri Quran', 'Reem Kufi Variable', serif;
+  --font-hadith: var(--font-arabic-read), 'Reem Kufi Variable', serif;
+  --font-serif: ui-serif, Georgia, Cambria, var(--font-arabic), serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, var(--font-arabic), monospace;
+  --font-quran: var(--font-arabic-mushaf), 'Reem Kufi Variable', serif;
   --font-maghribi: 'Bouazzi Maghribi', 'Amiri', serif;
 
   --color-night: #04050d;
@@ -208,11 +210,15 @@ html[lang='ar'] body {
     font-family: var(--font-display);
     line-height: 1.35;
   }
+  /* The gold is painted inside the box only: the box reaches under the deepest letters (the final meem of Amiri) */
   .ar-name.gold-text {
     padding-top: 0.18em;
-    padding-bottom: 0.12em;
+    padding-bottom: 0.55em;
     margin-top: -0.18em;
-    margin-bottom: -0.12em;
+    margin-bottom: -0.55em;
+  }
+  :is(h1, h2) > span.gold-text {
+    padding-block: 0.2em 0.5em;
   }
   .naskh {
     font-family: var(--font-naskh);

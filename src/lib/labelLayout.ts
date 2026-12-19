@@ -1,4 +1,5 @@
 import type { Lang } from '../data/types'
+import { arabicStack } from './arabicFont'
 import { pathPoint } from './relations'
 
 /**
@@ -42,7 +43,7 @@ const GAP = 3
 const STOPS = [0.5, 0.42, 0.58, 0.34, 0.66, 0.27, 0.73, 0.2, 0.8, 0.14, 0.86]
 
 export const labelFont = (lang: Lang) =>
-  lang === 'ar' ? '600 11px "Reem Kufi Variable", serif' : '600 10.5px "Sora Variable", "Reem Kufi Variable", sans-serif'
+  lang === 'ar' ? `600 11px ${arabicStack()}, serif` : `600 10.5px "Sora Variable", ${arabicStack()}, sans-serif`
 
 /** Labels keep one size on screen; they stop growing below 50 % zoom and stop shrinking above 160 %. */
 export const labelScale = (k: number) => 1 / Math.min(Math.max(k, 0.5), 1.6)
@@ -64,8 +65,8 @@ export function textWidth(text: string, font: string): number {
   if (!ctx) return estimate
   ctx.font = font
   const w = ctx.measureText(text).width || estimate
-  // cache only real measurements: a width taken before the font loads is the fallback font's
-  if (typeof document !== 'undefined' && document.fonts?.status === 'loaded') widths.set(key, w)
+  // cache only real measurements: a width taken before the first typeface of the list loads is another one's
+  if (typeof document !== 'undefined' && document.fonts?.check?.(font.split(',')[0]!, text)) widths.set(key, w)
   return w
 }
 

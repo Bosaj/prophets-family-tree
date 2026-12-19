@@ -84,7 +84,7 @@ export function SalihinView() {
           <span>{tx(lang, 'Quranic Stories & The Righteous', 'Récits du Coran & Les Vertueux', 'قصص القرآن والصالحون', 'Relatos coránicos y los justos')}</span>
         </div>
         <h1 className="mt-4 text-3xl sm:text-5xl font-bold tracking-tight text-ink">
-          <span className="ar-name gold-text block mb-2">{tx(lang, 'The Righteous & Great Stories of the Qur’an', 'Les justes et les grands récits du Coran', 'أعلام الصالحين وعبر قصص التنزيل', 'Los justos y los grandes relatos del Corán')}</span>
+          <span className="ar-name gold-text block mb-[calc(0.5rem-0.43em)]">{tx(lang, 'The Righteous & Great Stories of the Qur’an', 'Les justes et les grands récits du Coran', 'أعلام الصالحين وعبر قصص التنزيل', 'Los justos y los grandes relatos del Corán')}</span>
           <span className="text-xl sm:text-2xl font-light text-ink-2">
             {tx(lang, 'The virtuous men, women, and parabolic narratives preserved across the Holy Scripture', 'Les hommes et femmes vertueux ainsi que les grands récits immortalisés dans le Coran', 'سير الصالحين والصالحات وقصص الأمم السابقة المذكورة في محكم التنزيل', 'Hombres y mujeres virtuosos y relatos ejemplares conservados en el Libro sagrado')}
           </span>

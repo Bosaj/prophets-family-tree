@@ -4,6 +4,20 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.19.0] — 2026-12-19
+
+### Added
+
+- **Choose the font of Arabic text.** The ع button in the header, on every page and in the four languages, offers Kufi (the style of the site, still the default), Naskh, Scheherazade, Amiri, Cairo and Tajawal, each shown in its own letters. Names, interface, trees, map, hadith and supplications change at once; Latin text does not.
+- The Qur’an follows the choice with Naskh and Scheherazade, which have every sign of the Mushaf. With the other fonts it stays in Amiri Quran, so no pause mark or small letter is ever lost.
+- The choice is kept for the next visit. A font is downloaded only when it is needed, and then works offline.
+- The layout audit can check the pages in any of these fonts (`AUDIT_AR_FONT`).
+
+### Fixed
+
+- The header no longer runs off the screen on phones 320 pixels wide in English, French and Spanish: the language button shows FR, EN or ES there.
+- The gold of the big names reaches the deepest letters, so no final meem is cut.
+
 ## [2.18.1] — 2026-12-19
 
 ### Changed
