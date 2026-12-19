@@ -52,7 +52,7 @@ export function StatureView() {
           <span>{tx(lang, 'Prophetic Stature & Form', 'Dimensions & Apparence', 'المقاييس النبوية والهيئة', 'Estatura y aspecto de los profetas')}</span>
         </div>
         <h1 className="mt-4 text-3xl sm:text-5xl font-bold tracking-tight text-ink">
-          <span className="ar-name gold-text block mb-2">{tx(lang, 'Stature of the Prophets Across History', 'La stature des prophètes à travers l’histoire', 'هيئة الأنبياء ومقاييس الأجساد عبر العصور', 'La estatura de los profetas a lo largo de la historia')}</span>
+          <span className="ar-name gold-text block mb-[calc(0.5rem-0.43em)]">{tx(lang, 'Stature of the Prophets Across History', 'La stature des prophètes à travers l’histoire', 'هيئة الأنبياء ومقاييس الأجساد عبر العصور', 'La estatura de los profetas a lo largo de la historia')}</span>
           <span className="text-xl sm:text-2xl font-light text-ink-2">
             {tx(lang, 'Authentic textual descriptions and historical body scale compared to humanity today', 'Une étude documentaire et comparative basée sur les textes authentiques', 'دراسة وثائقية مقارنة مستندة إلى صحيح الأحاديث والآيات القرآنية', 'Descripciones de los textos auténticos y escala corporal comparada con la humanidad actual')}
           </span>
@@ -157,7 +157,7 @@ export function StatureView() {
                   return (
                     <g key={m} opacity="0.35">
                       <line x1="45" y1={y} x2="985" y2={y} stroke={m === 0 ? '#e9c67b' : '#64748b'} strokeDasharray={m === 0 ? undefined : '3 4'} strokeWidth={m === 0 ? 1.5 : 0.8} />
-                      <text x="35" y={y + 3.5} textAnchor="end" fontSize="9.5" fill="#e9c67b" fontFamily="ui-monospace, Consolas, Reem Kufi Variable, monospace">
+                      <text x="35" y={y + 3.5} textAnchor="end" fontSize="9.5" fill="#e9c67b" fontFamily="var(--font-mono)">
                         {m} {lang === 'ar' ? 'م' : 'm'}
                       </text>
                     </g>
@@ -173,7 +173,7 @@ export function StatureView() {
                   return (
                     <g key={m} opacity="0.35">
                       <line x1="45" y1={y} x2="985" y2={y} stroke={m === 0 ? '#e9c67b' : '#64748b'} strokeDasharray={m === 0 ? undefined : '3 4'} strokeWidth={m === 0 ? 1.5 : 0.8} />
-                      <text x="35" y={y + 3.5} textAnchor="end" fontSize="9.5" fill="#e9c67b" fontFamily="ui-monospace, Consolas, Reem Kufi Variable, monospace">
+                      <text x="35" y={y + 3.5} textAnchor="end" fontSize="9.5" fill="#e9c67b" fontFamily="var(--font-mono)">
                         {m} {lang === 'ar' ? 'م' : 'm'}
                       </text>
                     </g>
@@ -189,7 +189,7 @@ export function StatureView() {
                   return (
                     <g key={m} opacity="0.35">
                       <line x1="45" y1={y} x2="985" y2={y} stroke={m === 0 ? '#e9c67b' : '#64748b'} strokeDasharray={m === 0 ? undefined : '3 4'} strokeWidth={m === 0 ? 1.5 : 0.8} />
-                      <text x="35" y={y + 3.5} textAnchor="end" fontSize="9.5" fill="#e9c67b" fontFamily="ui-monospace, Consolas, Reem Kufi Variable, monospace">
+                      <text x="35" y={y + 3.5} textAnchor="end" fontSize="9.5" fill="#e9c67b" fontFamily="var(--font-mono)">
                         {m} {lang === 'ar' ? 'م' : 'm'}
                       </text>
                     </g>

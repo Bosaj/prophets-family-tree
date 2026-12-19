@@ -14,7 +14,7 @@
 //
 // Usage: npm run build && npm run audit:layout   (needs `npx playwright install chromium` once)
 // AUDIT_URL checks a deployed site instead of the local build; AUDIT_LANGS, AUDIT_ROUTES narrow the run;
-// AUDIT_CLICKS=0 skips the clicking.
+// AUDIT_CLICKS=0 skips the clicking; AUDIT_AR_FONT=naskh (or another choice) checks the pages in that Arabic typeface.
 import { spawn } from 'node:child_process'
 import { chromium } from 'playwright'
 import { peopleCore } from '../src/data/peopleCore.ts'
@@ -29,6 +29,8 @@ const BOOKS = SCRIPTURES.map((b) => `/scriptures?book=${b.id}`)
 const ROUTES = process.env.AUDIT_ROUTES?.split(',') ?? [...MAIN, ...BOOKS, ...PEOPLE]
 const CLICK_ROUTES = new Set(MAIN.concat('/p/ibrahim', '/p/muhammad', '/scriptures?book=quran'))
 const CLICKS = process.env.AUDIT_CLICKS !== '0'
+/** One of the Arabic typefaces of src/lib/arabicFont.ts, to check the pages with a reader's choice. */
+const AR_FONT = process.env.AUDIT_AR_FONT
 const LANGS = process.env.AUDIT_LANGS?.split(',') ?? ['en', 'fr', 'es', 'ar']
 /** Pages whose Latin text is bibliography, credits or scientific names, kept in their original language. */
 const CITATION_PAGES = new Set(['/science', '/sources', '/nature'])
@@ -127,7 +129,10 @@ async function inspect(scroll) {
     const texts = []
     for (const el of document.querySelectorAll('body *')) {
       if (!ownText(el) || skip(el) || !inScope(el)) continue
-      const r = el.getBoundingClientRect()
+      // the box of the text itself: the empty padding above and below it (the gold names have some) is not text
+      const { paddingTop, paddingBottom } = getComputedStyle(el)
+      const unpad = (b) => new DOMRect(b.x, b.y + parseFloat(paddingTop), b.width, Math.max(0, b.height - parseFloat(paddingTop) - parseFloat(paddingBottom)))
+      const r = unpad(el.getBoundingClientRect())
       if (r.width < 2 || r.height < 2 || r.bottom <= 0 || r.top >= vh) continue
       if (!visible(el)) continue
       // text scrolled out of view inside a scroll box (or clipped by any box) is not on screen
@@ -140,7 +145,7 @@ async function inspect(scroll) {
       }
       if (vis.right - vis.left < 2 || vis.bottom - vis.top < 0.5 * r.height) continue
       const clip = (b) => ({ left: Math.max(b.left, vis.left), right: Math.min(b.right, vis.right), top: Math.max(b.top, vis.top), bottom: Math.min(b.bottom, vis.bottom), get width() { return this.right - this.left }, get height() { return this.bottom - this.top } })
-      const boxes = (getComputedStyle(el).display === 'inline' ? [...el.getClientRects()] : [r]).map(clip).filter((b) => b.width > 1 && b.height > 1)
+      const boxes = (getComputedStyle(el).display === 'inline' ? [...el.getClientRects()].map(unpad) : [r]).map(clip).filter((b) => b.width > 1 && b.height > 1)
       texts.push([el, boxes])
       if ((r.right > vw + 2 || r.left < -2) && !scroller(el)) add(`text off screen ${tag}: "${short(el)}" spans ${Math.round(r.left)}..${Math.round(r.right)}`)
       const cs = getComputedStyle(el)
@@ -304,6 +309,7 @@ async function auditLang(browser, lang, english) {
   const problems = []
   const ctx = await browser.newContext({ viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, serviceWorkers: 'block' })
   await ctx.addInitScript((l) => localStorage.setItem('shajara:lang', JSON.stringify(l)), lang)
+  if (AR_FONT) await ctx.addInitScript((f) => localStorage.setItem('shajara:ar-font', JSON.stringify(f)), AR_FONT)
   const page = await ctx.newPage()
   page.setDefaultTimeout(15000)
   page.on('dialog', (d) => d.dismiss().catch(() => {}))

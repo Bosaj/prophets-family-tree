@@ -106,7 +106,7 @@ export function ScienceView() {
                 {tx(lang, 'Verses and hadith that some commentators read alongside modern findings', 'Versets et hadiths que certains commentateurs lisent à la lumière des découvertes modernes', 'آيات وأحاديث يقرؤها بعض المفسرين مع الاكتشافات الحديثة', 'Versículos y hadices que algunos comentaristas leen junto a hallazgos modernos')}
               </span>
             </div>
-            <h1 className="ar-name text-3xl sm:text-5xl font-extrabold tracking-tight text-ink mb-3 gold-text">
+            <h1 className="ar-name text-3xl sm:text-5xl font-extrabold tracking-tight text-ink mb-[calc(0.75rem-0.43em)] gold-text">
               {tx(lang, 'The Qur’an, the Sunnah and Modern Science', 'Le Coran, la Sunna et la science moderne', 'القرآن والسنة والعلم الحديث', 'El Corán, la Sunna y la ciencia moderna')}
             </h1>
             <p className="text-sm sm:text-base text-ink-2 leading-relaxed">
