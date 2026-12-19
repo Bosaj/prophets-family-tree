@@ -22,6 +22,8 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 - The note on Tubba‘ gave Ibn Kathir’s words as his own: he reports them from Ka‘b.
 - The report on Constantinople in Musnad Ahmad is number 18957, not 18977.
+- The map is one world that loops. Sliding past its edge used to show more copies of the world with no pins, areas or routes; they now follow the view, and the map no longer zooms out to two copies or slides past the poles.
+- Opening a card on the map no longer erases the map’s own styles, which broke sliding by touch afterwards.
 
 ## [2.17.0] — 2026-12-19
 

@@ -39,6 +39,7 @@ import {
 import { nationById, NATIONS, type Nation } from '../data/nations'
 import { PEOPLES_TODAY, peopleTodayById, type PeopleToday } from '../data/peoplesToday'
 import { buildMapPosterSvg, downloadSvgPoster, printPosterAsPdf } from '../lib/posterExport'
+import { bringNear, loopWorld } from '../lib/worldLoop'
 import { hrefOf } from '../lib/router'
 import { SPREAD_OUTCOME, ToldText } from './peoplesShared'
 import { A, FactText, q, Scene, WithQuran } from './ui'
@@ -1448,8 +1449,13 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
         // The peoples of today reach from the Americas to China
         minZoom: spread ? 2 : 3,
         maxZoom: 17,
+        maxBoundsViscosity: 1,
         zoomControl: false,
         attributionControl: false,
+      })
+      loopWorld(map, spread ? 2 : 3, () => {
+        const { markersGroup, sitesGroup, routesGroup, nationsGroup, spreadGroup } = layersRef.current
+        return [markersGroup, sitesGroup, routesGroup, nationsGroup, spreadGroup]
       })
 
       // Custom zoom control in bottom-end
@@ -1531,6 +1537,8 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
 
       const tileLayer = Leaflet.tileLayer(tileUrl, {
         maxZoom: mapStyle === 'dark' ? 16 : 18,
+        // Phones would wait for the end of the slide, and show an empty band until then
+        updateWhenIdle: false,
         subdomains,
         attribution,
       }).addTo(map)
@@ -1832,6 +1840,10 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
         marker.addTo(markersGroup)
       })
 
+      // The reader may already have slid to another copy of the world
+      const centre = map.getCenter().lng
+      for (const group of [nationsGroup, spreadGroup, markersGroup, sitesGroup, routesGroup]) bringNear(group, centre)
+
       nationsGroup.addTo(map)
       spreadGroup.addTo(map)
       markersGroup.addTo(map)
@@ -1992,9 +2004,9 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
   }
 
   return (
-    <div className="relative h-full w-full overflow-hidden bg-night">
-      {/* Map Target Container */}
-      <div ref={mapContainer} className={`relative z-0 h-full w-full outline-none ${drawerOpen ? 'map-drawer-open' : ''}`} tabIndex={0} />
+    <div className={`relative h-full w-full overflow-hidden bg-night ${drawerOpen ? 'map-drawer-open' : ''}`}>
+      {/* Leaflet adds its own classes to this element: a className that changes would erase them, and sliding by touch with them */}
+      <div ref={mapContainer} className="relative z-0 h-full w-full outline-none" tabIndex={0} />
 
       {/* Floating Header Controls */}
       <div className={`pointer-events-none absolute inset-x-3 top-3 z-[1050] max-h-[calc(100%-1.5rem)] flex-col gap-2 sm:inset-x-6 sm:top-4 sm:flex ${drawerOpen ? 'hidden' : 'flex'}`}>

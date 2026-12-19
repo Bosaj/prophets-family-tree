@@ -121,8 +121,11 @@ describe('App', () => {
     expect(screen.getByRole('button', { name: /Peoples of today/ })).toHaveAttribute('aria-pressed', 'true')
     expect(screen.getByRole('heading', { name: 'The Hui of China' })).toBeInTheDocument()
     expect(screen.getByText('Read more about them').closest('a')).toHaveAttribute('href', '/peoples/today#hui')
+    // Opening and closing a card must not erase the classes Leaflet put on its element
+    expect(document.querySelector('.leaflet-container')).not.toBeNull()
     await userEvent.click(screen.getByRole('button', { name: 'Close' }))
     expect(screen.queryByText('Read more about them')).toBeNull()
+    expect(document.querySelector('.leaflet-container')).not.toBeNull()
   })
 
   it('leaving the map while Leaflet is still loading does not touch the removed map', async () => {
