@@ -4,6 +4,23 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.18.1] — 2026-12-19
+
+### Changed
+
+- **Health claims of the nature cards are modest in every language.** English, French and Arabic still promised more than the Spanish did (honey, olive oil, pomegranate, gourd, costus, siwak, ginger, sidr, talbinah, the cat’s purr and more). They now give what the Sunnah says, and say “studied” or “in laboratory studies” where that is the case.
+- The cards that open on the map are almost opaque, so the filter bars behind them no longer show through the text.
+- The references on the map are in Arabic script for Arabic readers, and the Arabic name of a place is no longer written twice.
+
+### Fixed
+
+- **Scholars are quoted in their own words.** Most quotes on the creatures before Adam were paraphrases between quotation marks. They were compared with the books and replaced by the exact text of Ibn Kathir, al-Tabari, al-Qurtubi and Lisan al-Arab.
+- Al-Mas‘udi was quoted as telling of upright creatures before Adam. That sentence is not in Muruj adh-Dhahab: he writes there that he leaves out the tales about the nasnas, and that no report confirms the division of jinn and hinn. The cards now say so.
+- Verses quoted on the cards of the map are in the Qur’an typeface, like everywhere else.
+- Coordinates read from left to right on Arabic pages, and say S or W instead of a minus sign.
+- The big picture of the home page is no longer downloaded on the other pages.
+- The layout audit opens a card on the map and fails if the map goes black, as it did in v2.17.0 (fixed in v2.18.0).
+
 ## [2.18.0] — 2026-12-19
 
 ### Added

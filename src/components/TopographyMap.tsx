@@ -39,6 +39,7 @@ import {
 import { nationById, NATIONS, type Nation } from '../data/nations'
 import { PEOPLES_TODAY, peopleTodayById, type PeopleToday } from '../data/peoplesToday'
 import { buildMapPosterSvg, downloadSvgPoster, printPosterAsPdf } from '../lib/posterExport'
+import { coordText, mapRef } from '../lib/mapRef'
 import { bringNear, loopWorld } from '../lib/worldLoop'
 import { hrefOf } from '../lib/router'
 import { SPREAD_OUTCOME, ToldText } from './peoplesShared'
@@ -1269,7 +1270,6 @@ const BASE_ROUTES: PropheticRoute[] = [
         lat: 48.2082,
         lng: 16.3738,
         desc: { en: 'Sultan Suleiman besieged Vienna in 1529 and withdrew. The Ottomans never took the city.', fr: 'Le sultan Soliman assiégea Vienne en 1529, puis se retira. Les Ottomans ne prirent jamais la ville.', ar: 'حاصر السلطان سليمان القانوني فيينا سنة 1529م ثم رجع عنها، ولم يدخلها العثمانيون قط.', es: 'El sultán Solimán sitió Viena en 1529 y se retiró. Los otomanos nunca tomaron la ciudad.' },
-        quranRef: 'Soliman le Magnifique',
       },
     ],
   },
@@ -2225,7 +2225,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                       className="flex w-full items-center justify-between rounded-lg px-2 py-1 text-start text-xs text-ink hover:bg-gold/15 transition-colors"
                     >
                       <span className="font-semibold text-gold-2">{q(pick(p.name))}</span>
-                      <span className="ar-name text-sm text-gold">{p.name.ar}</span>
+                      {lang !== 'ar' && <span lang="ar" className="ar-name text-sm text-gold">{p.name.ar}</span>}
                     </button>
                   ))}
                 </div>
@@ -2265,7 +2265,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                       className="flex w-full items-center justify-between rounded-lg px-2 py-1 text-start text-xs text-ink hover:bg-emerald-400/15 transition-colors"
                     >
                       <span className="font-semibold text-emerald-200">{(r.name[lang] ?? r.name.en)}</span>
-                      <span className="ar-name text-xs text-gold">{r.name.ar}</span>
+                      {lang !== 'ar' && <span lang="ar" className="ar-name text-xs text-gold">{r.name.ar}</span>}
                     </button>
                   ))}
                 </div>
@@ -2368,7 +2368,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
 
       {/* Prophetic Journeys Modal / Dropdown Picker */}
       {showRouteList && (
-        <div className="glass-strong absolute inset-x-4 top-28 z-[1100] mx-auto max-w-xl rounded-3xl border border-gold/40 p-4 shadow-2xl backdrop-blur-xl sm:top-32">
+        <div className="map-card glass-strong absolute inset-x-4 top-28 z-[1100] mx-auto max-w-xl rounded-3xl border border-gold/40 p-4 shadow-2xl backdrop-blur-xl sm:top-32">
           <div className="flex items-center justify-between border-b border-white/10 pb-3">
             <div className="flex items-center gap-2">
               <Waypoints className="size-4 text-gold" />
@@ -2403,10 +2403,10 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                     />
                     <span className="text-xs font-bold text-ink">{(r.name[lang] ?? r.name.en)}</span>
                   </div>
-                  <span className="ar-name text-sm text-gold">{r.name.ar}</span>
+                  {lang !== 'ar' && <span lang="ar" className="ar-name text-sm text-gold">{r.name.ar}</span>}
                 </div>
                 <p className="mt-1.5 text-[0.7rem] leading-relaxed text-ink-3 line-clamp-2">
-                  {r.desc[lang] ?? r.desc.en}
+                  <WithQuran text={r.desc[lang] ?? r.desc.en} />
                 </p>
                 <div className="mt-2 flex items-center justify-between w-full text-[0.65rem] text-ink-3">
                   <span className="rounded-full bg-white/5 px-2 py-0.5 text-gold-2">
@@ -2423,7 +2423,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
 
       {/* Selected Route Drawer */}
       {selectedRoute && !selectedPerson && (
-        <aside className="glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[82vh] flex-col overflow-hidden rounded-3xl border border-emerald-400/40 p-4 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-6 sm:w-[420px]">
+        <aside className="map-card glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[82vh] flex-col overflow-hidden rounded-3xl border border-emerald-400/40 p-4 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-6 sm:w-[420px]">
           <div className="flex items-start justify-between gap-3 border-b border-white/10 pb-3">
             <div>
               <div className="flex items-center gap-2">
@@ -2436,10 +2436,11 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                 </span>
               </div>
               <h3 className="mt-1 text-base font-bold text-ink sm:text-lg">{(selectedRoute.name[lang] ?? selectedRoute.name.en)}</h3>
-              <p className="ar-name text-xl font-bold text-gold">{selectedRoute.name.ar}</p>
+              {lang !== 'ar' && <p lang="ar" className="ar-name text-xl font-bold text-gold">{selectedRoute.name.ar}</p>}
             </div>
             <button
               type="button"
+              aria-label={t('close')}
               onClick={() => setSelectedRouteId(null)}
               className="rounded-full p-1 text-ink-3 hover:bg-white/10 hover:text-ink"
             >
@@ -2448,7 +2449,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
           </div>
 
           <p className="mt-3 text-xs leading-relaxed text-ink-2">
-            {selectedRoute.desc[lang] ?? selectedRoute.desc.en}
+            <WithQuran text={selectedRoute.desc[lang] ?? selectedRoute.desc.en} />
           </p>
 
           {/* Associated Prophet Jump Button */}
@@ -2499,11 +2500,11 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                       </span>
                       <span className="text-xs font-bold text-ink">{(stop.name[lang] ?? stop.name.en)}</span>
                     </div>
-                    <span className="ar-name text-xs text-gold">{stop.name.ar}</span>
+                    {lang !== 'ar' && <span lang="ar" className="ar-name text-xs text-gold">{stop.name.ar}</span>}
                   </div>
 
                   <p className="mt-1.5 ps-7 text-[0.7rem] leading-relaxed text-ink-3">
-                    {stop.desc[lang] ?? stop.desc.en}
+                    <WithQuran text={stop.desc[lang] ?? stop.desc.en} />
                   </p>
 
                   <div className="mt-2 ps-7 space-y-1.5">
@@ -2513,7 +2514,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                       </span>
                       {stop.quranRef && (
                         <span className="rounded bg-white/5 px-1.5 py-0.5 text-sky-300 font-mono">
-                          {stop.quranRef}
+                          {mapRef(stop.quranRef, lang)}
                         </span>
                       )}
                     </div>
@@ -2522,7 +2523,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                     </p>
                     <div className="flex items-center justify-between text-[0.65rem]">
                       <span className="font-mono text-ink-3">
-                        {stop.lat.toFixed(4)}° N, {stop.lng.toFixed(4)}° E
+                        <bdi dir="ltr">{coordText(stop.lat, stop.lng)}</bdi>
                       </span>
                       <button
                         type="button"
@@ -2543,7 +2544,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
 
       {/* Selected People Drawer */}
       {selectedNation && !selectedPerson && !selectedSite && !selectedRoute && (
-        <aside className="glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[60vh] flex-col rounded-3xl border border-violet-400/40 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-auto sm:max-h-[75vh] sm:w-[400px]">
+        <aside className="map-card glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[60vh] flex-col rounded-3xl border border-violet-400/40 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-auto sm:max-h-[75vh] sm:w-[400px]">
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
               <span className="rounded-full bg-violet-400/20 px-2.5 py-0.5 text-[0.7rem] font-semibold text-violet-200">{q(pick(selectedNation.fateLabel))}</span>
@@ -2577,7 +2578,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
 
       {/* Selected People of Today Drawer */}
       {selectedSpread && !selectedPerson && !selectedSite && !selectedRoute && !selectedNation && (
-        <aside className="glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[60vh] flex-col rounded-3xl border border-teal-400/40 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-auto sm:max-h-[75vh] sm:w-[400px]">
+        <aside className="map-card glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[60vh] flex-col rounded-3xl border border-teal-400/40 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-auto sm:max-h-[75vh] sm:w-[400px]">
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
               <span className={`rounded-full border px-2.5 py-0.5 text-[0.7rem] font-semibold ${SPREAD_OUTCOME[selectedSpread.outcome].chip}`}>{q(pick(SPREAD_OUTCOME[selectedSpread.outcome].label))}</span>
@@ -2607,7 +2608,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
 
       {/* Selected Sacred Site Drawer */}
       {selectedSite && !selectedPerson && (
-        <aside className="glass-strong absolute inset-x-3 bottom-3 z-[1100] flex flex-col rounded-3xl border border-sky-400/30 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-6 sm:w-[380px]">
+        <aside className="map-card glass-strong absolute inset-x-3 bottom-3 z-[1100] flex flex-col rounded-3xl border border-sky-400/30 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-6 sm:w-[380px]">
           <div className="flex items-start justify-between gap-3">
             <div>
               <div className="flex flex-wrap items-center gap-1.5">
@@ -2625,15 +2626,16 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                 })()}
                 {selectedSite.quranRef && (
                   <span className="rounded-full bg-gold/20 px-2 py-0.5 text-[0.65rem] font-mono text-gold-2">
-                    {selectedSite.quranRef}
+                    {mapRef(selectedSite.quranRef, lang)}
                   </span>
                 )}
               </div>
               <h3 className="mt-1.5 text-lg font-bold text-ink sm:text-xl">{(selectedSite.name[lang] ?? selectedSite.name.en)}</h3>
-              <p className="ar-name text-2xl font-bold text-gold">{selectedSite.name.ar}</p>
+              {lang !== 'ar' && <p lang="ar" className="ar-name text-2xl font-bold text-gold">{selectedSite.name.ar}</p>}
             </div>
             <button
               type="button"
+              aria-label={t('close')}
               onClick={() => setSelectedSite(null)}
               className="rounded-full p-1 text-ink-3 hover:bg-white/10 hover:text-ink"
             >
@@ -2641,7 +2643,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
             </button>
           </div>
 
-          <p className="mt-4 text-xs leading-relaxed text-ink-2">{selectedSite.desc[lang] ?? selectedSite.desc.en}</p>
+          <p className="mt-4 text-xs leading-relaxed text-ink-2"><WithQuran text={selectedSite.desc[lang] ?? selectedSite.desc.en} /></p>
 
           {(() => {
             const meta = resolveWaypointSource(selectedSite)
@@ -2652,7 +2654,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
                     <ShieldCheck className="size-3.5 text-gold shrink-0" />
                     <span>{({ en: 'Scholarly & Archaeological Source', fr: 'Source académique et archéologique', ar: 'المصدر العلمي والأثري', es: 'Fuente académica y arqueológica' } as const)[lang]}</span>
                   </div>
-                  <p>{meta.source[lang] ?? meta.source.en}</p>
+                  <p><WithQuran text={meta.source[lang] ?? meta.source.en} /></p>
                 </div>
                 {meta.sourceLevel === 'tradition' && (
                   <div className="rounded-xl border border-amber-400/35 bg-amber-500/10 p-2.5 text-[0.68rem] leading-relaxed text-amber-200 flex items-start gap-2">
@@ -2686,7 +2688,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
 
           <div className="mt-4 flex items-center justify-between rounded-xl border border-white/5 bg-white/[0.02] p-3 text-xs text-ink-3">
             <span>
-              <span className="font-medium text-ink-2">{tx(lang, 'Coordinates:', 'Coordonnées :', 'الإحداثيات:', 'Coordenadas:')}</span> {selectedSite.lat.toFixed(4)}° N, {selectedSite.lng.toFixed(4)}° E
+              <span className="font-medium text-ink-2">{tx(lang, 'Coordinates:', 'Coordonnées :', 'الإحداثيات:', 'Coordenadas:')}</span> <bdi dir="ltr">{coordText(selectedSite.lat, selectedSite.lng)}</bdi>
             </span>
             <button
               type="button"
@@ -2706,7 +2708,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
 
       {/* Selected Prophet Detail Drawer */}
       {selectedPerson && (
-        <aside className="glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[82vh] flex-col overflow-hidden rounded-3xl border border-gold/40 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-6 sm:w-[420px]">
+        <aside className="map-card glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[82vh] flex-col overflow-hidden rounded-3xl border border-gold/40 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-6 sm:w-[420px]">
           {/* Header Image Scene */}
           <div className="relative aspect-[16/9] w-full shrink-0 overflow-hidden bg-night-2">
             <Scene image={selectedPerson.image} sizes="420px" className="h-full w-full object-cover" />

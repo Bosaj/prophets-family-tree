@@ -397,6 +397,11 @@ html[lang='ar'] body {
   scrollbar-width: none;
 }
 
+/* Cards over the map: nearly opaque, so the filter bars behind them do not show through the text */
+.map-card {
+  --glass-strong: rgb(11 15 38 / 0.97);
+}
+
 /* Leaflet Dark & Glow Customizations */
 .leaflet-container {
   background: #04050d !important;

@@ -36,6 +36,7 @@ Shajara follows [Semantic Versioning](https://semver.org/): content corrections 
 | [v2.16.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.16.0) | 2026-12-13 | 152 cited hadith joined to their translation and explanation on HadeethEnc.com (IslamHouse), matched by the book number HadeethEnc lists and by the Arabic wording (#57) |
 | [v2.17.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.17.0) | 2026-12-19 | Peoples and nations (`/peoples`): 20 peoples of the Qur’an with their place, worship, deeds and end; 16 of them on the map as approximate areas (#59) |
 | [v2.18.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.18.0) | 2026-12-19 | Peoples of today and Islam (`/peoples/today`): 21 peoples, how Islam reached each, who kept another faith, with the sources; one dated point each on the map (#61) |
+| [v2.18.1](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.18.1) | 2026-12-19 | Scholars quoted in their exact words on the creatures before Adam; health claims of the nature cards made modest in every language; map cards easier to read; a CI check that the map never goes black (#63) |
 
 There is no v2.1.0: work planned under that number shipped in v2.2.0.
 

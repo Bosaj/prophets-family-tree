@@ -104,7 +104,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       animationType: 'fly',
       strideLength: 'Undulating butterfly-like flight',
       paceDescription: t('Graceful undulating flight with fluttering wingbeats', 'Vol ondulé caractéristique rappelant un grand papillon', 'طيران رشيق متموّج، يخفق فيه بجناحيه خفقات متناغمة'),
-      soundOrSignal: t('Rhythmic "oop-oop-oop" call sensing underground water aquifers', 'Chant triphonique « houp-houp-houp »', 'نداء متكرر مميز، ومن صوته جاء اسمه: هدهد'),
+      soundOrSignal: t('Rhythmic “oop-oop-oop” call', 'Chant rythmé « houp-houp-houp »', 'نداء متكرر مميز، ومن صوته جاء اسمه: هدهد'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -123,9 +123,9 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'مبيد حيوي طبيعي للآفات الزراعية ويرقات الجراد، ويتميز بقدرة خارقة على استشعار المجالات الكهرومغناطيسية والاهتزازات المائية تحت الأرض.'
       ),
       practicalBenefits: t(
-        'Natural bio-indicator of soil health and freshwater reserves in ancient arid caravans.',
-        'Indicateur biologique ancestral de nappes phréatiques pour les caravanes.',
-        'استرشد به العرب القدماء دليلًا حيويًا على نقاء البيئة وقرب المياه العذبة.'
+        'A natural sign of healthy soil in dry regions.',
+        'Un signe naturel de la bonne santé des sols dans les régions arides.',
+        'وجوده علامة طبيعية على سلامة التربة في المناطق الجافة.'
       ),
     },
   },
@@ -310,14 +310,14 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'أمر النبي ﷺ عند المرور بديار المعذبين بالاعتبار والوجل، وعدم استسقاء مياه آبارهم إلا بئر الناقة.'
       ),
       scientificEcological: t(
-        'Camels represent evolutionary zenith in water economy, with red blood cells that swell without bursting and nostrils recycling 60% of respiratory moisture.',
-        'Le dromadaire constitue le sommet adaptatif : globules rouges extensibles, économie hydrique absolue et récupération de 60% de l’humidité respiratoire.',
-        'الإعجاز الحيوي للإبل في الصبر على العطش، وتحمّل حرارة تصل إلى 50°، وخلايا دمها البيضاوية التي تتمدد دون انفجار.'
+        'Camels save water remarkably well: their red blood cells swell without bursting, and their nostrils recover a good part of the moisture of their breath.',
+        'Le dromadaire économise l’eau de façon remarquable : ses globules rouges gonflent sans éclater, et ses narines récupèrent une bonne partie de l’humidité du souffle.',
+        'تقتصد الإبل في الماء على نحو عجيب: تنتفخ كريات دمها الحمراء دون أن تنفجر، وتستردّ مناخرها جزءًا كبيرًا من رطوبة النَّفَس.'
       ),
       practicalBenefits: t(
-        'Camel milk contains high concentrations of vitamin C, lactoferrin, and immunoglobulins without allergenic beta-casein.',
-        'Le lait de chamelle est un élixir riche en immunoglobulines, lysozymes et vitamine C, sans caséine allergène.',
-        'لبن الإبل صيدلية طبيعية غنية بالأجسام المضادة وفيتامين ج، معزز للمناعة وخافض لمقاومة الأنسولين.'
+        'Camel milk is rich in vitamin C, lactoferrin and immunoglobulins.',
+        'Le lait de chamelle est riche en vitamine C, en lactoferrine et en immunoglobulines.',
+        'لبن الإبل غني بفيتامين ج واللاكتوفيرين والأجسام المضادة.'
       ),
     },
   },
@@ -374,13 +374,13 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'تأكيد الشريعة على الرحمة بالحيوان، وأن في كل كبد رطبة أجرًا، وجعل سقي الكلب العطشان سببًا لمغفرة الذنوب.'
       ),
       scientificEcological: t(
-        'Canine olfactory system possesses up to 300 million scent receptors (vs. 6 million in humans), sensing pheromones, micro-seismic shifts, and distant movement.',
-        'L’odorat canin comporte 300 millions de récepteurs olfactifs détectant les infrasons et les variations hormonales à distance.',
-        'الإعجاز الحسي لدى الكلاب في حاسة الشم (300 مليون مستقبل) واستشعار الاهتزازات البعيدة بدقة تفوق الحواس البشرية.'
+        'Dogs have up to 300 million scent receptors (about 6 million in humans), and they detect pheromones and distant movement.',
+        'Le chien a jusqu’à 300 millions de récepteurs olfactifs (environ 6 millions chez l’humain) et détecte les phéromones et les mouvements lointains.',
+        'للكلب نحو 300 مليون مستقبل للشم (وللإنسان نحو 6 ملايين)، وهو يحس بالحركة البعيدة.'
       ),
       practicalBenefits: t(
-        'Supreme guardian fidelity, tracking capability, and protective bio-security for homes, flocks, and dwellings.',
-        'Fidélité protectrice, garde des troupeaux et détection olfactive vitale.',
+        'A loyal guard and tracker that protects homes and flocks.',
+        'Un gardien fidèle et un bon pisteur, qui protège les maisons et les troupeaux.',
         'الحراسة الأمينة للممتلكات ورعي الماشية والتتبع، والوفاء الفطري المنقطع النظير.'
       ),
     },
@@ -428,9 +428,9 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'قول النبي ﷺ: «ذَرُونِي مَا تَرَكْتُكُمْ، فَإِنَّمَا أَهْلَكَ مَنْ كَانَ قَبْلَكُمْ كَثْرَةُ سُؤَالِهِمْ وَاخْتِلاَفُهُمْ عَلَى أَنْبِيَائِهِمْ».'
       ),
       scientificEcological: t(
-        'Bovine rumen hosts trillion-member microbiome breaking down complex cellulose into volatile fatty acids and high-quality milk protein.',
-        'Le rumen bovin héberge un écosystème symbiotique transformant la cellulose brute en protéines hautement assimilables.',
-        'الإعجاز الهضمي في تخمير الألياف السيلولوزية وتحويلها إلى بروتينات حيوية وألبان نقية سائغة للشاربين.'
+        'The rumen of cattle hosts trillions of microbes that break cellulose down into fatty acids and milk protein.',
+        'Le rumen des bovins abrite des milliers de milliards de microbes qui transforment la cellulose en acides gras et en protéines du lait.',
+        'في كرش البقر تريليونات من الأحياء الدقيقة التي تحلل السليلوز إلى أحماض دهنية وبروتينات اللبن.'
       ),
       practicalBenefits: t(
         'Primary source of wholesome milk, dairy fats, clean meat, organic fertilizer, and agricultural vitality.',
@@ -551,19 +551,19 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'شبه النبي ﷺ المؤمن بالنحلة: لا تأكل إلا طيبًا، ولا تضع إلا طيبًا، وإذا سقطت على عود نخر لم تكسره.'
       ),
       sunnahGuidance: t(
-        'The Prophet ﷺ prohibited killing the honeybee and praised honey as one of the twin master remedies (along with the Qur’an).',
-        'Le Prophète ﷺ a interdit de tuer l’abeille et a qualifié le miel et le Coran de « deux grands guérisseurs ».',
+        'The Prophet ﷺ prohibited killing the honeybee and praised honey as a remedy.',
+        'Le Prophète ﷺ a interdit de tuer l’abeille et a loué le miel comme remède.',
         'نهى النبي ﷺ عن قتل النحلة، وذكر العسل فيما يُستشفى به.'
       ),
       scientificEcological: t(
-        'Pollinates 75% of global flowering plants and food crops; produces royal jelly, propolis, and beeswax with potent antimicrobial peptides.',
-        'Pollinisateur majeur assurant la reproduction de 75% des plantes à fleurs du globe terrestre.',
-        'تلقيح أكثر من ثلاثة أرباع المحاصيل الغذائية على وجه الأرض، وإفراز صمغ النحل (البروبوليس) والغذاء الملكي.'
+        'Pollinates a large share of flowering plants and crops; produces royal jelly, propolis and wax with antimicrobial peptides.',
+        'Pollinise une grande part des plantes à fleurs et des cultures ; produit la gelée royale, la propolis et la cire, avec des peptides antimicrobiens.',
+        'تلقّح جزءًا كبيرًا من النباتات الزهرية والمحاصيل، وتنتج الغذاء الملكي وصمغ النحل (البروبوليس) والشمع.'
       ),
       practicalBenefits: t(
-        'Honey provides enzymatic hydrogen peroxide, flavonoids, anti-burn healing, prebiotics, and natural athletic glycogen recovery.',
-        'Le miel offre des enzymes régénératrices, des flavonoïdes anti-inflammatoires et un puissant cicatrisant.',
-        'العسل شفاء معقم للجروح والحروق، ومضاد حيوي واسع المدى، ومعزز لمناعة الجهاز التنفسي والهضمي.'
+        'Honey contains flavonoids and an enzyme that releases hydrogen peroxide; it helps burns heal and feeds good gut bacteria.',
+        'Le miel contient des flavonoïdes et une enzyme qui libère du peroxyde d’hydrogène ; il aide à cicatriser les brûlures et nourrit les bonnes bactéries de l’intestin.',
+        'في العسل مركبات الفلافونويد وإنزيم ينتج بيروكسيد الهيدروجين، وهو يعين على التئام الحروق ويغذي بكتيريا الأمعاء النافعة.'
       ),
     },
   },
@@ -636,9 +636,9 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'حماية التوازن البيئي من خلال الحد من تكاثر القوارض والحيوانات التي تجور على المراعي الصحراوية.'
       ),
       practicalBenefits: t(
-        'Ecological keystone maintaining wild herd health by removing weak and diseased individuals.',
-        'Maintien de la vitalité génétique des hardes sauvages.',
-        'تطهير البيئة الفطرية باصطياد الحيوانات المريضة والهرمة ومنع انتشار الأوبئة بين قطعان البرية.'
+        'A key species that keeps wild herds healthy by removing weak and sick animals.',
+        'Une espèce clé qui garde les troupeaux sauvages en bonne santé en éliminant les animaux faibles et malades.',
+        'يحفظ صحة القطعان البرية باصطياد الضعيف والمريض منها.'
       ),
     },
   },
@@ -690,9 +690,9 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'الغراب من أذكى الطيور: يستخدم الأدوات ويحل المسائل، وتجتمع الغربان حول موتاها.'
       ),
       practicalBenefits: t(
-        'Natural ecosystem undertaker removing carrion swiftly and recycling organic matter to prevent disease outbreaks.',
-        'Éboueur naturel éliminant les carcasses et enrayant les zoonoses.',
-        'تنظيف البيئة من الجيف والقضاء على مسببات الأوبئة والأمراض البيئية.'
+        'A natural cleaner: it removes carrion and recycles organic matter.',
+        'Un nettoyeur naturel : il élimine les charognes et recycle la matière organique.',
+        'منظّف طبيعي للبيئة: يزيل الجيف ويعيد المادة العضوية إلى الأرض.'
       ),
     },
   },
@@ -739,8 +739,8 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     },
     benefitsAndWisdom: {
       spiritual: t(
-        'Teaches that relying on created beings instead of the Creator is as fragile as a cobweb; proves that the smallest fragile means can achieve divine victory.',
-        'Révèle la précarité de l’associationnisme et montre que les moyens les plus infimes triomphent des plus grands complots sous la garde divine.',
+        'Teaches that relying on created beings instead of the Creator is as fragile as a cobweb.',
+        'Enseigne que s’appuyer sur les créatures au lieu du Créateur est aussi fragile qu’une toile d’araignée.',
         'بيان وهن الشرك وعجز الآلهة الباطلة، وأن الله ينصر عباده بأضعف خلقه إذا شاء.'
       ),
       sunnahGuidance: t(
@@ -749,14 +749,14 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'تقدير دور جند الله الصغار في نصرة النبي ﷺ وحماية دعوة الإسلام.'
       ),
       scientificEcological: t(
-        'Spider silk possesses tensile strength of 1.3 GPa (comparable to high-grade steel alloy) with triple elasticity; primary controller of mosquito and insect populations.',
-        'La soie d’araignée égale la résistance des meilleurs aciers avec une élasticité triple; consomme des milliards d’insectes nuisibles.',
-        'الإعجاز الحيوي في خيوط العنكبوت الفائقة القوة والمرونة، ودورها في افتراس مليارات الحشرات الضارة والبعوض سنويًا.'
+        'Spider silk is about as strong in tension as high-grade steel, and very elastic; spiders keep mosquito and insect numbers down.',
+        'La soie d’araignée résiste à la traction à peu près comme un acier de haute qualité, et elle est très élastique ; les araignées limitent les moustiques et les insectes.',
+        'خيوط العنكبوت تقارب الفولاذ الجيد في مقاومة الشد، وهي شديدة المرونة، والعناكب تحدّ من أعداد البعوض والحشرات.'
       ),
       practicalBenefits: t(
-        'Biomimetic research for biodegradable surgical sutures, ultra-light armor cables, and ecological mosquito suppression.',
-        'Applications biomimétiques : fils chirurgicaux biodégradables et textiles haute résistance.',
-        'أبحاث الخيوط الجراحية القابلة للتحلل، وصناعة السترات الخفيفة الفائقة القوة.'
+        'Research inspired by its silk: biodegradable surgical sutures and ultralight cables.',
+        'Recherches inspirées de sa soie : fils chirurgicaux biodégradables et câbles ultralégers.',
+        'أبحاث مستوحاة من خيوطها: خيوط جراحية قابلة للتحلل، وحبال خفيفة فائقة القوة.'
       ),
     },
   },
@@ -786,9 +786,9 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       'الحشرة الصغيرة المذكورة في سورة البقرة (2:26)، التي يدهش العلمَ دقةُ تركيبها.'
     ),
     whatTheyDid: t(
-      'When polytheists questioned why the Creator would cite small insects, Allah revealed: "Indeed, Allah is not timid to present an example — that of a mosquito or what is above it (فما فوقها)." Modern electron microscopy confirmed that adult mosquitoes carry specialized ectoparasitic water mites (Arrenurus spp.) firmly anchored atop their thorax and abdomen, sucking their fluids — a whole living ecosystem thriving upon the mosquito.',
-      'Face aux moqueries des mécréants sur la petitesse des insectes, Allah révéla : « Certes, Allah ne se gêne point de citer en exemple un moustique ou quoi que ce soit au-dessus. » La microscopie électronique confirma que des acariens parasites vivent littéralement ancrés au-dessus du moustique.',
-      'عندما استنكر المشركون ذكر الذباب والعنكبوت في القرآن نزل قوله تعالى: ﴿إِنَّ اللَّهَ لَا يَسْتَحْيِي أَن يَضْرِبَ مَثَلًا مَّا بَعُوضَةً فَمَا فَوْقَهَا﴾. وكشف المجهر الإلكتروني الحديث عن وجود كائنات دقيقة وحشرات طفيلية من حلم الماء (Arrenurus) تعيش متطفلة ملتصقة بظهر وصدر البعوضة وتتغذى عليها، محققة الإعجاز اللفظي الدقيق للآية.'
+      'When polytheists questioned why the Creator would cite small insects, Allah revealed: "Indeed, Allah is not timid to present an example — that of a mosquito or what is above it (فما فوقها)." Commentators read this as “what is even smaller” or “what is larger”; some modern writers link it to the mites that live on the mosquito.',
+      'Face aux moqueries des mécréants sur la petitesse des insectes, Allah révéla : « Certes, Allah ne se gêne point de citer en exemple un moustique ou quoi que ce soit au-dessus. » Les exégètes y lisent « ce qui est encore plus petit » ou « ce qui est plus grand » ; certains auteurs modernes y voient les acariens qui vivent sur le moustique.',
+      'عندما استنكر المشركون ذكر الذباب والعنكبوت في القرآن نزل قوله تعالى: ﴿إِنَّ اللَّهَ لَا يَسْتَحْيِي أَن يَضْرِبَ مَثَلًا مَّا بَعُوضَةً فَمَا فَوْقَهَا﴾. وفهمه المفسرون على معنيين: ما هو أصغر منها، أو ما هو أكبر منها، وربطه بعض المعاصرين بالحَلَم الذي يعيش على البعوض.'
     ),
     physicalTraits: {
       size: t('3–6 mm body length, 1.5–2.5 mg weight', '3–6 mm de long, 1,5–2,5 mg', 'طول 3-6 مم، ووزن لا يتجاوز 2 مليغرام'),
@@ -877,14 +877,14 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'حث النبي ﷺ على ركوب الخيل وإكرامها، وأخبر أن علفها وروثها وبولها حسنات في ميزان من احتبسها في سبيل الله يوم القيامة.'
       ),
       scientificEcological: t(
-        'Large splenic reservoir releasing stored red blood cells during exertion, boosting oxygen-carrying hematocrit by 50% without fatigue.',
-        'Réservoir splénique unique libérant instantanément des globules rouges lors de l’effort pour une endurance aérobie maximale.',
-        'الإعجاز الفسيولوجي في طحال الحصان الذي يضخ مليارات كرات الدم الحمراء عند العدو لرفع طاقة الأكسجين تلقائيًا.'
+        'During effort its large spleen releases stored red blood cells and raises their share in the blood.',
+        'Pendant l’effort, sa grande rate libère des globules rouges en réserve et augmente leur part dans le sang.',
+        'يضخ طحاله الكبير عند العدو كريات دم حمراء مخزونة، فترتفع نسبتها في الدم.'
       ),
       practicalBenefits: t(
-        'Therapeutic equine therapy (hippotherapy) for motor and sensory neurological rehab; supreme agility and transport in rough terrain.',
-        'Hippothérapie rééducative neuro-motrice, sport d’élite et déplacement tout-terrain.',
-        'العلاج بركوب الخيل لتأهيل الأعصاب والعمود الفقري، والرياضة البدنية.'
+        'Riding therapy helps motor and sensory rehabilitation; the horse is also an agile means of transport over rough ground.',
+        'L’hippothérapie aide la rééducation motrice et sensorielle ; le cheval est aussi un moyen de transport agile en terrain difficile.',
+        'يعين ركوب الخيل على إعادة التأهيل الحركي والحسي، والحصان وسيلة نقل رشيقة في الأراضي الوعرة.'
       ),
     },
   },
@@ -1004,9 +1004,9 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'إرهاصات النبوة الكبرى التي مهدت لبعثة النبي ﷺ في قلب مكة المعظمة.'
       ),
       scientificEcological: t(
-        'Demonstrates bird aerodynamic ballistics and kinetic velocity transfer in avian physics.',
-        'Balistique physique et transfert d’énergie cinétique en aérodynamique aviaire.',
-        'الإعجاز الفيزيائي في السرعة الحدية وسقوط المقذوفات الدقيقة وتأثيرها الميكانيكي الخارق.'
+        'A miracle, not an ordinary event of ballistics.',
+        'Un miracle, non un phénomène balistique ordinaire.',
+        'معجزة من الله، لا ظاهرة فيزيائية معتادة.'
       ),
       practicalBenefits: t(
         'Saved the central spiritual cradle of monotheism from desecration for all subsequent generations of humanity.',
@@ -1050,9 +1050,9 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       'الحيوان الأليف الطاهر الذي بيّن النبي ﷺ طهارة سؤره وأنه من الطوافين في البيوت، وجعل حبسها وتعذيبها موجبًا للنار والرحمة بها من شيم الأبرار.'
     ),
     whatTheyDid: t(
-      'The Prophet ﷺ elevated animal rights 1,400 years ago by delivering two monumental judgments regarding the cat. In the first, he revealed the divine punishment of a woman who cruelly imprisoned a cat until it starved. In the second, when a cat drank from his ablution vessel, he paused, let it quench its thirst fully, and made Wudu with the remaining water, declaring cats pure and cherished companions. The venerable companion Abd al-Rahman ibn Sakhr was famously nicknamed "Abu Hurayrah" (Father of the Kitten) by the Prophet ﷺ because he cradled a small kitten in his sleeve.',
-      'Le Prophète ﷺ révolutionna l’éthique animale : il annonça la damnation d’une femme pour avoir affamé une chatte, et inversa les préjugés d’impureté en déclarant l’eau bue par un chat licite pour les ablutions. Le célèbre compagnon Abu Hurayra reçut son surnom affectueux du Prophète lui-même pour avoir abrité un chaton sous sa manche.',
-      'أعلى النبي ﷺ من شأن الرحمة بالحيوان؛ فأخبر أن امرأة دخلت النار في هرة حبستها حتى ماتت، ورُوي أنه أمال الإناء لهرة حتى شربت، ثم توضأ بفضلها وبيّن أنها ليست بنجس. وأقر الصحابي الجليل أبا هريرة على كنيته لحمله قطة صغيرة في كمه وحنوّه عليها.'
+      'More than 1,400 years ago the Prophet ﷺ gave two teachings about the cat. In the first he told of the punishment of a woman who cruelly shut a cat in until it starved. In the second he declared that cats are pure, and that water they drink from serves for ablution. The companion Abd al-Rahman ibn Sakhr was known as “Abu Hurayrah” (father of the kitten); it is told that he carried a kitten with him.',
+      'Il y a plus de 1 400 ans, le Prophète ﷺ donna deux enseignements sur le chat. Dans le premier, il raconta le châtiment d’une femme qui avait enfermé une chatte jusqu’à ce qu’elle meure de faim. Dans le second, il déclara le chat pur : l’eau dont il boit sert aux ablutions. Le compagnon Abd al-Rahman ibn Sakhr était appelé « Abu Hurayra » (le père du chaton) ; on raconte qu’il portait un chaton avec lui.',
+      'أعلى النبي ﷺ من شأن الرحمة بالحيوان؛ فأخبر أن امرأة دخلت النار في هرة حبستها حتى ماتت، ورُوي أنه أمال الإناء لهرة حتى شربت، ثم توضأ بفضلها وبيّن أنها ليست بنجس. وكان الصحابي الجليل أبو هريرة يُكنى بهذه الكنية، ويُروى أنه كانت له هرة صغيرة يحملها معه.'
     ),
     physicalTraits: {
       size: t('25 cm height, 3–5 kg, flexible spine', '25 cm au garrot, 4 kg, colonne ultra-souple', 'طوله نحو 45 سم، ووزنه 3-5 كجم، وعموده الفقري فائق المرونة'),
@@ -1063,7 +1063,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       animationType: 'walk',
       strideLength: 'Silent direct-register velvet pacing',
       paceDescription: t('Silent padded velvet gait with rear paws stepping into front paw prints', 'Démarche feutrée quasi-silencieuse et bonds d’une prodigieuse agilité', 'مشية مخملية صامتة تضع فيها رجلها في موضع يدها بانسيابية مذهلة'),
-      soundOrSignal: t('Therapeutic low purr at 25–150 Hz promoting tissue healing', 'Ronronnement apaisant à 25-150 Hz favorisant la régénération tissulaire', 'خرخرة متواترة هادئة بتردد 25 إلى 140 هرتز ثبت علميًا أنها تخفف التوتر'),
+      soundOrSignal: t('Low purr at 25–150 Hz', 'Ronronnement grave à 25-150 Hz', 'خرخرة هادئة بتردد 25 إلى 150 هرتز'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -1077,14 +1077,14 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'طهارة سؤر القطة وجواز الوضوء بفضل مائها، وتحريم تعذيب الحيوانات الأليفة.'
       ),
       scientificEcological: t(
-        'Saliva contains natural lysozymes that disinfect its fur; keeps residential dwellings free from venomous scorpions, snakes, and disease-carrying rodents.',
-        'Salive antiseptique riche en lysozymes; protège les foyers contre les scorpions, serpents et rongeurs.',
-        'لعاب الهر يحوي مادة مطهرة معقمة، وهي حارس طبيعي للمنازل يقضي على الفئران والعقارب والثعابين.'
+        'Keeps homes free of rodents and other harmful animals.',
+        'Débarrasse les maisons des rongeurs et d’autres animaux nuisibles.',
+        'يخلّص البيوت من الفئران وغيرها من الحيوانات المؤذية.'
       ),
       practicalBenefits: t(
-        'Natural rodent pest suppression; feline purring lowers human systolic blood pressure and reduces cardiovascular risk by 30%.',
-        'Abaissement de la tension artérielle humaine par le contact félin et protection des greniers.',
-        'حماية مخازن الحبوب والبيوت من الآفات، وتخفيف الضغط النفسي والاكتئاب لدى الإنسان.'
+        'Natural control of rodents; some studies link the company of a cat with less stress.',
+        'Contrôle naturel des rongeurs ; certaines études associent la compagnie d’un chat à moins de stress.',
+        'مكافحة طبيعية للقوارض، وتربط بعض الدراسات صحبة القطط بانخفاض التوتر.'
       ),
     },
   },
@@ -1138,7 +1138,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     physicalTraits: {
       size: t('32–37 cm length, 64–72 cm wingspan', '32–37 cm de long, 64–72 cm d’envergure', 'طولها 32-37 سم، وامتداد جناحيها 64-72 سم'),
       habitat: t('Rocky cliffs, ancient sanctuaries, desert oases, and mountain clefts', 'Falaises rocheuses, sanctuaires anciens, oasis désertiques', 'المنحدرات الصخرية وواحات النخيل وجنبات الحرمين الشريفين'),
-      uniqueFeature: t('Iridescent neck plumage, incredible homing compass, and production of antioxidant crop milk', 'Plumage irisé au cou, compas magnétique inné et sécrétion de lait de jabot protecteur', 'ريش عنق متلألئ بألوان قزحية، وبوصلة مغناطيسية فطرية، ولبن حوصلة يغذي به فراخه'),
+      uniqueFeature: t('Iridescent neck plumage, a strong sense of direction, and “crop milk” to feed its chicks', 'Plumage irisé au cou, grand sens de l’orientation et « lait de jabot » pour nourrir ses petits', 'ريش عنق متلألئ بألوان قزحية، وحاسة اهتداء قوية، ولبن حوصلة يغذي به فراخه'),
     },
     motion: {
       animationType: 'fly',
@@ -1566,14 +1566,14 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     ],
     relatedProphets: ['maryam', 'isa', 'muhammad'],
     summary: t(
-      'The most frequently mentioned plant in the Holy Qur’an (over 20 times), provided miraculously to Maryam during childbirth, and celebrated in the Sunnah as the crown of wholesome foods and the daily protection of Ajwa.',
-      'L’arbre le plus cité du Saint Coran (plus de 20 fois), offert à Marie pour son accouchement, et parure de la table prophétique.',
-      'أكثر النباتات ذكرًا في القرآن الكريم (أكثر من عشرين موضعًا)، رزق الله به مريم عليها السلام عند المخاض، وجعله النبي ﷺ طعام الإفطار المبارك ووقاية بالعجوة.'
+      'One of the plants most often mentioned in the Qur’an, given to Maryam in childbirth and praised in the Sunnah.',
+      'L’une des plantes les plus citées du Coran, donnée à Maryam lors de son accouchement et louée dans la Sunna.',
+      'من أكثر النباتات ذكرًا في القرآن الكريم، رزق الله به مريم عليها السلام عند المخاض، وأثنت عليه السنة.'
     ),
     scriptureContext: t(
-      'When labor pains gripped Maryam alone beside a dry date palm trunk, she cried out in agony. An angel called to her: "Grieve not; your Lord has placed beneath you a stream. And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates (Rutab). So eat and drink and be contented." The divine instruction delivered instant natural glucose, potassium, and oxytocin-mimicking compounds to relieve labor and stop postpartum hemorrhage.',
-      'Dans la douleur de l’enfantement au désert, Marie s’abrita sous un palmier desséché. L’ange la réconforta : « Ne t’afflige pas... Secoue vers toi le tronc du palmier : il fera tomber sur toi des dattes fraîches et mûres. Mange donc et bois et réjouis-toi ! » Ce fruit lui apporta l’énergie vitale et les molécules nécessaires pour réguler les contractions et stopper les hémorragies.',
-      'لما ألجأ المخاض مريم العذراء إلى جذع النخلة ونادت من شدة الكرب: ﴿يَا لَيْتَنِي مِتُّ قَبْلَ هَذَا وَكُنْتُ نَسْيًا مَنْسِيًّا﴾، ناداها الملك ألا تحزن، وقال لها: ﴿وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا * فَكُلِي وَاشْرَبِي وَقَرِّي عَيْنًا﴾. فأطعمها الله الرطب لما فيه من سكريات أحادية سهلة الامتصاص ومواد قابضة للرحم تخفف آلام الولادة وتمنع النزيف.'
+      'When labor pains gripped Maryam alone beside a dry date palm trunk, she cried out in agony. An angel called to her: "Grieve not; your Lord has placed beneath you a stream. And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates (Rutab). So eat and drink and be contented."',
+      'Dans la douleur de l’enfantement au désert, Marie s’abrita sous un palmier desséché. L’ange la réconforta : « Ne t’afflige pas... Secoue vers toi le tronc du palmier : il fera tomber sur toi des dattes fraîches et mûres. Mange donc et bois et réjouis-toi ! »',
+      'لما ألجأ المخاض مريم العذراء إلى جذع النخلة ونادت من شدة الكرب: ﴿يَا لَيْتَنِي مِتُّ قَبْلَ هَذَا وَكُنْتُ نَسْيًا مَنْسِيًّا﴾، ناداها الملك ألا تحزن، وقال لها: ﴿وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا * فَكُلِي وَاشْرَبِي وَقَرِّي عَيْنًا﴾.'
     ),
     botanicalTraits: {
       growthForm: t('Towering unbranched dioecious palm, 15–25 m height with feather fronds', 'Grand palmier dioïque couronné de palmes pennées de 4 mètres', 'شجرة باسقة معمرة يصل ارتفاعها إلى 25 مترًا تعلوها قمة خضراء نضرة'),
@@ -1597,9 +1597,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'شبه النبي ﷺ المؤمن بالنخلة؛ لا يسقط ورقها، وبركتها دائمة في ثمرها وجذعها وخوصها وظلها.'
       ),
       modernScience: t(
-        'Rich in polyphenolic antioxidants, reducing vascular inflammation, supporting healthy gut microbiome, and preventing post-exercise glycogen depletion.',
-        'Abondance d’antioxydants phénoliques réduisant l’inflammation artérielle et soutenant la flore digestive.',
-        'مضاد قوي للأكسدة يقي من تصلب الشرايين ويعدل حموضة المعدة ويمد الجهاز العصبي بالطاقة الحيوية.'
+        'Rich in polyphenol antioxidants and in fibre.',
+        'Riches en antioxydants polyphénoliques et en fibres.',
+        'غني بالألياف وبمضادات الأكسدة من البوليفينولات.'
       ),
     },
   },
@@ -1623,8 +1623,8 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     ],
     relatedProphets: ['muhammad', 'isa', 'musa'],
     summary: t(
-      'The "Blessed Tree" (Shajarah Mubarakah) praised in Surah An-Nur whose oil almost glows with divine light; sworn by in Surah At-Tin; the gold standard of longevity and cardiovascular healing in the Sunnah.',
-      'L’Arbre Béni célébré dans le Verset de la Lumière, dont l’huile pure semble rayonner sans feu, pilier de la médecine prophétique.',
+      'The “Blessed Tree” (Shajarah Mubarakah) of Surah An-Nur, whose oil almost glows; Allah swears by it in Surah At-Tin.',
+      'L’« arbre béni » du verset de la Lumière, dont l’huile éclairerait presque sans feu ; Allah jure par lui dans la sourate At-Tin.',
       'الشجرة المباركة المذكورة في آية النور، لا شرقية ولا غربية يكاد زيتها يضيء ولو لم تمسسه نار، أقسم الله بها في سورة التين، وأمر النبي ﷺ بأكل زيتها والادهان به.'
     ),
     scriptureContext: t(
@@ -1644,9 +1644,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'أعلى المصادر الطبيعية بحمض الأوليك (أوميغا 9)، وفيتامين هـ، ومضادات الأكسدة الذائبة في الدهون.'
       ),
       medicinalProphetic: t(
-        'The Prophet ﷺ prescribed both internal consumption and topical massage; rejuvenates skin barrier, lowers blood pressure, and soothes inflammatory arthritis.',
-        'Usage interne et externe recommandé : protège l’endothélium cardiovasculaire, assouplit la peau et soulage les articulations.',
-        'أوصى النبي ﷺ بالادهان به لعلاج جفاف البشرة والتهابات المفاصل، وأكله لحماية الشرايين والقلب والجهاز الهضمي.'
+        'The Prophet ﷺ recommended eating it and anointing oneself with it.',
+        'Le Prophète ﷺ a recommandé d’en manger et de s’en enduire.',
+        'أوصى النبي ﷺ بأكله والادهان به.'
       ),
       spiritualWisdom: t(
         'Represents pure, luminous sincerity: its oil gives light without smoke, thriving in moderate exposure ("neither eastern nor western").',
@@ -1654,9 +1654,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'رمز لصفاء الإخلاص ونقاء التوحيد، ونمو الشجرة في الوسط المبارك المعتدل المعرض لنور الشمس طوال النهار.'
       ),
       modernScience: t(
-        'Oleocanthal acts as a natural COX-1/COX-2 anti-inflammatory equivalent to ibuprofen; hydroxytyrosol protects LDL cholesterol from oxidation and protects neurons.',
-        'L’oléocanthal exerce une action anti-inflammatoire naturelle identique à l’ibuprofène; l’hydroxytyrosol préserve les neurones.',
-        'مادة الأوليوكانثال تعمل كمضاد التهاب طبيعي مماثل للإيبوبروفين، والهيدروكسي تيروسول يحمي شرايين القلب وخلايا المخ.'
+        'The anti-inflammatory action of oleocanthal is being studied, and hydroxytyrosol protects LDL cholesterol from oxidation.',
+        'L’action anti-inflammatoire de l’oléocanthal est étudiée, et l’hydroxytyrosol protège le cholestérol LDL de l’oxydation.',
+        'يُدرس الأثر المضاد للالتهاب في الأوليوكانثال، ويحمي الهيدروكسي تيروسول الكوليسترول الضار من التأكسد.'
       ),
     },
   },
@@ -1701,9 +1701,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'آية في الإتقان الرباني؛ ثمرة تؤكل كلها ظاهرًا وباطنًا بلا هدر، وتوافق خلقة الإنسان في أحسن تقويم.'
       ),
       modernScience: t(
-        'Ficin enzyme assists protein breakdown; high antioxidant polyphenol content mitigates oxidative stress and protects vascular elasticity.',
-        'L’enzyme ficine facilite la digestion des protéines; protège la souplesse artérielle.',
-        'إنزيم الفيسين يحلل البروتينات المعقدة ويسهل الهضم، ومضادات الأكسدة تقي من ارتفاع ضغط الدم.'
+        'Ficin helps break down proteins; its polyphenols are antioxidants.',
+        'La ficine aide à décomposer les protéines ; ses polyphénols sont antioxydants.',
+        'يعين إنزيم الفيسين على تفكيك البروتينات، وبوليفينولاته مضادة للأكسدة.'
       ),
     },
   },
@@ -1727,8 +1727,8 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     ],
     relatedProphets: ['muhammad', 'sulayman'],
     summary: t(
-      'The crowned ruby fruit of the Gardens of Paradise, celebrated twice in Surah Al-An’am and once in Ar-Rahman; a therapeutic powerhouse for cardiovascular integrity and gastric lining.',
-      'Le fruit royal des jardins du Paradis aux joyaux de rubis, protecteur universel du cœur et de la muqueuse gastrique.',
+      'A fruit of the Gardens of Paradise, named twice in Surah Al-An’am and once in Ar-Rahman.',
+      'Un fruit des jardins du Paradis, cité deux fois dans la sourate Al-An‘am et une fois dans Ar-Rahman.',
       'من فاكهة الجنة، ذُكر في سورتي الرحمن والأنعام، وحبّه كالياقوت الأحمر.'
     ),
     scriptureContext: t(
@@ -1784,14 +1784,14 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     ],
     relatedProphets: ['muhammad'],
     summary: t(
-      'The golden elixir explicitly declared by the Qur’an to contain "healing for humanity" (Shifa’ lin-Nas); flowing in rivers through Paradise; the ultimate antibiotic, wound healer, and digestive tonic in the Sunnah.',
-      'L’élixir d’or explicitement proclamé par le Coran comme « une guérison pour les hommes », fleuve du Paradis et reine des remèdes prophétiques.',
-      'الشراب الإلهي الذي نص القرآن على أن فيه ﴿شِفَاءٌ لِلنَّاسِ﴾، تجري به أنهار الجنة مصفى من الشوائب، سيد الأغذية والأدوية النبوية لتعقيم الجروح وشفاء الأسقام.'
+      'The golden drink in which, the Qur’an says, there is “healing for people”; rivers of honey flow in Paradise.',
+      'Le breuvage doré dont le Coran dit qu’il contient « une guérison pour les gens » ; des ruisseaux de miel coulent au Paradis.',
+      'الشراب الذي نص القرآن على أن فيه ﴿شِفَاءٌ لِلنَّاسِ﴾، وفي الجنة أنهار من عسل مصفى.'
     ),
     scriptureContext: t(
-      'In Surah An-Nahl (The Bee), Allah states: "There emerges from their bellies a drink, varying in colors, in which there is healing for people. Indeed in that is a sign for a people who give thought." In Surah Muhammad, Allah promises the righteous in Paradise: "Rivers of strained, clarified honey." The Prophet ﷺ paired it with the Qur’an as the twin cures for body and soul.',
-      'Dans la sourate Les Abeilles, Dieu proclame : « De leurs ventres sort un liquide aux couleurs variées, dans lequel il y a une guérison pour les gens. » Et dans la sourate Muhammad : « ...des ruisseaux d’un miel pur et clarifié. » Le Prophète ﷺ l’a uni au Coran : « Usez des deux guérisseurs : le miel et le Coran. »',
-      'قال تعالى في سورة النحل: ﴿يَخْرُجُ مِنْ بُطُونِهَا شَرَابٌ مُخْتَلِفٌ أَلْوَانُهُ فِيهِ شِفَاءٌ لِلنَّاسِ إِنَّ فِي ذَلِكَ لَآيَةً لِقَوْمٍ يَتَفَكَّرُونَ﴾، ووعد أهل الجنة في سورة محمد بـ ﴿أَنْهَارٌ مِنْ عَسَلٍ مُصَفًّى﴾. وكان النبي ﷺ يشربه على الريق مع الماء البارد فيجمع بين الغذاء والشفاء.'
+      'In Surah An-Nahl (The Bee), Allah states: "There emerges from their bellies a drink, varying in colors, in which there is healing for people. Indeed in that is a sign for a people who give thought." In Surah Muhammad, Allah promises the righteous in Paradise: "Rivers of strained, clarified honey."',
+      'Dans la sourate Les Abeilles, Dieu proclame : « De leurs ventres sort un liquide aux couleurs variées, dans lequel il y a une guérison pour les gens. » Et dans la sourate Muhammad : « ...des ruisseaux d’un miel pur et clarifié. »',
+      'قال تعالى في سورة النحل: ﴿يَخْرُجُ مِنْ بُطُونِهَا شَرَابٌ مُخْتَلِفٌ أَلْوَانُهُ فِيهِ شِفَاءٌ لِلنَّاسِ إِنَّ فِي ذَلِكَ لَآيَةً لِقَوْمٍ يَتَفَكَّرُونَ﴾، ووعد أهل الجنة في سورة محمد بـ ﴿أَنْهَارٌ مِنْ عَسَلٍ مُصَفًّى﴾.'
     ),
     botanicalTraits: {
       growthForm: t('Liquid nectar enzyme-transformed and dehydrated by honeybees into viscous gold', 'Nectar floral concentré et mûri par les abeilles dans les alvéoles', 'رحيق أزهار نقي تحوله بطون النحل بإنزيمات حيوية إلى سائل ذهبي صافٍ لا يفسد'),
@@ -1805,14 +1805,14 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'يحوي أكثر من 180 مركبًا حيويًا، وإنزيمات هاضمة، وببتيدات مناعية طبيعية تعقم الجسم وتغذيه.'
       ),
       medicinalProphetic: t(
-        'Prophetic first-line treatment for gastrointestinal disorders, throat inflammation, chronic cough, and infected burns; consumed with cold water on an empty stomach.',
-        'Remède souverain des maux digestifs, des toux rebelles et de la cicatrisation cutanée; bu à jeun délayé dans l’eau.',
-        'علاج نبوي لاضطرابات المعدة والأمعاء، وتطهير القصبات الهوائية، وشفاء الحروق والجروح دون ترك ندبات.'
+        'A Sunnah remedy for the stomach; today it is also used in medical dressings for some wounds and burns.',
+        'Remède de la Sunna pour le ventre ; on l’utilise aujourd’hui aussi dans des pansements médicaux pour certaines plaies et brûlures.',
+        'دواء نبوي لاستطلاق البطن، ويُستعمل اليوم أيضًا في ضمادات طبية لبعض الجروح والحروق.'
       ),
       spiritualWisdom: t(
-        'Unites sweetness with healing: reminding believers that divine truth is both delicious to the soul and curative to moral ailments.',
-        'Unit la douceur au pouvoir guérisseur, à l’image de la Révélation douce au cœur et guérisseuse des maux.',
-        'يجمع بين لذة الطعم وشفاء الداء؛ مثلًا لنور القرآن الذي هو شفاء لما في الصدور ولذة لأرواح العارفين.'
+        'Unites sweetness with healing.',
+        'Unit la douceur et la guérison.',
+        'يجمع بين الحلاوة والشفاء.'
       ),
       modernScience: t(
         'Its acidity and high sugar concentration hold back bacterial growth; medical-grade honey is used in wound care.',
@@ -1876,9 +1876,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'تُدرس آثارها في الربو والحساسية وسكر الدم، ولا تغني عن العلاج الطبي.'
       ),
       spiritualWisdom: t(
-        'A humble tiny seed reminding humanity that divine cure does not require costly alchemy; Allah hid universal protection in the smallest creation.',
-        'Rappelle que les plus puissants secrets de la guérison se cachent dans les graines les plus humbles de la création.',
-        'تذكير بأن الشفاء يودعه الله في أصغر خلقه، وأن بركة التوكل تكمن في اتباع الهدي النبوي الشريف.'
+        'A humble seed, a reminder that healing comes from Allah.',
+        'Une humble graine qui rappelle que la guérison vient d’Allah.',
+        'حبة صغيرة تذكّر بأن الشفاء من عند الله.'
       ),
       modernScience: t(
         'Hundreds of studies, mostly in the laboratory, investigate the anti-inflammatory action of thymoquinone; trials in people are still limited.',
@@ -1912,9 +1912,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       'النبتة التي أنبتها الله على يونس بالعراء، قال المفسرون إن ورقها العريض أظلّه، وكان النبي ﷺ يحب أكلها.'
     ),
     scriptureContext: t(
-      'When the whale cast Prophet Yunus onto the desolate coastal desert, his skin was peeling, raw, and vulnerable as a newborn infant. Allah says: "And We cast him onto the open shore while he was ill. And We caused to grow over him a gourd vine (Shajaratan min Yaqtin)." Its broad tender leaves provided soothing shade, flies and insects naturally shunned its scent, and its nourishing watery fruit healed his parched body until he recovered.',
-      'Rejeté affaibli sur un rivage brûlant, Jonas avait la peau à vif. Allah fit jaillir au-dessus de lui une plante de courge : ses larges feuilles l’ombragèrent, son odeur écarta les mouches et insectes, et sa chair hydratante restaura sa santé.',
-      'لما ألقى الحوت يونس بالعراء وهو كهيئة الفرخ الممعوط ليس عليه ريش ولا شعر من حموضة بطن الحوت، أنبت الله عليه شجرة يقطين تظله وتبرد جلده: ﴿فَنَبَذْنَاهُ بِالْعَرَاءِ وَهُوَ سَقِيمٌ * وَأَنْبَتْنَا عَلَيْهِ شَجَرَةً مِنْ يَقْطِينٍ﴾. وتميزت بأن ورقها عريض يستر، ولا يقربه ذباب، وثمرها يؤكل نيئًا ومطبوخًا.'
+      'When the whale cast Prophet Yunus onto the bare shore, he was ill and weak. Allah says: "And We cast him onto the open shore while he was ill. And We caused to grow over him a gourd vine (Shajaratan min Yaqtin)." Commentators say that its broad leaves gave him shade and that insects keep away from it.',
+      'Rejeté sur un rivage nu, Younous était malade et affaibli. Allah fit pousser au-dessus de lui une plante de courge. Les exégètes disent que ses larges feuilles lui donnaient de l’ombre et que les insectes l’évitent.',
+      'لما ألقى الحوت يونس بالعراء وهو كهيئة الفرخ الممعوط ليس عليه ريش ولا شعر من حموضة بطن الحوت، أنبت الله عليه شجرة يقطين تظله وتبرد جلده: ﴿فَنَبَذْنَاهُ بِالْعَرَاءِ وَهُوَ سَقِيمٌ * وَأَنْبَتْنَا عَلَيْهِ شَجَرَةً مِنْ يَقْطِينٍ﴾. وذكر المفسرون أن ورقها عريض يُظل، وأن الذباب لا يقربها، وأن ثمرها يؤكل نيئًا ومطبوخًا.'
     ),
     botanicalTraits: {
       growthForm: t('Vigorous creeping or climbing vine with immense velvety leaves and golden trumpet flowers', 'Vigne rampante vigoureuse aux immenses feuilles veloutées protectrices', 'نبات عشبي زاحف سريع النمو ذو أوراق عريضة كالمظلات وأزهار صفراء كبيرة'),
@@ -1928,9 +1928,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         '94% ماء حيوي نقي، غني بالبيتاكاروتين المرمم للأنسجة، والزنك المعزز للمناعة، والبوتاسيوم.'
       ),
       medicinalProphetic: t(
-        'Soothes gastrointestinal ulcers, reduces fever, replenishes depleted electrolytes, supports prostatic tissue health, and repairs damaged epidermal layers.',
-        'Apaise les fièvres, régénère l’épiderme brûlé et décongestionne la prostate.',
-        'يبرد حرارة المعدة والحمى، ويهدئ الأعصاب، ويرمم الجلد المحترق، وبذوره تحمي البروستاتا وتطرد الطفيليات.'
+        'A light food that is easy to digest.',
+        'Un aliment léger et facile à digérer.',
+        'غذاء خفيف سهل الهضم.'
       ),
       spiritualWisdom: t(
         'A testament to Allah’s gentle care (Al-Lateef): He did not merely save Yunus from the whale, but provided an exact biological canopy suited to his wounded condition.',
@@ -1938,9 +1938,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'مظهر لاسم الله اللطيف؛ لم يكتفِ بإخراجه من بطن الحوت حتى أنبت له شجرة تظله وتغذيه وتمنع عنه الأذى رفقًا بضعفه.'
       ),
       modernScience: t(
-        'Pumpkin seed oil inhibits 5-alpha reductase to relieve benign prostatic hyperplasia (BPH); pulp cucurbitacins exert potent anti-inflammatory and cellular repair effects.',
-        'L’huile de pépins inhibe la 5-alpha-réductase et soulage l’hypertrophie prostatique; régénération tissulaire accélérée.',
-        'مستخلص بذور القرع يمنع تضخم البروستاتا الحميد، ومادة الكوكوربيتاسين تكافح الالتهابات وتعجل التئام الأنسجة.'
+        'Pumpkin seed oil is being studied for benign enlargement of the prostate.',
+        'L’huile de graines de courge est étudiée pour l’hypertrophie bénigne de la prostate.',
+        'يُدرس زيت بذور القرع في تضخم البروستاتا الحميد.'
       ),
     },
   },
@@ -1985,9 +1985,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'صابونيات طبيعية مطهرة ترغو عند الفرك بالماء، وحمض البيتولينيك، وفيتامين ج، وفلافونويدات واقية.'
       ),
       medicinalProphetic: t(
-        'Natural antibacterial and antifungal shampoo and body wash; strengthens hair roots, cleanses scalp dandruff, and speeds wound healing.',
-        'Shampooing et savon antiseptique naturel; fortifie les racines capillaires et élimine les pellicules.',
-        'منظف ومطهر طبيعي للشعر والبشرة، يمنع تساقط الشعر، ويقضي على الفطريات وقشرة الرأس، ويسكن التهاب الحلق.'
+        'Its leaves lather and are traditionally used to wash the hair and the body.',
+        'Ses feuilles moussent et servent traditionnellement à laver les cheveux et le corps.',
+        'أوراقه ترغو، وتُستعمل منذ القدم لغسل الشعر والبدن.'
       ),
       spiritualWisdom: t(
         'Represents the utmost boundary of created knowledge and divine majesty; purifies the believer entering both this world and the Next.',
@@ -1995,9 +1995,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'منتهى علوم الخلائق، وشاهد على معراج الحبيب المصطفى، وطهور مبارك يودع به الميت دار الفناء ليستقبل دار البقاء.'
       ),
       modernScience: t(
-        'Saponins and cyclopeptide alkaloids show remarkable antimicrobial action against Staphylococcus aureus and fungal dermatophytes.',
-        'Action antimicrobienne prouvée contre les dermatophytes et le staphylocoque doré.',
-        'أثبتت التحاليل المخبرية فاعلية مستخلص أوراق السدر في القضاء على البكتيريا العنقودية والفطريات الجلدية دون تهييج.'
+        'Its saponins and alkaloids show antimicrobial action in laboratory studies.',
+        'Ses saponines et ses alcaloïdes montrent une action antimicrobienne en laboratoire.',
+        'تُظهر الدراسات المخبرية أثرًا مضادًّا للميكروبات في مركباته من الصابونين والقلويدات.'
       ),
     },
   },
@@ -2037,9 +2037,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     },
     benefits: {
       nutritional: t(
-        'High L-tryptophan (serotonin precursor), beta-glucan soluble fiber, magnesium, zinc, B-complex vitamins, and potassium.',
-        'Riche en L-tryptophane (précurseur de la sérotonine), bêta-glucanes, magnésium et vitamines B.',
-        'فيه التريبتوفان، وهو حمض أميني يصنع منه الجسم السيروتونين، والمغنيسيوم والبوتاسيوم وفيتامينات ب المركبة.'
+        'Soluble fibre (beta-glucan), magnesium, zinc, B vitamins and potassium.',
+        'Fibres solubles (bêta-glucane), magnésium, zinc, vitamines B et potassium.',
+        'ألياف ذائبة (بيتا غلوكان)، ومغنيسيوم، وزنك، وفيتامينات ب، وبوتاسيوم.'
       ),
       medicinalProphetic: t(
         'A comforting, easily digested food in grief and illness; barley beta-glucan helps lower cholesterol.',
@@ -2047,8 +2047,8 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'طعام مريح سهل الهضم في الحزن والمرض، ويساعد بيتا غلوكان الشعير على خفض الكولسترول.'
       ),
       spiritualWisdom: t(
-        'Embodies holistic prophetic medicine recognizing the profound psychosomatic link between nutrition, brain chemistry, and spiritual patience during grief.',
-        'Démontre la médecine holistique prophétique reliant la biochimie cérébrale à l’apaisement spirituel du deuil.',
+        'A prophetic medicine that joins care of the body with comfort for the heart.',
+        'Une médecine prophétique qui unit le soin du corps et la consolation du cœur.',
         'طعام يجمع بين تغذية الجسد ومواساة النفس في أوقات المصائب.'
       ),
       modernScience: t(
@@ -2103,9 +2103,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     },
     benefits: {
       nutritional: t(
-        '20% high-quality protein containing all essential amino acids, potassium, iron, phosphorus, and immunomodulatory polysaccharides.',
-        '20% de protéines complètes, phosphore, fer et polysaccharides immunogènes.',
-        '20% بروتين نباتي كامل، غني بالحديد والفسفور والأحماض الأمينية الأساسية.'
+        'Protein, potassium, iron, phosphorus and polysaccharides.',
+        'Protéines, potassium, fer, phosphore et polysaccharides.',
+        'بروتينات وبوتاسيوم وحديد وفسفور وسكريات متعددة.'
       ),
       medicinalProphetic: t(
         'A cure for the eye according to the hadith; scholars explained how it was used, and today it should not be applied without medical advice.',
@@ -2149,7 +2149,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       'العود الهندي الذي قال النبي ﷺ إن فيه سبعة أشفية، وذكر منها السعوط لعذرة الحلق واللدود لذات الجنب.'
     ),
     scriptureContext: t(
-      'A mother brought her young child to the Prophet ﷺ having compressed his swollen uvula/tonsils painfully with her fingers. The Prophet ﷺ gently reproached her: "Why do you torment your children by pressing their palates? Upon you is this Indian wood (Qist), for in it are seven cures!" Prescribing it as a gentle nasal drops / snuff (Sa’oot) and oral suspension.',
+      'A mother brought her young child to the Prophet ﷺ having compressed his swollen uvula/tonsils painfully with her fingers. The Prophet ﷺ gently reproached her: "Why do you torment your children by pressing their palates? Upon you is this Indian wood (Qist), for in it are seven cures!" He recommended it as gentle nasal drops (Sa’oot).',
       'Une mère amena son enfant souffrant de la gorge après lui avoir comprimé douloureusement le palais. Le Prophète ﷺ la reprit doucement : « Pourquoi tourmentez-vous vos enfants ? Utilisez ce bois indien (Qist), car il renferme sept remèdes ! »',
       'دخلت امرأة على النبي ﷺ بابن لها قد أعلقت عليه من العذرة (ضغطت على حلقه بأصابعها لعلاج اللوزتين)، فقال: «عَلَامَ تَدْغَرْنَ أَوْلَادَكُنَّ بِهَذَا الدَّغْرِ؟ عَلَيْكُنَّ بِهَذَا الْعُودِ الْهِنْدِيِّ فَإِنَّ فِيهِ سَبْعَةَ أَشْفِيَةٍ». فأرشدهن إلى الاستعاط به رفقًا بالأطفال.'
     ),
@@ -2170,14 +2170,14 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'ذكرته السنة للحلق وذات الجنب، وتبحثه دراسات مخبرية، ولا يغني عن العلاج الطبي.'
       ),
       spiritualWisdom: t(
-        'Promotes gentle, merciful pediatric care; teaches the Ummah to replace harsh folk procedures with refined botanical remedies.',
-        'Incite à la douceur envers les enfants et remplace les pratiques empiriques brutales par la pharmacopée savante.',
-        'الرحمة بالأطفال والنهي عن تعذيبهم بالعلاجات الشعبية المؤلمة، والاستعاضة عنها بالطب النبوي الرفيق الفعال.'
+        'Teaches gentleness with children, and to replace harsh folk practices with mild remedies.',
+        'Apprend à soigner les enfants avec douceur et à remplacer les pratiques brutales par des remèdes doux.',
+        'الرحمة بالأطفال، والنهي عن تعذيبهم بالعلاجات الشعبية المؤلمة، والاستعاضة عنها بعلاج رفيق.'
       ),
       modernScience: t(
-        'Dehydrocostus lactone exhibits potent broad-spectrum antiviral and antibacterial activity against Streptococcus pyogenes, suppressing NF-κB inflammatory pathways.',
-        'Action anti-streptococcique majeure et inhibition des cascades inflammatoires NF-κB.',
-        'أثبتت التحاليل الطبية احتواءه على مواد مضادة للبكتيريا العقدية المسببة لالتهاب اللوزتين، ومثبطات قوية للالتهاب الرئوي.'
+        'Its lactones show antibacterial and anti-inflammatory action in laboratory studies.',
+        'Ses lactones montrent une action antibactérienne et anti-inflammatoire en laboratoire.',
+        'تُظهر الدراسات المخبرية أثرًا مضادًّا للبكتيريا وللالتهاب في مركباته من اللاكتون.'
       ),
     },
   },
@@ -2231,9 +2231,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'فلورايد طبيعي، وسيليكا مبيضة للأسنان، ومادة السلفادورين القاتلة للجراثيم، وحمض التانيك المقوي للثة.'
       ),
       medicinalProphetic: t(
-        'Prevents dental caries, strengthens and tones gingival margins, eliminates halitosis, inhibits dental plaque formation, and cleanses vocal cords.',
-        'Prévient les caries, tonifie les gencives, élimine la plaque dentaire et rafraîchit l’haleine durablement.',
-        'يبيض الأسنان طبيعيًا، ويشد اللثة المترهلة ويوقف نزيفها، ويقضي على بكتيريا تسوس الأسنان ورائحة الفم الكريهة.'
+        'Cleans the teeth, cares for the gums and fights bad breath.',
+        'Nettoie les dents, prend soin des gencives et combat la mauvaise haleine.',
+        'ينظف الأسنان، ويعتني باللثة، ويطيّب رائحة الفم.'
       ),
       spiritualWisdom: t(
         'Cleanliness elevated to divine worship: pairing oral hygiene directly with prayer and divine remembrance.',
@@ -2278,14 +2278,14 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'مركبات الجينجيرول والشوجاول والزنبرين، ومضادات الأكسدة المسخنة للجسم.'
       ),
       medicinalProphetic: t(
-        'Stimulates gastric secretion, relieves nausea and morning sickness, soothes throat hoarseness, dispels joint stiffness, and expands peripheral blood flow.',
-        'Anti-nauséeux souverain, dégage les voies respiratoires, stimule la digestion et soulage les rhumatismes.',
-        'يطرد الغازات، ويسهل الهضم، ويسكن الغثيان ودوار الحركة، ويدفئ الأطراف الباردة، ويسكن آلام المفاصل.'
+        'Eases nausea and warms the body.',
+        'Soulage les nausées et réchauffe le corps.',
+        'يسكّن الغثيان ويدفئ البدن.'
       ),
       spiritualWisdom: t(
-        'Evokes the balance of opposites in Paradise: combining the warmth of ginger with the pristine coolness of Salsabil to represent spiritual wholeness.',
-        'Allie la chaleur bienfaisante à la pureté céleste pour évoquer la plénitude de la félicité paradisiaque.',
-        'الجمع الإعجازي بين الدفء والانتعاش في نعيم الجنة، رمز لاكتمال اللذة وتمام الصحة في دار الخلود.'
+        'Evokes the balance of opposites in Paradise: the warmth of ginger and the coolness of Salsabil.',
+        'Évoque l’équilibre des contraires au Paradis : la chaleur du gingembre et la fraîcheur de Salsabil.',
+        'يجمع نعيم الجنة بين دفء الزنجبيل وبرودة السلسبيل.'
       ),
       modernScience: t(
         'There is evidence that it eases pregnancy and motion nausea; its anti-inflammatory effect is modest.',
@@ -2335,9 +2335,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         '92% ماء قلوي مرطب، وأعلى تركيز لمادة الليكوبين الواقية من الأورام، وحمض السيترولين المساعد على تروية الشرايين.'
       ),
       medicinalProphetic: t(
-        'Flushes renal tubules, cleanses urinary tract, prevents heat exhaustion and dehydration, and dilates vascular smooth muscle via nitric oxide.',
-        'Draine les reins, prévient les coups de chaleur et stimule la synthèse d’oxyde nitrique.',
-        'يغسل الكلى والمثانة، ويمنع حصوات البول، ويقي من ضربات الشمس وجفاف الصيف، ويحسن تدفق الدم في الأوعية.'
+        'Hydrates and cools in hot weather.',
+        'Hydrate et rafraîchit par temps chaud.',
+        'يروي الجسم ويبرّده في الحر.'
       ),
       spiritualWisdom: t(
         'Teaches moderation, balance, and the conscious harmony of opposites in nourishing the human vessel.',
@@ -2345,9 +2345,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'درس في الاعتدال ومراعاة طبائع الأغذية، وأن الشريعة جاءت لإصلاح الأبدان كما جاءت لإصلاح الأديان.'
       ),
       modernScience: t(
-        'L-citrulline converts to L-arginine, boosting endothelial nitric oxide (NO) production to lower arterial stiffness and reduce post-exercise muscle soreness.',
-        'La L-citrulline stimule l’oxyde nitrique, détend les parois artérielles et réduit les courbatures musculaires.',
-        'أثبتت الدراسات الرياضية أن حمض السيترولين يوسع الشرايين ويخفض ضغط الدم ويمنع الإجهاد العضلي بعد بذل الجهد.'
+        'Citrulline turns into arginine and helps the blood vessels make nitric oxide.',
+        'La citrulline se transforme en arginine et favorise la production d’oxyde nitrique dans les vaisseaux.',
+        'يتحول السيترولين في الجسم إلى أرجينين، فيعين الأوعية الدموية على إنتاج أكسيد النيتريك.'
       ),
     },
   },
