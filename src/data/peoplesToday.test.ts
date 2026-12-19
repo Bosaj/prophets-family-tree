@@ -43,6 +43,8 @@ describe('peoples of today', () => {
     const used = new Set<string>(['pew', ...told.flatMap(([, x]) => x.s)])
     for (const [k, s] of Object.entries(SPREAD_SOURCES)) {
       expect(s.url, k).toMatch(/^https:\/\//)
+      // Arabic readers get the title in Arabic, not the English one
+      expect(s.label.ar, k).not.toMatch(/[A-Za-z]{3,}/)
       expect(used.has(k), `unused source ${k}`).toBe(true)
     }
   })
