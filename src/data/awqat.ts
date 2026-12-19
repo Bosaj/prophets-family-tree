@@ -329,7 +329,7 @@ export const ADHKAR: Record<string, Supplication & { title: L4 }> = {
   },
   'tasbih-after-prayer': {
     id: 'tasbih-after-prayer',
-    title: t('33 + 33 + 33, then 1', '33 + 33 + 33, puis 1', 'ثلاث وثلاثون ثلاثًا ثم تمام المائة', '33 + 33 + 33, y luego 1'),
+    title: t('33 + 33 + 33, then 1', '33 + 33 + 33, puis 1', 'ثلاث وثلاثون من كلٍّ، ثم تمام المائة', '33 + 33 + 33, y luego 1'),
     ar: 'لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ',
     meaning: t(
       'Say Subhan Allah 33 times, al-hamdu lillah 33 times and Allahu akbar 33 times, and complete the hundred with these words: his sins are forgiven, even if they are like the foam of the sea.',
@@ -400,7 +400,7 @@ export const ADHKAR: Record<string, Supplication & { title: L4 }> = {
     count: 3,
     r: ['abudawud:5088', 'tirmidhi:3388'],
     l: 'hadith',
-    grade: t('Sahih (al-Albani); hasan sahih (al-Tirmidhi)', 'Sahih (al-Albani) ; hasan sahih (at-Tirmidhi)', 'صحيح (الألباني)، حسن صحيح (الترمذي)', 'Sahih (al-Albani); hasan sahih (at-Tirmidi)'),
+    grade: t('Sahih (al-Albani); hasan sahih (al-Tirmidhi)', 'Sahih (al-Albani) ; hasan sahih (at-Tirmidhi)', 'صحيح (الألباني)، حسن صحيح (الترمذي)', 'Sahih (al-Albani); hasan sahih (at-Tirmidhi)'),
   },
   'bika-asbahna': {
     id: 'bika-asbahna',

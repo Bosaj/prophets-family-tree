@@ -19,7 +19,7 @@ export interface SahabiStory {
 export const SAHABA_STORIES: Record<string, SahabiStory> = {
   abu_bakr: {
     story: t(
-      'The Prophet’s ﷺ closest friend, the first free man to believe, and his only companion in the cave during the Hijra. As the first caliph he held the Muslims together after the Prophet’s death and, on ‘Umar’s advice, had the Qur’an gathered into one collection.',
+      'The Prophet’s ﷺ closest friend, the first free man to believe, and his only companion in the cave during the Hijrah. As the first caliph he held the Muslims together after the Prophet’s death and, on ‘Umar’s advice, had the Qur’an gathered into one collection.',
       'L’ami le plus proche du Prophète ﷺ, le premier homme libre à croire, et son seul compagnon dans la grotte pendant l’Hégire. Premier calife, il garda les musulmans unis après la mort du Prophète et, sur le conseil de ‘Umar, fit rassembler le Coran en un seul recueil.',
       'أقرب أصحاب النبي ﷺ إليه، وأول من آمن من الرجال الأحرار، وصاحبه الوحيد في الغار يوم الهجرة. جمع المسلمين بعد وفاة النبي ﷺ وهو أول الخلفاء، وأمر بجمع القرآن في مصحف واحد بإشارة عمر.',
       'El amigo más cercano del Profeta ﷺ, el primer hombre libre en creer y su único compañero en la cueva durante la Hégira. Como primer califa mantuvo unidos a los musulmanes tras la muerte del Profeta y, por consejo de ‘Umar, hizo reunir el Corán en una sola colección.',
@@ -37,7 +37,7 @@ export const SAHABA_STORIES: Record<string, SahabiStory> = {
       },
       {
         text: t(
-          'Hunted with the Prophet ﷺ during the Hijra, he hid with him in the cave of Thawr while the Quraysh searched the mountain.',
+          'Hunted with the Prophet ﷺ during the Hijrah, he hid with him in the cave of Thawr while the Quraysh searched the mountain.',
           'Traqué avec le Prophète ﷺ pendant l’Hégire, il se cacha avec lui dans la grotte de Thawr pendant que Quraysh fouillait la montagne.',
           'طاردته قريش مع النبي ﷺ في الهجرة، فاختبأ معه في غار ثور وهم يطلبونهما.',
           'Perseguido con el Profeta ﷺ durante la Hégira, se escondió con él en la cueva de Zawr mientras Quraysh registraba la montaña.',
@@ -71,7 +71,7 @@ export const SAHABA_STORIES: Record<string, SahabiStory> = {
   },
   umar_ibn_khattab: {
     story: t(
-      'Once a fierce opponent of Islam, his conversion gave the persecuted Muslims strength: “We have been strong ever since ‘Umar became Muslim.” As second caliph for ten years he became a byword for justice, and the Muslims began counting years from the Hijra in his time.',
+      'Once a fierce opponent of Islam, his conversion gave the persecuted Muslims strength: “We have been strong ever since ‘Umar became Muslim.” As second caliph for ten years he became a byword for justice, and the Muslims began counting years from the Hijrah in his time.',
       'D’abord adversaire farouche de l’islam, sa conversion donna de la force aux musulmans persécutés : « Nous sommes restés forts depuis que ‘Umar est devenu musulman. » Deuxième calife pendant dix ans, il devint synonyme de justice, et c’est sous lui que les musulmans commencèrent à compter les années depuis l’Hégire.',
       'كان شديدًا على الإسلام ثم أسلم فأعزّ الله به المسلمين: «ما زلنا أعزّة منذ أسلم عمر». وكان الخليفة الثاني عشر سنين، فضُرب به المثل في العدل، وفي زمانه أُرّخ بالهجرة.',
       'Primero enemigo feroz del islam, su conversión dio fuerza a los musulmanes perseguidos: «Hemos sido fuertes desde que ‘Umar se hizo musulmán». Segundo califa durante diez años, se convirtió en sinónimo de justicia, y en su tiempo los musulmanes empezaron a contar los años desde la Hégira.',
@@ -113,7 +113,7 @@ export const SAHABA_STORIES: Record<string, SahabiStory> = {
         text: t(
           'He gave his most valued land, at Khaybar, as a permanent endowment for the poor, relatives, travellers and guests, on the Prophet’s ﷺ advice: “Keep the land itself and give its fruit in charity.”',
           'Il donna sa terre la plus précieuse, à Khaybar, en fondation perpétuelle pour les pauvres, les proches, les voyageurs et les hôtes, sur le conseil du Prophète ﷺ : « Garde la terre et donne-en les fruits en aumône. »',
-          'أوقف أنفس ماله، أرضه بخيبر، على الفقراء والقربى وابن السبيل والضيف، بقول النبي ﷺ: «إن شئت حبست أصلها وتصدقت بها».',
+          'وقف أنفس ماله، أرضه بخيبر، على الفقراء والقربى وابن السبيل والضيف، بقول النبي ﷺ: «إن شئت حبست أصلها وتصدقت بها».',
           'Dio su tierra más valiosa, en Jaybar, como fundación perpetua para los pobres, los parientes, los viajeros y los huéspedes, por consejo del Profeta ﷺ: «Conserva la tierra y da sus frutos en limosna».',
         ),
         l: 'hadith',
@@ -144,7 +144,7 @@ export const SAHABA_STORIES: Record<string, SahabiStory> = {
       {
         text: t(
           'When Madinah lacked water, the Prophet ﷺ promised Paradise to whoever provided the well of Rumah, and ‘Uthman did. When he promised Paradise to whoever equipped the army of hardship for Tabuk, ‘Uthman equipped it.',
-          'Quand Médine manquait d’eau, le Prophète ﷺ promit le Paradis à qui fournirait le puits de Ruma, et ‘Uthman le fit. Quand il le promit à qui équiperait l’armée de la gêne pour Tabuk, ‘Uthman l’équipa.',
+          'Quand Médine manquait d’eau, le Prophète ﷺ promit le Paradis à qui fournirait le puits de Ruma, et ‘Uthman le fit. Quand il le promit à qui équiperait l’armée de la gêne pour Tabouk, ‘Uthman l’équipa.',
           'وعد النبي ﷺ من حفر بئر رومة بالجنة فحفرها عثمان، ووعد من جهّز جيش العسرة بالجنة فجهّزه عثمان.',
           'Cuando a Medina le faltaba agua, el Profeta ﷺ prometió el Paraíso a quien proveyera el pozo de Ruma, y ‘Uthman lo hizo. Cuando lo prometió a quien equipara el ejército de la penuria para Tabuk, ‘Uthman lo equipó.',
         ),
@@ -282,7 +282,7 @@ export const SAHABA_STORIES: Record<string, SahabiStory> = {
           'He refused to give allegiance to Yazid and set out for Kufa. At Karbala, on 10 Muharram 61 AH, he was killed with members of his family; his head was brought to ‘Ubaydullah ibn Ziyad.',
           'Il refusa de prêter allégeance à Yazid et partit pour Koufa. À Karbala, le 10 muharram 61 H, il fut tué avec des membres de sa famille ; sa tête fut apportée à ‘Ubaydullah ibn Ziyad.',
           'أبى أن يبايع يزيد وخرج إلى الكوفة، فقُتل بكربلاء يوم العاشر من المحرم سنة 61 هـ مع أهل بيته، وحُمل رأسه إلى عبيد الله بن زياد.',
-          'Se negó a jurar lealtad a Yazid y partió hacia Kufa. En Karbala, el 10 de muharram de 61 H, fue asesinado con miembros de su familia; su cabeza fue llevada a ‘Ubaydullah ibn Ziyad.',
+          'Se negó a jurar lealtad a Yazid y partió hacia Kufa. En Kerbala, el 10 de muharram de 61 H, fue asesinado con miembros de su familia; su cabeza fue llevada a ‘Ubaydullah ibn Ziyad.',
         ),
         l: 'tradition',
         r: ['bukhari:3748', 'book:tabari'],
@@ -466,7 +466,7 @@ export const SAHABA_STORIES: Record<string, SahabiStory> = {
       'One of the ten promised Paradise, whom the Prophet ﷺ called “the trustee of this nation”. When the people of Najran asked for a trustworthy man, he sent Abu ‘Ubaydah.',
       'L’un des dix promis au Paradis, que le Prophète ﷺ appela « l’homme de confiance de cette nation ». Quand les gens de Najran demandèrent un homme de confiance, il envoya Abu ‘Ubayda.',
       'أحد العشرة، سمّاه النبي ﷺ «أمين هذه الأمة»، ولما طلب أهل نجران رجلًا أمينًا بعثه إليهم.',
-      'Uno de los diez prometidos al Paraíso, a quien el Profeta ﷺ llamó «el hombre de confianza de esta nación». Cuando la gente de Nayran pidió un hombre de confianza, envió a Abu ‘Ubayda.',
+      'Uno de los diez prometidos al Paraíso, a quien el Profeta ﷺ llamó «el hombre de confianza de esta nación». Cuando la gente de Najrán pidió un hombre de confianza, envió a Abu ‘Ubayda.',
     ),
     challenges: [
       {
@@ -526,7 +526,7 @@ export const SAHABA_STORIES: Record<string, SahabiStory> = {
     ],
   },
   kab_ibn_malik: {
-    story: t("When the army left for Tabuk in the summer heat, Ka‘b kept putting off his preparations until it had gone. When the Prophet ﷺ returned, he told the truth instead of making an excuse. For fifty nights no one spoke to him, until the verse of his forgiveness came down.", "Quand l’armée partit pour Tabuk dans la chaleur de l’été, Ka‘b remit ses préparatifs jusqu’à ce qu’elle soit partie. Au retour du Prophète ﷺ, il dit la vérité au lieu de s’excuser. Cinquante nuits durant, personne ne lui parla, jusqu’à ce que descende le verset de son pardon.", "لما خرج الجيش إلى تبوك في شدة الحر ظل كعب يؤخر جهازه حتى فاته، فلما رجع النبي ﷺ صدقه ولم يعتذر بباطل، فهُجر خمسين ليلة حتى نزلت توبته.", "Cuando el ejército partió hacia Tabuk con el calor del verano, Ka‘b fue aplazando sus preparativos hasta que se fue. Al volver el Profeta ﷺ, dijo la verdad en lugar de excusarse. Durante cincuenta noches nadie le habló, hasta que descendió el versículo de su perdón."),
+    story: t("When the army left for Tabuk in the summer heat, Ka‘b kept putting off his preparations until it had gone. When the Prophet ﷺ returned, he told the truth instead of making an excuse. For fifty nights no one spoke to him, until the verse of his forgiveness came down.", "Quand l’armée partit pour Tabouk dans la chaleur de l’été, Ka‘b remit ses préparatifs jusqu’à ce qu’elle soit partie. Au retour du Prophète ﷺ, il dit la vérité au lieu de s’excuser. Cinquante nuits durant, personne ne lui parla, jusqu’à ce que descende le verset de son pardon.", "لما خرج الجيش إلى تبوك في شدة الحر ظل كعب يؤخر جهازه حتى فاته، فلما رجع النبي ﷺ صدقه ولم يعتذر بباطل، فهُجر خمسين ليلة حتى نزلت توبته.", "Cuando el ejército partió hacia Tabuk con el calor del verano, Ka‘b fue aplazando sus preparativos hasta que se fue. Al volver el Profeta ﷺ, dijo la verdad en lugar de excusarse. Durante cincuenta noches nadie le habló, hasta que descendió el versículo de su perdón."),
     challenges: [
       {
         text: t("For fifty nights the Muslims did not speak to him. A king of Ghassan wrote inviting him to come over; he put the letter in the oven.", "Cinquante nuits durant, les musulmans ne lui parlèrent pas. Un roi de Ghassan lui écrivit pour l’inviter ; il jeta la lettre au four.", "هجره المسلمون خمسين ليلة، وكتب إليه ملك غسان يدعوه إليه فأحرق الكتاب في التنور.", "Durante cincuenta noches los musulmanes no le hablaron. Un rey de Gasán le escribió invitándolo; él echó la carta al horno."),
@@ -709,7 +709,7 @@ export const SAHABA_STORIES: Record<string, SahabiStory> = {
       },
       {
         text: t(
-          'His mother refused Islam and spoke badly of the Prophet ﷺ. He came weeping; the Prophet ﷺ prayed “O Allah, guide the mother of Abu Hurairah”, and she became Muslim.',
+          'His mother refused Islam and spoke badly of the Prophet ﷺ. He came weeping; the Prophet ﷺ prayed “O Allah, guide the mother of Abu Hurayrah”, and she became Muslim.',
           'Sa mère refusait l’islam et parlait mal du Prophète ﷺ. Il vint en pleurant ; le Prophète ﷺ pria : « Ô Allah, guide la mère d’Abu Hurayra », et elle devint musulmane.',
           'كانت أمه تأبى الإسلام وتُسمعه في النبي ﷺ ما يكره، فجاء يبكي، فدعا النبي ﷺ: «اللهم اهدِ أم أبي هريرة» فأسلمت.',
           'Su madre rechazaba el islam y hablaba mal del Profeta ﷺ. Él vino llorando; el Profeta ﷺ rezó: «Oh Allah, guía a la madre de Abu Hurayra», y ella se hizo musulmana.',

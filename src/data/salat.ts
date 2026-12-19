@@ -119,7 +119,7 @@ export const SALAT_WHAT: SalatStep[] = [
     text: t(
       'The prayer on time is the deed Allah loves most. It keeps from indecency and wrong, and the five prayers wash away sins as a river at the door washes a body five times a day.',
       'La prière à son heure est l’œuvre qu’Allah aime le plus. Elle préserve de la turpitude et du blâmable, et les cinq prières effacent les péchés comme une rivière devant la porte lave le corps cinq fois par jour.',
-      'الصلاة على وقتها أحب الأعمال إلى الله، تنهى عن الفحشاء والمنكر، والصلوات الخمس يمحو الله بها الخطايا كالنهر يغتسل فيه المرء خمس مرات.',
+      'الصلاة على وقتها أحب الأعمال إلى الله، وهي تنهى عن الفحشاء والمنكر، والصلوات الخمس يمحو الله بها الخطايا كالنهر يغتسل فيه المرء خمس مرات.',
       'La oración a su hora es la obra que Allah más ama. Aparta de la indecencia y de lo reprobable, y las cinco oraciones borran los pecados como un río a la puerta lava el cuerpo cinco veces al día.',
     ),
     l: 'hadith',
@@ -832,7 +832,7 @@ export const HOW_STEPS: SalatStep[] = [
     note: t(
       'In the Maliki school the imam and one praying alone say a single salam, beginning facing forward and turning slightly to the right; one praying behind an imam adds a salam to return the imam’s.',
       'Dans l’école malikite, l’imam et celui qui prie seul font un seul salam, en commençant face à l’avant et en tournant légèrement à droite ; celui qui prie derrière un imam ajoute un salam pour lui rendre le sien.',
-      'المالكية يسلّم الإمام والفذّ تسليمة واحدة تلقاء وجهه يتيامن بها قليلًا، ويزيد المأموم تسليمة يرد بها على الإمام.',
+      'عند المالكية يسلّم الإمام والفذّ تسليمة واحدة تلقاء وجهه يتيامن بها قليلًا، ويزيد المأموم تسليمة يرد بها على الإمام.',
       'En la escuela malikí, el imam y quien reza solo dan un único salam, empezando de frente y girando un poco a la derecha; quien reza tras un imam añade un salam para devolver el del imam.',
     ),
   },
@@ -890,7 +890,7 @@ export const SUNNAH_STEPS: SalatStep[] = [
         t(
           'Whoever prays twelve rak‘ahs in a day and night, a house is built for him in Paradise for them.',
           'Celui qui prie douze rak‘as en un jour et une nuit, une maison lui est bâtie au Paradis grâce à elles.',
-          'رواه أم حبيبة رضي الله عنها.',
+          'روته أم حبيبة رضي الله عنها.',
           'A quien rece doce rak‘as en un día y una noche se le construye por ellas una casa en el Paraíso.',
         ),
         ['muslim:728'],
@@ -911,7 +911,7 @@ export const SUNNAH_STEPS: SalatStep[] = [
     note: t(
       'Ibn ‘Umar counted ten, with two rak‘ahs before Dhuhr (al-Bukhari 1180); both reports are authentic. The Maliki school encourages voluntary prayers before and after the obligatory ones without fixing their number, and holds the two rak‘ahs before Fajr (al-raghibah) as the most stressed.',
       'Ibn ‘Umar en a compté dix, avec deux rak‘as avant le Dhuhr (al-Bukhari 1180) ; les deux récits sont authentiques. L’école malikite encourage les prières surérogatoires avant et après les obligatoires sans en fixer le nombre, et tient les deux rak‘as avant le Fajr (ar-raghiba) pour les plus appuyées.',
-      'عدّها ابن عمر عشرًا بركعتين قبل الظهر (البخاري 1180)، وكلا الروايتين صحيح. ويستحب المالكية التنفل قبل الفرائض وبعدها دون تحديد عدد، وآكدها ركعتا الفجر (الرغيبة).',
+      'عدّها ابن عمر عشرًا بركعتين قبل الظهر (البخاري 1180)، وكلتا الروايتين صحيحة. ويستحب المالكية التنفل قبل الفرائض وبعدها دون تحديد عدد، وآكدها ركعتا الفجر (الرغيبة).',
       'Ibn ‘Umar contó diez, con dos rak‘as antes del Duhr (al-Bujari 1180); ambos relatos son auténticos. La escuela malikí anima a las oraciones voluntarias antes y después de las obligatorias sin fijar su número, y considera las dos rak‘as antes del Fayr (ar-ragiba) las más recomendadas.',
     ),
   },

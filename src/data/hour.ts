@@ -117,7 +117,7 @@ export const HOUR_PARTS: HourPart[] = [
           ),
         ],
         note: t(
-          'Scholars differ on whether the Throne or the Pen came first. Since the Throne was already over the water when the decrees were written, Ibn Taymiyya and Ibn al-Qayyim read “first” as the first thing created and told to write.',
+          'Scholars differ on whether the Throne or the Pen came first. Since the Throne was already over the water when the decrees were written, Ibn Taymiyyah and Ibn al-Qayyim read “first” as the first thing created and told to write.',
           'Les savants divergent : le Trône ou le Calame, lequel vint en premier ? Comme le Trône était déjà sur l’eau quand les décrets furent écrits, Ibn Taymiyya et Ibn al-Qayyim comprennent « premier » comme la première chose créée à qui il fut ordonné d’écrire.',
           'اختلف العلماء: أيهما خُلق أولًا، العرش أم القلم؟ ولأن العرش كان على الماء حين كُتبت المقادير، حمل ابن تيمية وابن القيم الأولية على أن القلم أول ما خُلق وأُمر بالكتابة.',
           'Los sabios difieren sobre si fue primero el Trono o el Cálamo. Como el Trono ya estaba sobre el agua cuando se escribieron los decretos, Ibn Taymiyya e Ibn al-Qayyim entienden «primero» como lo primero creado a lo que se ordenó escribir.',
@@ -145,7 +145,7 @@ export const HOUR_PARTS: HourPart[] = [
         id: 'days-report',
         title: t('A report on the days, and its weakness', 'Un récit sur les jours, et sa faiblesse', 'رواية في أيام الخلق وعلّتها', 'Un relato sobre los días, y su debilidad'),
         text: t(
-          'A report in Muslim (2789) gives one creation to each of seven days, starting with the soil on Saturday. Al-Bukhari, Ibn Taymiyya and Ibn Kathir held that Abu Hurayra took it from Ka‘b al-Ahbar, not from the Prophet ﷺ, because the Qur’an speaks of six days.',
+          'A report in Muslim (2789) gives one creation to each of seven days, starting with the soil on Saturday. Al-Bukhari, Ibn Taymiyyah and Ibn Kathir held that Abu Hurayrah took it from Ka‘b al-Ahbar, not from the Prophet ﷺ, because the Qur’an speaks of six days.',
           'Un récit de Muslim (2789) attribue une création à chacun de sept jours, en commençant par la terre le samedi. Al-Bukhari, Ibn Taymiyya et Ibn Kathir estiment qu’Abu Hurayra le tenait de Ka‘b al-Ahbar, non du Prophète ﷺ, car le Coran parle de six jours.',
           'في صحيح مسلم (2789) رواية تجعل لكل يوم من سبعة أيام خلقًا، أولها التربة يوم السبت. وأعلّها البخاري وابن تيمية وابن كثير بأن أبا هريرة أخذها عن كعب الأحبار لا عن النبي ﷺ، لأن القرآن ذكر ستة أيام.',
           'Un relato de Muslim (2789) asigna una creación a cada uno de siete días, empezando por la tierra el sábado. Al-Bujari, Ibn Taymiyya e Ibn Kazir sostuvieron que Abu Hurayra lo tomó de Ka‘b al-Ahbar, no del Profeta ﷺ, porque el Corán habla de seis días.',
@@ -870,7 +870,7 @@ export const HOUR_PARTS: HourPart[] = [
         id: 'trumpet',
         title: t('The Trumpet', 'La Trompe', 'النفخ في الصور', 'La Trompeta'),
         text: t(
-          'The Trumpet is blown and all in the heavens and the earth fall dead, except whom Allah wills. It is blown again, and they stand, looking on. Between the two blasts: forty. Abu Hurayra refused to say forty of what.',
+          'The Trumpet is blown and all in the heavens and the earth fall dead, except whom Allah wills. It is blown again, and they stand, looking on. Between the two blasts: forty. Abu Hurayrah refused to say forty of what.',
           'On souffle dans la Trompe et tous dans les cieux et sur la terre tombent foudroyés, sauf qui Allah veut. On y souffle de nouveau, et les voilà debout, regardant. Entre les deux souffles : quarante. Abu Hurayra refusa de dire quarante de quoi.',
           'يُنفخ في الصور فيصعق من في السماوات والأرض إلا من شاء الله، ثم يُنفخ فيه أخرى فإذا هم قيام ينظرون. وبين النفختين أربعون، وأبى أبو هريرة أن يحددها.',
           'Se sopla la Trompeta y todos en los cielos y la tierra caen fulminados, salvo quien Allah quiera. Se sopla de nuevo, y se ponen de pie, mirando. Entre los dos soplos: cuarenta. Abu Hurayra se negó a decir cuarenta de qué.',

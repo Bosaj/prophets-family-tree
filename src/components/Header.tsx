@@ -39,6 +39,9 @@ const NAV: readonly NavItem[] = [
   { key: 'navSources', href: '/sources', route: 'sources', short: { en: 'Sources', fr: 'Sources', ar: 'المصادر', es: 'Fuentes' } },
 ]
 
+/** The menu entry of a page: the two pages about peoples share one. */
+const entryOf = (route: Route): Route['name'] => (route.name === 'peoplesToday' ? 'peoples' : route.name)
+
 const MORE: Record<Lang, string> = { en: 'More', fr: 'Plus', ar: 'المزيد', es: 'Más' }
 
 export function Header({ route, onSearch }: { route: Route; onSearch: () => void }) {
@@ -70,9 +73,9 @@ export function Header({ route, onSearch }: { route: Route; onSearch: () => void
               href={n.href}
               title={t(n.key)}
               aria-label={t(n.key)}
-              aria-current={route.name === n.route ? 'page' : undefined}
+              aria-current={entryOf(route) === n.route ? 'page' : undefined}
               className={`rounded-full whitespace-nowrap shrink-0 px-2 py-1 text-[11px] xl:px-2.5 xl:text-xs 2xl:px-3 2xl:text-[13px] transition-all duration-200 ${
-                route.name === n.route
+                entryOf(route) === n.route
                   ? 'bg-white/10 text-gold-2 font-semibold shadow-sm ring-1 ring-gold/25'
                   : 'text-ink-2 hover:text-ink hover:bg-white/5'
               }`}
@@ -105,8 +108,8 @@ export function Header({ route, onSearch }: { route: Route; onSearch: () => void
             key={n.href}
             href={n.href}
             title={t(n.key)}
-            aria-current={route.name === n.route ? 'page' : undefined}
-            className={`rounded-full px-2.5 py-1 text-[0.75rem] shrink-0 whitespace-nowrap ${route.name === n.route ? 'bg-white/10 text-gold-2 font-semibold ring-1 ring-gold/25' : 'text-ink-2'}`}
+            aria-current={entryOf(route) === n.route ? 'page' : undefined}
+            className={`rounded-full px-2.5 py-1 text-[0.75rem] shrink-0 whitespace-nowrap ${entryOf(route) === n.route ? 'bg-white/10 text-gold-2 font-semibold ring-1 ring-gold/25' : 'text-ink-2'}`}
           >
             {n.short[lang] ?? t(n.key)}
           </A>
@@ -122,7 +125,7 @@ function MoreMenu({ route }: { route: Route }) {
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
   const items = NAV.filter((n) => !n.main)
-  const active = items.some((n) => n.route === route.name)
+  const active = items.some((n) => n.route === entryOf(route))
 
   useEffect(() => {
     if (!open) return
@@ -163,8 +166,8 @@ function MoreMenu({ route }: { route: Route }) {
               key={n.href}
               href={n.href}
               role="menuitem"
-              aria-current={route.name === n.route ? 'page' : undefined}
-              className={`block rounded-xl px-3 py-2 text-sm transition-colors ${route.name === n.route ? 'bg-gold/15 text-gold font-semibold' : 'text-ink-2 hover:bg-white/10 hover:text-ink'}`}
+              aria-current={entryOf(route) === n.route ? 'page' : undefined}
+              className={`block rounded-xl px-3 py-2 text-sm transition-colors ${entryOf(route) === n.route ? 'bg-gold/15 text-gold font-semibold' : 'text-ink-2 hover:bg-white/10 hover:text-ink'}`}
             >
               {t(n.key)}
             </A>

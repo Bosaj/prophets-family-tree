@@ -140,7 +140,7 @@ const r = (en: string, fr: string, ar: string, es: string): L4 => ({ en, fr, ar,
 const UI = {
   reign: r('Reign: ', 'Règne : ', 'الخلافة: ', 'Reinado: '),
   passed: r('Passed: ', 'Décès : ', 'الوفاة: ', 'Falleció: '),
-  hadiths: r('Hadiths', 'hadiths', 'حديثاً مسنداً', 'hadices'),
+  hadiths: r('Hadiths', 'hadiths', 'حديثًا مسندًا', 'hadices'),
   lineage: r('Lineage', 'Lignée', 'النسب الشريف والأصل', 'Linaje'),
   mother: r('Mother: ', 'Mère : ', 'الأم الكريمة: ', 'Madre: '),
   biography: r('Summary', 'Résumé', 'نبذة عن حياته', 'Resumen'),
@@ -153,7 +153,7 @@ const UI = {
   burial: r('Burial place:', 'Lieu de sépulture :', 'المرقد الشريف:', 'Lugar de sepultura:'),
   viewMap: r('View on map', 'Voir sur la carte', 'عرض على الخريطة', 'Ver en el mapa'),
   close: r('Close', 'Fermer', 'إغلاق', 'Cerrar'),
-  relations: r('Relations', 'Liens', 'صلاته في الشجرة', 'Relaciones'),
+  relations: r('Relations', 'Liens', 'قرابته وصِلاته في الشجرة', 'Relaciones'),
   story: r('His story', 'Son histoire', 'قصته', 'Su historia'),
   storyHer: r('Her story', 'Son histoire', 'قصتها', 'Su historia'),
   challenges: r('Trials he faced', 'Les épreuves', 'المحن التي واجهها', 'Las pruebas'),
@@ -161,7 +161,7 @@ const UI = {
   sacrifices: r('What he gave up', 'Ses sacrifices', 'ما ضحّى به', 'Sus sacrificios'),
   sacrificesHer: r('What she gave up', 'Ses sacrifices', 'ما ضحّت به', 'Sus sacrificios'),
   readStory: r('Read the story', 'Lire l’histoire', 'اقرأ القصة', 'Leer la historia'),
-  zoomHint: r('Zoom in to read every relation', 'Zoomez pour lire chaque lien', 'كبّر الشجرة لقراءة كل الصلات', 'Acerca para leer cada relación'),
+  zoomHint: r('Zoom in to read every relation', 'Zoomez pour lire chaque lien', 'كبّر الشجرة لقراءة كل الصِّلات', 'Acerca para leer cada relación'),
   praise: r('Prophetic praise & scholarly testimony', 'Éloge prophétique et témoignage des savants', 'الثناء النبوي الشريف وشهادة أئمة الإسلام', 'Elogio profético y testimonio de los sabios'),
   gradeDisputed: r(
     'Chain disputed: al-Hakim and adh-Dhahabi called it sound; al-Albani graded it weak (one narrator is unknown). Quoted for its fame, not as established.',
@@ -366,8 +366,8 @@ function formatDeathDate(death: { ah: string; ce: string }, lang: Lang): string 
       .replace(/\bRabi al-Awwal\b/gi, 'ربيع الأول')
       .replace(/\b10 Muharram\b/gi, '10 محرم')
       .replace(/\b22 Jumada al-Akhirah\b/gi, '22 جمادى الآخرة')
-      .replace(/\b26 Dhu al-Hijjah\b/gi, '26 ذو الحجة')
-      .replace(/\b18 Dhu al-Hijjah\b/gi, '18 ذو الحجة')
+      .replace(/\b26 Dhu al-Hijjah\b/gi, '26 ذي الحجة')
+      .replace(/\b18 Dhu al-Hijjah\b/gi, '18 ذي الحجة')
       .replace(/\b1 Shawwal\b/gi, '1 شوال')
       .replace(/\b25 Rajab\b/gi, '25 رجب')
       .replace(/\b20 Rajab\b/gi, '20 رجب')
@@ -707,7 +707,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
               {tx(lang, 'Tree of Sahaba, Caliphs, Hadith Masters & Prophetic Lineage to Present', 'Arbre des Sahaba, Califes, Maîtres du Hadith & Descendance Prophétique', 'شجرة الصحابة والخلفاء وأئمة الحديث وسلالات النبي ﷺ', 'Árbol de los Sahaba, califas, maestros del hadiz y linaje profético hasta hoy')}
             </h1>
             <p className="text-sm sm:text-base text-ink-2 leading-relaxed">
-              {tx(lang, 'Interactive genealogical and succession star tree spanning from Prophet Muhammad ﷺ, the Rightly Guided Caliphs, the Hadith Masters (Abu Hurairah, Al-Bukhari, Muslim), historic empires, down to living Hasanid monarchs in Morocco and Jordan.', 'Arbre généalogique interactif reliant le Prophète ﷺ, les 5 Califes bien guidés, les Dix Promis au Paradis, les maîtres du Hadith (Abou Hourayra, Al-Boukhari, Muslim) et les dynasties chérifiennes régnantes.', 'شجرة تفاعلية جامعة لنسب وسيرة رسول الله ﷺ، والخلفاء الراشدين، والعشرة المبشرين بالجنة، وأكابر حفظة السُنّة وأئمة الحديث (أبو هريرة، البخاري، ومسلم)، والدول الإسلامية الكبرى، مع سلالات آل البيت المستمرة حتى ملك المغرب محمد السادس وملك الأردن عبد الله الثاني.', 'Árbol genealógico y de sucesión interactivo que va del Profeta Muhammad ﷺ, los califas bien guiados y los maestros del hadiz (Abu Hurayra, al-Bujari, Muslim), pasando por los imperios históricos, hasta las monarquías hachemíes y alauíes de Jordania y Marruecos.')}
+              {tx(lang, 'Interactive genealogical and succession star tree spanning from Prophet Muhammad ﷺ, the Rightly Guided Caliphs, the Hadith Masters (Abu Hurayrah, Al-Bukhari, Muslim), historic empires, down to living Hasanid monarchs in Morocco and Jordan.', 'Arbre généalogique interactif reliant le Prophète ﷺ, les 5 Califes bien guidés, les Dix Promis au Paradis, les maîtres du Hadith (Abou Hurayra, Al-Bukhari, Muslim) et les dynasties chérifiennes régnantes.', 'شجرة تفاعلية جامعة لنسب رسول الله ﷺ وسيرته، والخلفاء الراشدين، والعشرة المبشرين بالجنة، وأكابر حفظة السُنّة وأئمة الحديث (أبي هريرة والبخاري ومسلم)، والدول الإسلامية الكبرى، مع سلالات آل البيت المستمرة حتى ملك المغرب محمد السادس وملك الأردن عبد الله الثاني.', 'Árbol genealógico y de sucesión interactivo que va del Profeta Muhammad ﷺ, los califas bien guiados y los maestros del hadiz (Abu Hurayra, al-Bujari, Muslim), pasando por los imperios históricos, hasta las monarquías hachemíes y alauíes de Jordania y Marruecos.')}
             </p>
           </div>
 
@@ -779,7 +779,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={
-              tx(lang, 'Search by name, title, lineage, or era...', 'Rechercher par nom, titre, lignée ou époque…', 'ابحث بالاسم، اللقب، النسب، أو الحقبة...', 'Buscar por nombre, título, linaje o época…')
+              tx(lang, 'Search by name, title, lineage, or era...', 'Rechercher par nom, titre, lignée ou époque…', 'ابحث بالاسم أو اللقب أو النسب أو الحقبة…', 'Buscar por nombre, título, linaje o época…')
             }
             className="w-full rounded-2xl border border-white/10 bg-night-2 ps-10 pe-4 py-2.5 text-xs text-ink placeholder:text-ink-3 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500 transition-colors"
           />
@@ -1222,7 +1222,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
               </span>
               <span className="px-2.5 py-1 rounded-lg bg-purple-500/10 border border-purple-500/20 text-purple-300 inline-flex items-center gap-1.5 whitespace-nowrap">
                 <span dir={lang === 'ar' ? 'rtl' : 'ltr'} className="font-mono font-bold">{tx(lang, '1041 AH – Present', '1041 H – Présent', '1041 هـ – اليوم', '1041 H – hoy')}</span>
-                <span>{tx(lang, '(Living Dynasties)', '(Dynasties Chérifiennes)', '(السلالات الشريفة الحية)', '(Dinastías actuales)')}</span>
+                <span>{tx(lang, '(Living Dynasties)', '(Dynasties Chérifiennes)', '(السلالات الشريفة إلى اليوم)', '(Dinastías actuales)')}</span>
               </span>
             </div>
           </div>
@@ -1237,7 +1237,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
               {tx(lang, 'Chronological Timeline of Companions, Caliphs & Hadith Masters', 'Chronologie des Compagnons, des califes et des maîtres du hadith', 'الخط الزمني الموثق للصحابة والخلفاء وأئمة الحديث', 'Cronología de los Compañeros, los califas y los maestros del hadiz')}
             </h2>
             <p className="text-xs text-ink-3">
-              {tx(lang, 'Exact chronological milestones across 14 centuries of Islamic history', 'Les grandes dates de quatorze siècles d’histoire islamique', 'تسلسل زمني دقيق يبين ولادة ووفاة وأهم أحداث وسير قادة الأمة وحفظة الحديث', 'Las grandes fechas de catorce siglos de historia islámica')}
+              {tx(lang, 'Exact chronological milestones across 14 centuries of Islamic history', 'Les grandes dates de quatorze siècles d’histoire islamique', 'تسلسل زمني دقيق يبيّن مواليد قادة الأمة وحفظة الحديث ووفياتهم وأهم أحداث سيرهم', 'Las grandes fechas de catorce siglos de historia islámica')}
             </p>
           </div>
 
@@ -1298,7 +1298,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
                     {fig.hadithsNarrated && (
                       <span className="text-cyan-300 font-semibold flex items-center gap-1 font-mono">
                         <BookOpen className="size-3" />
-                        <span>{fig.hadithsNarrated.toLocaleString()} {tx(lang, 'Hadiths', 'hadiths', 'حديثاً مروياً ومسنداً', 'hadices')}</span>
+                        <span>{fig.hadithsNarrated.toLocaleString()} {tx(lang, 'Hadiths', 'hadiths', 'حديثًا مرويًا ومسندًا', 'hadices')}</span>
                       </span>
                     )}
                     <span className="flex items-center gap-1">
@@ -1384,7 +1384,7 @@ export function SahabaTree({ focus }: { focus?: string }) {
                   )}
                   {fig.hadithsNarrated && (
                     <span className="rounded-full bg-cyan-500/10 border border-cyan-500/25 px-2.5 py-0.5 text-cyan-300 font-bold">
-                      {fig.hadithsNarrated.toLocaleString()} {tx(lang, 'Hadiths', 'hadiths', 'حديث', 'hadices')}
+                      {fig.hadithsNarrated.toLocaleString()} {tx(lang, 'Hadiths', 'hadiths', 'حديثًا', 'hadices')}
                     </span>
                   )}
                   <span dir={lang === 'ar' ? 'rtl' : 'ltr'} className="rounded-full bg-white/5 border border-white/10 px-2.5 py-0.5 text-ink-3">

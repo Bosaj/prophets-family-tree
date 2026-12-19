@@ -39,7 +39,7 @@ export const FAMOUS_ANGELS: AngelEntry[] = [
     name: {
       en: 'Jibril / Gabriel (The Spirit of Truth)',
       fr: 'Jibril / Gabriel (L’Esprit Fidèle)',
-      ar: 'جبريل عليه السلام (الروح الأمين والقدس)',
+      ar: 'جبريل عليه السلام (الروح الأمين، روح القدس)',
     },
     arabicHonorific: 'عَلَيْهِ ٱلسَّلَامُ',
     role: {
@@ -108,14 +108,14 @@ export const FAMOUS_ANGELS: AngelEntry[] = [
     role: {
       en: 'Entrusted with taking the souls of all human beings, jinn, and creatures at their appointed term.',
       fr: 'Chargé de recueillir les âmes de toutes les créatures à l’instant précis décrété pour leur mort.',
-      ar: 'الموكل بقبض أرواح جميع الخلائق والإنس والجن والحيوان عند انقضاء آجالها المحتومة في اللوح المحفوظ.',
+      ar: 'الموكل بقبض أرواح الخلائق من الإنس والجن والحيوان عند انقضاء آجالها المحتومة في اللوح المحفوظ.',
     },
     quranRefs: ['32:11', '6:61', '79:1-2', '4:97'],
     hadithRefs: ['Musnad Ahmad 18534 (Sahih)', 'Sunan Abi Dawud 4753'],
     appearance: {
       en: 'Possesses a dual visual appearance corresponding to the soul’s faith. To the righteous, he arrives alongside Angels of Mercy whose faces shine as bright as the sun, carrying silk shrouds and musk from Paradise. To the corrupt and rebellious, he arrives with Angels of Wrath whose faces are dark, grim, and terrifying, carrying coarse sackcloth and pulling out the soul with irresistible force (Musnad Ahmad 18534).',
       fr: 'Son apparence est double : pour le croyant vertueux, il descend avec des anges aux visages lumineux comme le soleil, vêtus de suaires parfumés du Paradis. Pour le transgresseur orgueilleux, il descend avec des anges aux visages ténébreux et effrayants, munis de toiles grossières (Musnad Ahmad 18534).',
-      ar: 'يأتي على صورتين بحسب خاتمة العبد: إن كان العبد مؤمناً صالحاً نزل إليه ملائكة بيض الوجوه كأن وجوههم الشمس، معهم كفن وحنوط من الجنة، ويجلس ملك الموت عند رأسه برفق ويبشره برضوان الله. وإن كان العبد فاجراً نزل إليه ملائكة سود الوجوه معهم المسوح الخشنة الشديدة، وينتزع الروح انتزاعاً مهيباً (مسند أحمد 18534).',
+      ar: 'يأتي على صورتين بحسب خاتمة العبد: إن كان العبد مؤمنًا صالحًا نزل إليه ملائكة بيض الوجوه كأن وجوههم الشمس، معهم كفن وحنوط من الجنة، ويجلس ملك الموت عند رأسه برفق ويبشره برضوان الله. وإن كان العبد فاجرًا نزل إليه ملائكة سود الوجوه معهم المسوح الخشنة الشديدة، وينتزع الروح انتزاعًا مهيبًا (مسند أحمد 18534).',
     },
   },
   {
@@ -136,7 +136,7 @@ export const FAMOUS_ANGELS: AngelEntry[] = [
     appearance: {
       en: 'Among the largest created entities. The Prophet ﷺ said: "I have been permitted to speak about an angel from the angels of Allah who bear the Throne: the distance between the lobe of his ear and his shoulder is seven hundred years of continuous flight by a bird" (Sunan Abi Dawud 4727). Their feet pierce the deepest foundations of existence while their crowns bear the Throne.',
       fr: 'Parmi les plus gigantesques créatures de l’univers. Le Prophète ﷺ a dit : « Il m’a été permis de décrire un ange porteur du Trône : la distance entre le lobe de son oreille et son épaule équivaut à 700 ans de vol pour un oiseau rapide » (Abou Daoud 4727).',
-      ar: 'من أعظم المخلوقات خلقاً وجسامة في الملكوت. قال رسول الله ﷺ: «أُذِنَ لي أن أُحَدِّثَ عن ملَكٍ من ملائكةِ اللهِ من حَمَلةِ العرشِ: إنَّ ما بين شحمةِ أُذُنِه إلى عاتقِه مسيرةُ سبعمائةِ عامٍ» (سنن أبي داود 4727). أقدامهم في تخوم الأرضين والعرش فوق رؤوسهم وهم يسبحون خاشعين لوقار رب العزة.',
+      ar: 'من أعظم المخلوقات خلقًا وجسامة في الملكوت. قال رسول الله ﷺ: «أُذِنَ لي أن أُحَدِّثَ عن ملَكٍ من ملائكةِ اللهِ من حَمَلةِ العرشِ: إنَّ ما بين شحمةِ أُذُنِه إلى عاتقِه مسيرةُ سبعمائةِ عامٍ» (سنن أبي داود 4727). أقدامهم في تخوم الأرضين والعرش فوق رؤوسهم وهم يسبحون خاشعين لجلال رب العزة.',
     },
   },
   {
@@ -150,7 +150,7 @@ export const FAMOUS_ANGELS: AngelEntry[] = [
     role: {
       en: 'Chief warden of Hellfire and the 19 severe angelic officers executing divine justice without hesitation.',
       fr: 'Gardien chef de la Géhenne et les 19 officiers angéliques redoutables appliquant la justice divine.',
-      ar: 'خازن جهنم ورئيس خزنتها، ومعه تسعة عشر ملَكاً غلاظاً شداداً ﴿لَّا يَعْصُونَ اللَّهَ مَا أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ﴾.',
+      ar: 'خازن جهنم ورئيس خزنتها، ومعه تسعة عشر ملَكًا غلاظًا شدادًا ﴿لَّا يَعْصُونَ اللَّهَ مَا أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ﴾.',
     },
     quranRefs: ['43:77', '74:29-31', '66:6', '96:18'],
     hadithRefs: ['Sahih al-Bukhari 3239, 3396'],
@@ -178,14 +178,14 @@ export const FAMOUS_ANGELS: AngelEntry[] = [
     appearance: {
       en: 'The Qur’an says the keepers of Paradise greet the believers: “Peace be upon you; you have done well, so enter it to abide eternally” (39:73). In Sahih Muslim (197) the keeper opens the gate first for the Prophet ﷺ, without being named. The name Ridwan comes from reports that are not authentic.',
       fr: 'Le Coran dit que les gardiens du Paradis accueillent les croyants : « Paix sur vous ! Vous avez été bons : entrez-y pour l’éternité » (39:73). Dans Sahih Muslim (197), le gardien ouvre la porte d’abord au Prophète ﷺ, sans être nommé. Le nom Ridwan vient de récits non authentiques.',
-      ar: 'أخبر القرآن أن خزنة الجنة يستقبلون المؤمنين بقولهم ﴿سَلَامٌ عَلَيْكُمْ طِبْتُمْ فَادْخُلُوهَا خَالِدِينَ﴾، وفي صحيح مسلم (١٩٧) يستفتح النبي ﷺ فيفتح له الخازن أولًا دون ذكر اسمه، وتسميته رضوان جاءت في روايات لا تصح.',
+      ar: 'أخبر القرآن أن خزنة الجنة يستقبلون المؤمنين بقولهم ﴿سَلَامٌ عَلَيْكُمْ طِبْتُمْ فَادْخُلُوهَا خَالِدِينَ﴾، وفي صحيح مسلم (197) يستفتح النبي ﷺ فيفتح له الخازن أولًا دون ذكر اسمه، وتسميته رضوان جاءت في روايات لا تصح.',
     },
   },
   {
     id: 'munkar_and_nakir',
     name: {
       en: 'Munkar & Nakir (Interrogators of the Grave)',
-      fr: 'Mounkar & Nakīr (Les Interrogateurs de la Tombe)',
+      fr: 'Munkar & Nakīr (Les Interrogateurs de la Tombe)',
       ar: 'منكر ونكير عليهما السلام (فتنة القبر)',
     },
     arabicHonorific: 'عَلَيْهِمَا ٱلسَّلَامُ',
@@ -199,7 +199,7 @@ export const FAMOUS_ANGELS: AngelEntry[] = [
     appearance: {
       en: 'Described directly by the Prophet ﷺ: "Two angels come to the deceased in the grave, dark-blue and black (azraqān aswadān); one called Munkar and the other Nakir" (Sunan at-Tirmidhi 1071). Their voices echo like thunder, their eyes flash like lightning, and they hold massive iron rods capable of crushing mountains.',
       fr: 'Décrits textuellement par le Messager d’Allah ﷺ : « Deux anges viennent au défunt dans sa tombe, bleu-sombre et noirs (azraqan aswadan) ; l’un s’appelle Munkar et l’autre Nakir » (at-Tirmidhi 1071). Leurs voix grondent comme le tonnerre et leurs regards percent comme l’éclair.',
-      ar: 'وصفهما النبي ﷺ وصفاً دقيقاً جلياً: «يأتيه ملَكانِ أسودانِ أزرقانِ، يُقال لأحدِهما المنكَرُ، وللآخَرِ النَّكيرُ» (سنن الترمذي 1071). أصواتهما كالرعد القاصف، وأبصارهما كالبرق الخاطف، ومعهما مرزبة من حديد لو اجتمع عليها أهل الثقلين ما أطاقوا حملها.',
+      ar: 'وصفهما النبي ﷺ وصفًا دقيقًا جليًا: «يأتيه ملَكانِ أسودانِ أزرقانِ، يُقال لأحدِهما المنكَرُ، وللآخَرِ النَّكيرُ» (سنن الترمذي 1071). أصواتهما كالرعد القاصف، وأبصارهما كالبرق الخاطف، ومعهما مرزبة من حديد لو اجتمع عليها الثقلان ما أطاقوا حملها.',
     },
   },
   {
@@ -213,7 +213,7 @@ export const FAMOUS_ANGELS: AngelEntry[] = [
     role: {
       en: 'Honorable scribes constantly recording words and deeds, along with guardian protectors watching over humankind.',
       fr: 'Les nobles scribes consignant chaque parole et action, accompagnés des anges protecteurs.',
-      ar: 'الملائكة الحفظة والكتبة الموكلون بإحصاء وكتابة أقوال العباد وأفعالهم، والمعقبات التي تحفظ الإنسان بأمر الله.',
+      ar: 'الملائكة الحفظة والكتبة الموكلون بإحصاء أقوال العباد وأفعالهم وكتابتها، والمعقبات التي تحفظ الإنسان بأمر الله.',
     },
     quranRefs: ['50:17-18', '82:10-12', '13:11'],
     hadithRefs: ['Sahih al-Bukhari 6491', 'Al-Mu\'jam al-Kabir (hasan per al-Albani)'],
@@ -234,14 +234,14 @@ export const FAMOUS_ANGELS: AngelEntry[] = [
     role: {
       en: 'Sent to ancient Babylon as a divine test to expose the deception of sorcery and distinguish truth from falsehood.',
       fr: 'Envoyés à Babylone comme test pour distinguer le miracle prophétique de la supercherie occulte.',
-      ar: 'ملكان أنزلهما الله ببابل ابتلاءً واختباراً للناس لتمييز السحر والشعوذة عن معجزات الأنبياء، مع تقديم النصح والإرشاد للمتعلمين.',
+      ar: 'ملكان أنزلهما الله ببابل ابتلاءً واختبارًا للناس لتمييز السحر والشعوذة عن معجزات الأنبياء، مع تقديم النصح والإرشاد للمتعلمين.',
     },
     quranRefs: ['2:102'],
     hadithRefs: ['Tafsir Ibn Kathir', 'Tafsir at-Tabari'],
     appearance: {
       en: 'Noble angels sent to ancient Mesopotamia; they never taught any secret without explicitly warning beforehand: "We are only a test and trial, so do not disbelieve!" (2:102). They embodied angelic purity, refusing to deceive and laying bare the reality of occult corruptions.',
       fr: 'Deux anges descendus en Mésopotamie qui ne transmettaient rien sans proclamer au préalable : « Nous ne sommes qu’une épreuve : ne sois pas impie ! » (2:102).',
-      ar: 'ملكان كريمان نزلا بأرض بابل فتنةً وتمحيصاً، لا يعلمان أحداً حتى يقولا له نصحاً وتذكيراً: ﴿إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ﴾ (البقرة: 102). وهما مظهر للنقاء الملائكي الناصح الصادق.',
+      ar: 'ملكان كريمان نزلا بأرض بابل فتنةً وتمحيصًا، لا يعلمان أحدًا حتى يقولا له نصحًا وتذكيرًا: ﴿إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ﴾ (البقرة: 102). فهما ناصحان صادقان.',
     },
   },
 ]
@@ -258,7 +258,7 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     subTitle: {
       en: 'Created from pure celestial light before Adam; prostrated by divine command',
       fr: 'Créés de pure lumière céleste avant Adam ; prosternés sur ordre divin',
-      ar: 'خُلقوا من نور قبل خلق آدم، وسجدوا له طاعةً لأمر الله وإعظاماً لخلافة الإنسان',
+      ar: 'خُلقوا من نور قبل خلق آدم، وسجدوا له طاعةً لأمر الله وإعظامًا لخلافة الإنسان',
     },
     nature: {
       en: 'Noble spiritual beings created from light (Nur), possessing wings, completely devoid of disobedience, executing divine commands perpetually',
@@ -268,13 +268,13 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     era: {
       en: 'Primordial Eternity Pre-Adam',
       fr: 'Éternité primordiale avant Adam',
-      ar: 'الأزلية وسابق الخلق قبل استخلاف آدم',
+      ar: 'خُلقوا قبل آدم',
     },
     quranRefs: ['35:1', '66:6', '2:30-34', '16:49-50', '21:19-20'],
     scholarlySources: [
       {
         author: { en: 'Aisha bint Abi Bakr (ra)', fr: 'Aïcha (ra)', ar: 'أم المؤمنين عائشة رضي الله عنها' },
-        work: { en: 'Sahih Muslim (Hadith 2996)', fr: 'Sahih Mouslim (2996)', ar: 'صحيح مسلم (2996)' },
+        work: { en: 'Sahih Muslim (Hadith 2996)', fr: 'Sahih Muslim (2996)', ar: 'صحيح مسلم (2996)' },
         citation: {
           en: 'The Messenger of Allah ﷺ said: “The Angels were created from light, the Jinn were created from a smokeless flame of fire, and Adam was created from what has been described to you [clay].”',
           fr: 'Le Messager d’Allah ﷺ a dit : « Les anges furent créés de lumière, les djinns furent créés d’une flamme ardente de feu, et Adam fut créé de ce qui vous a été décrit [argile]. »',
@@ -283,7 +283,7 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
       },
       {
         author: { en: 'Ibn Kathir', fr: 'Ibn Kathir', ar: 'الحافظ ابن كثير' },
-        work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihayah', ar: 'البداية والنهاية' },
+        work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihaya', ar: 'البداية والنهاية' },
         citation: {
           en: '“Allah created the angels prior to the creation of Adam and prior to the creation of the heavens and the earth. They are honored servants who speak not until He has spoken, and act by His command.”',
           fr: '« Allah créa les anges avant la création d’Adam et avant les cieux et la terre. Ce sont des serviteurs honorés qui ne devancent jamais Sa parole et exécutent Ses ordres. »',
@@ -294,17 +294,17 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     summary: {
       en: 'The Angels were created from pure light long before humankind. When Allah announced the creation of Adam as earthly Khalifah, they inquired out of wonder, witnessed Adam’s divinely taught knowledge, and prostrated in total submission to Allah’s decree.',
       fr: 'Les anges furent créés de pure lumière bien avant l’humanité. Lorsque Dieu annonça la création d’Adam comme Khalife, ils s’enquirent avec déférence, constatèrent le savoir conféré à Adam et se prosternèrent dans une obéissance absolue.',
-      ar: 'خلق نوراني طاهر سابق لخلق بني آدم. لما أعلمهم الله باستخلاف آدم استفسروا استعلاماً للحكمة، فشهدوا علمه الذي علمه الله وسجدوا لآدم طاعة لربهم وتكريماً لأبي البشر.',
+      ar: 'خلق نوراني طاهر سابق لخلق بني آدم. لما أعلمهم الله باستخلاف آدم سألوا مستعلمين عن الحكمة، فشهدوا ما علّمه الله إياه وسجدوا لآدم طاعة لربهم وتكريمًا لأبي البشر.',
     },
     detailedDescription: {
       en: 'Belief in the Angels is the second pillar of Islamic faith (Iman). They are vast in number and immense in power: Archangel Jibril (revelation and life of hearts), Mikail (rain and physical sustenance), Israfil (blower of the Horn of Resurrection), and Malak al-Mawt (gatherer of souls). When Allah shaped Adam from clay and breathed into him the divine spirit, He commanded the angels to prostrate to Adam as a gesture of honor and recognition of human potential. All angels bowed instantly without hesitation, embodying supreme obedience in contrast to the arrogance of Iblis.',
       fr: 'La foi aux anges est le second pilier de la foi musulmane. Ils sont d’une force cosmique colossale : Jibril (la révélation), Mikail (la pluie et la subsistance), Israfil (la Trompette de la Résurrection), et Malak al-Mawt (l’ange de la mort). Lorsqu’Allah insuffla Son souffle en Adam, Il ordonna aux anges de se prosterner devant lui par hommage. Tous s’inclinèrent spontanément, illustrant la sainteté et l’obéissance immaculée.',
-      ar: 'الإيمان بالملائكة ركن من أركان الإيمان الستة. وهم جند الله الأطهار أولو أجنحة مثنى وثلاث ورباع ويزيد في الخلق ما يشاء: منهم جبريل أمين الوحي، وميكائيل موكل بالقطر والأرزاق، وإسرافيل صاحب الصور، وملك الموت، وحملة العرش. وعندما أمرهم الله بالسجود لآدم ﴿فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ﴾ امتثالاً خالصاً وتكريماً لعلم آدم وخلافته.',
+      ar: 'الإيمان بالملائكة ركن من أركان الإيمان الستة. وهم جند الله الأطهار أولو أجنحة مثنى وثلاث ورباع ويزيد في الخلق ما يشاء: منهم جبريل أمين الوحي، وميكائيل موكل بالقطر والأرزاق، وإسرافيل صاحب الصور، وملك الموت، وحملة العرش. وعندما أمرهم الله بالسجود لآدم ﴿فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ﴾ امتثالًا خالصًا وتكريمًا لعلم آدم وخلافته.',
     },
     theologicalContext: {
       en: 'Angels have no rebellious inclination or pride; their prostration to Adam was pure worship and obedience to Allah, manifesting the distinction between celestial obedience (Light) and demonic rebellion (Fire).',
       fr: 'Les anges ne possèdent nul penchant à la rébellion ; leur prosternation envers Adam était un acte de pure adoration et d’obéissance envers Allah, contrastant la lumière de la dévotion avec le feu de l’orgueil.',
-      ar: 'سجود الملائكة لآدم كان سجود تحية وتكريم بأمر الله وطاعة له لا سجود عبادة، مبرهناً على كرامة بني آدم إذا آمنوا واستقاموا.',
+      ar: 'سجود الملائكة لآدم كان سجود تحية وتكريم بأمر الله وطاعة له لا سجود عبادة، وفيه دليل على كرامة بني آدم إذا آمنوا واستقاموا.',
     },
     famousAngels: FAMOUS_ANGELS,
   },
@@ -340,7 +340,7 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     scholarlySources: [
       {
         author: { en: 'Ibn Kathir', fr: 'Ibn Kathir', ar: 'الحافظ ابن كثير' },
-        work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihayah', ar: 'البداية والنهاية' },
+        work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihaya', ar: 'البداية والنهاية' },
         citation: {
           en: '“The Jinn inhabited the earth before Adam, peace be upon him, by two thousand years. They spread corruption and shed blood, so Allah sent upon them an army of angels who drove them to the islands of the seas.”',
           fr: '« Les djinns habitaient la terre deux mille ans avant Adam, paix sur lui. Ils y semèrent la corruption et firent couler le sang, alors Allah envoya contre eux une armée d’anges qui les chassèrent vers les îles des mers. »',
@@ -370,7 +370,7 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     theologicalContext: {
       en: 'Adam is the first human (Abu al-Bashar) and first prophet. The Jinn belong to an entirely separate metaphysical species (created from fire, possessing free will and moral responsibility).',
       fr: 'Adam est le premier être humain (Abou al-Bashar) et le premier prophète. Les djinns constituent une espèce métaphysique distincte créée de feu, dotée de raison et de responsabilité spirituelle.',
-      ar: 'آدم عليه السلام هو أبو البشر قاطبة وأول الأنبياء. أما الجن فهم جنس مغاير خُلقوا من نار، وتسبق خلافتهم للأرض استخلاف بني آدم.',
+      ar: 'آدم عليه السلام هو أبو البشر قاطبة وأول الأنبياء. أما الجن فهم جنس مغاير خُلقوا من نار، وسكناهم الأرض في تلك الأخبار سابقة لاستخلاف بني آدم.',
     },
   },
   {
@@ -378,13 +378,13 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     level: 'quran',
     name: {
       en: 'Iblis (Shaytan / Azazil)',
-      fr: 'Iblîs (Satan / Azazîl)',
+      fr: 'Iblis (Satan / Azazil)',
       ar: 'إبليس (الشيطان / عزازيل)',
     },
     subTitle: {
       en: 'From the Jinn; refused to prostrate to Adam out of arrogance and became humankind’s sworn enemy',
       fr: 'Issu des djinns ; refusa de se prosterner devant Adam par orgueil et devint l’ennemi juré de l’homme',
-      ar: 'كان من الجن فاستكبر عن السجود لآدم طمعاً وغروراً، وصار العدو المبين لبني آدم',
+      ar: 'كان من الجن فأبى السجود لآدم كِبرًا وغرورًا، وصار العدو المبين لبني آدم',
     },
     nature: {
       en: 'Created from smokeless fire; attained high rank among angels through prior worship, then fell into pride',
@@ -394,7 +394,7 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     era: {
       en: 'Before & during Adam’s creation',
       fr: 'Avant et lors de la création d’Adam',
-      ar: 'قبل خلق آدم واستمر عدواً مبيناً',
+      ar: 'قبل خلق آدم واستمر عدوًا مبينًا',
     },
     quranRefs: ['18:50', '38:76', '7:11-18', '2:34'],
     scholarlySources: [
@@ -403,34 +403,34 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
         work: { en: 'Tafsir Ibn Kathir (Surah Al-Kahf 18:50)', fr: 'Tafsir Ibn Kathir', ar: 'تفسير ابن كثير' },
         citation: {
           en: '“Iblis was not an angel for even a single blink of an eye; he is the origin and progenitor of the Jinn, just as Adam is the progenitor of humankind.”',
-          fr: '« Iblîs ne fut pas un ange, ne fût-ce qu’un clin d’œil ; il est la souche des djinns, tout comme Adam est la souche de l’humanité. »',
+          fr: '« Iblis ne fut pas un ange, ne fût-ce qu’un clin d’œil ; il est la souche des djinns, tout comme Adam est la souche de l’humanité. »',
           ar: '«ما كان إبليس من الملائكة طرفة عين قط، وإنه لأصل الجن كما أن آدم أصل الإنس.»',
         },
       },
       {
         author: { en: 'Ibn Kathir', fr: 'Ibn Kathir', ar: 'الحافظ ابن كثير' },
-        work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihayah', ar: 'البداية والنهاية' },
+        work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihaya', ar: 'البداية والنهاية' },
         citation: {
           en: '“When Allah commanded the angels and all in their assembly to prostrate to Adam, Iblis said: ‘I am better than him: You created me from fire and created him from clay.’ So his hidden envy and pride were laid bare.”',
-          fr: '« Quand Allah ordonna la prosternation devant Adam, Iblîs dit : “Je suis meilleur que lui : Tu m’as créé de feu et Tu l’as créé d’argile.” Son envie et son arrogance secrètes furent ainsi dévoilées. »',
-          ar: '«لما أمر الله بالسجود لآدم امتنع إبليس حسداً واستكباراً وقال: أنا خير منه خلقتني من نار وخلقته من طين، فكفر واستحق اللعنة والطرد من رحمة الله.»',
+          fr: '« Quand Allah ordonna la prosternation devant Adam, Iblis dit : “Je suis meilleur que lui : Tu m’as créé de feu et Tu l’as créé d’argile.” Son envie et son arrogance secrètes furent ainsi dévoilées. »',
+          ar: '«لما أمر الله بالسجود لآدم امتنع إبليس حسدًا واستكبارًا وقال: أنا خير منه خلقتني من نار وخلقته من طين، فكفر واستحق اللعنة والطرد من رحمة الله.»',
         },
       },
     ],
     summary: {
       en: 'Iblis was an exalted worshipper from the Jinn who dwelled among the angels. When Allah created Adam from clay and commanded prostration in honor, Iblis refused, claiming superiority of fire over clay, and was cast out as Satan (humankind’s open adversary).',
-      fr: 'Iblîs était un adorateur issu des djinns, admis parmi les anges. Lorsque Dieu créa Adam d’argile et ordonna la prosternation d’honneur, Iblîs refusa, prétendant la supériorité du feu sur la terre, et fut déchu pour devenir Satan, l’ennemi déclaré de l’humanité.',
-      ar: 'كان إبليس من الجن يعبد الله حتى رُفع في الملأ الأعلى، فلما خلق الله آدم من طين ونفخ فيه من روحه وأمر بالسجود له، أبى إبليس واستكبر قائلاً: ﴿أَنَا خَيْرٌ مِّنْهُ خَلَقْتَنِي مِن نَّارٍ وَخَلَقْتَهُ مِن طِينٍ﴾، فحلّت عليه اللعنة وصار إمام الغواية والوسوسة.',
+      fr: 'Iblis était un adorateur issu des djinns, admis parmi les anges. Lorsque Dieu créa Adam d’argile et ordonna la prosternation d’honneur, Iblis refusa, prétendant la supériorité du feu sur la terre, et fut déchu pour devenir Satan, l’ennemi déclaré de l’humanité.',
+      ar: 'كان إبليس من الجن يعبد الله حتى رُفع في الملأ الأعلى، فلما خلق الله آدم من طين ونفخ فيه من روحه وأمر بالسجود له، أبى إبليس واستكبر قائلًا: ﴿أَنَا خَيْرٌ مِّنْهُ خَلَقْتَنِي مِن نَّارٍ وَخَلَقْتَهُ مِن طِينٍ﴾، فحلّت عليه اللعنة وصار إمام الغواية والوسوسة.',
     },
     detailedDescription: {
       en: 'The Qur’an states definitively: "He was of the Jinn and he rebelled against the command of his Lord" (Surah Al-Kahf 18:50). When the angels bowed in obedience to the Divine command, Iblis committed the first sin of cosmic pride (Kibr) and false analogy, judging that fire is superior to clay. Exiled from the heavenly assembly, he asked for respite until the Day of Resurrection, swearing to ambush the descendants of Adam through deception and whispered doubt.',
-      fr: 'Le Coran énonce clairement : « Il était du nombre des djinns puis il transgressa le commandement de son Seigneur » (Al-Kahf 18:50). Alors que les anges s’inclinèrent en obéissance, Iblîs commit le premier péché d’orgueil cosmique, arguant que le feu surpasse la glaise. Chassé du sanctuaire céleste, il obtint un répit jusqu’au Jour Dernier et jura de tendre des embuscades aux enfants d’Adam par la ruse et le doute.',
-      ar: 'أوضح القرآن الكريم في سورة الكهف: ﴿كَانَ مِنَ الْجِنِّ فَفَسَقَ عَنْ أَمْرِ رَبِّهِ﴾. فارتكب أول ذنب في الملأ الأعلى وهو الكبر والقياس الفاسد بأن النار أشرف من الطين، متجاهلاً فضل الروح الإلهية والعلم والبيان الذي حظي به آدم. وعندما طُرد طلب الإنظار إلى يوم يبعثون، فأُمهل ليفتتن به من يشاء، وأكد الله تعالى أنه ليس له سلطان على عباده المخلصين.',
+      fr: 'Le Coran énonce clairement : « Il était du nombre des djinns puis il transgressa le commandement de son Seigneur » (Al-Kahf 18:50). Alors que les anges s’inclinèrent en obéissance, Iblis commit le premier péché d’orgueil cosmique, arguant que le feu surpasse la glaise. Chassé du sanctuaire céleste, il obtint un répit jusqu’au Jour Dernier et jura de tendre des embuscades aux enfants d’Adam par la ruse et le doute.',
+      ar: 'أوضح القرآن الكريم في سورة الكهف: ﴿كَانَ مِنَ الْجِنِّ فَفَسَقَ عَنْ أَمْرِ رَبِّهِ﴾. فارتكب أول ذنب في الملأ الأعلى وهو الكبر والقياس الفاسد بأن النار أشرف من الطين، متجاهلًا ما كرّم الله به آدم من نفخ الروح والعلم والبيان. وعندما طُرد طلب الإنظار إلى يوم يبعثون، فأُمهل ليفتتن به من يشاء، وأكد الله تعالى أنه ليس له سلطان على عباده المخلصين.',
     },
     theologicalContext: {
       en: 'Iblis is not an independent dualistic "evil god", but a created mortal creature subject to Allah’s decree, whose whispers can be warded off through faith and refuge in Allah (Isti‘adhah).',
-      fr: 'Iblîs n’est point une divinité rivale du mal, mais une créature soumise au décret d’Allah, dont les murmures se dissipent par la foi sincère et le refuge auprès de Dieu.',
-      ar: 'ليس الشيطان ندّاً لله ولا إلهاً للشر، بل هو مخلوق مقهور بمشيئة الله وقدره، وكيده ضعيف أمام عباد الله المخلصين المستعيذين بربهم.',
+      fr: 'Iblis n’est point une divinité rivale du mal, mais une créature soumise au décret d’Allah, dont les murmures se dissipent par la foi sincère et le refuge auprès de Dieu.',
+      ar: 'ليس الشيطان ندًّا لله ولا إلهًا للشر، بل هو مخلوق مقهور بمشيئة الله وقدره، وكيده ضعيف أمام عباد الله المخلصين المستعيذين بربهم.',
     },
   },
   {
@@ -465,7 +465,7 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     scholarlySources: [
       {
         author: { en: 'Ibn Kathir', fr: 'Ibn Kathir', ar: 'الحافظ ابن كثير' },
-        work: { en: 'Al-Bidayah wa-n-Nihayah (Vol 1)', fr: 'Al-Bidayah wa-n-Nihayah', ar: 'البداية والنهاية' },
+        work: { en: 'Al-Bidayah wa-n-Nihayah (Vol 1)', fr: 'Al-Bidayah wa-n-Nihaya', ar: 'البداية والنهاية' },
         citation: {
           en: '“It was narrated from Ibn Abbas: Before the Jinn, there was a creation called Al-Hinn and Al-Binn. When they spread corruption and wickedness upon the earth, the Jinn were empowered over them and banished them.”',
           fr: '« Il est rapporté d’Ibn Abbas : Avant les djinns, il existait une création appelée Al-Hinn et Al-Binn. Lorsqu’ils corrompirent la terre, les djinns prirent le dessus sur eux et les anéantirent. »',
@@ -569,7 +569,7 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     name: {
       en: 'The Celestial Dialogue: Why the Angels Inquired (2:30)',
       fr: 'Le Dialogue Céleste : L’interrogation des Anges (2:30)',
-      ar: 'الحوار القدسي وسر سؤال الملائكة: ﴿أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا﴾',
+      ar: 'سر سؤال الملائكة: ﴿أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا﴾',
     },
     subTitle: {
       en: 'The divine wisdom behind appointing humanity as stewards of Earth',
@@ -579,7 +579,7 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     nature: {
       en: 'Sacred Qur’anic proclamation and dialogue between the Lord of the Worlds and the Angels',
       fr: 'Proclamation coranique sacrée et dialogue entre le Seigneur des Mondes et les Anges',
-      ar: 'حوار قرآني قدسي بين رب العزة جل وعلا وملائكته المقربين',
+      ar: 'حوار في القرآن بين رب العزة جل وعلا وملائكته المقربين',
     },
     era: {
       en: 'Dawn of Humankind',
@@ -590,7 +590,7 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     scholarlySources: [
       {
         author: { en: 'Tafsir Ibn Kathir', fr: 'Tafsir Ibn Kathir', ar: 'تفسير ابن كثير' },
-        work: { en: 'Surah Al-Baqarah, Ayah 30', fr: 'Sourate Al-Baqarah, verset 30', ar: 'تفسير سورة البقرة، الآية 30' },
+        work: { en: 'Surah Al-Baqarah, Ayah 30', fr: 'Sourate Al-Baqara, verset 30', ar: 'تفسير سورة البقرة، الآية 30' },
         citation: {
           en: '“The angels did not ask out of objection or envy, but rather to seek understanding of the divine wisdom, having witnessed the corruption of the previous inhabitants of Earth.”',
           fr: '« Les anges n’ont point posé cette question par contestation ou jalousie, mais pour comprendre la sagesse divine, ayant constaté la corruption des habitants précédents de la Terre. »',
@@ -601,11 +601,11 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     summary: {
       en: 'When Allah declared "Indeed, I will place upon the earth a successive authority (Khalifah)", the angels asked: "Will You place upon it one who causes corruption therein and sheds blood?" The classical answer lies in what transpired on Earth before Adam.',
       fr: 'Quand Allah déclara : « Je vais établir sur la terre un vicaire (Khalife) », les anges demandèrent : « Vas-Tu y établir quelqu’un qui y sèmera la corruption et y répandra le sang ? » La réponse classique réside dans l’histoire de la Terre avant Adam.',
-      ar: 'قول الملائكة لرب العزة: ﴿أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا وَيَسْفِكُ الدِّمَاءَ﴾ يُبين علمهم السابق بما جرى في الأرض من حروب وفساد الأمم السابقة كالجن والحن والبن.',
+      ar: 'قول الملائكة لرب العزة: ﴿أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا وَيَسْفِكُ الدِّمَاءَ﴾ يُبين علمهم السابق بما جرى في الأرض من إفساد من سبقهم من الجن، ومن الحِنّ والبِنّ في بعض الأخبار.',
     },
     detailedDescription: {
       en: 'In Surah Al-Baqarah (2:30), Allah announced the impending creation of the human Khalifah. The angels inquired: "Will You place therein one who causes corruption therein and sheds blood, while we praise and sanctify You?" Allah answered: "Indeed, I know that which you do not know." He then demonstrated Adam’s preeminence by teaching him the names of all things, commanding the angels to prostrate before him.',
-      fr: 'Dans la sourate Al-Baqarah (2:30), Allah annonça la création du Khalife humain. Les anges demandèrent : « Vas-Tu y établir quelqu’un qui y sèmera la corruption et y répandra le sang, alors que nous célébrons Tes louanges et Te sanctifions ? » Allah répondit : « En vérité, Je sais ce que vous ne savez pas. » Puis Il manifesta la supériorité d’Adam en lui enseignant les noms de toutes choses et en ordonnant aux anges de se prosterner devant lui.',
+      fr: 'Dans la sourate Al-Baqara (2:30), Allah annonça la création du Khalife humain. Les anges demandèrent : « Vas-Tu y établir quelqu’un qui y sèmera la corruption et y répandra le sang, alors que nous célébrons Tes louanges et Te sanctifions ? » Allah répondit : « En vérité, Je sais ce que vous ne savez pas. » Puis Il manifesta la supériorité d’Adam en lui enseignant les noms de toutes choses et en ordonnant aux anges de se prosterner devant lui.',
       ar: 'عندما أعلم الله الملائكة بأنه جاعل في الأرض خليفة، استعلمت الملائكة عن حكمة استخلاف جنس قد يقع منه ما وقع ممن سبقهم. فأجابهم العليم الحكيم: ﴿إِنِّي أَعْلَمُ مَا لَا تَعْلَمُونَ﴾، ثم أظهر فضل آدم عليهم بتعليمه الأسماء كلها وأمرهم بالسجود له سجود تحية وتكريم.',
     },
     theologicalContext: {

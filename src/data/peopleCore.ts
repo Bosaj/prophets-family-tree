@@ -78,7 +78,7 @@ export const peopleCore: PersonSummary[] = [
       "t": {
         "en": "Righteous son of Adam gifted after Habil; forebear of Idris and Nuh",
         "fr": "Fils vertueux d’Adam accordé après Habil ; ancêtre d’Idris et Nuh",
-        "ar": "هبة الله الصالح المعطى لآدم بعد هابيل وجد إدريس ونوح"
+        "ar": "وهبه الله لآدم بعد هابيل، وهو جدّ إدريس ونوح"
       },
       "r": [
         "book:qisas"
@@ -375,7 +375,7 @@ export const peopleCore: PersonSummary[] = [
       "region": {
         "en": "Mesopotamia (Ur) to Harran, Canaan (Hebron), Egypt, and Al-Hijaz (Makkah)",
         "fr": "Mésopotamie (Ur), Harran, Canaan (Hébron), Égypte et Hedjaz (La Mecque)",
-        "ar": "بلاد الرافدين (أور)، حران، كنعان (الخليل)، مصر، والحجاز (مكة المكرمة)"
+        "ar": "بلاد الرافدين (أور) وحرّان وكنعان (الخليل) ومصر والحجاز (مكة المكرمة)"
       },
       "modernCountries": {
         "en": "Iraq, Turkey, Syria, Palestine, Egypt, Saudi Arabia",
@@ -829,7 +829,7 @@ export const peopleCore: PersonSummary[] = [
       "region": {
         "en": "Ancient Egypt (Nile Delta) to Mount Sinai (Tur Sina), Midian, and The Wilderness (At-Teeh)",
         "fr": "Égypte Antique (Delta du Nil), Mont Sinaï (Tur Sina), Madian et le Désert d’At-Teeh",
-        "ar": "مصر القديمة (دلتا النيل)، طور سيناء، مدين، وصحراء التيه"
+        "ar": "مصر القديمة (دلتا النيل) وطور سيناء ومدين وصحراء التيه"
       },
       "modernCountries": {
         "en": "Egypt, Saudi Arabia, Jordan, Palestine",
@@ -875,7 +875,7 @@ export const peopleCore: PersonSummary[] = [
       "region": {
         "en": "Ancient Egypt (Nile Valley) & The Sinai Wilderness to Mount Hor (Jabal Harun)",
         "fr": "Égypte Antique (Vallée du Nil), Désert du Sinaï et Mont Hor (Jabal Haroun)",
-        "ar": "مصر القديمة (وادي النيل)، صحراء سيناء، وجبل هور (جبل هارون)"
+        "ar": "مصر القديمة (وادي النيل) وصحراء سيناء وجبل هور (جبل هارون)"
       },
       "modernCountries": {
         "en": "Egypt, Jordan",
@@ -1210,7 +1210,7 @@ export const peopleCore: PersonSummary[] = [
       "t": {
         "en": "A people of a hundred thousand or more, who believed. Tradition says Nineveh, in Iraq.",
         "fr": "Un peuple de cent mille ou plus, qui crut. La tradition dit Ninive, en Irak.",
-        "ar": "مئة ألف أو يزيدون فآمنوا، وتذكر الرواية أنهم أهل نينوى بالعراق."
+        "ar": "مائة ألف أو يزيدون فآمنوا، وتذكر الرواية أنهم أهل نينوى بالعراق."
       },
       "r": [
         "37:147-148",
@@ -1344,7 +1344,7 @@ export const peopleCore: PersonSummary[] = [
       "region": {
         "en": "The Judean Wilderness, The Jordan River Springs, and Damascus",
         "fr": "Le désert de Judée, les sources du Jourdain et Damas",
-        "ar": "برية يهودا، ينابيع نهر الأردن، ودمشق"
+        "ar": "برية يهودا ونهر الأردن ودمشق"
       },
       "modernCountries": {
         "en": "Palestine, Jordan, Syria",
@@ -1463,7 +1463,7 @@ export const peopleCore: PersonSummary[] = [
       "region": {
         "en": "The Hills of Galilee, Nazareth, Bethlehem (Bayt Lahm), and Jerusalem (Al-Quds)",
         "fr": "Les collines de Galilée, Nazareth, Bethléem (Bayt Lahm) et Jérusalem (Al-Quds)",
-        "ar": "جبال الجليل، الناصرة، بيت لحم، والقدس الشريف"
+        "ar": "الجليل والناصرة وبيت لحم والقدس الشريف"
       },
       "modernCountries": {
         "en": "Palestine, Jordan, Syria",
@@ -1904,7 +1904,7 @@ export const peopleCore: PersonSummary[] = [
     "order": 19,
     "alt": {
       "en": "Mother of the Believers · Guardian of the Mushaf",
-      "fr": "Mère des croyants · Gardienne du Moushaf",
+      "fr": "Mère des croyants · Gardienne du Mushaf",
       "ar": "أم المؤمنين حارسة المصحف الشريف"
     },
     "title": {
@@ -1976,8 +1976,8 @@ export const peopleCore: PersonSummary[] = [
     "title": {
       "l": "hadith",
       "t": {
-        "en": "Mother of the Believers whose prudent advice resolved the crisis of al-Hudaybiyyah",
-        "fr": "Mère des croyants dont le sage conseil dénoua la crise d’al-Houdaybiyya",
+        "en": "Mother of the Believers whose prudent advice resolved the crisis of al-Hudaybiyah",
+        "fr": "Mère des croyants dont le sage conseil dénoua la crise d’al-Houdaybiya",
         "ar": "أم المؤمنين الصابرة وصاحبة المشورة الحكيمة يوم الحديبية"
       },
       "r": [
@@ -2063,7 +2063,7 @@ export const peopleCore: PersonSummary[] = [
     "kind": "spouse",
     "name": {
       "en": "Umm Habibah (Ramlah bint Abi Sufyan)",
-      "fr": "Oumm Habiba (Ramla bint Abi Soufyan)",
+      "fr": "Oumm Habiba (Ramla bint Abi Sufyan)",
       "ar": "أم حبيبة (رملة بنت أبي سفيان)"
     },
     "order": 19,
@@ -2374,7 +2374,7 @@ export const peopleCore: PersonSummary[] = [
       "t": {
         "en": "Daughter of Muhammad ﷺ whose marriage to ‘Uthman completed his title Possessor of the Two Lights",
         "fr": "Fille de Muhammad ﷺ dont le mariage avec Othman lui valut le titre du Possesseur des Deux Lumières",
-        "ar": "ابنة رسول الله ﷺ التي بزواجها من عثمان لُقّب بذي النورين"
+        "ar": "ابنة رسول الله ﷺ، وبزواج عثمان منها بعد أختها لُقّب بذي النورين"
       },
       "r": [
         "bukhari:3698"

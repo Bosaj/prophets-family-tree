@@ -66,12 +66,12 @@ export const primordialPeople: Person[] = [
       t(
         "Dwelling in the heavenly Garden with his companion Hawwa, Adam was permitted all bounty save a single forbidden tree. Whispered by the deceitful adversary, they tasted thereof, only to be overtaken by repentance and divine grace. Allah taught them words of sincere repentance, accepting their return and commissioning them to steward the earth as His vicegerents.",
         "Demeurant dans le Jardin avec son épouse Hawwa, Adam bénéficiait de tous les bienfaits sauf d’un arbre interdit. Trompés par l’ennemi perfide, ils y goûtèrent avant d’être submergés de repentir. Allah leur enseigna des paroles de contrition, accueillit leur repentir et les envoya sur terre comme Ses lieutenants.",
-        "أسكنه الله وزوجه حواء الجنة ورغدها، ونهاهما عن الاقتراب من شجرة واحدة، فوسوس لهما الشيطان ودلاهما بغرور، فلما ذاقا الشجرة أدركهما الندم، فتلقى آدم من ربه كلمات فتاب عليه وأهبطهما إلى الأرض لعمرانها واستخلافها.",
+        "أسكنه الله وزوجه حواء الجنة يأكلان منها رغدًا، ونهاهما عن الاقتراب من شجرة واحدة، فوسوس لهما الشيطان ودلاهما بغرور، فلما ذاقا الشجرة أدركهما الندم، فتلقى آدم من ربه كلمات فتاب عليه وأهبطهما إلى الأرض لعمارتها والاستخلاف فيها.",
       ),
       t(
         "On earth, Adam cultivated the soil, laid the foundational boundaries of the Sanctuary in Bakkah, and instructed his progeny in pure Tawhid and moral law. He endured the tragic grief of Abel’s murder by Cain and passed the prophetic mantle of spiritual leadership to his righteous son Shith, leaving a lasting legacy as the honored Father of Mankind.",
         "Sur terre, Adam cultiva le sol, traça les fondations du Sanctuaire de Bakkah et transmit à sa descendance le culte du Dieu Unique. Éprouvé par le meurtre d’Abel par Caïn, il confia le flambeau prophétique à son fils Shith, laissant une empreinte éternelle comme le Père honoré de l’humanité.",
-        "عاش آدم على الأرض يعمرها ويدعو ولده إلى توحيد الله وشرائعه، وحزن لمقتل هابيل على يد قابيل، وعهد بالوصية والهدى إلى ولده البار شيث، فكان أول رسول ونبي ومعلم لأبنائه.",
+        "عاش آدم على الأرض يعمرها ويدعو ولده إلى توحيد الله وشرائعه، وحزن لمقتل هابيل على يد قابيل، وعهد بالوصية والهدى إلى ولده البار شيث، فكان نبيًّا معلمًا لأبنائه.",
       ),
     ],
     image: 'adam',
@@ -82,13 +82,13 @@ export const primordialPeople: Person[] = [
     kind: 'family',
     name: t('Shith', 'Shith', 'شيث'),
     alt: t('Seth', 'Seth', 'Seth'),
-    title: f('tradition', t('Righteous son of Adam gifted after Habil; forebear of Idris and Nuh', 'Fils vertueux d’Adam accordé après Habil ; ancêtre d’Idris et Nuh', 'هبة الله الصالح المعطى لآدم بعد هابيل وجد إدريس ونوح'), 'book:qisas'),
+    title: f('tradition', t('Righteous son of Adam gifted after Habil; forebear of Idris and Nuh', 'Fils vertueux d’Adam accordé après Habil ; ancêtre d’Idris et Nuh', 'وهبه الله لآدم بعد هابيل، وهو جدّ إدريس ونوح'), 'book:qisas'),
     role: f('tradition', t('Son of Adam. Not named in the Qur’an; some scholars count him as a prophet.', 'Fils d’Adam. Non nommé dans le Coran ; certains savants le comptent parmi les prophètes.', 'ابن آدم، لم يُذكر في القرآن، وعدّه بعض العلماء نبيًا.'), 'book:qisas'),
     parents: {
       father: f('hadith', t('Prophet Adam (peace be upon him)', 'Le prophète Adam (sur lui la paix)', 'أبو البشر نبي الله آدم عليه السلام'), 'bukhari:3326'),
       mother: f('tradition', t('Hawwa (Eve)', 'Hawwa (Ève)', 'أم البشر حواء عليها السلام'), 'book:qisas'),
     },
-    scripture: f('tradition', t('The Primordial Fifty Scrolls (Suhuf Shith).', 'Les Cinquante Feuillets Primordiaux (Suhuf Chith).', 'صحف شيث الخمسون المنزلة.'), 'book:qisas'),
+    scripture: f('tradition', t('The Primordial Fifty Scrolls (Suhuf Shith).', 'Les Cinquante Feuillets Primordiaux (Suhuf Shith).', 'صحف شيث الخمسون المنزلة.'), 'book:qisas'),
     order: 1,
     story: t(
       'According to the historians, Shith was a son of Adam and the ancestor of the later generations, including Idris and Nuh.',
@@ -127,12 +127,12 @@ export const primordialPeople: Person[] = [
       modernCountries: t("Iraq, Egypt", "Irak, Égypte", "العراق، مصر"),
       mapCoordinates: { lat: 32.5363, lng: 44.4209 },
       missionRoute: t("Began his mission in the fertile plains of Babylon, migrating westward towards the Nile valley in Egypt.", "Débuta sa mission dans les plaines fertiles de Babylone avant d’émigrer vers la vallée du Nil en Égypte.", "انطلق في دعوته من سهول بابل الخصيبة ثم ارتحل نحو وادي النيل بمصر."),
-      burialSite: f('quran', t("Raised to a high celestial station (Fourth Heaven) as explicitly attested in the Qur’an.", "Élevé à un haut rang céleste (Quatrième ciel) comme l’atteste explicitement le Coran.", "رفعه الله مكاناً علياً في السماء الرابعة كما نصّ القرآن الكريم."), '19:56-57', 'bukhari:3207'),
+      burialSite: f('quran', t("Raised to a high station, as the Qur’an says; the Prophet ﷺ met him in the fourth heaven, as the hadith says.", "Élevé à un haut rang, comme le dit le Coran ; le Prophète ﷺ le rencontra au quatrième ciel, comme le dit le hadith.", "رفعه الله مكانًا عليًّا كما في القرآن، ولقيه النبي ﷺ في السماء الرابعة كما في الحديث."), '19:56-57', 'bukhari:3207'),
       sacredSites: [
         {
           name: t("Ancient Babylon (Babil)", "Babylone Antique", "أرض بابل القديمة"),
           type: 'city',
-          desc: t("The fertile cradle of early post-Adam human civilization and astronomical scholarship.", "Berceau antique des premières civilisations et des savoirs astronomiques.", "مهد الحضارة الأول وموطن العلوم وعلم الفلك بعد آدم."),
+          desc: t("The fertile cradle of early post-Adam human civilization and astronomical scholarship.", "Berceau antique des premières civilisations et des savoirs astronomiques.", "من أقدم مواطن الحضارة والعلوم وعلم الفلك."),
         },
         {
           name: t("Nile Valley (Memphis Region)", "Vallée du Nil (Région de Memphis)", "وادي النيل (منف)"),
@@ -145,17 +145,17 @@ export const primordialPeople: Person[] = [
       t(
         "Idris (identified by historians with Enoch) arose among the early generations after Adam. Renowned for profound devotion and piercing intellect, he was the first mortal to inscribe scriptures with the reed pen, inaugurating written transmission of divine knowledge, arithmetic, and celestial sciences.",
         "Idris (identifié à Énoch par les historiens) apparut parmi les premières générations succédant à Adam. Réputé pour sa piété et sa sagesse, il fut le premier homme à écrire au calame, inaugurant la transmission écrite des sciences sacrées et de l’observation des astres.",
-        "إدريس عليه السلام من أجداد نوح، وهو أول من خطّ بالقلم ودرس حركة الأفلاك والنجوم، وجُمعت له الحكمة والصدق والنبوة، وجاء ذكره في القرآن واصفاً إياه بالصديق النبي.",
+        "إدريس عليه السلام من أجداد نوح، وهو أول من خطّ بالقلم ودرس حركة الأفلاك والنجوم، وجُمعت له الحكمة والصدق والنبوة، وذكره القرآن صدّيقًا نبيًّا.",
       ),
       t(
         "Observing the steady creep of corruption among the descendants of Cain, Idris stood uncompromisingly for moral rectitude and monotheistic purity. He challenged idolizers with cogent proofs derived from the harmony of the cosmic spheres and the majesty of creation, urging communities toward justice.",
         "Face à la dépravation grandissante des descendants de Caïn, Idris prêcha avec fermeté la pureté du culte et la rectitude morale, démontrant la puissance divine à travers l’ordre parfait du cosmos.",
-        "قام في قومه ناصحاً ومحذراً من الانحراف واتباع أهواء المفسدين، وذكّرهم بميثاق الله وبديع صنعه في السماوات والأرض، ودعاهم إلى إقامة العدل والبر والصلاة.",
+        "قام في قومه ناصحًا ومحذرًا من الانحراف واتباع أهواء المفسدين، وذكّرهم بميثاق الله وبديع صنعه في السماوات والأرض، ودعاهم إلى إقامة العدل والبر والصلاة.",
       ),
       t(
         "Due to his unwavering sincerity, Allah bestowed upon him an exceptional honor: \"And We raised him to a high station.\" Classical hadith of the Mi‘raj confirms the Prophet Muhammad ﷺ meeting him stationed in glory in the fourth heaven.",
         "En récompense de sa sincérité inébranlable, Allah lui accorda un honneur insigne : « Et Nous l’élevâmes à un haut rang ». Lors du Mi‘raj, le Prophète ﷺ le rencontra dans la splendeur du quatrième ciel.",
-        "أثنى الله عليه ثناءً عظيماً فقال: ﴿وَرَفَعْنَاهُ مَكَانًا عَلِيًّا﴾، ولقيه النبي محمد ﷺ ليلة الإسراء والمعراج في السماء الرابعة مرحباً به داعياً له بالخير.",
+        "أثنى الله عليه ثناءً عظيمًا فقال: ﴿وَرَفَعْنَاهُ مَكَانًا عَلِيًّا﴾، ولقيه النبي محمد ﷺ ليلة الإسراء والمعراج في السماء الرابعة، فرحّب به إدريس ودعا له بالخير.",
       ),
     ],
     image: 'idris',
@@ -183,14 +183,14 @@ export const primordialPeople: Person[] = [
     story: t(
       'Nuh called his people to worship Allah alone, night and day, for 950 years, but only a few believed. Allah commanded him to build the Ark. When the flood came, the believers and pairs of animals were saved, and the Ark came to rest on Mount al-Judi.',
       'Nuh appela son peuple à adorer Allah seul, nuit et jour, pendant 950 ans, mais peu crurent. Allah lui ordonna de construire l’Arche. Au Déluge, les croyants et des couples d’animaux furent sauvés, et l’Arche s’arrêta sur le mont al-Judi.',
-      'دعا نوح قومه إلى عبادة الله وحده ليلًا ونهارًا ألف سنة إلا خمسين عامًا فما آمن معه إلا قليل، فأمره الله بصنع السفينة، فلما جاء الطوفان نجا المؤمنون ومن كلٍّ زوجين، واستوت السفينة على الجودي.',
+      'دعا نوح قومه إلى عبادة الله وحده ليلًا ونهارًا ألف سنة إلا خمسين عامًا فما آمن معه إلا قليل، فأمره الله بصنع السفينة، فلما جاء الطوفان نجا المؤمنون ومعهم من كلٍّ زوجان، واستوت السفينة على الجودي.',
     ),
     verses: ['11:25-49', '71:1-28', '29:14-15', '54:9-15'],
     topography: {
       region: t("Southern Mesopotamia (Sumer / Kufa) to Mount Judi", "Basse-Mésopotamie (Sumer / Koufa) au Mont Djoudi", "بلاد الرافدين السفلى (سومر / الكوفة) إلى جبل الجودي"),
       modernCountries: t("Iraq, Turkey", "Irak, Turquie", "العراق، تركيا"),
       mapCoordinates: { lat: 37.3775, lng: 42.4939 },
-      missionRoute: t("Preached across the ancient plains of Mesopotamia, then navigated the Ark over the Great Deluge until it rested on Mount Judi.", "Prêcha dans les plaines mésopotamiennes, puis navigua sur l’Arche à travers le Déluge jusqu’au mont Djoudi.", "دعا في سهول العراق تسعمائة وخمسين عاماً، ثم جرت به السفينة في موج كالجبال حتى استوت على الجودي."),
+      missionRoute: t("Preached across the ancient plains of Mesopotamia, then navigated the Ark over the Great Deluge until it rested on Mount Judi.", "Prêcha dans les plaines mésopotamiennes, puis navigua sur l’Arche à travers le Déluge jusqu’au mont Djoudi.", "دعا في سهول العراق تسعمائة وخمسين عامًا، ثم جرت به السفينة في موج كالجبال حتى استوت على الجودي."),
       burialSite: f('tradition', t("Traditions place his tomb near Mount Judi (Cizre) or in the Sacred Sanctuary in Makkah.", "Les traditions situent son tombeau près du mont Djoudi (Cizre) ou dans le Sanctuaire de La Mecque.", "تذكر الروايات ضريحه قرب جبل الجودي (جزيرة ابن عمر) أو بجوار الكعبة المشرفة."), 'book:qisas'),
       sacredSites: [
         {
@@ -201,7 +201,7 @@ export const primordialPeople: Person[] = [
         {
           name: t("The Great Oven of Kufa (At-Tannur)", "Le Four de Koufa (At-Tannur)", "موضع تنور الكوفة"),
           type: 'valley',
-          desc: t("The historical spring source from which the catastrophic subterranean waters first surged.", "Le foyer terrestre d’où jaillirent initialement les eaux du déluge selon la tradition.", "الموضع الذي فار منه التنور بأمر الله إيذاناً ببدء الطوفان العظيم."),
+          desc: t("The historical spring source from which the catastrophic subterranean waters first surged.", "Le foyer terrestre d’où jaillirent initialement les eaux du déluge selon la tradition.", "الموضع الذي فار منه التنور بأمر الله إيذانًا ببدء الطوفان العظيم."),
         },
       ],
     },
@@ -209,17 +209,17 @@ export const primordialPeople: Person[] = [
       t(
         "Nuh was appointed to call humankind back to God after the first widespread emergence of idolatry, where deceased pious men (Wadd, Suwa‘, Yaghuth, Ya‘uq, and Nasr) had been transformed into worshipped stone icons. Armed with limitless patience, he proclaimed the oneness of Allah night and day, in public assembly and in private counsel.",
         "Nuh fut envoyé pour ramener l’humanité vers Dieu après l’apparition du premier culte d’idoles représentant d’anciens dévots déifiés. Animé d’une patience proverbiale, il appela son peuple nuit et jour, en public comme en secret.",
-        "بُعث نوح عليه السلام حين عبد الناس الأصنام وضلت البشرية، فقام فيهم يدعو إلى توحيد الله وترك الشركاء تسعمائة وخمسين سنة، ليلاً ونهاراً، سراً وجهاراً، لا يمله تكذيب ولا يصده استهزاء.",
+        "بُعث نوح عليه السلام حين عبد الناس الأصنام وضلت البشرية، فقام فيهم يدعو إلى توحيد الله وترك الشركاء تسعمائة وخمسين سنة، ليلًا ونهارًا، سرًا وجهارًا، لا يثنيه تكذيب ولا يصده استهزاء.",
       ),
       t(
         "For nine centuries and a half, his people answered his heartfelt appeals with mockery, plugging their ears and cloaking themselves in arrogance. Commanded by Divine Revelation to construct a massive timber vessel far inland, he endured ceaseless ridicule from passing chieftains, quietly constructing the salvation of believers and pairs of all living creatures.",
         "Pendant neuf cent cinquante années, les notables répondirent à ses appels par l’arrogance et les railleries. Sur ordre divin, il bâtit une immense arche en bois loin de toute mer, affrontant les moqueries continuelles pour préparer le salut des croyants et des espèces.",
-        "قابل قومه دعوته بالعناد والاستكبار ﴿جَعَلُوا أَصَابِعَهُمْ فِي آذَانِهِمْ وَاسْتَغْشَوْا ثِيَابَهُمْ﴾ (نوح 7)، فأمره الله بصنع الفلك بأعين الله ووحيه، فكان كلما مر عليه ملأ من قومه سخروا منه، وهو صابر محتسب.",
+        "قابل قومه دعوته بالعناد والاستكبار ﴿جَعَلُوا أَصَابِعَهُمْ فِي آذَانِهِمْ وَاسْتَغْشَوْا ثِيَابَهُمْ﴾ (نوح 7)، فأمره الله أن يصنع الفلك بأعينه ووحيه، فكان كلما مر عليه ملأ من قومه سخروا منه، وهو صابر محتسب.",
       ),
       t(
         "When the springs of the earth burst forth and torrential rain poured from the sky, the Flood took all the disbelievers, including his rebellious son (named Yam in tradition), who sought refuge on a mountain. The Ark sailed through waves like mountains until it came to rest on Mount Judi, and humankind began anew.",
         "Lorsque les sources jaillirent de terre et que la pluie tomba à torrents, le Déluge emporta tous les négateurs, y compris son fils rebelle (nommé Yam par la tradition), qui chercha refuge sur une montagne. L’Arche vogua parmi des vagues hautes comme des montagnes jusqu’à se poser sur le mont Joudi, et l’humanité recommença.",
-        "فار التنور وانهمرت السماء بماء منهمر وتفجرت الأرض عيوناً، وغرق المكذبون حتى نادى نوح ابنه فأبى وغرقه الموج، وحملت السفينة المؤمنين حتى استوت على الجودي، فكان نوح أبا البشرية الثاني.",
+        "فار التنور وانهمرت السماء بماء منهمر وتفجرت الأرض عيونًا، وغرق المكذبون حتى نادى نوح ابنه فأبى وأغرقه الموج، وحملت السفينة المؤمنين حتى استوت على الجودي، فكان نوح أبا البشرية الثاني.",
       ),
     ],
     image: 'nuh',
@@ -261,7 +261,7 @@ export const primordialPeople: Person[] = [
         {
           name: t("Iram of the Pillars (Iram Dhat al-‘Imad)", "Iram aux colonnes grandioses", "إرم ذات العماد"),
           type: 'city',
-          desc: t("The fabled city of unmatched architectural grandeur erected by ‘Ad, lost under sands.", "La légendaire cité aux colonnes monumentales, sans égale sur terre, engloutie sous les sables.", "المدينة الأسطورية الشاهقة التي لم يُخلق مثلها في البلاد وأهلك الله أصحابها."),
+          desc: t("The fabled city of unmatched architectural grandeur erected by ‘Ad, lost under sands.", "La légendaire cité aux colonnes monumentales, sans égale sur terre, engloutie sous les sables.", "المدينة ذات العماد التي لم يُخلق مثلها في البلاد، وأهلك الله أصحابها."),
         },
       ],
     },
@@ -274,12 +274,12 @@ export const primordialPeople: Person[] = [
       t(
         "With dignified conviction, Hud reminded them that all blessings of health, security, and wealth flowed solely from Allah. He warned them against tyrannical aggression and hollow pride, pleading with them to seek forgiveness so that heavenly rainfall might replenish their lands.",
         "Avec une éloquence pure, Hud leur rappela que toute prospérité venait d’Allah seul. Il les exhorta à abandonner l’injustice et l’idolâtrie et à implorer le pardon divin pour recevoir des pluies bienfaisantes.",
-        "وعظهم هود بلين وحكمة ودعاهم إلى توحيد الله وترك ظلم الضعفاء، وبيّن لهم أن شكر النعم يكون بالإيمان والاستغفار لتنزل عليهم السماء مدراراً.",
+        "وعظهم هود بلين وحكمة ودعاهم إلى توحيد الله وترك ظلم الضعفاء، وبيّن لهم أن شكر النعم يكون بالإيمان والاستغفار لتنزل عليهم السماء مدرارًا.",
       ),
       t(
         "Persisting in insolence, the people mistook an advancing black storm cloud for life-giving rain. It unleashed a ferocious, freezing gale that raged for eight days and seven nights, tossing the haughty giants like uprooted hollow date palms, while Hud and the believers were saved through divine mercy.",
         "Persistant dans leur orgueil, ils prirent un lourd nuage noir pour un présage d’abondance. C’était un vent hurlant et glacial qui souffla sept nuits et huit jours, déracinant les colosses comme des troncs de palmiers évidés.",
-        "فلما رأوه عارضاً مستقبل أوديتهم ظنوه سحاب غيث، فإذا هو ريح صرصر عاتية استمرت سبع ليال وثمانية أيام حسوماً، تركتهم كأنهم أعجاز نخل خاوية، ونجّى الله هوداً والذين آمنوا معه.",
+        "فلما رأوه عارضًا مستقبل أوديتهم ظنوه سحاب غيث، فإذا هو ريح صرصر عاتية استمرت سبع ليال وثمانية أيام حسومًا، تركتهم كأنهم أعجاز نخل خاوية، ونجّى الله هودًا والذين آمنوا معه.",
       ),
     ],
     image: 'hud',
@@ -315,20 +315,20 @@ export const primordialPeople: Person[] = [
         {
           name: t("Mada’in Salih (The Rock-Hewn Dwellings)", "Mada’in Salih (Demeures sculptées dans la roche)", "مدائن صالح (ديار ثمود)"),
           type: 'city',
-          desc: t("Majestic monolithic façades and grand residential tombs carved directly into towering sandstone cliffs.", "Somptueuses façades et sépultures monumentales taillées à même les falaises de grès.", "الجبال والصخور الشاهقة التي نحت فيها ثمود بيوتاً فارهين تشهد على عظمتهم ومصيرهم."),
+          desc: t("Majestic monolithic façades and grand residential tombs carved directly into towering sandstone cliffs.", "Somptueuses façades et sépultures monumentales taillées à même les falaises de grès.", "الجبال والصخور الشاهقة التي نحت فيها ثمود بيوتهم، وهي تشهد على قوتهم ومصيرهم."),
         },
         {
           name: t("The Miraculous She-Camel’s Spring", "La source de la Chamelle miraculeuse", "بئر ناقة صالح"),
           type: 'well',
-          desc: t("The designated watering spring apportioned by divine decree between the tribe and the miraculous She-Camel.", "Le point d’eau sacré partagé tour à tour entre le peuple et la Chamelle divine.", "عين الماء التي كانت لها شرب وللقوم شرب يوم معلوم بأمر الله."),
+          desc: t("The designated watering spring apportioned by divine decree between the tribe and the miraculous She-Camel.", "Le point d’eau sacré partagé tour à tour entre le peuple et la Chamelle divine.", "عين الماء التي كان للناقة منها شِرب يوم وللقوم شِرب يوم معلوم بأمر الله."),
         },
       ],
     },
     biography: [
       t(
-        "Salih was raised among Thamud, who succeeded ‘Ad and inherited mastery over the fertile valleys and stony peaks of Al-Hijr. Masters of architectural stone masonry, they carved palatial dwellings directly into mountain rockfaces, living in luxury while lapsing into polytheism.",
+        "Salih was raised among Thamud, who succeeded ‘Ad and inherited mastery over the fertile valleys and stony peaks of Al-Hijr. Masters of architectural stone masonry, they carved palatial dwellings directly into mountain rock faces, living in luxury while lapsing into polytheism.",
         "Salih grandit au sein de Thamud, héritiers de la puissance de ‘Ad, maîtres des vallées et des roches d’Al-Hijr. Sculpteurs hors pair, ils taillaient de superbes demeures dans la pierre des montagnes tout en sombrant dans l’idolâtrie.",
-        "نشأ صالح عليه السلام في قوم ثمود الذين استخلفهم الله بعد عاد وبوأهم في الأرض ينحتون من الجبال بيوتاً فارهين في سهول الحِجر ووديانه، وكان محبوباً فيهم ذا رأي وسداد.",
+        "نشأ صالح عليه السلام في قوم ثمود الذين استخلفهم الله بعد عاد وبوأهم في الأرض ينحتون من الجبال بيوتًا فارهين في سهول الحِجر ووديانه، وكان محبوبًا فيهم ذا رأي وسداد.",
       ),
       t(
         "When Salih called them to abandon idols, the tribal elite demanded an undeniable, supernatural proof: that a massive, pregnant She-Camel emerge alive from solid rock. Allah answered the test, commanding that the She-Camel be left unharmed to drink from their spring on alternating days and provide abundant milk.",
@@ -338,7 +338,7 @@ export const primordialPeople: Person[] = [
       t(
         "Blind with malice, nine conspirators hamstrung and slaughtered the miraculous camel in defiance of Salih’s warnings. Granted three final days of respite, the insolent populace awoke on the fourth day to a catastrophic blast (*as-sayhah*) that shattered their hearts and left them motionless in their stone mansions.",
         "Rongés par la haine, neuf conspirateurs égorgèrent la chamelle sacrée. Après un sursis de trois jours prophétisé par Salih, un cataclysme foudroyant (*as-sayhah*) déchira le ciel, anéantissant la cité dans ses somptueux palais.",
-        "عقر المفسدون الناقة وعتوا عن أمر ربهم، فأنذرهم صالح بثلاثة أيام، ثم أخذتهم الرجفة والصيحة القاصمة فأصبحوا في ديارهم جاثمين كأن لم يغنوا فيها، ونجى الله نبيه صالحاً.",
+        "عقر المفسدون الناقة وعتوا عن أمر ربهم، فأنذرهم صالح بثلاثة أيام، ثم أخذتهم الرجفة والصيحة القاصمة فأصبحوا في ديارهم جاثمين كأن لم يغنوا فيها، ونجى الله نبيه صالحًا.",
       ),
     ],
     image: 'salih',
@@ -399,7 +399,7 @@ export const primordialPeople: Person[] = [
     story: t(
       'Sam boarded the Ark with his father Nuh. Through his descendants arose the prophets, including Hud, Salih, Ibrahim, and Muhammad ﷺ.',
       'Sam monta dans l’Arche avec son père Nuh. De sa descendance naquirent les prophètes, dont Hud, Salih, Ibrahim et Muhammad ﷺ.',
-      'ركب سام السفينة مع أبيه نوح، ومن ذريته تسلسلت الأنبياء ومنهم هود وصالح وإبراهيم ومحمد ﷺ.',
+      'ركب سام السفينة مع أبيه نوح، ومن ذريته أنبياء كثيرون، منهم هود وصالح وإبراهيم ومحمد ﷺ.',
     ),
     verses: ['37:77'],
   },

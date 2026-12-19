@@ -36,26 +36,26 @@ export const mosaicAndKingsPeople: Person[] = [
     ],
     story: t(
       'Pharaoh killed the sons of Israel, so Musa’s mother placed him in the river, and he was raised in Pharaoh’s own palace. Years later Allah spoke to him at the burning fire in Tuwa and sent him with Harun to Pharaoh. After the signs, Allah parted the sea for the believers and drowned Pharaoh. Musa received the Torah and led his people through the wilderness.',
-      'Pharaon tuait les fils d’Israël ; la mère de Musa le confia au fleuve et il fut élevé dans le palais même de Pharaon. Des années plus tard, Allah lui parla près du feu à Tuwa et l’envoya avec Harun vers Pharaon. Après les signes, Allah ouvrit la mer pour les croyants et noya Pharaon. Musa reçut la Torah et guida son peuple dans le désert.',
+      'Pharaon tuait les fils d’Israël ; la mère de Musa le confia au fleuve et il fut élevé dans le palais même de Pharaon. Des années plus tard, Allah lui parla près du feu à Tuwa et l’envoya avec Haroun vers Pharaon. Après les signes, Allah ouvrit la mer pour les croyants et noya Pharaon. Musa reçut la Torah et guida son peuple dans le désert.',
       'كان فرعون يذبح أبناء بني إسرائيل، فألقت أم موسى ابنها في اليمّ، فنشأ في قصر فرعون نفسه. ثم كلّمه الله عند النار بطوى وأرسله مع هارون إلى فرعون، وبعد الآيات فلق الله البحر للمؤمنين وأغرق فرعون، وأُوتي موسى التوراة وقاد قومه في التيه.',
     ),
     verses: ['20:9-98', '28:3-46', '26:10-68', '7:103-162'],
     topography: {
-      region: t("Ancient Egypt (Nile Delta) to Mount Sinai (Tur Sina), Midian, and The Wilderness (At-Teeh)", "Égypte Antique (Delta du Nil), Mont Sinaï (Tur Sina), Madian et le Désert d’At-Teeh", "مصر القديمة (دلتا النيل)، طور سيناء، مدين، وصحراء التيه"),
+      region: t("Ancient Egypt (Nile Delta) to Mount Sinai (Tur Sina), Midian, and The Wilderness (At-Teeh)", "Égypte Antique (Delta du Nil), Mont Sinaï (Tur Sina), Madian et le Désert d’At-Teeh", "مصر القديمة (دلتا النيل) وطور سيناء ومدين وصحراء التيه"),
       modernCountries: t("Egypt, Saudi Arabia, Jordan, Palestine", "Égypte, Arabie Saoudite, Jordanie, Palestine", "مصر، المملكة العربية السعودية، الأردن، فلسطين"),
       mapCoordinates: { lat: 28.5392, lng: 33.975 },
-      missionRoute: t("From the royal palace of Pharaoh along the Nile, fleeing to Midian, receiving divine speech at Mount Sinai, parting the sea to liberate the Children of Israel, and wandering the Sinai wilderness to Mount Nebo.", "Du palais de Pharaon sur le Nil, fuite à Madian, révélation divine au mont Sinaï, ouverture de la mer pour libérer les Enfants d’Israël, et errance au Sinaï vers le mont Nébo.", "من قصر فرعون بمصر والفرار إلى مدين، ثم سماع كلام الله بطور سيناء، وفلق البحر ونجاة بني إسرائيل، والتيه في سيناء إلى مشارف الأرض المقدسة."),
+      missionRoute: t("From the royal palace of Pharaoh along the Nile, fleeing to Midian, receiving divine speech at Mount Sinai, parting the sea to liberate the Children of Israel, and wandering the Sinai wilderness to Mount Nebo.", "Du palais de Pharaon sur le Nil, fuite à Madian, révélation divine au mont Sinaï, ouverture de la mer pour libérer les Enfants d’Israël, et errance au Sinaï vers le mont Nébo.", "من قصر فرعون بمصر إلى مدين، ثم سماع كلام الله بطور سيناء، وفلق البحر ونجاة بني إسرائيل، والتيه في سيناء إلى مشارف الأرض المقدسة."),
       burialSite: f('hadith', t("Buried beside the red sand dunes (Al-Kathib al-Ahmar) a stone’s throw from the Holy Land, as confirmed in Sahih al-Bukhari.", "Inhumé près de la dune de sable rouge (Al-Kathib al-Ahmar) à portée de jet de pierre de la Terre Sainte, confirmé dans Sahih al-Bukhari.", "دُفن عند الكثيب الأحمر على رمية حجر من الأرض المقدسة كما ثبت في حديث صحيح البخاري."), 'bukhari:3407'),
       sacredSites: [
         {
           name: t("Mount Sinai (Jabal Musa / Tur Sina)", "Mont Sinaï (Jabal Moussa / Tour Sina)", "جبل موسى (طور سيناء)"),
           type: 'mountain',
-          desc: t("The sacred mountain peak where Allah spoke directly to Musa (Kalimullah) and bestowed the Tablets of the Torah.", "La montagne sacrée où Allah s’adressa directement à Moïse (Kalimullah) et lui remit les Tables de la Loi.", "الجبل المقدس الشامخ في سيناء الذي كلّم الله عليه نبيه موسى تكليماً وأنزل عليه ألواح التوراة."),
+          desc: t("The sacred mountain peak where Allah spoke directly to Musa (Kalimullah) and bestowed the Tablets of the Torah.", "La montagne sacrée où Allah s’adressa directement à Moïse (Kalimullah) et lui remit les Tables de la Loi.", "الجبل المقدس الشامخ في سيناء الذي كلّم الله عليه نبيه موسى تكليمًا وأنزل عليه ألواح التوراة."),
         },
         {
           name: t("The Sacred Valley of Tuwa", "La Vallée sacrée de Touwa", "الوادي المقدس طوى"),
           type: 'valley',
-          desc: t("The blessed valley at the foot of Mount Sinai where Musa beheld the burning bush and was commanded to remove his sandals.", "La vallée bénie au pied du Sinaï où Moïse aperçut le Buisson ardent et ôta ses sandales.", "الوادي المبارك أسفل جبل الطور حيث آنس موسى ناراً ونودي: ﴿إِنِّي أَنَا رَبُّكَ فَاخْلَعْ نَعْلَيْكَ﴾."),
+          desc: t("The blessed valley at the foot of Mount Sinai where Musa beheld the burning bush and was commanded to remove his sandals.", "La vallée bénie au pied du Sinaï où Moïse aperçut le Buisson ardent et ôta ses sandales.", "الوادي المبارك أسفل جبل الطور حيث آنس موسى نارًا ونودي: ﴿إِنِّي أَنَا رَبُّكَ فَاخْلَعْ نَعْلَيْكَ﴾."),
         },
         {
           name: t("The Red Sea Crossing Point (Gulf of Suez)", "Lieu de passage de la Mer Rouge", "موضع فلق البحر الأحمر"),
@@ -68,17 +68,17 @@ export const mosaicAndKingsPeople: Person[] = [
       t(
         "Musa (Kalimullah, the one with whom God spoke directly) was born during Pharaoh’s brutal decree commanding the slaughter of all newborn Hebrew males. Inspired by divine guidance, his mother placed infant Musa in an ark on the Nile, where Pharaoh’s own queen, Asiya, adopted him with loving affection, raising him within the royal palaces of Egypt.",
         "Moïse (Kalimullah, l’interlocuteur de Dieu) naquit sous le décret impitoyable de Pharaon ordonnant l’égorgement des nouveau-nés hébreux. Inspirée par Dieu, sa mère le déposa dans un coffre sur le Nil : Asiya, l’épouse pieuse de Pharaon, le recueillit avec amour et l’éleva au sein du palais royal.",
-        "وُلد كليم الله موسى في عام ذبح البنين بمصر، فألقته أمه في اليم بأمر الله فألقاه النهر إلى ساحل قصر فرعون، والتقطته زوجة فرعون آسية وأحبته وقالت قرة عين لي ولك، فتربى في بيت الملك مكرماً.",
+        "وُلد كليم الله موسى في عام ذبح البنين بمصر، فألقته أمه في اليم بأمر الله فألقاه النهر إلى ساحل قصر فرعون، والتقطته زوجة فرعون آسية وأحبته وقالت قرة عين لي ولك، فتربى في بيت الملك مكرمًا.",
       ),
       t(
         "After defending an oppressed Israelite and unintentionally killing an Egyptian, he fled across the Sinai wilderness to Madyan and spent ten years in the service of its righteous old man. Journeying back with his family, he beheld a fire on Mount Sinai and was addressed directly by Allah: \"Indeed, I am Allah. There is no deity except Me, so worship Me.\"",
         "Après avoir secouru un Hébreu opprimé et causé involontairement la mort d’un Égyptien, il s’enfuit à Madyan et y servit dix ans le vieillard vertueux de la ville. Sur le chemin du retour avec sa famille, il vit un feu sur le mont Sinaï et Allah lui parla directement : « Je suis Allah, il n’y a de dieu que Moi ; adore-Moi donc. »",
-        "خرج خائفاً يترقب إلى مدين فتزوج ومكث عشر سنين، ولما سار بأهله آنس من جانب الطور ناراً، فكلّمه الله تكليماً في الوادي المقدس طوى، وأيده بمعجزتي العصا التي تنقلب حية واليد البيضاء كالنور.",
+        "خرج خائفًا يترقب إلى مدين فتزوج ومكث عشر سنين، ولما سار بأهله آنس من جانب الطور نارًا، فكلّمه الله تكليمًا في الوادي المقدس طوى، وأيده بمعجزتي العصا التي تنقلب حية واليد البيضاء كالنور.",
       ),
       t(
         "Armed with miracles—the staff that became a serpent and his hand radiating radiant white light—he confronted Pharaoh alongside his brother Harun. When Pharaoh pursued them to the sea, Musa struck the water, parting the sea into twelve paths of safety, drowning Pharaoh and his legions. Musa guided the Israelites through decades in the wilderness, receiving the Torah as guidance and light.",
         "Armé de prodiges éblouissants, il défia la tyrannie de Pharaon aux côtés de son frère Aaron. Poursuivi jusqu’au rivage, il frappa les flots qui s’ouvrirent pour sauver les croyants et engloutir les oppresseurs. Il guida ensuite son peuple au désert et reçut la sainte Torah.",
-        "وقف بصلابة في وجه طغيان فرعون وملئه ودعاهم إلى الله، فلما تلاقى الجد بالبحر ضربه بعصاه فانفلق ونجى بنو إسرائيل وغرق فرعون وجنوده، وقاد أمته في سيناء وأُنزلت عليه التوراة فيها هدى ونور.",
+        "وقف بصلابة في وجه طغيان فرعون وملئه ودعاهم إلى الله، فلما بلغ البحر وفرعون في أثره ضربه بعصاه فانفلق، ونجا بنو إسرائيل وغرق فرعون وجنوده، وقاد أمته في سيناء وأُنزلت عليه التوراة فيها هدى ونور.",
       ),
     ],
     image: 'musa',
@@ -104,15 +104,15 @@ export const mosaicAndKingsPeople: Person[] = [
     ],
     story: t(
       'Musa asked Allah to make his brother Harun his helper, and Allah made him a prophet. Together they went to Pharaoh. When the Samiri led the people to worship a calf while Musa was away, Harun tried to stop them and was afraid of dividing them.',
-      'Musa demanda à Allah de faire de son frère Harun son assistant, et Allah en fit un prophète. Ensemble, ils allèrent vers Pharaon. Quand le Samiri entraîna le peuple à adorer un veau en l’absence de Musa, Harun tenta de les arrêter et craignit de les diviser.',
+      'Musa demanda à Allah de faire de son frère Haroun son assistant, et Allah en fit un prophète. Ensemble, ils allèrent vers Pharaon. Quand le Samiri entraîna le peuple à adorer un veau en l’absence de Musa, Haroun tenta de les arrêter et craignit de les diviser.',
       'سأل موسى ربه أن يجعل أخاه هارون وزيرًا، فجعله الله نبيًّا، وذهبا معًا إلى فرعون. ولما فتن السامريّ القوم بالعجل في غياب موسى نهاهم هارون وخشي أن يفرّق بينهم.',
     ),
     verses: ['19:53', '20:29-36', '20:90-94', '28:34-35'],
     topography: {
-      region: t("Ancient Egypt (Nile Valley) & The Sinai Wilderness to Mount Hor (Jabal Harun)", "Égypte Antique (Vallée du Nil), Désert du Sinaï et Mont Hor (Jabal Haroun)", "مصر القديمة (وادي النيل)، صحراء سيناء، وجبل هور (جبل هارون)"),
+      region: t("Ancient Egypt (Nile Valley) & The Sinai Wilderness to Mount Hor (Jabal Harun)", "Égypte Antique (Vallée du Nil), Désert du Sinaï et Mont Hor (Jabal Haroun)", "مصر القديمة (وادي النيل) وصحراء سيناء وجبل هور (جبل هارون)"),
       modernCountries: t("Egypt, Jordan", "Égypte, Jordanie", "مصر، الأردن"),
       mapCoordinates: { lat: 30.3167, lng: 35.4056 },
-      missionRoute: t("Partnered with Musa in Egypt confronting Pharaoh, assisted in the Exodus across the Red Sea, and traveled to the mountains of Petra in Jordan.", "Aux côtés de Moïse en Égypte face à Pharaon, participant à l’Exode à travers la mer Rouge, terminant son parcours près de Pétra.", "رافق موسى في مصر لمناظرة فرعون وشهدا فلق البحر معاً، وسار في قيادة بني إسرائيل حتى توفاه الله بجبل هارون قرب البتراء."),
+      missionRoute: t("Partnered with Musa in Egypt confronting Pharaoh, assisted in the Exodus across the Red Sea, and traveled to the mountains of Petra in Jordan.", "Aux côtés de Moïse en Égypte face à Pharaon, participant à l’Exode à travers la mer Rouge, terminant son parcours près de Pétra.", "رافق موسى في مصر لمناظرة فرعون وشهدا فلق البحر معًا، وسار في قيادة بني إسرائيل حتى توفاه الله بجبل هارون قرب البتراء."),
       burialSite: f('tradition', t("Interred within the white-domed shrine atop Jabal Harun (Mount Hor) in Petra, Jordan.", "Inhumé dans le sanctuaire à dôme blanc au sommet de Jabal Haroun (Mont Hor) à Pétra en Jordanie.", "يقع ضريحه التاريخي ومقامه ذو القبة البيضاء في قمة جبل هارون المطل على مدينة البتراء في الأردن."), 'book:historians'),
       sacredSites: [
         {
@@ -131,7 +131,7 @@ export const mosaicAndKingsPeople: Person[] = [
       t(
         "Harun was the elder brother of Musa, renowned for his gentle disposition, dignified presence, and exceptionally persuasive eloquence. When Musa was appointed prophet at Mount Sinai, he beseeched Allah to appoint Harun as his co-prophet and vizier: \"And appoint for me a minister from my family—Harun, my brother. Increase through him my strength and let him share my task.\"",
         "Aaron, frère aîné de Moïse, était réputé pour sa douceur d’âme, sa dignité et son éloquence captivante. Quand Moïse reçut la prophétie au Sinaï, il implora Allah de lui adjoindre Aaron comme ministre : « Et assigne-moi un assistant de ma famille, Aaron mon frère, accrois par lui ma force et associe-le à ma mission ».",
-        "هارون عليه السلام هو الأخ الأكبر لموسى، كان فصيح اللسان، نقي السريرة، محبباً في قومه، سأل موسى ربه حين كلّمه أن يجعله وزيراً ونبياً معه: ﴿وَأَخِي هَارُونُ هُوَ أَفْصَحُ مِنِّي لِسَانًا فَأَرْسِلْهُ مَعِيَ رِدْءًا يُصَدِّقُنِي﴾ فأجاب الله سؤله.",
+        "هارون عليه السلام هو الأخ الأكبر لموسى، كان فصيح اللسان، نقي السريرة، محببًا في قومه، سأل موسى ربه حين كلّمه أن يجعله وزيرًا ونبيًا معه: ﴿وَأَخِي هَارُونُ هُوَ أَفْصَحُ مِنِّي لِسَانًا فَأَرْسِلْهُ مَعِيَ رِدْءًا يُصَدِّقُنِي﴾ فأجاب الله سؤله.",
       ),
       t(
         "Together, the brothers stood before Pharaoh’s imposing throne, presenting divine warnings with unfaltering courage. During the Exodus, Harun stood by Musa through every trial. When Musa ascended Mount Sinai for forty nights to receive the Torah, he entrusted Harun with safeguarding the spiritual fidelity of the Children of Israel.",
@@ -141,7 +141,7 @@ export const mosaicAndKingsPeople: Person[] = [
       t(
         "Faced with the deceit of As-Samiri, who fashioned a golden calf while Musa was away, Harun strenuously warned them against apostasy: \"O my people, you are only being tested by it, and indeed, your Lord is the Most Merciful, so follow me and obey my command.\" Beloved by his community, his soul was peacefully taken atop Mount Hor before the entrance into the Holy Land.",
         "Confronté au piège du Samiri qui fabriqua un veau d’or en l’absence de Moïse, Aaron les mit en garde avec ferveur contre l’idolâtrie. Vénéré pour sa clémence et sa justice, son âme s’éteignit dans la paix sur le mont Hor avant l’entrée en Terre sainte.",
-        "حارب فتنة السامري والعجل وناصح قومه: ﴿يَا قَوْمِ إِنَّمَا فُتِنتُم بِهِ وَإِنَّ رَبَّكُمُ الرَّحْمَٰنُ فَاتَّبِعُونِي وَأَطِيعُوا أَمْرِي﴾، وتوفاه الله بسلام في التيه على قمة جبل هور وكان محبباً رحيماً ببني إسرائيل.",
+        "أنكر فتنة السامري والعجل ونصح قومه: ﴿يَا قَوْمِ إِنَّمَا فُتِنتُم بِهِ وَإِنَّ رَبَّكُمُ الرَّحْمَٰنُ فَاتَّبِعُونِي وَأَطِيعُوا أَمْرِي﴾، وتوفاه الله بسلام في التيه على قمة جبل هور وكان محببًا رحيمًا ببني إسرائيل.",
       ),
     ],
     image: 'harun',
@@ -167,7 +167,7 @@ export const mosaicAndKingsPeople: Person[] = [
       region: t("Mesopotamia (Al-Kifl / Euphrates River Valley) & The Southern Levant", "Mésopotamie (Al-Kifl / Vallée de l’Euphrate) et le Levant méridional", "بلاد الرافدين (الكفل / وادي الفرات) وجنوب الشام"),
       modernCountries: t("Iraq, Syria, Palestine", "Irak, Syrie, Palestine", "العراق، سوريا، فلسطين"),
       mapCoordinates: { lat: 32.2244, lng: 44.3775 },
-      missionRoute: t("Centered along the Euphrates River basin between Babylon and Kufa, ministering justice, nighttime devotions, and covenants of spiritual leadership.", "Établi le long du bassin de l’Euphrate entre Babylone et Koufa, administrant la justice et les veilles de prière.", "قامت دعوته ورسالته على ضفاف نهر الفرات بين بابل والكوفة وفي ربوع الشام مقيماً للعدل والصيام."),
+      missionRoute: t("Centered along the Euphrates River basin between Babylon and Kufa, ministering justice, nighttime devotions, and covenants of spiritual leadership.", "Établi le long du bassin de l’Euphrate entre Babylone et Koufa, administrant la justice et les veilles de prière.", "قامت دعوته ورسالته على ضفاف نهر الفرات بين بابل والكوفة وفي ربوع الشام مقيمًا للعدل والصيام."),
       burialSite: f('tradition', t("Traditionally entombed in the historic town of Al-Kifl in the Babil Governorate of Iraq, or in Kifl Hares in Palestine.", "Traditionnellement inhumé dans la ville historique d’Al-Kifl dans la province de Babylone en Irak, ou à Kifl Hares en Palestine.", "يقع مقامه ومزاره التاريخي في بلدة الكفل بمحافظة بابل بالعراق على ضفاف الفرات، وقيل بكفل حارس في فلسطين."), 'book:qisas'),
       sacredSites: [
         {
@@ -186,7 +186,7 @@ export const mosaicAndKingsPeople: Person[] = [
       t(
         "Dhul-Kifl (often associated by classical commentators with Ezekiel or a righteous successor of Al-Yasa‘) earned his honorific title (\"He of the Covenant\") by taking upon himself solemn pledges of continuous daytime fasting, whole-night vigil prayers, and judging dispute cases with immaculate fairness without ever yielding to anger.",
         "Dhoul-Kifl (souvent associé par les exégètes à Ézéchiel ou à un successeur vertueux d’Élisée) reçut son titre (« L’homme au garant ») pour avoir pris sur lui de jeûner tous les jours, prier toutes les nuits et rendre la justice sans jamais céder à la colère.",
-        "ذو الكفل عليه السلام عده المفسرون نبياً أو صديقاً باراً خلف اليسع، ولُقّب بذي الكفل لأنه تكفل لقومه بالصيام نهاراً والقيام ليلاً وأن يقضي بين الناس بالعدل ولا يغضب، فوفى بما تكفل به كله.",
+        "ذو الكفل عليه السلام عده المفسرون نبيًا أو صديقًا بارًا خلف اليسع، ولُقّب بذي الكفل لأنه تكفل لقومه بالصيام نهارًا والقيام ليلًا وأن يقضي بين الناس بالعدل ولا يغضب، فوفى بما تكفل به كله.",
       ),
       t(
         "Satan attempted relentlessly to disrupt his devotion and provoke him to wrath, appearing repeatedly in disguise during his brief hours of midday rest with fabricated disputes. With boundless forbearance, Dhul-Kifl listened patiently, investigated every grievance, and upheld divine equity without losing his composure.",
@@ -213,8 +213,8 @@ export const mosaicAndKingsPeople: Person[] = [
     mentions: 16,
     sentTo: f('quran', t('The Children of Israel. He killed Jalut (Goliath) and was given kingship and wisdom.', 'Les Enfants d’Israël. Il tua Jalut (Goliath) et reçut la royauté et la sagesse.', 'بنو إسرائيل، قتل جالوت وآتاه الله الملك والحكمة.'), '2:251'),
     scripture: f('quran', t('The Psalms (Zabur).', 'Les Psaumes (Zabur).', 'الزبور.'), '4:163', '17:55'),
-    lifespan: f('hadith', t('One hundred years: sixty, plus forty given to him by Adam.', 'Cent ans : soixante, plus quarante que lui donna Adam.', 'مئة سنة: ستون، وزاده آدم أربعين.'), 'tirmidhi:3076'),
-    children: f('quran', t('Sulayman, who inherited from him.', 'Sulayman, qui hérita de lui.', 'سليمان وورثه.'), '27:16'),
+    lifespan: f('hadith', t('One hundred years: sixty, plus forty given to him by Adam.', 'Cent ans : soixante, plus quarante que lui donna Adam.', 'مائة سنة: ستون، وزاده آدم أربعين.'), 'tirmidhi:3076'),
+    children: f('quran', t('Sulayman, who inherited from him.', 'Soulayman, qui hérita de lui.', 'سليمان وورثه.'), '27:16'),
     signs: [
       f('quran', t('The mountains and the birds glorified Allah with him.', 'Les montagnes et les oiseaux glorifiaient Allah avec lui.', 'سخّر الله الجبال والطير يسبّحن معه.'), '21:79', '38:18-19'),
       f('quran', t('Iron was made soft for him; he crafted coats of mail.', 'Le fer fut assoupli pour lui ; il fabriquait des cottes de mailles.', 'ألان الله له الحديد فصنع الدروع.'), '34:10-11', '21:80'),
@@ -235,35 +235,35 @@ export const mosaicAndKingsPeople: Person[] = [
       modernCountries: t("Palestine", "Palestine", "فلسطين"),
       mapCoordinates: { lat: 31.7719, lng: 35.2285 },
       missionRoute: t("From the pastoral meadows of Bethlehem to the battlefield of the Valley of Elah, establishing his royal capital and prayer sanctuary in Jerusalem.", "Des pâturages de Bethléem au champ de bataille de la vallée d’Elah, fondant sa capitale et son sanctuaire de prière à Jérusalem.", "من مراعي بيت لحم وبطولات وادي السنط إلى تأسيس عاصمة مملكته ومحرابه المبارك ببيت المقدس."),
-      burialSite: f('tradition', t("Interred on Mount Zion in Jerusalem at the historic sanctuary of Nabi Dawud.", "Inhumé sur le mont Sion à Jérusalem au sanctuaire historique de Nabi Dawoud.", "يقع مقامه وضريحه التاريخي المعروف في جبل صهيون ببيت المقدس."), 'book:historians'),
+      burialSite: f('tradition', t("Interred on Mount Zion in Jerusalem at the historic sanctuary of Nabi Dawud.", "Inhumé sur le mont Sion à Jérusalem au sanctuaire historique de Nabi Dawud.", "يقع مقامه وضريحه التاريخي المعروف في جبل صهيون ببيت المقدس."), 'book:historians'),
       sacredSites: [
         {
           name: t("The Mihrab of David (Al-Quds)", "Le Mihrab de David (Al-Quds)", "محراب داود في القدس"),
           type: 'sanctuary',
-          desc: t("The secluded prayer citadel in Jerusalem where Dawud secluded himself in fasting, repentance, and recitation of the Psalms.", "La citadelle de prière à Jérusalem où David se retirait pour psalmodier les Psaumes et jeûner.", "المحراب الشريف في قلعة بيت المقدس الذي كان يتعبد فيه ويخر راكعاً ومسبحاً لربه."),
+          desc: t("The secluded prayer citadel in Jerusalem where Dawud secluded himself in fasting, repentance, and recitation of the Psalms.", "La citadelle de prière à Jérusalem où David se retirait pour psalmodier les Psaumes et jeûner.", "المحراب الشريف في قلعة بيت المقدس الذي كان يتعبد فيه ويخر راكعًا ومسبحًا لربه."),
         },
         {
           name: t("Valley of Elah (Wadi as-Sant)", "Vallée d’Elah (Wadi as-Sant)", "وادي السنط (ميدان جالوت)"),
           type: 'valley',
-          desc: t("The battleground where young Dawud slung stones to fell the mighty armored giant Jalut (Goliath).", "Le champ de bataille où le jeune David terrassa le géant Jalout (Goliath) à l’aide de sa fronde.", "الوادي التاريخي الشهير الذي بارز فيه الفتى داود الطاغية جالوت فقتله بمقلاعه بإذن الله."),
+          desc: t("The battleground where young Dawud slung stones to fell the mighty armored giant Jalut (Goliath).", "Le champ de bataille où le jeune David terrassa le géant Jalut (Goliath) à l’aide de sa fronde.", "الوادي التاريخي الشهير الذي بارز فيه الفتى داود الطاغية جالوت فقتله بمقلاعه بإذن الله."),
         },
       ],
     },
     biography: [
       t(
         "Dawud arose from the tribe of Judah as a young, courageous shepherd endowed with pure devotion. When King Talut (Saul) mobilized his army against the fearsome Philistine champion Jalut (Goliath), young Dawud stepped forward armed only with faith, a shepherd’s staff, and a sling, striking the tyrannical giant between the eyes and liberating his people.",
-        "David s’illustra dans sa jeunesse comme un berger intrépide de la tribu de Juda. Lorsque l’armée de Talout affronta le géant redoutable Jalout (Goliath), le jeune David s’avança armé de sa seule foi et d’une fronde, terrassant le tyran pour libérer son peuple.",
+        "David s’illustra dans sa jeunesse comme un berger intrépide de la tribu de Juda. Lorsque l’armée de Talut affronta le géant redoutable Jalut (Goliath), le jeune David s’avança armé de sa seule foi et d’une fronde, terrassant le tyran pour libérer son peuple.",
         "برز داود عليه السلام في شبابه حين خرج مع جيش طالوت للقاء جالوت وجنوده، فبارز الشاب داود الطاغية الجبار جالوت فقتله بإذن الله، فآتاه الله الملك والحكمة وعلّمه مما يشاء.",
       ),
       t(
         "Allah crowned him with kingship and prophetic revelation, bestowing upon him the Psalms (*Zabur*). Dawud was gifted a mesmerizing, celestial voice: when he chanted the praises of the Almighty, the wild mountains echoed back his hymns and flocks of migratory birds halted in mid-air to join his chorus. Iron was miraculously softened in his hands, allowing him to weave protective chainmail shirts.",
-        "Allah lui accorda la royauté et la prophétie en lui révélant les Psaumes (*Zabour*). Doté d’une voix céleste sublime, les montagnes faisaient écho à ses louanges et les oiseaux suspendaient leur vol pour glorifier Dieu avec lui. Le fer se ramollissait sous ses doigts pour façonner des cottes de mailles.",
-        "أُنزل عليه الزبور، وأوتي صوتاً لم يُؤت أحد مثله، فكان إذا سبّح وتغنى بآيات ربه سبّحت معه الجبال الرواسي وتجمعت الطير صافات تؤوب معه، وألان الله له الحديد فكان يصنع الدروع السابغات بيده دون نار.",
+        "Allah lui accorda la royauté et la prophétie en lui révélant les Psaumes (*Zabur*). Doté d’une voix céleste sublime, les montagnes faisaient écho à ses louanges et les oiseaux suspendaient leur vol pour glorifier Dieu avec lui. Le fer se ramollissait sous ses doigts pour façonner des cottes de mailles.",
+        "أُنزل عليه الزبور، وأوتي صوتًا لم يُؤت أحد مثله، فكان إذا سبّح وتغنى بآيات ربه سبّحت معه الجبال الرواسي وتجمعت الطير صافات تؤوب معه، وألان الله له الحديد فكان يصنع الدروع السابغات بيده دون نار.",
       ),
       t(
         "A paragon of judicial justice and personal piety, he established the ideal model of worship: the Prophet Muhammad ﷺ praised the fast of Dawud (fasting alternate days) and his prayer (sleeping half the night, praying a third, and sleeping a sixth) as the most beloved to Allah, ruling an empire with humble submission to truth.",
         "Souverain équitable et dévot exemplaire, il instaura le culte le plus aimé d’Allah : le jeûne d’un jour sur deux et la veille d’un tiers de la nuit, consacrant sa puissance à la justice sans jamais s’enorgueillir.",
-        "كان ملكاً عادلاً يقضي بالحق ويأكل من عمل يده، وأثنى النبي ﷺ على عبادته فكان أحب الصيام إلى الله صيام داود كان يصوم يوماً ويفطر يوماً، وأحب الصلاة صلاة داود ينام نصف الليل ويقوم ثلثه وينام سدسه.",
+        "كان ملكًا عادلًا يقضي بالحق ويأكل من عمل يده، وأثنى النبي ﷺ على عبادته، فأخبر أن أحب الصيام إلى الله صيام داود، كان يصوم يومًا ويفطر يومًا، وأن أحب الصلاة إلى الله صلاة داود، كان ينام نصف الليل ويقوم ثلثه وينام سدسه.",
       ),
     ],
     image: 'dawud',
@@ -288,7 +288,7 @@ export const mosaicAndKingsPeople: Person[] = [
     ],
     story: t(
       'Sulayman inherited prophethood and kingship from Dawud. He commanded armies of men, jinn and birds. The hoopoe told him of the Queen of Saba’ who worshipped the sun; her throne was brought to him and, at his palace with a floor of glass, she submitted to Allah with him. He died leaning on his staff, and the jinn only knew when a termite ate it.',
-      'Sulayman hérita de Dawud la prophétie et la royauté. Il commandait des armées d’hommes, de djinns et d’oiseaux. La huppe lui parla de la reine de Saba’ qui adorait le soleil ; son trône lui fut apporté et, dans son palais au sol de verre, elle se soumit à Allah avec lui. Il mourut appuyé sur son bâton, et les djinns ne le surent que lorsqu’un termite le rongea.',
+      'Soulayman hérita de Dawud la prophétie et la royauté. Il commandait des armées d’hommes, de djinns et d’oiseaux. La huppe lui parla de la reine de Saba’ qui adorait le soleil ; son trône lui fut apporté et, dans son palais au sol de verre, elle se soumit à Allah avec lui. Il mourut appuyé sur son bâton, et les djinns ne le surent que lorsqu’un termite le rongea.',
       'ورث سليمان داود في النبوة والملك، وحُشر له جنوده من الجن والإنس والطير، وأخبره الهدهد بملكة سبأ التي تسجد للشمس، فأُتي بعرشها، ولما دخلت الصرح الممرّد من قوارير أسلمت مع سليمان لله. ومات متكئًا على منسأته فما دلّ الجن على موته إلا دابة الأرض.',
     ),
     verses: ['27:15-44', '34:12-14', '38:30-40'],
@@ -307,7 +307,7 @@ export const mosaicAndKingsPeople: Person[] = [
         {
           name: t("The Valley of the Ants (Wadi an-Naml)", "La Vallée des Fourmis (Wadi an-Naml)", "وادي النمل"),
           type: 'valley',
-          desc: t("The valley where Sulayman halted his grand multi-species army upon overhearing a small ant cautioning her colony.", "La vallée où Salomon arrêta sa formidable armée en entendant une fourmi avertir ses congénères.", "الوادي المبارك الذي سمع فيه سليمان نملة تحذر قومها فتبسم ضاحكاً من قولها وشكر نعمة ربه."),
+          desc: t("The valley where Sulayman halted his grand multi-species army upon overhearing a small ant cautioning her colony.", "La vallée où Salomon arrêta sa formidable armée en entendant une fourmi avertir ses congénères.", "الوادي المبارك الذي سمع فيه سليمان نملة تحذر قومها فتبسم ضاحكًا من قولها وشكر نعمة ربه."),
         },
       ],
     },
@@ -320,12 +320,12 @@ export const mosaicAndKingsPeople: Person[] = [
       t(
         "Endowed with the understanding of animal speech (*mantiq at-tayr*), he smiled in gratitude when overhearing a tiny ant alerting her colony to avoid the marching cavalry. When his scouting hoopoe reported that the wealthy Kingdom of Sheba worshiped the sun, Sulayman dispatched a letter beginning with the Basmalah, calling Queen Bilqis and her nobles to monotheism.",
         "Comprenant le langage des oiseaux et des animaux, il sourit de gratitude en entendant une petite fourmi alerter sa colonie de l’arrivée de son armée. Informé par la huppe que la reine de Saba et son peuple adoraient le soleil, il lui envoya un message l’invitant à la soumission au Dieu Unique.",
-        "عُلّم منطق الطير والبهائم، فتبسم ضاحكاً من قول نملة: ﴿ادْخُلُوا مَسَاكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ﴾، وحين أتاه الهدهد بنبأ مملكة سبأ وعبادتهم للشمس كتب لملكتهم بلقيس كتاباً كريماً يدعوهم فيه للإسلام.",
+        "عُلّم منطق الطير والبهائم، فتبسم ضاحكًا من قول نملة: ﴿ادْخُلُوا مَسَاكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ﴾، وحين أتاه الهدهد بنبأ مملكة سبأ وعبادتهم للشمس كتب لملكتهم بلقيس كتابًا كريمًا يدعوهم فيه إلى الإسلام.",
       ),
       t(
         "Astounded by Sulayman’s majestic crystal palace and the miraculous transportation of her throne in the blink of an eye, Queen Bilqis surrendered her heart to Allah. Sulayman met his death while standing upright in prayer leaning on his wooden staff; the jinn labored on in dread, unaware of his passing until a tiny woodworm gnawed through his staff, demonstrating that unseen realms belong to Allah alone.",
-        "Éblouie par la magnificence de son palais de cristal et le transport instantané de son trône, la reine de Saba embrassa l’Islam. Salomon s’éteignit en prière, appuyé sur son sceptre : les djinns continuèrent leurs durs labeurs sans savoir qu’il était mort, jusqu’à ce qu’un ver ronge son bâton.",
-        "أسلمت معه ملكة سبأ حين رأت الصرح الممرّد من قوارير وإحضار عرشها بطرفة عين. وقبض الله روحه وهو قائم يصلي متكئاً على منسأته (عصاه)، فظلت الجن تعمل في العذاب المهين ظناً أنه حي، حتى أكلت دابة الأرض عصاه فخرّ، فتبينت الجن أنهم لو كانوا يعلمون الغيب ما لبثوا في العذاب المهين.",
+        "Éblouie par la magnificence de son palais de cristal et le transport instantané de son trône, la reine de Saba embrassa l’islam. Salomon s’éteignit en prière, appuyé sur son sceptre : les djinns continuèrent leurs durs labeurs sans savoir qu’il était mort, jusqu’à ce qu’un ver ronge son bâton.",
+        "أسلمت معه ملكة سبأ حين رأت عرشها عند سليمان ودخلت الصرح الممرّد من قوارير. وقبض الله روحه وهو قائم يصلي متكئًا على منسأته (عصاه)، فظلت الجن تعمل في العذاب المهين ظنًا أنه حي، حتى أكلت دابة الأرض عصاه فخرّ، فتبينت الجن أنهم لو كانوا يعلمون الغيب ما لبثوا في العذاب المهين.",
       ),
     ],
     image: 'sulayman',
@@ -341,7 +341,7 @@ export const mosaicAndKingsPeople: Person[] = [
     mentions: 2,
     sentTo: f('quran', t('His people, who called upon Ba‘l. Tradition places them near Ba‘albak (Lebanon).', 'Son peuple, qui invoquait Ba‘l. La tradition le situe près de Baalbek (Liban).', 'قومه الذين دعوا بعلًا، وتجعلهم الرواية قرب بعلبك.'), '37:123-126'),
     lifespan: f('tradition', UNKNOWN),
-    notes: [f('tradition', t('Tradition says he descended from Harun.', 'La tradition dit qu’il descendait de Harun.', 'تذكر الرواية أنه من ذرية هارون.'), 'book:qisas')],
+    notes: [f('tradition', t('Tradition says he descended from Harun.', 'La tradition dit qu’il descendait de Haroun.', 'تذكر الرواية أنه من ذرية هارون.'), 'book:qisas')],
     story: t(
       'Ilyas asked his people: “Do you call upon Ba‘l and leave the Best of creators?” They denied him, except the sincere servants of Allah. The Qur’an sends peace upon him.',
       'Ilyas demanda à son peuple : « Invoquez-vous Ba‘l et délaissez-vous le Meilleur des créateurs ? » Ils le démentirent, sauf les serviteurs sincères d’Allah. Le Coran adresse la paix sur lui.',
@@ -352,18 +352,18 @@ export const mosaicAndKingsPeople: Person[] = [
       region: t("Baalbek (The Beqaa Valley, Lebanon) & Mount Carmel (Levant)", "Baalbek (Vallée de la Bekaa, Liban) et Mont Carmel (Levant)", "بعلبك (سهل البقاع، لبنان) وجبل الكرمل (بلاد الشام)"),
       modernCountries: t("Lebanon, Syria, Palestine", "Liban, Syrie, Palestine", "لبنان، سوريا، فلسطين"),
       mapCoordinates: { lat: 34.0058, lng: 36.2081 },
-      missionRoute: t("Preached in the Phoenician city of Baalbek against the worship of the idol Ba‘l, taking refuge among the caves of Mount Carmel.", "Prêcha dans la cité de Baalbek contre le culte de l’idole Ba‘l, trouvant refuge dans les grottes du mont Carmel.", "انطلق في دعوته بمدينة بعلبك اللبنانية محارباً عبادة صنم بَعْل، وتوارى في كهوف جبل الكرمل متعبداً."),
-      burialSite: f('tradition', t("Traditions vary: some place his tomb in Baalbek, while others record he was raised alive or taken into the heavens.", "Les traditions varient : certaines situent son tombeau à Baalbek, d’autres rapportent son élévation au ciel.", "تذكر الروايات مقامه ببعلبك، وذهب بعض المفسرين إلى أنه رُفع حياً كعيسى بن مريم."), 'book:qisas'),
+      missionRoute: t("Preached in the Phoenician city of Baalbek against the worship of the idol Ba‘l, taking refuge among the caves of Mount Carmel.", "Prêcha dans la cité de Baalbek contre le culte de l’idole Ba‘l, trouvant refuge dans les grottes du mont Carmel.", "دعا قومه، وهم في الرواية أهل بعلبك، إلى ترك عبادة الصنم بعل، ويُروى أنه توارى في كهوف جبل الكرمل متعبدًا."),
+      burialSite: f('tradition', t("Traditions vary: some place his tomb in Baalbek, while others record he was raised alive or taken into the heavens.", "Les traditions varient : certaines situent son tombeau à Baalbek, d’autres rapportent son élévation au ciel.", "تذكر الروايات مقامه ببعلبك، وذهب بعض المفسرين إلى أنه رُفع حيًا كعيسى بن مريم."), 'book:qisas'),
       sacredSites: [
         {
           name: t("Baalbek Citadel", "Citadelle de Baalbek", "أرض بعلبك القديمة"),
           type: 'city',
-          desc: t("The ancient Phoenician-Roman city named for the golden idol Ba‘l that Ilyas campaigned against.", "La prestigieuse cité antique baptisée en l’honneur de l’idole Ba‘l que combattit Élie.", "المدينة التاريخية العريقة في البقاع التي كانت مرتعاً لعبادة الصنم بعل الذي أنكره إلياس."),
+          desc: t("The ancient Phoenician-Roman city named for the golden idol Ba‘l that Ilyas campaigned against.", "La prestigieuse cité antique baptisée en l’honneur de l’idole Ba‘l que combattit Élie.", "مدينة تاريخية عريقة في البقاع، عُبد فيها الصنم بعل الذي أنكره إلياس."),
         },
         {
           name: t("The Ridge of Mount Carmel (Jabal Mar Ilyas)", "La crête du Mont Carmel", "جبل الكرمل (جبل مار إلياس)"),
           type: 'mountain',
-          desc: t("The green coastal promontory overlooking the Mediterranean where Ilyas secluded himself in prayer.", "Le promontoire côtier surplombant la Méditerranée où Élie se retirait pour invoquer Dieu.", "الجبل الساحلي الشامخ المطل على البحر المتوسط الذي أوى إليه إلياس متضرعاً لربه."),
+          desc: t("The green coastal promontory overlooking the Mediterranean where Ilyas secluded himself in prayer.", "Le promontoire côtier surplombant la Méditerranée où Élie se retirait pour invoquer Dieu.", "الجبل الساحلي الشامخ المطل على البحر المتوسط الذي أوى إليه إلياس متضرعًا لربه."),
         },
       ],
     },
@@ -371,7 +371,7 @@ export const mosaicAndKingsPeople: Person[] = [
       t(
         "Ilyas (Elijah) was dispatched to the northern kingdom of Israel and the sun-drenched valley of Baalbek during a dark era when rulers and citizens abandoned the God of Abraham to worship the golden Phoenician fertility idol Ba‘l. Known for fiery zeal and austere devotion, he confronted royalty without hesitation.",
         "Élie (Ilyas) fut envoyé au royaume d’Israël et dans la vallée de Baalbek à une époque sombre où le peuple délaissa le Dieu d’Abraham pour adorer l’idole phénicienne Ba‘l. Ardent défenseur du monothéisme, il défia les monarques idolâtres avec un courage indomptable.",
-        "بُعث إلياس عليه السلام إلى بني إسرائيل في بعلبك بغرب دمشق ولبنان حين فتنهم ملوكهم بعبادة صنم يُقال له بَعْل، فقام فيهم ناصحاً يصدع بالحق: ﴿أَتَدْعُونَ بَعْلًا وَتَذَرُونَ أَحْسَنَ الْخَالِقِينَ * اللَّهَ رَبَّكُمْ وَرَبَّ آبَائِكُمُ الْأَوَّلِينَ﴾.",
+        "بُعث إلياس عليه السلام إلى بني إسرائيل في بعلبك غربيّ دمشق حين فتنهم ملوكهم بعبادة صنم يُقال له بَعْل، فقام فيهم ناصحًا يصدع بالحق: ﴿أَتَدْعُونَ بَعْلًا وَتَذَرُونَ أَحْسَنَ الْخَالِقِينَ * اللَّهَ رَبَّكُمْ وَرَبَّ آبَائِكُمُ الْأَوَّلِينَ﴾.",
       ),
       t(
         "He demanded that they reconsider: \"Do you call upon Ba‘l and leave the best of creators—Allah, your Lord and the Lord of your forefathers?\" In retribution for their violent rejection, drought struck the region for three consecutive years until rain was restored solely through Ilyas’s fervent intercession on Mount Carmel.",
@@ -407,18 +407,18 @@ export const mosaicAndKingsPeople: Person[] = [
       region: t("The Jordan River Valley & Northern Levant (Pella / Damascus)", "La vallée du Jourdain et le Levant septentrional (Pella / Damas)", "غور نهر الأردن وشمال الشام (بيسان / دمشق)"),
       modernCountries: t("Jordan, Palestine, Syria", "Jordanie, Palestine, Syrie", "الأردن، فلسطين، سوريا"),
       mapCoordinates: { lat: 32.4489, lng: 35.6144 },
-      missionRoute: t("Traveled through the verdant Jordan River springs and northern plains, maintaining the Torah covenants across Israeli communities.", "Parcourut les sources du Jourdain et les plaines du nord pour préserver l’alliance de la Torah parmi les Enfants d’Israël.", "طاف في سهول الأردن ووديانها والقدس معلماً لبني إسرائيل وداعياً للتمسك بشريعة التوراة."),
+      missionRoute: t("Traveled through the verdant Jordan River springs and northern plains, maintaining the Torah covenants across Israeli communities.", "Parcourut les sources du Jourdain et les plaines du nord pour préserver l’alliance de la Torah parmi les Enfants d’Israël.", "طاف في سهول الأردن ووديانها والقدس معلمًا لبني إسرائيل وداعيًا إلى التمسك بشريعة التوراة."),
       burialSite: f('tradition', t("Tradition mentions his tomb in Al-Awjam (Eastern Saudi Arabia) or in the village of Jasir near Damascus.", "La tradition mentionne son tombeau à Al-Awjam (Arabie orientale) ou dans le village de Jasir près de Damas.", "تذكر بعض الروايات مقامه في الأوجام بالمنطقة الشرقية، وقيل في ريف دمشق أو بنابلس."), 'book:historians'),
       sacredSites: [
         {
           name: t("The Springs of the Jordan River Valley", "Les sources du Jourdain", "ينابيع غور الأردن"),
           type: 'river',
-          desc: t("The lush waterways where Al-Yasa‘ traveled performing miraculous healings and guiding seekers.", "Les berges verdoyantes où Élisée accomplit des guérisons miraculeuses et guidait les fidèles.", "المجاري المائية المباركة التي كان يفيض فيها اليسع بالدعوة وتطهير المياه بإذن الله."),
+          desc: t("The lush waterways where Al-Yasa‘ traveled performing miraculous healings and guiding seekers.", "Les berges verdoyantes où Élisée accomplit des guérisons miraculeuses et guidait les fidèles.", "ينابيع في غور الأردن، يُروى أن اليسع دعا قومه عندها وأصلح ماءها بإذن الله."),
         },
         {
           name: t("Pella (Fahl / Jordan Valley)", "Pella (Fahl)", "طبقة فحل (الأردن)"),
           type: 'city',
-          desc: t("Ancient Decapolis settlement in Jordan where early Israelite communities maintained prophetic traditions.", "Cité antique où les communautés bibliques perpétuaient les enseignements prophétiques.", "البلدة الأثرية القديمة في الأردن التي شهدت حلقات الهدى والدعوة الربانية."),
+          desc: t("Ancient Decapolis settlement in Jordan where early Israelite communities maintained prophetic traditions.", "Cité antique où les communautés bibliques perpétuaient les enseignements prophétiques.", "بلدة أثرية قديمة في الأردن، تربطها الروايات بدعوة اليسع."),
         },
       ],
     },
@@ -451,7 +451,7 @@ export const mosaicAndKingsPeople: Person[] = [
     order: 16,
     era: f('disputed', t('About the 8th century BCE (historians’ estimate).', 'Vers le VIIIe siècle av. J.-C. (estimation des historiens).', 'نحو القرن الثامن قبل الميلاد (تقدير المؤرخين).'), 'book:historians'),
     mentions: 4,
-    sentTo: f('quran', t('A people of a hundred thousand or more, who believed. Tradition says Nineveh, in Iraq.', 'Un peuple de cent mille ou plus, qui crut. La tradition dit Ninive, en Irak.', 'مئة ألف أو يزيدون فآمنوا، وتذكر الرواية أنهم أهل نينوى بالعراق.'), '37:147-148', '10:98'),
+    sentTo: f('quran', t('A people of a hundred thousand or more, who believed. Tradition says Nineveh, in Iraq.', 'Un peuple de cent mille ou plus, qui crut. La tradition dit Ninive, en Irak.', 'مائة ألف أو يزيدون فآمنوا، وتذكر الرواية أنهم أهل نينوى بالعراق.'), '37:147-148', '10:98'),
     lifespan: f('tradition', UNKNOWN),
     signs: [
       f('quran', t('Swallowed by a great fish, he glorified Allah in the darkness and was cast out alive.', 'Avalé par un grand poisson, il glorifia Allah dans les ténèbres et fut rejeté vivant.', 'التقمه الحوت فنادى في الظلمات مسبّحًا، فنُبذ بالعراء حيًّا.'), '21:87-88', '37:139-146'),
@@ -468,7 +468,7 @@ export const mosaicAndKingsPeople: Person[] = [
       region: t("Nineveh (Mosul, Northern Mesopotamia) to the Mediterranean Sea and back", "Ninive (Mossoul, Haute-Mésopotamie) vers la Mer Méditerranée et retour", "نينوى (الموصل، شمال بلاد الرافدين) إلى البحر المتوسط والعودة"),
       modernCountries: t("Iraq", "Irak", "العراق"),
       mapCoordinates: { lat: 36.3587, lng: 43.1528 },
-      missionRoute: t("From the ancient Assyrian metropolis of Nineveh to the Mediterranean port of Jaffa, boarding a fateful ship, swallowed by the Great Fish, cast ashore, and returning to Nineveh.", "De la métropole assyrienne de Ninive au port méditerranéen de Jaffa, embarquant sur un navire, avalé par le Grand Poisson, rejeté sur le rivage puis retournant à Ninive.", "من عاصمة الآشوريين بنينوى إلى موانئ البحر، فركب السفينة فابتلعه الحوت ثم نبذ بالعراء، وعاد إلى نينوى مؤمناً."),
+      missionRoute: t("From the ancient Assyrian metropolis of Nineveh to the Mediterranean port of Jaffa, boarding a fateful ship, swallowed by the Great Fish, cast ashore, and returning to Nineveh.", "De la métropole assyrienne de Ninive au port méditerranéen de Jaffa, embarquant sur un navire, avalé par le Grand Poisson, rejeté sur le rivage puis retournant à Ninive.", "من عاصمة الآشوريين بنينوى إلى موانئ البحر، فركب السفينة فالتقمه الحوت ثم نُبذ بالعراء، وعاد إلى نينوى وقد آمن أهلها."),
       burialSite: f('tradition', t("Tradition marks his tomb atop the ancient mound of Tell Nabi Yunus within Mosul, Iraq.", "La tradition situe son tombeau sur la colline antique de Tell Nabi Younous à Mossoul en Irak.", "يقع مقامه التاريخي الشهير على تل التوبة (تل النبي يونس) في مدينة الموصل شمال العراق."), 'book:historians'),
       sacredSites: [
         {
@@ -487,12 +487,12 @@ export const mosaicAndKingsPeople: Person[] = [
       t(
         "Yunus (Jonah / Dhun-Nun) was appointed prophet to the populous Assyrian capital of Nineveh. For years, he urged its hundred thousand citizens to renounce idol worship and corruption. Meeting persistent rejection, he grew impatient and departed the city in anger, prematurely assuming his prophetic duty concluded without awaiting explicit divine command.",
         "Jonas (Younous / Dhoun-Noun) fut envoyé à la turbulente métropole de Ninive. Durant des années, il conjura ses cent mille âmes d’abandonner les idoles. Devant leur entêtement, il quitta la cité avec colère, présumant hâtivement que sa mission était achevée sans attendre l’ordre divin.",
-        "بُعث يونس بن متى إلى أهل نينوى بالعراق وكانوا يزيدون على مائة ألف، فدعاهم إلى توحيد الله فكذبوه، فضاق ذرعاً بهم وخرج من بين أظهرهم غاضباً قبل أن يأذن الله له بالخروج، ظاناً أن الله لن يضيق عليه.",
+        "بُعث يونس بن متى إلى أهل نينوى بالعراق وكانوا يزيدون على مائة ألف، فدعاهم إلى توحيد الله فكذبوه، فضاق ذرعًا بهم وخرج من بين أظهرهم غاضبًا قبل أن يأذن الله له بالخروج، ظانًا أن الله لن يضيق عليه.",
       ),
       t(
         "Boarding a crowded merchant ship, a sudden violent tempest threatened to sink the vessel. Lots were cast to determine who should be cast overboard, and each time the lot fell squarely on Yunus. Plunging into the dark sea, a massive whale swallowed him whole by divine decree, preserving him uninjured within three layers of suffocating darkness: the belly of the fish, the depths of the ocean, and the blackness of the night.",
         "Embarquant sur un navire marchand pris dans une tempête furieuse, le sort désigna à trois reprises Jonas pour être jeté à la mer afin d’alléger le bâtiment. Englouti par un grand cétacé sur ordre divin, il demeura indemne dans les ténèbres triples : le ventre du poisson, les abysses marins et la nuit.",
-        "ركب الفلك المشحون فلجت بهم الأمواج فاقترعوا ليلقوا رجلاً يخفف الحمولة، فخرج سهمه ثلاث مرات، فألقى نفسه في البحر فالتقمه الحوت وهو مليم، فحُبس في ظلمات ثلاث: ظلمة بطن الحوت، وظلمة البحر، وظلمة الليل.",
+        "ركب الفلك المشحون فلجت بهم الأمواج فاقترعوا ليلقوا رجلًا يخفف الحمولة، فخرج سهمه ثلاث مرات، فألقى نفسه في البحر فالتقمه الحوت وهو مليم، فحُبس في ظلمات ثلاث: ظلمة بطن الحوت، وظلمة البحر، وظلمة الليل.",
       ),
       t(
         "In the belly of the leviathan, Yunus uttered the immortal prayer of pure repentance: \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\" Allah answered his plea, commanding the fish to cast him safely upon a barren shore. A gourd tree shaded him until his strength returned, after which he returned to Nineveh to find its entire population repented and living in faith.",

@@ -27,7 +27,7 @@ export const HIJRI_INTRO: HourStep[] = [
   },
   {
     id: 'hijra-year',
-    title: t('Year one is the Hijra', 'L’an un est l’Hégire', 'السنة الأولى سنة الهجرة', 'El año uno es la Hégira'),
+    title: t('Year one is the Hijrah', 'L’an un est l’Hégire', 'السنة الأولى سنة الهجرة', 'El año uno es la Hégira'),
     text: t(
       'The years are counted from the Prophet’s emigration from Makkah to Madinah (622 CE). The Companions chose that event over his birth, his mission or his death.',
       'Les années se comptent depuis l’émigration du Prophète de La Mecque à Médine (622). Les Compagnons ont choisi cet événement plutôt que sa naissance, sa mission ou sa mort.',
@@ -51,7 +51,7 @@ export const HIJRI_INTRO: HourStep[] = [
     ],
     note: t(
       'The historians (al-Tabari and others) report that ‘Umar ibn al-Khattab set the calendar around 16–17 AH after consulting the Companions, and that Muharram was kept as its first month because the pilgrims return from Hajj then.',
-      'Les historiens (at-Tabari et d’autres) rapportent que ‘Umar ibn al-Khattab fixa le calendrier vers 16–17 H après avoir consulté les Compagnons, et que Muharram resta le premier mois car les pèlerins reviennent alors du Hajj.',
+      'Les historiens (at-Tabari et d’autres) rapportent que ‘Umar ibn al-Khattab fixa le calendrier vers 16–17 H après avoir consulté les Compagnons, et que Mouharram resta le premier mois car les pèlerins reviennent alors du Hajj.',
       'ذكر المؤرخون (كالطبري) أن عمر بن الخطاب وضع التأريخ نحو سنة 16 أو 17 هـ بعد مشاورة الصحابة، وجُعل المحرم أول الشهور لأنه منصرف الناس من الحج.',
       'Los historiadores (at-Tabari y otros) relatan que ‘Umar ibn al-Jattab fijó el calendario hacia el 16–17 H tras consultar a los Compañeros, y que Muharram quedó como primer mes porque entonces vuelven los peregrinos del Hayy.',
     ),
@@ -206,7 +206,7 @@ export const MONTHS: HijriMonth[] = [
         text: t('He called Muharram “the month of Allah”.', 'Il appela Mouharram « le mois d’Allah ».', 'سماه شهر الله.', 'Llamó a Muharram «el mes de Allah».'),
         l: 'hadith',
         r: [],
-        quote: q('muharram', 'أَفْضَلُ الصِّيَامِ بَعْدَ رَمَضَانَ شَهْرُ اللَّهِ الْمُحَرَّمُ', t('The best fasting after Ramadan is in Allah’s month, al-Muharram.', 'Le meilleur jeûne après Ramadan est celui du mois d’Allah, al-Muharram.', 'رواه أبو هريرة.', 'El mejor ayuno después de Ramadán es el del mes de Allah, al-Muharram.'), ['muslim:1163']),
+        quote: q('muharram', 'أَفْضَلُ الصِّيَامِ بَعْدَ رَمَضَانَ شَهْرُ اللَّهِ الْمُحَرَّمُ', t('The best fasting after Ramadan is in Allah’s month, al-Muharram.', 'Le meilleur jeûne après Ramadan est celui du mois d’Allah, al-Mouharram.', 'رواه أبو هريرة.', 'El mejor ayuno después de Ramadán es el del mes de Allah, al-Muharram.'), ['muslim:1163']),
       },
       {
         title: t('‘Ashura, the 10th (with the 9th)', '‘Achoura, le 10 (avec le 9)', 'عاشوراء، العاشر (مع التاسع)', '‘Ashura, el día 10 (con el 9)'),
@@ -239,7 +239,7 @@ export const MONTHS: HijriMonth[] = [
     meaning: t('“First spring”: named when it fell in spring.', '« Premier printemps » : nommé quand il tombait au printemps.', 'سُمّي لوقوعه في الربيع حين سُمّي.', '«Primera primavera»: así llamado cuando caía en primavera.'),
     days: [
       {
-        title: t('His birth, the Hijra and his death', 'Sa naissance, l’Hégire et sa mort', 'مولده وهجرته ووفاته', 'Su nacimiento, la Hégira y su muerte'),
+        title: t('His birth, the Hijrah and his death', 'Sa naissance, l’Hégire et sa mort', 'مولده وهجرته ووفاته', 'Su nacimiento, la Hégira y su muerte'),
         text: t('He was born on a Monday; most historians place it in Rabi‘ al-Awwal (the 12th per Ibn Ishaq, other dates are also reported). He reached Madinah in this month, and died in it in 11 AH.', 'Il naquit un lundi ; la plupart des historiens le placent en Rabi‘ al-Awwal (le 12 selon Ibn Ishaq, d’autres dates sont rapportées). Il arriva à Médine ce mois-là, et y mourut en 11 H.', 'وُلد يوم الاثنين، وجعله أكثر المؤرخين في ربيع الأول (الثاني عشر عند ابن إسحاق، ورويت تواريخ أخرى)، وفيه قدم المدينة، وفيه توفي سنة 11 هـ.', 'Nació en lunes; la mayoría de los historiadores lo sitúan en Rabi‘ al-Awwal (el 12 según Ibn Ishaq; se citan otras fechas). Llegó a Medina en este mes, y en él murió en el 11 H.'),
         l: 'tradition',
         r: ['book:sira'],
@@ -291,7 +291,7 @@ export const MONTHS: HijriMonth[] = [
     days: [
       {
         title: t('The month he fasted most outside Ramadan', 'Le mois où il jeûnait le plus hors Ramadan', 'أكثر شهر صامه بعد رمضان', 'El mes en que más ayunaba fuera de Ramadán'),
-        text: t('‘A’isha said she never saw him fast more in any month than in Sha‘ban.', '‘A’icha dit ne l’avoir jamais vu jeûner davantage qu’en Cha‘ban.', 'قالت عائشة: ما رأيته أكثر صيامًا منه في شعبان.', '‘A’isha dijo que nunca lo vio ayunar más que en Sha‘ban.'),
+        text: t('‘A’ishah said she never saw him fast more in any month than in Sha‘ban.', '‘A’icha dit ne l’avoir jamais vu jeûner davantage qu’en Cha‘ban.', 'قالت عائشة: ما رأيته أكثر صيامًا منه في شعبان.', '‘A’isha dijo que nunca lo vio ayunar más que en Sha‘ban.'),
         l: 'hadith',
         r: [],
         quote: q('shaban', 'وَمَا رَأَيْتُهُ أَكْثَرَ صِيَامًا مِنْهُ فِي شَعْبَانَ', t('And I never saw him fast more in any month than in Sha‘ban.', 'Et je ne l’ai jamais vu jeûner davantage qu’en Cha‘ban.', 'من حديث عائشة.', 'Y nunca lo vi ayunar más que en Sha‘ban.'), ['bukhari:1969']),
@@ -408,8 +408,8 @@ export const OCCASIONS: Occasion[] = [
   { id: 'ramadan', m: 9, d: 1, title: t('First day of Ramadan', 'Premier jour de Ramadan', 'أول رمضان', 'Primer día de Ramadán'), l: 'quran', r: ['2:185'] },
   { id: 'qadr', m: 9, d: 27, title: t('27th night of Ramadan', '27e nuit de Ramadan', 'ليلة 27 رمضان', 'Noche 27 de Ramadán'), note: t('One of the odd nights of the last ten in which Laylat al-Qadr is sought; it is not fixed to the 27th.', 'L’une des nuits impaires des dix dernières où l’on cherche Laylat al-Qadr ; elle n’est pas fixée au 27.', 'إحدى ليالي الوتر من العشر الأواخر التي تُتحرّى فيها ليلة القدر، ولا تختص بالسابع والعشرين.', 'Una de las noches impares de las diez últimas en que se busca Laylat al-Qadr; no está fijada en el 27.'), l: 'hadith', r: ['bukhari:2017'] },
   { id: 'fitr', m: 10, d: 1, title: t('Eid al-Fitr (1 Shawwal)', 'Aïd al-Fitr (1er Chawwal)', 'عيد الفطر (1 شوال)', 'Eid al-Fitr (1 de Shawwal)'), l: 'hadith', r: ['abudawud:1134'] },
-  { id: 'arafah', m: 12, d: 9, title: t('Day of ‘Arafah (9 Dhu al-Hijjah)', 'Jour de ‘Arafa (9 Dhou al-Hijja)', 'يوم عرفة (9 ذو الحجة)', 'Día de ‘Arafa (9 de Dhu al-Hiyya)'), l: 'hadith', r: ['muslim:1162'] },
-  { id: 'adha', m: 12, d: 10, title: t('Eid al-Adha (10 Dhu al-Hijjah)', 'Aïd al-Adha (10 Dhou al-Hijja)', 'عيد الأضحى (10 ذو الحجة)', 'Eid al-Adha (10 de Dhu al-Hiyya)'), l: 'hadith', r: ['abudawud:1134'] },
+  { id: 'arafah', m: 12, d: 9, title: t('Day of ‘Arafah (9 Dhu al-Hijjah)', 'Jour de ‘Arafa (9 Dhou al-Hijja)', 'يوم عرفة (9 ذي الحجة)', 'Día de ‘Arafa (9 de Dhu al-Hiyya)'), l: 'hadith', r: ['muslim:1162'] },
+  { id: 'adha', m: 12, d: 10, title: t('Eid al-Adha (10 Dhu al-Hijjah)', 'Aïd al-Adha (10 Dhou al-Hijja)', 'عيد الأضحى (10 ذي الحجة)', 'Eid al-Adha (10 de Dhu al-Hiyya)'), l: 'hadith', r: ['abudawud:1134'] },
 ]
 
 /* ------------------------------------------------------------------ the two Eids */

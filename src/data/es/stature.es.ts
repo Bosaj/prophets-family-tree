@@ -37,7 +37,7 @@ const SCALE: Record<string, Fields> = {
     name: 'Los creyentes en el Paraíso',
     era: 'La otra vida eterna',
     description: 'En el Paraíso, los creyentes recuperarán la estatura original de Adán: sesenta codos de alto, con treinta y tres años, sin vello, sin defecto ni vejez.',
-    hadithText: 'El Profeta ﷺ dijo: «La gente del Paraíso entrará en el Paraíso sin vello corporal, imberbes, con kohl en los ojos, a la edad de treinta o treinta y tres años» (Sunan at-Tirmidi 2545). Que tendrán la forma de Adán, de sesenta codos de alto, está en Sahih al-Bujari 3327.',
+    hadithText: 'El Profeta ﷺ dijo: «La gente del Paraíso entrará en el Paraíso sin vello corporal, imberbes, con kohl en los ojos, a la edad de treinta o treinta y tres años» (Sunan at-Tirmidhi 2545). Que tendrán la forma de Adán, de sesenta codos de alto, está en Sahih al-Bujari 3327.',
   },
   sauropod_diplodocus: {
     name: 'Diplodocus / saurópodo gigante',

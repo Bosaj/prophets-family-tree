@@ -246,7 +246,7 @@ export const OTHER_PRAYERS: SalatStep[] = [
     note: t(
       'In the Maliki school al-Fatihah is not recited in the funeral prayer: one praises Allah and sends blessings on the Prophet ﷺ, then supplicates after each takbir, and gives a single salam. The other schools recite al-Fatihah after the first takbir, as Ibn ‘Abbas did.',
       'Dans l’école malikite, on ne récite pas al-Fatiha dans la prière funéraire : on loue Allah, prie sur le Prophète ﷺ puis invoque après chaque takbir, et on fait un seul salam. Les autres écoles récitent al-Fatiha après le premier takbir, comme Ibn ‘Abbas.',
-      'لا يقرأ المالكية الفاتحة في صلاة الجنازة، بل يحمد ويصلي على النبي ﷺ ويدعو بعد كل تكبيرة، ويسلّم تسليمة واحدة. وتقرأها المذاهب الأخرى بعد التكبيرة الأولى كما فعل ابن عباس.',
+      'لا يقرأ المالكية الفاتحة في صلاة الجنازة، بل يحمد المصلي الله ويصلي على النبي ﷺ ويدعو بعد كل تكبيرة، ويسلّم تسليمة واحدة. وتقرؤها المذاهب الأخرى بعد التكبيرة الأولى كما فعل ابن عباس.',
       'En la escuela malikí no se recita al-Fátiha en la oración fúnebre: se alaba a Allah, se pide por el Profeta ﷺ y se suplica tras cada takbir, y se da un solo salam. Las demás escuelas recitan al-Fátiha tras el primer takbir, como hizo Ibn ‘Abbas.',
     ),
   },
@@ -390,7 +390,7 @@ export const OTHER_PRAYERS: SalatStep[] = [
         t(
           'The sun and the moon are two of the signs of Allah; they are not eclipsed for anyone’s death or life. When you see that, call upon Allah, say “Allahu akbar”, pray and give charity.',
           'Le soleil et la lune sont deux signes d’Allah ; ils ne s’éclipsent pour la mort ni la vie de personne. Quand vous voyez cela, invoquez Allah, dites « Allahu akbar », priez et faites l’aumône.',
-          'رواه عائشة رضي الله عنها.',
+          'روته عائشة رضي الله عنها.',
           'El sol y la luna son dos de los signos de Allah; no se eclipsan por la muerte ni por la vida de nadie. Cuando lo veáis, invocad a Allah, decid «Allahu akbar», rezad y dad caridad.',
         ),
         ['bukhari:1044'],

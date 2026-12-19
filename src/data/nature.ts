@@ -88,23 +88,23 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'Prophet Sulayman’s royal recon scout who traversed the Arabian desert to discovery the sun-worshipping Kingdom of Sheba and carried the monotheistic letter to Queen Bilqis.',
       'L’éclaireur ailé de Salomon qui découvrit le royaume de Saba et porta le message de foi à la reine Bilqis.',
-      'طائر نبي الله سليمان ورسوله الأمين الذي تفقد مملكة سبأ وحمل كتاب التوحيد إلى الملكة بلقيس فكان سبباً في إسلام أمة كاملة.'
+      'رسول سليمان عليه السلام إلى سبأ، حمل كتابه إلى ملكتها بلقيس يدعوها إلى التوحيد، فكان سببًا في إسلام قومها.'
     ),
     whatTheyDid: t(
       'The Hoopoe was missed during Sulayman’s inspection of the winged ranks. It returned promptly with certain news: it had flown over Sheba in Yemen, found a queen possessing a majestic throne whose people worshipped the sun instead of Allah. Sulayman dispatched the Hoopoe with a letter commanding: "Be you not arrogant against me, but come to me in submission". The Hoopoe delivered it directly to Bilqis, sparking the peaceful conversion of her entire realm.',
-      'Lors de l’inspection des troupes ailées par Salomon, la huppe était absente. Elle revint avec une nouvelle décisive : elle avait découvert la reine de Saba et son trône splendide, adorant le soleil. Salomon lui confia sa lettre royale enjoignant à la foi, que la huppe lâcha directement devant la reine, menant à l’entrée de tout un peuple dans l’Islam.',
-      'غاب الهدهد عن تفقد سليمان عليه السلام لجيشه من الطير، ثم عاد بنبأ يقين من سبأ باليمن، حيث وجد امرأة تحكمهم ولها عرش عظيم وقومها يسجدون للشمس من دون الله. كلفه سليمان بحمل رسالته الداعية إلى التوحيد: ﴿أَلَّا تَعْلُوا عَلَيَّ وَأْتُونِي مُسْلِمِينَ﴾، فألقاها إليها بدقة وأمانة، فكان هذا الطائر الصغير مفتاح هداية مملكة سبأ.'
+      'Lors de l’inspection des troupes ailées par Salomon, la huppe était absente. Elle revint avec une nouvelle décisive : elle avait découvert la reine de Saba et son trône splendide, adorant le soleil. Salomon lui confia sa lettre royale enjoignant à la foi, que la huppe lâcha directement devant la reine, menant à l’entrée de tout un peuple dans l’islam.',
+      'تفقّد سليمان عليه السلام الطير فلم يجد الهدهد، ثم جاءه الهدهد بنبأ يقين من سبأ في اليمن: امرأة تملكهم ولها عرش عظيم، وقومها يسجدون للشمس من دون الله. فأرسل معه سليمان كتابًا يدعوهم إلى التوحيد: ﴿أَلَّا تَعْلُوا عَلَيَّ وَأْتُونِي مُسْلِمِينَ﴾، فألقاه إليهم، وكان هذا الطائر الصغير مفتاح هداية سبأ.'
     ),
     physicalTraits: {
       size: t('25–29 cm length, 44–48 cm wingspan', '25–29 cm de long, 44–48 cm d’envergure', 'طوله 25-29 سم، وباع جناحيه نحو 46 سم'),
-      habitat: t('Arid savannas, date groves, stony steppe', 'Savanes arides, palmeraies, steppes rocheuses', 'الواحات النخيلية، البوادي، والسهوب الصخرية'),
+      habitat: t('Arid savannas, date groves, stony steppe', 'Savanes arides, palmeraies, steppes rocheuses', 'واحات النخيل والبوادي والسهوب الصخرية'),
       uniqueFeature: t('Erectile feathered crest like a golden crown and elongated probing bill', 'Huppe érectile chamoisée couronnée de noir et bec fin arqué', 'تاج ريشي بديع يعلو رأسه كالإكليل ومنقار طويل دقيق للتنقيب'),
     },
     motion: {
       animationType: 'fly',
       strideLength: 'Undulating butterfly-like flight',
-      paceDescription: t('Graceful undulating flight with fluttering wingbeats', 'Vol ondulé caractéristique rappelant un grand papillon', 'طيران متموج رشيق يخفق فيه بجناحيه بحركات مدروسة متناغمة'),
-      soundOrSignal: t('Rhythmic "oop-oop-oop" call sensing underground water aquifers', 'Chant triphonique « houp-houp-houp »', 'نداء إيقاعي مميز "هدهد" يُعرف به قدرته على استشعار المياه الجوفية'),
+      paceDescription: t('Graceful undulating flight with fluttering wingbeats', 'Vol ondulé caractéristique rappelant un grand papillon', 'طيران رشيق متموّج، يخفق فيه بجناحيه خفقات متناغمة'),
+      soundOrSignal: t('Rhythmic "oop-oop-oop" call sensing underground water aquifers', 'Chant triphonique « houp-houp-houp »', 'نداء متكرر مميز، ومن صوته جاء اسمه: هدهد'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -115,7 +115,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       sunnahGuidance: t(
         'The Prophet ﷺ explicitly forbade killing the Hoopoe, honoring its noble role in prophetic history.',
         'Le Prophète ﷺ a formellement interdit de tuer la huppe en hommage à sa fonction prophétique.',
-        'نهى النبي ﷺ عن قتل الهدهد تكريماً لدوره النبيل وخصائصه النافعة.'
+        'نهى النبي ﷺ عن قتل الهدهد تكريمًا لدوره النبيل وخصائصه النافعة.'
       ),
       scientificEcological: t(
         'Pest-control champion consuming beetles, locust larvae, and subterranean insects. Possesses exceptional magnetoreception and geomagnetic orientation across deserts.',
@@ -125,7 +125,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       practicalBenefits: t(
         'Natural bio-indicator of soil health and freshwater reserves in ancient arid caravans.',
         'Indicateur biologique ancestral de nappes phréatiques pour les caravanes.',
-        'استرشد به العرب القدماء دليلاً حيوياً على نقاء البيئة وقرب المياه العذبة.'
+        'استرشد به العرب القدماء دليلًا حيويًا على نقاء البيئة وقرب المياه العذبة.'
       ),
     },
   },
@@ -152,12 +152,12 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The sentinel ant who warned her entire colony of Sulayman’s advancing armies, causing the King-Prophet to smile in joyous awe and supplicate in profound gratitude.',
       'La fourmi sentinelle qui alerta sa colonie face à l’armée de Salomon, émouvant le roi-prophète jusqu’aux larmes de gratitude.',
-      'النملة الحكيمة التي نادت بني جنسها محذرة من وطء جيش سليمان، فسمع سليمان مقالتها وتبسم ضاحكاً وشكر ربه على نعمة فهم منطق الطير والحيوان.'
+      'النملة الحكيمة التي نادت بني جنسها محذرة من وطء جيش سليمان، فسمع سليمان مقالتها وتبسم ضاحكًا وشكر ربه على نعمة فهم منطق الطير والحيوان.'
     ),
     whatTheyDid: t(
       'As Sulayman marched with his grand armies of Jinn, men, and birds across the Valley of Ants, a single female ant perceived the impending danger. She called out with eloquence: "O ants, enter your dwellings lest Sulayman and his soldiers crush you while they perceive not!" Sulayman heard her warning from afar, smiled at her wisdom, halted his vanguard, and prayed: "My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents."',
       'Quand Salomon traversa la vallée des fourmis avec ses armées d’hommes, de djinns et d’oiseaux, une fourmi sentinelle lança un appel d’une précision remarquable : « Ô fourmis ! Entrez dans vos demeures, de peur que Salomon et ses armées ne vous écrasent sans s’en apercevoir ! » Salomon sourit de son discernement et rendit grâce à Dieu.',
-      'حين أشرف سليمان عليه السلام بجيوشه العظيمة على وادٍ في بلاد الشام أو اليمن، أدركت نملة الخطر ونادت بأسلوب بلاغي جامع جمع النداء والتنبيه والأمر والنهي والتحذير والاعتذار: ﴿يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ وَهُمْ لَا يَشْعُرُونَ﴾، فتبسم سليمان شاكراً ربه وأمر جيشه بالانعطاف حماية للوادي.'
+      'حين أشرف سليمان عليه السلام بجيوشه العظيمة على وادٍ في بلاد الشام أو اليمن، أدركت نملة الخطر ونادت بأسلوب بلاغي جامع جمع النداء والتنبيه والأمر والنهي والتحذير والاعتذار: ﴿يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ وَهُمْ لَا يَشْعُرُونَ﴾، فتبسم سليمان شاكرًا ربه وأمر جيشه بالانعطاف حماية للوادي.'
     ),
     physicalTraits: {
       size: t('4–12 mm depending on caste', '4–12 mm selon la caste', 'طولها من 4 إلى 12 مم بحسب الرتبة'),
@@ -168,7 +168,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       animationType: 'walk',
       strideLength: 'Rapid tripod coordination (6 legs alternating)',
       paceDescription: t('Swift alternating tripod gait over uneven terrain', 'Marche rapide tripode parfaitement synchronisée', 'حركة سريعة ثلاثية الأرجل متناسقة تجتاز العقبات بمرونة خارقة'),
-      soundOrSignal: t('Stridulatory organ vibration & acoustic pheromones', 'Stridulation et phéromones acoustiques', 'أصوات احتكاكية دقيقة واهتزازات كيميائية للتواصل والإنذار'),
+      soundOrSignal: t('Stridulatory organ vibration & acoustic pheromones', 'Stridulation et phéromones acoustiques', 'أصوات احتكاكية دقيقة وإشارات كيميائية للتواصل والإنذار'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -184,12 +184,12 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       scientificEcological: t(
         'Aerate soil equal to earthworms, circulate nutrients, disperse seeds, and build temperature-regulated architectural tunnels.',
         'Aèrent les sols, recyclent la biomasse et dispersent les graines avec une ingénierie thermique souterraine avancée.',
-        'تهوية التربة الزراعية، تدوير العناصر العضوية، ونشر بذور النباتات بهندسة معمارية تحت أرضية دقيقة.'
+        'تهوية التربة الزراعية، وتدوير المواد العضوية، ونشر البذور، بأنفاق محكمة تحت الأرض.'
       ),
       practicalBenefits: t(
         'Model for distributed swarm intelligence, logistics routing, and ecological soil rejuvenation.',
         'Modèle scientifique pour les algorithmes d’optimisation par essaims et la régénération des sols.',
-        'استلهم منها العلم الحديث خوارزميات الذكاء الجمعي وتنظيم المرور وشبكات النقل اللوجستية.'
+        'استلهم منها العلم الحديث خوارزميات الذكاء الجمعي لتنظيم المرور وشبكات النقل.'
       ),
     },
   },
@@ -216,34 +216,34 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The colossal sea creature commanded by Allah to swallow Prophet Yunus whole without harming a bone or lacerating flesh, acting as a subaquatic sanctuary until his glorification of Allah.',
       'La créature marine colossale ordonnée par Allah d’engloutir Jonas sans briser un seul os, devenue son sanctuaire sous-marin de repentir.',
-      'الحوت العظيم المأمور من الله بالتقام نبي الله يونس عليه السلام دون أن يكسر له عظماً أو يخدش له لحماً، ليكون له محراباً وسفينة نجاة في ظلمات البحر.'
+      'الحوت العظيم المأمور من الله بالتقام نبي الله يونس عليه السلام دون أن يكسر له عظمًا أو يخدش له لحمًا، ليكون له محرابًا وسفينة نجاة في ظلمات البحر.'
     ),
     whatTheyDid: t(
       'When Prophet Yunus departed Nineveh in grief before divine leave, he boarded an overloaded ship tossed by tempestuous waves. Lots were cast three times, and each time the lot fell upon Yunus. Cast into the raging Mediterranean sea, Allah commanded a magnificent whale to swallow him whole. Yunus dwelled safely inside its belly amid three darknesses: the darkness of the belly, the darkness of the ocean abyss, and the darkness of night. Hearing the pebbles and marine creatures glorifying Allah, Yunus made his timeless repentance. Allah commanded the whale to swim to the shore and gently cast him upon the barren land.',
       'Quand Jonas quitta Ninive désemparé, il monta à bord d’un navire pris dans la tempête. Le sort désigna Jonas pour être jeté à la mer. Allah commanda à un grand cétacé de l’engloutir sans le blesser. Dans les trois ténèbres (de la baleine, des abysses et de la nuit), Jonas fit son repentir sublime. Dieu ordonna alors à la baleine de le déposer délicatement sur un rivage désertique où une plante de courge lui donna ombrage.',
-      'حين غادر يونس قومه في نينوى قبل إذن ربه، ركب سفينة كادت تغرق في لجج البحر، فاستهموا فوقعت القرعة عليه ثلاثاً، فأُلقي في البحر، فأوحى الله إلى حوت عظيم: "لا تأكل له لحماً ولا تكسر له عظماً". فظل يونس ساجداً في ظلمات ثلاث: ظلمة بطن الحوت، وظلمة البحر، وظلمة الليل، منادياً: ﴿لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ﴾، فأمر الله الحوت أن يلفظه برفق على شاطئ قاحل.'
+      'حين غادر يونس قومه في نينوى قبل إذن ربه، ركب سفينة كادت تغرق في لجج البحر، فاستهموا فوقعت القرعة عليه ثلاثًا، فأُلقي في البحر، فأوحى الله إلى حوت عظيم: «لا تأكل له لحمًا ولا تكسر له عظمًا». فظل يونس ساجدًا في ظلمات ثلاث: ظلمة بطن الحوت، وظلمة البحر، وظلمة الليل، مناديًا: ﴿لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ﴾، فأمر الله الحوت أن يلفظه برفق على شاطئ قاحل.'
     ),
     physicalTraits: {
-      size: t('18–30 meters, up to 150 metric tons', '18–30 mètres, jusqu’à 150 tonnes', 'طوله من 18 إلى 30 متراً، ووزنه يفوق 100 طن'),
+      size: t('18–30 meters, up to 150 metric tons', '18–30 mètres, jusqu’à 150 tonnes', 'طوله من 18 إلى 30 مترًا، ووزنه يفوق 100 طن'),
       habitat: t('Abyssal ocean waters, Mediterranean and deep open sea', 'Profondeurs océaniques et Méditerranée orientale', 'أعماق البحار والمحيطات المفتوحة'),
-      uniqueFeature: t('Vast cavernous mouth cavity with baleen/expandable throat grooves', 'Gorge expansive capable d’abriter sans mastiquer', 'تجويف بلعومي وفمي عملاق يتسع لكائن حي دون سحق'),
+      uniqueFeature: t('Vast cavernous mouth cavity with baleen/expandable throat grooves', 'Gorge expansive capable d’abriter sans mastiquer', 'فم هائل وجوف واسع يحتمل كائنًا حيًّا دون أن يسحقه'),
     },
     motion: {
       animationType: 'swim',
       strideLength: 'Deep resonant caudal fin strokes',
       paceDescription: t('Gliding majestically through deep water with massive horizontal tail fluke beats', 'Nage majestueuse et puissante par ondulation verticale de la nageoire caudale', 'سباحة انسيابية مهيبة بتموجات زعنفته الذيلية الضخمة تخترق الأمواج العاتية'),
-      soundOrSignal: t('Low-frequency infrasonic whale song traversing hundreds of kilometers', 'Chant sous-marin infrasonore à très longue portée', 'أصوات تسبيح وتواصل تحت مائي بترددات منخفضة تجوب مئات الأميال'),
+      soundOrSignal: t('Low-frequency infrasonic whale song traversing hundreds of kilometers', 'Chant sous-marin infrasonore à très longue portée', 'أصوات منخفضة التردد يتواصل بها تحت الماء، وتبلغ مئات الأميال'),
     },
     benefitsAndWisdom: {
       spiritual: t(
         'Teaches that sincere glorification and admission of wrong (Tawhid + Istighfar) dissolves the deepest distress and turns punishment into divine protection.',
         'Révèle que la reconnaissance humble de ses fautes et la louange pure transforment l’épreuve la plus sombre en sanctuaire de salut.',
-        'أعظم درس في تفريج الكربات؛ وأن التوحيد والاعتراف بالتقصير ينقذ العبد من أشد المهالك ظلمات.'
+        'أعظم درس في تفريج الكربات: التوحيد والاعتراف بالذنب ينجيان العبد من أشد المهالك.'
       ),
       sunnahGuidance: t(
         'The Prophet ﷺ prescribed the Dua of Yunus as the ultimate supplication for removing grief and anxiety.',
         'Le Prophète ﷺ a désigné l’invocation de Jonas comme le remède souverain contre l’angoisse.',
-        'حث النبي ﷺ على ملازمة دعاء ذي النون عند الكرب والشدائد مبيناً أنه لم يدعُ به مكروب إلا فرج الله عنه.'
+        'حث النبي ﷺ على ملازمة دعاء ذي النون عند الكرب والشدائد مبينًا أنه لم يدعُ به مكروب إلا فرج الله عنه.'
       ),
       scientificEcological: t(
         'Whales maintain the oceanic carbon cycle, pump deep marine nutrients (the whale pump) feeding phytoplankton that generate over 50% of the Earth’s oxygen.',
@@ -271,7 +271,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         number: '3380',
         text: t(
           'When the Prophet ﷺ passed by Al-Hijr (the dwellings of Thamud), he said: "Do not enter the houses of those who were unjust to themselves unless you enter weeping, lest you suffer what they suffered." Then he covered his face with his sheet and hastened on.',
-          'En passant près d’Al-Hijr (demeures de Thamûd), le Prophète ﷺ dit : « N’entrez dans les demeures de ceux qui ont été injustes envers eux-mêmes qu’en pleurant, de peur de subir ce qu’ils ont subi. » Puis il se couvrit le visage et hâta le pas.',
+          'En passant près d’Al-Hijr (demeures de Thamud), le Prophète ﷺ dit : « N’entrez dans les demeures de ceux qui ont été injustes envers eux-mêmes qu’en pleurant, de peur de subir ce qu’ils ont subi. » Puis il se couvrit le visage et hâta le pas.',
           'لَمَّا مَرَّ النَّبِيُّ ﷺ بِالْحِجْرِ قَالَ: «لاَ تَدْخُلُوا عَلَى هَؤُلاَءِ الْقَوْمِ الْمُعَذَّبِينَ، إِلاَّ أَنْ تَكُونُوا بَاكِينَ، فَإِنْ لَمْ تَكُونُوا بَاكِينَ فَلاَ تَدْخُلُوا عَلَيْهِمْ، لاَ يُصِيبُكُمْ مَا أَصَابَهُمْ».'
         ),
       },
@@ -279,18 +279,18 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     relatedProphets: ['salih'],
     summary: t(
       'The miraculous she-camel brought forth from solid stone as a tangible sign for the ancient civilization of Thamud at Al-Hijr, sharing water by turn and supplying abundant milk for the whole tribe.',
-      'La chamelle miraculeuse jaillie d’un rocher pour le peuple de Thamûd, partageant la source d’eau et offrant son lait à toute la cité.',
-      'آية الله الخالدة لقوم ثمود، أخرجها الله لهم صخرة صماء حاملة تلد فصيلاً، وجعل لها شرب يوم ولهم شرب يوم معلوم، وكانت تسقيهم لبناً يكفي قبائلهم أجمعين.'
+      'La chamelle miraculeuse jaillie d’un rocher pour le peuple de Thamud, partageant la source d’eau et offrant son lait à toute la cité.',
+      'آية الله لقوم ثمود، ذكر المفسرون أنها خرجت من صخرة صماء وهي حامل. جعل الله لها شربًا ولهم شرب يوم معلوم، وكانت تسقيهم لبنًا يكفيهم أجمعين.'
     ),
     whatTheyDid: t(
       'The chiefs of Thamud challenged Prophet Salih to bring forth a pregnant, massive she-camel from a specific solid boulder. Salih took their oaths that they would believe if Allah answered. Allah cleaved the rock and the She-Camel emerged. Salih decreed: "This is the She-Camel of Allah; she has a day to drink, and you have a day to drink of the well." On her day she drank the water source and yielded delicious milk sufficient for the whole city. Driven by haughtiness, the wretched Qudar ibn Salif and his companions hamstrung and slaughtered her, mocking Salih to bring punishment. Three days later, a cataclysmic shriek and earthquake wiped them out in their mountain palaces.',
-      'Les notables de Thamûd exigèrent un prodige : faire sortir d’un roc massif une chamelle pleine. Salih pria son Seigneur et le rocher se fendit, donnant naissance à la chamelle d’Allah. Elle partageait la source un jour sur deux et donnait assez de lait pour désaltérer la ville entière. Mais les transgresseurs lui tranchèrent les jarrets et la tuèrent avec défi. Trois jours plus tard, le cri céleste et le séisme foudroyèrent leur cité de pierre.',
-      'طالب كبراء ثمود صالحاً بآية حسية تعجيزية: أن تخرج من صخرة صماء ناقة عشراء حمراء، فأخذ عليهم العهود بالإيمان، فدعا ربه فانفلقت الصخرة وخرجت الناقة آية مبصرة. قال لهم صالح: ﴿هَذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً فَذَرُوهَا تَأْكُلْ فِي أَرْضِ اللَّهِ وَلَا تَمَسُّوهَا بِسُوءٍ﴾. فكانت تشرب يوماً فلا يقربون البئر، وتدر عليهم لبناً هنيئاً يشرب منه كل أهل الحجر. لكن شقيّ القوم قدار بن سالف عقرها عتواً واستكباراً، فأمهلهم صالح ثلاثة أيام ثم أخذتهم الرجفة والصيحة فأصبحوا في دارهم جاثمين.'
+      'Les notables de Thamud exigèrent un prodige : faire sortir d’un roc massif une chamelle pleine. Salih pria son Seigneur et le rocher se fendit, donnant naissance à la chamelle d’Allah. Elle partageait la source un jour sur deux et donnait assez de lait pour désaltérer la ville entière. Mais les transgresseurs lui tranchèrent les jarrets et la tuèrent avec défi. Trois jours plus tard, le cri céleste et le séisme foudroyèrent leur cité de pierre.',
+      'طالب كبراء ثمود صالحًا بآية حسية تعجيزية: أن تخرج من صخرة صماء ناقة عشراء حمراء، فأخذ عليهم العهود بالإيمان، فدعا ربه فانفلقت الصخرة وخرجت الناقة آية مبصرة. قال لهم صالح: ﴿هَذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً فَذَرُوهَا تَأْكُلْ فِي أَرْضِ اللَّهِ وَلَا تَمَسُّوهَا بِسُوءٍ﴾. فكانت تشرب يومًا فلا يقربون البئر، وتدر عليهم لبنًا هنيئًا يشرب منه كل أهل الحجر. لكن شقيّ القوم قدار بن سالف عقرها عتوًا واستكبارًا، فأمهلهم صالح ثلاثة أيام ثم أخذتهم الرجفة والصيحة فأصبحوا في دارهم جاثمين.'
     ),
     physicalTraits: {
-      size: t('Towering majestic scale, exceeding conventional camels', 'Stature imposante et majestueuse surpassant les chamelles ordinaires', 'عظيمة الخلقة فائقة الهيبة تفوق النوق المعتادة حسناً وضخامة'),
+      size: t('Towering majestic scale, exceeding conventional camels', 'Stature imposante et majestueuse surpassant les chamelles ordinaires', 'عظيمة الخلقة فائقة الهيبة تفوق النوق المعتادة حسنًا وضخامة'),
       habitat: t('Al-Hijr / Mada’in Salih in the arid northwest Arabian Peninsula', 'Al-Hijr (Mada’in Salih) au nord-ouest de l’Arabie', 'الحجر ومدائن صالح ووادي القرى شمال غرب الجزيرة العربية'),
-      uniqueFeature: t('Emerged alive from solid stone; produced endless nourishing milk', 'Sortie vivante d’un roc massif; lactation prodigieuse', 'خروجها حية ولوداً من قلب الصخر الصلد، ودرّها اللبن الوافر لأمة كاملة'),
+      uniqueFeature: t('Emerged alive from solid stone; produced endless nourishing milk', 'Sortie vivante d’un roc massif; lactation prodigieuse', 'خروجها حية ولودًا من قلب الصخر الصلد، ودرّها اللبن الوافر لأمة كاملة'),
     },
     motion: {
       animationType: 'walk',
@@ -312,7 +312,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       scientificEcological: t(
         'Camels represent evolutionary zenith in water economy, with red blood cells that swell without bursting and nostrils recycling 60% of respiratory moisture.',
         'Le dromadaire constitue le sommet adaptatif : globules rouges extensibles, économie hydrique absolue et récupération de 60% de l’humidité respiratoire.',
-        'الإعجاز الحيوي للإبل في الصبر على العطش، وتحمل درجات حرارة تصل 50°، وخلايا دمها البيضاوية التي تتمدد دون انفجار.'
+        'الإعجاز الحيوي للإبل في الصبر على العطش، وتحمّل حرارة تصل إلى 50°، وخلايا دمها البيضاوية التي تتمدد دون انفجار.'
       ),
       practicalBenefits: t(
         'Camel milk contains high concentrations of vitamin C, lactoferrin, and immunoglobulins without allergenic beta-casein.',
@@ -344,23 +344,23 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The devoted loyal dog who accompanied the believing monotheistic youth fleeing persecution, sleeping beside them for 309 lunar years with forelegs stretched at the threshold as a fearsome sentinel.',
       'Le chien loyal qui accompagna les jeunes croyants dans la caverne, veillant à leur seuil durant 309 années de sommeil miraculeux.',
-      'الكلب الوفي الذي رافق الفتية المؤمنين الفارين بدينهم من طغيان الملك دقيانوس، فرقد معهم في الكهف باسطاً ذراعيه بالوصيد طيلة 309 سنوات قمرية حارساً لهم بإذن الله.'
+      'الكلب الوفي الذي رافق الفتية المؤمنين الفارين بدينهم من طغيان الملك دقيانوس، فرقد معهم في الكهف باسطًا ذراعيه بالوصيد طيلة 309 سنوات قمرية حارسًا لهم بإذن الله.'
     ),
     whatTheyDid: t(
       'When the young believers fled their idolatrous city to preserve their faith in the One True God, a dog followed them loyally. Arriving at the secluded limestone cave, Allah cast a protective deep sleep upon them. The dog stretched out his two forelegs across the cave threshold (al-Waseed), remaining in suspended state alongside them. Any intruder gazing toward the cave entrance would be filled with sheer dread at the sight of the sleeping guardians and their watchful sentinel, protecting the youths for over three centuries until their miraculous reawakening.',
       'Quand les jeunes gens fuirent la persécution pour préserver leur foi, le chien leur emboîta le pas. Réfugiés dans la caverne, Allah fit descendre un sommeil miraculeux sur eux. Le chien s’allongea, pattes déployées sur le seuil, veillant pendant trois siècles. Quiconque les eût aperçus eût été rempli d’effroi devant cette garde providentielle, préservant leur sanctuaire jusqu’au réveil de la foi.',
-      'لما فر الفتية بدينهم من الشرك واعتزلوا قومهم إلى الكهف، تبعهم كلبهم بدافع الوفاء. فلما ضرب الله على آذانهم النوم المعجز لثلاثمائة سنين وازدادوا تسعاً، رقد الكلب عند باب الكهف باسطاً ذراعيه بمهابة تحرس مدخلهم، وحماهم الله بالرعب: ﴿لَوِ اطَّلَعْتَ عَلَيْهِمْ لَوَلَّيْتَ مِنْهُمْ فِرَارًا وَلَمُلِئْتَ مِنْهُمْ رُعْبًا﴾، فخلد القرآن ذكره تكريماً لصدق صحبته للصالحين.'
+      'لما فر الفتية بدينهم من الشرك واعتزلوا قومهم إلى الكهف، تبعهم كلبهم بدافع الوفاء. فلما ضرب الله على آذانهم في الكهف ثلاثمائة سنين وازدادوا تسعًا، رقد الكلب عند بابه باسطًا ذراعيه، وحماهم الله بالرعب: ﴿لَوِ اطَّلَعْتَ عَلَيْهِمْ لَوَلَّيْتَ مِنْهُمْ فِرَارًا وَلَمُلِئْتَ مِنْهُمْ رُعْبًا﴾، فذكره القرآن معهم لصحبته الصالحين.'
     ),
     physicalTraits: {
       size: t('Medium-large shepherd/guard build, 55–65 cm shoulder height', 'Chien de berger/garde moyen-grand, 60 cm au garrot', 'بنية كلب حراسة متوسط الحجم قوي القوائم عريض الصدر'),
       habitat: t('Limestone highlands, cave threshold at the entrance (Al-Waseed)', 'Hauts plateaux et seuil de la caverne protectrice', 'المرتفعات الجبلية وعتبة الكهف الأمامية'),
-      uniqueFeature: t('Impassive watchful posture with paws stretched flat; miraculous longevity', 'Posture sentinelle immobile pattes allongées; longévité miraculeuse', 'هيئته الباسطة ذراعيه المانعة لكل من يدنو بالرعب المهيب'),
+      uniqueFeature: t('Impassive watchful posture with paws stretched flat; miraculous longevity', 'Posture sentinelle immobile pattes allongées; longévité miraculeuse', 'باسط ذراعيه في هيئة مهيبة تردّ كل من يدنو'),
     },
     motion: {
       animationType: 'perch',
       strideLength: 'Stretched resting vigilance with steady breathing',
-      paceDescription: t('Poised recumbent guard posture with front paws extended along the floor', 'Position allongée sphinx vigilant, pattes avant tendues', 'ربوض مهيب ساكن ومستقر على عتبة الغار تنبعث منه الهيبة والحراسة'),
-      soundOrSignal: t('Silent rhythmic breathing protecting the cave sanctity', 'Respiration apaisée et silencieuse', 'صمت مطبق مهيب لا ينبح ولا يتحرك ليلاً ولا نهاراً'),
+      paceDescription: t('Poised recumbent guard posture with front paws extended along the floor', 'Position allongée sphinx vigilant, pattes avant tendues', 'رابض ساكن عند عتبة الكهف في هيئة الحارس'),
+      soundOrSignal: t('Silent rhythmic breathing protecting the cave sanctity', 'Respiration apaisée et silencieuse', 'صامت لا ينبح ليلًا ولا نهارًا'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -371,7 +371,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       sunnahGuidance: t(
         'Affirms compassion toward all living creatures; hadith records that quenching a thirsty dog brought forgiveness of a lifetime of sins.',
         'La tradition prophétique célèbre la compassion envers les animaux comme porte d’accès au pardon divin.',
-        'تأكيد الشريعة على الرحمة بالحيوان، وأن في كل كبد رطبة أجراً، وجعل سقي الكلب العطشان سبباً لمغفرة الذنوب.'
+        'تأكيد الشريعة على الرحمة بالحيوان، وأن في كل كبد رطبة أجرًا، وجعل سقي الكلب العطشان سببًا لمغفرة الذنوب.'
       ),
       scientificEcological: t(
         'Canine olfactory system possesses up to 300 million scent receptors (vs. 6 million in humans), sensing pheromones, micro-seismic shifts, and distant movement.',
@@ -398,12 +398,12 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The immaculate bright golden heifer commanded by Allah to resolve a murder mystery among Bani Isra’il, striking the deceased to resurrect him and reveal his murderer.',
       'La génisse d’un jaune éclatant demandée par Moïse pour élucider un meurtre chez les Enfants d’Israël en ressuscitant la victime.',
-      'البقرة الصفراء الفاقعة الفريدة التي أمر الله بني إسرائيل بذبحها لكشف لغز جريمة قتل غامضة، حيث ضرب الميت ببعضها فقام حياً وأخبر بقاتله.'
+      'البقرة الصفراء الفاقع لونها التي أمر الله بني إسرائيل بذبحها، فضُرب القتيل ببعضها فقام حيًّا وأخبر بمن قتله.'
     ),
     whatTheyDid: t(
       'A wealthy man among Bani Isra’il was murdered by his nephew for his inheritance, and the culprit threw the body at another clan’s door, almost inciting civil war. They asked Musa to petition Allah to identify the killer. Musa informed them: "Allah commands you to slaughter a cow." Instead of executing the command with simplicity, they questioned repeatedly: What is it? What color? What are its traits? With each question, Allah narrowed the specifications: not old, not young, bright golden yellow delighting all onlookers, unyoked to plow or water the fields, sound without blemish. When they finally found and purchased it at great expense, they slaughtered it, struck the corpse with part of it, and the dead man sat up alive, named his murderer, and passed away again.',
       'Un notable d’Israël fut assassiné pour son héritage par son neveu qui accusa une autre tribu. Ils supplièrent Moïse de solliciter Dieu. Moïse annonça l’ordre divin de sacrifier une vache. Par ergoteur orgueil, ils multiplièrent les questions tatillonnes : son âge, sa couleur, son labeur. Allah restreignit alors le choix : une génisse d’un jaune d’or étincelant, jamais attelée, sans défaut. Ils la sacrifièrent à grand prix, frappèrent le défunt d’un de ses morceaux : l’homme ressuscita instantanément, dénonça son meurtrier et retomba en poussière.',
-      'قُتل رجل ثري من بني إسرائيل ولم يُعرف قاتله، فكادت تقع فتنة عظيمة بين القبائل، فسألوا موسى عليه السلام، فقال: ﴿إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تَذْبَحُوا بَقَرَةً﴾. فاستكبروا وسخروا وقالوا أتتخذنا هزواً؟ ثم شددوا على أنفسهم بالسؤال عن سنها ولونها وعملها، فشدد الله عليهم حتى حددها بصفات نادرة: ﴿صَفْرَاءُ فَاقِعٌ لَوْنُهَا تَسُرُّ النَّاظِرِينَ﴾ (البقرة 69) و﴿لَا ذَلُولٌ تُثِيرُ الْأَرْضَ وَلَا تَسْقِي الْحَرْثَ مُسَلَّمَةٌ لَا شِيَةَ فِيهَا﴾ (البقرة 71). فاشتروها بملء جلدها ذهباً وذبحوها وضربوا الميت ببعضها فقام بإذن الله حياً وأشار إلى قاتله ثم مات.'
+      'قُتل رجل ثري من بني إسرائيل ولم يُعرف قاتله، فكادت تقع فتنة عظيمة بين القبائل، فسألوا موسى عليه السلام، فقال: ﴿إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تَذْبَحُوا بَقَرَةً﴾. فاستكبروا وسخروا وقالوا أتتخذنا هزوًا؟ ثم شددوا على أنفسهم بالسؤال عن سنها ولونها وعملها، فشدد الله عليهم حتى حددها بصفات نادرة: ﴿صَفْرَاءُ فَاقِعٌ لَوْنُهَا تَسُرُّ النَّاظِرِينَ﴾ (البقرة 69) و﴿لَا ذَلُولٌ تُثِيرُ الْأَرْضَ وَلَا تَسْقِي الْحَرْثَ مُسَلَّمَةٌ لَا شِيَةَ فِيهَا﴾ (البقرة 71). فاشتروها بملء جلدها ذهبًا وذبحوها وضربوا الميت ببعضها فقام بإذن الله حيًا وأشار إلى قاتله ثم مات.'
     ),
     physicalTraits: {
       size: t('Prime youthful bovine build, 500–600 kg', 'Génisse robuste et vigoureuse, 550 kg', 'بقرة يافعة مكتملة النمو بوزن يتجاوز 500 كجم'),
@@ -435,7 +435,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       practicalBenefits: t(
         'Primary source of wholesome milk, dairy fats, clean meat, organic fertilizer, and agricultural vitality.',
         'Source essentielle de lait, beurre clarifié, viande pure et fertilisation des cultures.',
-        'إنتاج الألبان والأجبان، واللحوم النقية، وتسميد الأراضي الزراعية عضوياً.'
+        'إنتاج الألبان والأجبان، واللحوم النقية، وتسميد الأراضي الزراعية عضويًا.'
       ),
     },
   },
@@ -452,7 +452,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         book: 'Bukhari',
         number: '3906',
         text: t(
-          'On the Day of Al-Hudaibiyah, when the Prophet’s she-camel knelt down, the people said: "She has become stubborn." The Prophet ﷺ said: "She has not become stubborn, nor is it in her nature, but He Who restrained the Elephant has restrained her."',
+          'On the Day of Al-Hudaybiyah, when the Prophet’s she-camel knelt down, the people said: "She has become stubborn." The Prophet ﷺ said: "She has not become stubborn, nor is it in her nature, but He Who restrained the Elephant has restrained her."',
           'Le jour d’Al-Houdaybiya, la chamelle du Prophète ﷺ s’agenouilla. Les gens s’écrièrent : « Elle refuse d’avancer ! » Le Prophète ﷺ répondit : « Elle ne refuse pas, mais Celui qui a retenu l’éléphant l’a retenue. »',
           'قَالَ النَّبِيُّ ﷺ يَوْمَ الْحُدَيْبِيَةِ لَمَّا بَرَكَتْ نَاقَتُهُ: «مَا خَلأَتِ الْقَصْوَاءُ وَمَا ذَاكَ لَهَا بِخُلُقٍ، وَلَكِنْ حَبَسَهَا حَابِسُ الْفِيلِ».'
         ),
@@ -462,23 +462,23 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The mighty war elephant of the Abyssinian ruler Abrahah who knelt steadfastly and refused to advance against the Ka’bah in Makkah, protecting the Sanctity of Allah’s Ancient House.',
       'Le puissant éléphant de guerre d’Abrahah qui s’agenouilla et refusa résolument de marcher contre la Ka’ba sacrée à La Mecque.',
-      'فيل أبرهة الحبشي الأعظم المسمى "محمود"، الذي برك في وادي المغمس وامتنع عن التقدم لهدم الكعبة المشرفة في عام الفيل، حامياً لحرمة بيت الله الحرام.'
+      'فيل أبرهة الحبشي الأعظم المسمى «محمود»، الذي برك في وادي المغمس وامتنع عن التقدم لهدم الكعبة المشرفة في عام الفيل، حاميًا لحرمة بيت الله الحرام.'
     ),
     whatTheyDid: t(
       'In 570 CE (The Year of the Elephant, the birth year of Prophet Muhammad ﷺ), Abrahah al-Ashram led a massive army with armored war elephants to demolish the Ka’bah. The lead elephant, named Mahmud, marched obediently toward Makkah until reaching the edge of the sacred sanctuary at Wadi Muhassir. There, Nufayl ibn Habib whispered into its ear: "Kneel, Mahmud, and return safely whence you came, for you are in the sacred land of Allah!" The colossal elephant knelt down instantly. When they beat it to stand toward Yemen, Sham, or east, it arose and ran; but whenever faced toward the Ka’bah, it knelt immovably. Soon after, Allah sent swarms of Ababil birds with baked clay stones, annihilating the army like chewed straw.',
       'En 570 ap. J.-C., Abrahah mena son armée pour raser la Ka’ba avec ses éléphants de guerre. Arrivé aux portes du sanctuaire de La Mecque, le grand éléphant Mahmud s’agenouilla obstinément. Qu’on le tournât vers le Yémen ou vers l’Est, il se levait en hâte, mais pointé vers la Ka’ba, il refusait d’avancer d’un pas. Allah envoya alors les volées d’oiseaux Ababil aux pierres d’argile cuite, anéantissant l’armée comme une paille mâchée.',
-      'قاد أبرهة الأشرم جيشاً جراراً تقدمته الفيلة لهدم الكعبة لصرف العرب إلى كنيسته "القليس" بصنعاء. فلما وصلوا وادي المغمس بالقرب من مكة، برك الفيل الأكبر "محمود" وأبى أن يتحرك نحو الكعبة قيد أنملة. فإذا وجهوه نحو اليمن أو الشام هرول مسرعاً، وإذا وجهوه نحو البيت الحرام برك في الأرض استسلاماً لحرمة الله. ثم أرسل الله طيراً أبابيل رمتهم بحجارة من سجيل فجعلهم كعصف مأكول، ووُلد النبي ﷺ في ذلك العام المبارك.'
+      'قاد أبرهة الأشرم جيشًا جرارًا تقدمته الفيلة لهدم الكعبة لصرف العرب إلى كنيسته «القليس» بصنعاء. فلما وصلوا وادي المغمس بالقرب من مكة، برك الفيل الأكبر «محمود» وأبى أن يتحرك نحو الكعبة قيد أنملة. فإذا وجهوه نحو اليمن أو الشام هرول مسرعًا، وإذا وجهوه نحو البيت الحرام برك في الأرض استسلامًا لحرمة الله. ثم أرسل الله طيرًا أبابيل رمتهم بحجارة من سجيل فجعلهم كعصف مأكول، ووُلد النبي ﷺ في ذلك العام المبارك.'
     ),
     physicalTraits: {
       size: t('3.5–4 meters height, 6,000–7,000 kg mass', '3,5–4 mètres au garrot, 6 tonnes', 'ارتفاعه نحو 4 أمتار، وكتلته تتجاوز 6 أطنان'),
-      habitat: t('Abyssinian / African savanna and river plains', 'Savanes et forêts d’Abyssinie et d’Afrique orientale', 'سافانا وغابات الهضبة الحبشية الإفريقية'),
-      uniqueFeature: t('Prehensile muscular trunk containing 40,000 muscle fascicles; curving ivory tusks', 'Trompe préhensile dotée de 40 000 faisceaux musculaires et défenses d’ivoire', 'خرطوم عضلي فائق الذكاء والقوة يضم أكثر من 40 ألف عضلة وأنياب عاجية هائلة'),
+      habitat: t('Abyssinian / African savanna and river plains', 'Savanes et forêts d’Abyssinie et d’Afrique orientale', 'سافانا وغابات الهضبة الحبشية الأفريقية'),
+      uniqueFeature: t('Prehensile muscular trunk containing 40,000 muscle fascicles; curving ivory tusks', 'Trompe préhensile dotée de 40 000 faisceaux musculaires et défenses d’ivoire', 'خرطوم بالغ القوة والدقة، وأنياب عاجية هائلة'),
     },
     motion: {
       animationType: 'walk',
       strideLength: 'Heavy, reverberating quadrupedal pace with silent cushion pad',
       paceDescription: t('Heavy reverberating gait cushioned by thick subcutaneous shock-absorbing heel pads', 'Marche lourde mais silencieuse amortie par un coussinet plantaire élastique', 'مشية ثقيلة مهيبة تهتز لها الأرض وتمتص صدماتها وسائد دهنية في أسفل القدم'),
-      soundOrSignal: t('Low infrasound rumble vibrating through ground and trumpet trumpeting', 'Barrissement puissant et grondements infrasonores telluriques', 'نهيم وانفجار صوتي بوقي مهيب وترددات تحت سمعية ترتجف لها الصحراء'),
+      soundOrSignal: t('Low infrasound rumble vibrating through ground and trumpet trumpeting', 'Barrissement puissant et grondements infrasonores telluriques', 'نهيم قوي كصوت البوق، وترددات أخفض مما تسمعه الأذن'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -487,7 +487,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         'دلالة على أن المخلوقات بفطرتها تعظم شعائر الله وحرماته، وأن القوة المادية العاتية تتلاشى أمام قدرة الجبار سبحانه.'
       ),
       sunnahGuidance: t(
-        'The Prophet ﷺ recalled the restraint of the Elephant at Hudaibiyah to teach restraint, diplomacy, and honoring peace treaties.',
+        'The Prophet ﷺ recalled the restraint of the Elephant at Hudaybiyah to teach restraint, diplomacy, and honoring peace treaties.',
         'Rappel prophétique du miracle lors du traité d’Al-Houdaybiya pour privilégier la paix et la retenue.',
         'استشهد النبي ﷺ بحبس الفيل يوم الحديبية دلالة على الحكمة والسكينة وتعظيم حرمات مكة.'
       ),
@@ -499,7 +499,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       practicalBenefits: t(
         'Vital role in ecological balance, historical heavy conveyance, and symbol of raw power tempered by divine obedience.',
         'Élément majeur de biodiversité mondiale et symbole de force soumise au Créateur.',
-        'تجديد الغطاء النباتي وإحياء التنوع الحيوي الصحراوي والإفريقي.'
+        'تجديد الغطاء النباتي وإحياء التنوع الحيوي الصحراوي والأفريقي.'
       ),
     },
   },
@@ -526,34 +526,34 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The divinely inspired pollinator honored with an entire Quranic Surah (An-Nahl), constructing hexagonal architectural wonders and producing multi-colored honey carrying profound healing for humanity.',
       'L’insecte sublime honoré d’une sourate entière, guidé par inspiration divine pour bâtir des ruches hexagonales et produire un miel guérisseur.',
-      'الحشرة المباركة التي أوحى الله إليها إلهاماً وفطرة، وسماها باسم سورة كاملة، تبني صروحاً سداسية هندسية وتخرج من بطونها شراباً مختلفاً ألوانه فيه شفاء للناس.'
+      'الحشرة المباركة التي أوحى الله إليها إلهامًا وفطرة، وسماها باسم سورة كاملة، تبني صروحًا سداسية هندسية وتخرج من بطونها شرابًا مختلفًا ألوانه فيه شفاء للناس.'
     ),
     whatTheyDid: t(
       'Allah singled out the female worker bee with divine inspiration (Wahy al-Ilham): "Take for yourself dwellings in the mountains, in trees, and in what they construct; then eat from all fruits and follow the ways of your Lord made smooth." The worker bees fly kilometers to gather nectar and pollen, navigate using solar polarization, construct mathematically optimal hexagonal combs requiring the least beeswax for maximum volume, and synthesize honey from specialized digestive glands, producing food that never spoils.',
       'Dieu a inspiré à l’abeille femelle : « Établis des demeures dans les montagnes, les arbres et les treillages; puis butine de tous les fruits et suis docilement les chemins de ton Seigneur. » Les abeilles ouvrières communiquent par leur danse frétillante, bâtissent des alvéoles hexagonales parfaites et régurgitent un nectar transformé en miel pur aux vertus antibactériennes universelles.',
-      'خاطب الله النحلة بصيغة التأنيث الإعجازية (حيث النحلات العاملات إناث): ﴿وَأَوْحَى رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ * ثُمَّ كُلِي مِنْ كُلِّ الثَّمَرَاتِ فَاسْلُكِي سُبُلَ رَبِّكِ ذُلُلًا يَخْرُجُ مِنْ بُطُونِهَا شَرَابٌ مُخْتَلِفٌ أَلْوَانُهُ فِيهِ شِفَاءٌ لِلنَّاسِ﴾. فتسير النحلة على دروب دقيقة وتصنع الخلايا السداسية التي أثبتت الرياضيات أنها أفضل شكل هندسي يوفر الشمع ويحمل أكبر وزن.'
+      'خاطب الله النحلة بصيغة التأنيث، والعاملات من النحل إناث: ﴿وَأَوْحَى رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ * ثُمَّ كُلِي مِنْ كُلِّ الثَّمَرَاتِ فَاسْلُكِي سُبُلَ رَبِّكِ ذُلُلًا يَخْرُجُ مِنْ بُطُونِهَا شَرَابٌ مُخْتَلِفٌ أَلْوَانُهُ فِيهِ شِفَاءٌ لِلنَّاسِ﴾. فتسير النحلة على دروب دقيقة وتصنع الخلايا السداسية التي أثبتت الرياضيات أنها أفضل شكل هندسي يوفر الشمع ويحمل أكبر وزن.'
     ),
     physicalTraits: {
       size: t('12–15 mm worker length, 20 mm queen', '12–15 mm ouvrière, 20 mm reine', 'طول العاملة 12-15 مم، والملكة نحو 20 مم'),
-      habitat: t('Mountain cliffs, hollow trunks, human apiaries', 'Falaises rocheuses, troncs creux et ruches', 'صدوع الجبال، تجاويف الأشجار، وخلايا النحالين'),
-      uniqueFeature: t('Compound eyes sensitive to polarized UV light; pollen baskets; 200 wingbeats/sec', 'Yeux à facettes détectant les ultraviolets et corbeilles à pollen', 'عيون مركبة ترى الضوء فوق البنفسجي، وسلال لحمل حبوب اللقاح، و230 خفقة جناح بالثانية'),
+      habitat: t('Mountain cliffs, hollow trunks, human apiaries', 'Falaises rocheuses, troncs creux et ruches', 'صدوع الجبال وتجاويف الأشجار وخلايا النحّالين'),
+      uniqueFeature: t('Compound eyes sensitive to polarized UV light; pollen baskets; 200 wingbeats/sec', 'Yeux à facettes détectant les ultraviolets et corbeilles à pollen', 'عيون مركبة ترى الضوء فوق البنفسجي، وسلال لحمل حبوب اللقاح، و230 خفقة جناح في الثانية'),
     },
     motion: {
       animationType: 'hover',
       strideLength: 'Rapid oscillating flight with figure-eight wing pattern',
-      paceDescription: t('Nimble aerial hover and dynamic waggle communication dance', 'Vol stationnaire ultra-précis et danse en huit codée', 'طيران مروحي دقيق متوازن ورقصة اهتزازية ترشد الخلية لاتجاه الزهور بدقة'),
+      paceDescription: t('Nimble aerial hover and dynamic waggle communication dance', 'Vol stationnaire ultra-précis et danse en huit codée', 'طيران مروحي دقيق متوازن ورقصة اهتزازية ترشد الخلية إلى اتجاه الزهور'),
       soundOrSignal: t('Warm rhythmic buzzing vibration at 200–250 Hz', 'Bourdonnement doux et continu à 250 Hz', 'طنين متناغم دافئ بتردد 200 إلى 250 هرتز يبعث على الراحة'),
     },
     benefitsAndWisdom: {
       spiritual: t(
         'Metaphor for the true believer: eats only pure things, produces only beneficial goodness, and alights upon fragile blossoms without breaking them.',
         'La parabole du croyant : ne consomme que le pur, ne produit que le bien et se pose sur la fleur sans la flétrir ni la briser.',
-        'شبه النبي ﷺ المؤمن بالنحلة: لا تأكل إلا طيباً، ولا تضع إلا طيباً، وإذا سقطت على عود نخر لم تكسره.'
+        'شبه النبي ﷺ المؤمن بالنحلة: لا تأكل إلا طيبًا، ولا تضع إلا طيبًا، وإذا سقطت على عود نخر لم تكسره.'
       ),
       sunnahGuidance: t(
         'The Prophet ﷺ prohibited killing the honeybee and praised honey as one of the twin master remedies (along with the Qur’an).',
         'Le Prophète ﷺ a interdit de tuer l’abeille et a qualifié le miel et le Coran de « deux grands guérisseurs ».',
-        'نهى النبي ﷺ عن قتل النحلة وأوصى بالاستشفاء بالعسل مبيناً أنه شفاء من كل داء.'
+        'نهى النبي ﷺ عن قتل النحلة، وذكر العسل فيما يُستشفى به.'
       ),
       scientificEcological: t(
         'Pollinates 75% of global flowering plants and food crops; produces royal jelly, propolis, and beeswax with potent antimicrobial peptides.',
@@ -601,23 +601,23 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The desert predator falsely accused by Yusuf’s brothers of devouring him; in the Sunnah, a wolf is reported to have spoken to a shepherd and pointed him to the Prophet ﷺ.',
       'Le prédateur du désert faussement accusé par les frères de Joseph de l’avoir dévoré ; dans la Sunna, un loup aurait parlé à un berger et l’aurait orienté vers le Prophète ﷺ.',
-      'الذئب الذي اتهمه إخوة يوسف كذبًا بأكله، وفي السنة رُوي أن ذئبًا كلّم راعيًا ودلّه على النبي ﷺ.'
+      'الذئب الذي اتهمه إخوة يوسف كذبًا بأكل أخيهم، ورُوي في السنة أن ذئبًا كلّم راعيًا ودلّه على النبي ﷺ.'
     ),
     whatTheyDid: t(
       'Yusuf’s brothers plotted against him out of jealousy, cast him into the dark depths of the desert cistern, stained his tunic with false sheep’s blood, and wept before their father Yaqub saying: "O our father, we went racing and left Yusuf with our possessions, and the wolf ate him." Yaqub saw through their deception and declared: "Rather, your souls have enticed you to something, so patience is most fitting." Centuries later in the outskirts of Madinah, a wolf sat upon its tail and addressed a shepherd in plain Arabic, directing him to the final Messenger of Allah in Yathrib.',
       'Les frères jaloux de Joseph le jetèrent dans un puits, souillèrent sa tunique d’un faux sang et dirent à leur père Jacob : « Nous faisions la course et avons laissé Joseph près de nos affaires, et le loup l’a dévoré. » Jacob comprit leur mensonge : « Vos âmes vous ont plutôt suggéré un méfait; belle patience donc ! » Plus tard, aux portes de Médine, un loup parla à un berger pour lui révéler la venue du Prophète ﷺ.',
-      'تآمر إخوة يوسف عليه فألقوه في غيابت الجب وجاؤوا أباهم عشاءً يبكون وجاؤوا على قميصه بدم كذب وقالوا: ﴿إِنَّا ذَهَبْنَا نَسْتَبِقُ وَتَرَكْنَا يُوسُفَ عِنْدَ مَتَاعِنَا فَأَكَلَهُ الذِّئْبُ﴾. فعلم يعقوب براءته وقال بل سولت لكم أنفسكم أمراً فصبر جميل. وفي العهد النبوي، نطق الذئب بشهادة التوحيد والنبوة في معجزة باهرة شهدها الصحابة الكرام.'
+      'تآمر إخوة يوسف عليه فألقوه في غيابت الجب وجاؤوا أباهم عشاءً يبكون وجاؤوا على قميصه بدم كذب وقالوا: ﴿إِنَّا ذَهَبْنَا نَسْتَبِقُ وَتَرَكْنَا يُوسُفَ عِنْدَ مَتَاعِنَا فَأَكَلَهُ الذِّئْبُ﴾. فلم يصدّقهم يعقوب، وقال: بل سولت لكم أنفسكم أمرًا فصبر جميل. ورُوي أن ذئبًا في العهد النبوي كلّم راعيًا ودلّه على النبي ﷺ.'
     ),
     physicalTraits: {
       size: t('Slim desert build, 65–70 cm shoulder height, 18–25 kg', 'Silhouette élancée adaptée au désert, 20 kg', 'بنية صحراوية رشيقة ونحيفة تناسب بيئة الرمال والصخور'),
       habitat: t('Arid plateaus, limestone wadis of Canaan and Hijaz', 'Plateaux arides et oueds de Canaan et du Hedjaz', 'أودية كنعان وهضاب الحجاز الصخرية'),
-      uniqueFeature: t('Tawny-grey camouflage fur; piercing amber nocturnal eyes', 'Pelage sable camouflé et yeux d’ambre perçants', 'فراء ترابي يندمج مع الرمال، وعيون عسلية خارقة الرؤية ليلاً'),
+      uniqueFeature: t('Tawny-grey camouflage fur; piercing amber nocturnal eyes', 'Pelage sable camouflé et yeux d’ambre perçants', 'فراء ترابي يندمج مع الرمال، وعيون عسلية حادّة البصر ليلًا'),
     },
     motion: {
       animationType: 'walk',
       strideLength: 'Silent stealth trot pacing tens of miles',
       paceDescription: t('Enduring desert trot covering vast territory effortlessly', 'Trot économique et furtif couvrant des dizaines de kilomètres', 'خبب صحراوي متزن طويل النفس يقطع به مسافات شاسعة بصمت'),
-      soundOrSignal: t('Haunting low nocturnal pack howl across desert canyons', 'Hurlement nocturne résonnant dans les défilés', 'عواء عميق شجي يتردد صداه في سكون الصحراء ليلاً'),
+      soundOrSignal: t('Haunting low nocturnal pack howl across desert canyons', 'Hurlement nocturne résonnant dans les défilés', 'عواء عميق شجي يتردد صداه في سكون الصحراء ليلًا'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -660,7 +660,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     whatTheyDid: t(
       'After Qabil murdered his pious brother Habil in the first murder of human history, he wandered tormented and bewildered, not knowing what to do with his brother’s lifeless corpse. Allah sent a raven that began excavating the earth with its beak and talons to bury another deceased raven. Witnessing this instinctive instruction, Qabil cried out in deep remorse: "Woe to me! Have I failed to be like this raven and conceal the body of my brother?" And he became of the regretful, learning human burial from a bird.',
       'Après avoir tué son frère pieux Abel, Caïn resta désemparé, portant le corps sans savoir comment l’ensevelir. Allah dépêcha alors un corbeau qui se mit à creuser le sol avec son bec et ses serres pour y enfouir la dépouille d’un congénère. Témoin de cette leçon instinctive, Caïn s’écria de remords : « Malheur à moi ! Suis-je incapable d’être comme ce corbeau pour ensevelir mon frère ? » et il fut envahi de regrets.',
-      'لما قتل قابيل أخاه هابيل ظل حائراً حزيناً يحمل جثمانه لا يدري ما يصنع به، فبعث الله غرابين فاقتتلا فقتل أحدهما الآخر، ثم حفر الغراب الحي بمنقاره ومخالبه في التراب حتى أحدث حفرة ثم وقى جثة صاحبه بالتراب. فرأى قابيل ذلك فصاح نادماً: ﴿يَا وَيْلَتَا أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَذَا الْغُرَابِ فَأُوَارِيَ سَوْءَةَ أَخِي فَأَصْبَحَ مِنَ النَّادِمِينَ﴾، فتعلمت الإنسانية دفن الموتى.'
+      'لما قتل قابيل أخاه هابيل ظل حائرًا حزينًا يحمل جثمانه لا يدري ما يصنع به، فبعث الله غرابين فاقتتلا فقتل أحدهما الآخر، ثم حفر الغراب الحي بمنقاره ومخالبه في التراب حتى أحدث حفرة ثم وارى صاحبه بالتراب. فرأى قابيل ذلك فصاح نادمًا: ﴿يَا وَيْلَتَا أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَذَا الْغُرَابِ فَأُوَارِيَ سَوْءَةَ أَخِي فَأَصْبَحَ مِنَ النَّادِمِينَ﴾، فتعلمت الإنسانية دفن الموتى.'
     ),
     physicalTraits: {
       size: t('55–65 cm length, 115–130 cm wingspan', '60 cm de long, 120 cm d’envergure', 'طوله 55-65 سم، وامتداد جناحيه نحو 120 سم'),
@@ -677,7 +677,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       spiritual: t(
         'Teaches humanity the sacred dignity of burying the dead (Takreem al-Mayyit) and reveals how arrogance blinds man while instinctive creatures obey natural order.',
         'Consacre la sacralité de l’inhumation humaine et rappelle que l’orgueil aveugle l’homme là où l’animal suit la sagesse naturelle.',
-        'تقرير حرمة جسد الميت ووجوب مواراته إكراماً للإنسان، وأن الكبر يعمي البصيرة حتى يحتاج الإنسان إلى طائر ليعلمه.'
+        'تقرير حرمة جسد الميت ووجوب مواراته إكرامًا للإنسان، وأن الكبر يعمي البصيرة حتى يحتاج الإنسان إلى طائر ليعلمه.'
       ),
       sunnahGuidance: t(
         'Islamic jurisprudence established burial in earth as obligatory practice based on this Quranic foundation.',
@@ -687,7 +687,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       scientificEcological: t(
         'Corvids possess the highest encephalization quotient among birds, equivalent to chimpanzees; solve multi-stage puzzle tasks and teach social mourning behaviors.',
         'Les corvidés possèdent une intelligence égale aux grands primates : usage d’outils, mémoire faciale et rites de deuil collectifs.',
-        'الإعجاز العلمي في ذكاء الغراب؛ حيث أثبتت الدراسات أنه يمتلك أعلى نسبة ذكاء بين الطيور، ويستخدم الأدوات، ويواري موتاه.'
+        'الغراب من أذكى الطيور: يستخدم الأدوات ويحل المسائل، وتجتمع الغربان حول موتاها.'
       ),
       practicalBenefits: t(
         'Natural ecosystem undertaker removing carrion swiftly and recycling organic matter to prevent disease outbreaks.',
@@ -719,7 +719,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The arachnid architect honored with Surah Al-Ankabut, weaving geometrically intricate webs whose fragility illustrates false idols; in the Hijrah, its gossamer web shielded the Prophet ﷺ in the Cave of Thawr.',
       'La tisseuse émérite honorée d’une sourate, dont la toile fragile symbolise l’illusion des idoles et qui protégea le Prophète ﷺ à la grotte de Thawr.',
-      'الحشرة الناسجة التي ضرب الله ببيتها مثلاً في سورة العنكبوت لبيان وهن الشرك، والتي نسجت خيوطها بأمر الله على فم غار ثور حماية لرسول الله ﷺ وصاحبه أبي بكر.'
+      'الحشرة الناسجة التي ضرب الله ببيتها مثلًا في سورة العنكبوت لبيان وهن الشرك، ويُروى أنها نسجت على فم غار ثور يوم الهجرة.'
     ),
     whatTheyDid: t(
       'Allah struck a profound parable: "The example of those who take protectors other than Allah is like that of the spider who takes [fem.] a house; and indeed, the frailest of houses is the house of the spider, if they only knew." The verb is feminine in Arabic, and it is mostly females that build the webs. According to Hijrah reports, the Quraysh trackers climbed Mount Thawr, saw an intact web across the cave mouth and turned back.',
@@ -727,9 +727,9 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       'ضرب الله بها مثلًا للمشركين الذين يعتمدون على غير الله: ﴿مَثَلُ الَّذِينَ اتَّخَذُوا مِنْ دُونِ اللَّهِ أَوْلِيَاءَ كَمَثَلِ الْعَنْكَبُوتِ اتَّخَذَتْ بَيْتًا وَإِنَّ أَوْهَنَ الْبُيُوتِ لَبَيْتُ الْعَنْكَبُوتِ لَوْ كَانُوا يَعْلَمُونَ﴾، وجاء الفعل مؤنثًا ﴿اتَّخَذَتْ﴾، وأكثر من ينسج البيوت إناث العنكبوت. وتذكر روايات الهجرة أن خيوطها على باب غار ثور صرفت أعين المشركين.'
     ),
     physicalTraits: {
-      size: t('5–30 mm body length, orb web up to 1 meter wide', '5–30 mm, toile circulaire jusqu’à 1 m', 'طول جسمها 5-30 مم، وباع شبكتها يتجاوز متراً كاملاً'),
-      habitat: t('Cave crevices, stone walls, vegetation, rock shelters', 'Parois rocheuses, crevasses de grottes et arbustes', 'شروخ الصخور، مداخل الكهوف، والأغصان النامية'),
-      uniqueFeature: t('Spinneret glands synthesizing liquid protein that solidifies into silk stronger than steel', 'Filières filant une soie liquide se solidifiant en fils plus résistants que l’acier', 'غدد حريرية تفرز بروتيناً سائلاً يتحول إلى خيوط أقوى من الفولاذ وأكثر مرونة'),
+      size: t('5–30 mm body length, orb web up to 1 meter wide', '5–30 mm, toile circulaire jusqu’à 1 m', 'طول جسمها 5-30 مم، وباع شبكتها يتجاوز مترًا كاملًا'),
+      habitat: t('Cave crevices, stone walls, vegetation, rock shelters', 'Parois rocheuses, crevasses de grottes et arbustes', 'شقوق الصخور ومداخل الكهوف والأغصان'),
+      uniqueFeature: t('Spinneret glands synthesizing liquid protein that solidifies into silk stronger than steel', 'Filières filant une soie liquide se solidifiant en fils plus résistants que l’acier', 'غدد حريرية تفرز بروتينًا سائلًا يتحول إلى خيوط أقوى من الفولاذ وأكثر مرونة'),
     },
     motion: {
       animationType: 'walk',
@@ -741,7 +741,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       spiritual: t(
         'Teaches that relying on created beings instead of the Creator is as fragile as a cobweb; proves that the smallest fragile means can achieve divine victory.',
         'Révèle la précarité de l’associationnisme et montre que les moyens les plus infimes triomphent des plus grands complots sous la garde divine.',
-        'بيان وهن الشرك وعجز الآلهة الباطلة، وأن جند الله أضعف من خيط العنكبوت ولكنها تصنع المعجزات بتأييد الله.'
+        'بيان وهن الشرك وعجز الآلهة الباطلة، وأن الله ينصر عباده بأضعف خلقه إذا شاء.'
       ),
       sunnahGuidance: t(
         'The Sunnah honors the spider’s web as a peaceful protective veil during the critical hour of the Islamic mission.',
@@ -751,7 +751,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       scientificEcological: t(
         'Spider silk possesses tensile strength of 1.3 GPa (comparable to high-grade steel alloy) with triple elasticity; primary controller of mosquito and insect populations.',
         'La soie d’araignée égale la résistance des meilleurs aciers avec une élasticité triple; consomme des milliards d’insectes nuisibles.',
-        'الإعجاز الحيوي في خيوط العنكبوت الفائقة القوة والمرونة، ودورها في افتراس مليارات الحشرات الضارة والبعوض سنوياً.'
+        'الإعجاز الحيوي في خيوط العنكبوت الفائقة القوة والمرونة، ودورها في افتراس مليارات الحشرات الضارة والبعوض سنويًا.'
       ),
       practicalBenefits: t(
         'Biomimetic research for biodegradable surgical sutures, ultra-light armor cables, and ecological mosquito suppression.',
@@ -781,9 +781,9 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     ],
     relatedProphets: ['muhammad'],
     summary: t(
-      'The diminutive insect cited in Surah Al-Baqarah (2:26) whose micro-engineering astounds science: carrying ectoparasitic water mites living upon its body, equipped with 100 compound eyes, 3 hearts, 6 surgical micro-blades, and infrared thermoreception.',
-      'L’insecte mentionné dans la sourate Al-Baqarah (2:26) dont la biomécanique prodigieuse recèle des acariens parasites vivant sur son corps, 100 yeux composés, 3 cœurs et 6 micro-aiguilles chirurgicales.',
-      'الحشرة المعجزة المذكورة في سورة البقرة التي كشف العلم عن تعقيدها المجهري الفائق: طفيليات ميكروسكوبية تعيش فوق ظهرها، و100 عين مركبة، و3 قلوب، و6 إبر جراحية دقيقة، ومستقبلات حرارية ترصد 0.001 درجة.'
+      'The tiny insect cited in Surah Al-Baqarah (2:26), whose fine structure astonishes science.',
+      'Le minuscule insecte cité dans la sourate Al-Baqara (2:26), dont la fine structure étonne la science.',
+      'الحشرة الصغيرة المذكورة في سورة البقرة (2:26)، التي يدهش العلمَ دقةُ تركيبها.'
     ),
     whatTheyDid: t(
       'When polytheists questioned why the Creator would cite small insects, Allah revealed: "Indeed, Allah is not timid to present an example — that of a mosquito or what is above it (فما فوقها)." Modern electron microscopy confirmed that adult mosquitoes carry specialized ectoparasitic water mites (Arrenurus spp.) firmly anchored atop their thorax and abdomen, sucking their fluids — a whole living ecosystem thriving upon the mosquito.',
@@ -792,8 +792,8 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     ),
     physicalTraits: {
       size: t('3–6 mm body length, 1.5–2.5 mg weight', '3–6 mm de long, 1,5–2,5 mg', 'طول 3-6 مم، ووزن لا يتجاوز 2 مليغرام'),
-      habitat: t('Freshwater pools, marshes, vegetation, urban basins', 'Eaux stagnantes, marais et zones végétalisées', 'المياه الراكدة، البرك العذبة، والمستنقعات'),
-      uniqueFeature: t('Ectoparasitic mites living on its back; 6-needle proboscis, 3 hearts, 100 compound eye lenses', 'Acariens parasites sur son dos, trompe à 6 micro-bistouris, 3 cœurs et 100 facettes optiques', 'طفيليات مجهرية تعلو ظهرها، وخرطوم بـ 6 إبر جراحية دقيقة، و3 قلوب، و100 عين مركبة'),
+      habitat: t('Freshwater pools, marshes, vegetation, urban basins', 'Eaux stagnantes, marais et zones végétalisées', 'المياه الراكدة والبرك العذبة والمستنقعات'),
+      uniqueFeature: t('A mouthpart made of six fine needles; compound eyes with many lenses', 'Trompe faite de six fines aiguilles ; yeux composés à nombreuses facettes', 'خرطوم من ست إبر دقيقة، وعينان مركبتان كثيرتا العدسات'),
     },
     motion: {
       animationType: 'fly',
@@ -810,17 +810,17 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       sunnahGuidance: t(
         'The Prophet ﷺ used the wing of a mosquito as an eloquent metaphor for the absolute insignificance of worldly vanity without faith.',
         'Le Prophète ﷺ prit l’aile de moustique comme parabole de l’insignifiance de l’orgueil matériel.',
-        'ضرب النبي ﷺ جناح البعوضة مثلاً بليغاً لهوان الدنيا الزائلة عند الله تعالى.'
+        'ضرب النبي ﷺ جناح البعوضة مثلًا بليغًا لهوان الدنيا الزائلة عند الله تعالى.'
       ),
       scientificEcological: t(
         'Micro-engineering wonder: host to specialized Arrenurus parasites; aquatic larvae serve as foundation for freshwater ecosystems; males act as essential plant pollinators.',
         'Merveille biomécanique : hôte d’acariens parasites, base trophique aquatique et pollinisation par les mâles.',
-        'معجزة في الهندسة الحيوية: كائنات تعلو ظهرها، ويرقاتها أساس للسلسلة الغذائية في المياه العذبة، وذكورها ملقحات هامة للنباتات.'
+        'معجزة في الهندسة الحيوية: كائنات تعلو ظهرها، ويرقاتها أساس للسلسلة الغذائية في المياه العذبة، وذكورها تلقّح النباتات.'
       ),
       practicalBenefits: t(
         'Biomimetic design of painless micro-needles and surgical micro-injectors based on the serrated mosquito proboscis.',
         'Conception de micro-aiguilles indolores et de scalpels chirurgicaux inspirés de la trompe du moustique.',
-        'تصميم إبر طبية دقيقة غير مؤلمة للحقن وسحب الدم مستوحاة من التركيب المشرطي لخرطوم البعوضة.'
+        'تصميم إبر طبية دقيقة غير مؤلمة للحقن وسحب الدم مستوحاة من تركيب خرطوم البعوضة.'
       ),
     },
   },
@@ -847,50 +847,50 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The noble steeds honored with divine oaths in Surah Al-Adiyat, panting in dawn charges and striking fire with their hooves; beloved to Sulayman and blessed in the Sunnah until the End of Time.',
       'Les coursiers d’élite chantés dans la sourate Al-Adiyat, jaillissant à l’aube et faisant jaillir des étincelles sous leurs sabots, bénis jusqu’à la fin des temps.',
-      'الخيل العربية الأصيلة التي أقسم الله بها في سورة العاديات: تضبح أنفاسها في الكرّ، وتقدح بحوافرها الشرر، والتي شغف بها سليمان حباً في سبيل ربه، وعقد النبي ﷺ الخير في نواصيها إلى يوم القيامة.'
+      'الخيل التي أقسم الله بها في سورة العاديات: تضبح في عدوها وتقدح بحوافرها الشرر. وأحبها سليمان عليه السلام، وقال النبي ﷺ إن الخير معقود في نواصيها إلى يوم القيامة.'
     ),
     whatTheyDid: t(
       'Allah swore by the charging war horses: "By the racers panting, and the producers of sparks striking, and the chargers at dawn, stirring up thereby clouds of dust, penetrating into the center of the gathering." Prophet Sulayman inspected his parade of noble pedigree steeds (As-Safinat al-Jiyad) standing poised on three legs with the toe of the fourth tipped, praising their beauty and dedicating them for defending the faith. In the Sunnah, the horse is celebrated for courage, loyalty, and companionship in defending justice.',
       'Allah jura par la fougue des coursiers : « Par les coursiers haletants, qui font jaillir des étincelles, qui attaquent au matin, soulevant un nuage de poussière, et fendent le centre de l’ennemi ! » Salomon passa en revue ses purs-sangs d’exception (As-Safinat al-Jiyad) dressés sur trois membres et caressa leurs crinières en hommage à leur noblesse.',
-      'أقسم الله بالخيل العادية في سبيله قسماً يخلع القلوب: ﴿وَالْعَادِيَاتِ ضَبْحًا * فَالْمُورِيَاتِ قَدْحًا * فَالْمُغِيرَاتِ صُبْحًا * فَأَثَرْنَ بِهِ نَقْعًا * فَوَسَطْنَ بِهِ جَمْعًا﴾. وعرضت على سليمان عليه السلام الخيل الصافنات الجياد العظيمة الحُسن، فمسح على أعناقها وسوقها تكرماً وحباً للجهاد في سبيل الله، وجعلها النبي ﷺ علامة العزة والرباط.'
+      'أقسم الله بالخيل العادية في سبيله قسمًا يخلع القلوب: ﴿وَالْعَادِيَاتِ ضَبْحًا * فَالْمُورِيَاتِ قَدْحًا * فَالْمُغِيرَاتِ صُبْحًا * فَأَثَرْنَ بِهِ نَقْعًا * فَوَسَطْنَ بِهِ جَمْعًا﴾. وعرضت على سليمان عليه السلام الخيل الصافنات الجياد العظيمة الحُسن، فمسح على أعناقها وسوقها تكرمًا وحبًا للجهاد في سبيل الله، وجعلها النبي ﷺ علامة العزة والرباط.'
     ),
     physicalTraits: {
       size: t('145–155 cm wither height, 400–500 kg', '1,50 m au garrot, 450 kg', 'ارتفاعها نحو 150 سم، ووزنها من 400 إلى 500 كجم'),
       habitat: t('Arabian desert pastures, steppes, open plains', 'Déserts arabiques et vastes plaines steppiques', 'السهول والصحارى العربية والمروج المفتوحة'),
-      uniqueFeature: t('High-set arched tail carriage, dished facial profile, deep lung capacity', 'Port de queue en panache, profil concave raffiné et souffle puissant', 'رأس مقعر منحوت، رقبة مقوسة، ذيل مرفوع كالشعلة، وسعة رئوية خارقة'),
+      uniqueFeature: t('High-set arched tail carriage, dished facial profile, deep lung capacity', 'Port de queue en panache, profil concave raffiné et souffle puissant', 'رأس مقعّر الجبهة، ورقبة مقوّسة، وذيل مرفوع، وسعة رئوية كبيرة'),
     },
     motion: {
       animationType: 'gallop',
       strideLength: 'Thundering 4-beat gallop with spark-striking hoof strike',
       paceDescription: t('Explosive 4-beat full gallop reaching 60 km/h with sparks flying from stony hooves', 'Galop à quatre temps foudroyant faisant jaillir le feu des silex', 'عدو سريع رباعي الضربات يبلغ 60 كم/ساعة تقدح حوافره الشرر في الصخور'),
-      soundOrSignal: t('Deep rhythmic "Dabh" breath sound of exertion and piercing neigh', 'Dabh (souffle haletant héroïque) et hennissement perçant', 'الضبح: صوت أنفاسها الشجاعة عند العدو الشديد والصلصلة المهيبة'),
+      soundOrSignal: t('Deep rhythmic "Dabh" breath sound of exertion and piercing neigh', 'Dabh (souffle haletant héroïque) et hennissement perçant', 'الضبح، وهو صوت أنفاسها عند العدو الشديد، والصهيل'),
     },
     benefitsAndWisdom: {
       spiritual: t(
         'Embodies loyalty, courage in the face of danger, and devotion to duty; symbol of power consecrated entirely for righteous causes.',
         'Incarne le courage indomptable, la fidélité héroïque et le dévouement désintéressé pour la justice.',
-        'رمز الشهامة والعزة والوفاء؛ وبذل القوة في نصرة الحق، وعقد الخير في نواصيها ثواباً وبطولة.'
+        'رمز الشهامة والعزة والوفاء وبذل القوة في نصرة الحق.'
       ),
       sunnahGuidance: t(
         'The Prophet ﷺ encouraged horseback riding and archery, stating that feeding and caring for a horse in Allah’s path weighs heavy on the scales on Judgment Day.',
         'Le Prophète ﷺ a encouragé l’équitation et a promis une récompense pour chaque grain d’avoine offert à un cheval.',
-        'حث النبي ﷺ على ركوب الخيل وإكرامها، وجعل روثها وبولها وأجر علفها حسنات في ميزان صاحبها يوم القيامة.'
+        'حث النبي ﷺ على ركوب الخيل وإكرامها، وأخبر أن علفها وروثها وبولها حسنات في ميزان من احتبسها في سبيل الله يوم القيامة.'
       ),
       scientificEcological: t(
         'Large splenic reservoir releasing stored red blood cells during exertion, boosting oxygen-carrying hematocrit by 50% without fatigue.',
         'Réservoir splénique unique libérant instantanément des globules rouges lors de l’effort pour une endurance aérobie maximale.',
-        'الإعجاز الفسيولوجي في طحال الحصان الذي يضخ مليارات كرات الدم الحمراء عند العدو لرفع طاقة الأكسجين تلقائياً.'
+        'الإعجاز الفسيولوجي في طحال الحصان الذي يضخ مليارات كرات الدم الحمراء عند العدو لرفع طاقة الأكسجين تلقائيًا.'
       ),
       practicalBenefits: t(
         'Therapeutic equine therapy (hippotherapy) for motor and sensory neurological rehab; supreme agility and transport in rough terrain.',
         'Hippothérapie rééducative neuro-motrice, sport d’élite et déplacement tout-terrain.',
-        'العلاج بركوب الخيل لتأهيل الأعصاب والعمود الفقري، وركوب العزة والتريض البدني المتكامل.'
+        'العلاج بركوب الخيل لتأهيل الأعصاب والعمود الفقري، والرياضة البدنية.'
       ),
     },
   },
   {
     id: 'buraq',
-    name: t('Al-Buraq (The Celestial Mount)', 'Al-Bourâq (La Monture Céleste)', 'البراق (مركب الإسراء والمعراج)'),
+    name: t('Al-Buraq (The Celestial Mount)', 'Al-Bouraq (La Monture Céleste)', 'البراق (مركب الإسراء والمعراج)'),
     scientificName: '—',
     arabicCalligraphy: 'سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى',
     category: 'mammals',
@@ -902,7 +902,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         number: '3207',
         text: t(
           'I was brought Al-Buraq, a white animal, larger than a donkey and smaller than a mule, whose step reaches as far as its sight can see. I mounted it until I arrived at Jerusalem, and tied it to the ring which the Prophets used to tie to.',
-          'On m’amena Al-Bourâq, un animal blanc, plus grand qu’un âne et plus petit qu’un mulet, dont chaque foulée atteint l’horizon de son regard. Je le montai jusqu’à Jérusalem et l’attachai à l’anneau où s’attachaient les prophètes.',
+          'On m’amena Al-Bouraq, un animal blanc, plus grand qu’un âne et plus petit qu’un mulet, dont chaque foulée atteint l’horizon de son regard. Je le montai jusqu’à Jérusalem et l’attachai à l’anneau où s’attachaient les prophètes.',
           'أُتِيتُ بِالْبُرَاقِ، وَهُوَ دَابَّةٌ أَبْيَضُ طَوِيلٌ، فَوْقَ الحِمَارِ وَدُونَ البَغْلِ، يَضَعُ حَافِرَهُ عِنْدَ مُنْتَهَى طَرْفِهِ، فَرَكِبْتُهُ حَتَّى أَتَيْتُ بَيْتَ المَقْدِسِ، فَرَبَطْتُهُ بِالحَلْقَةِ الَّتِي يَرْبِطُ بِهِ الأَنْبِيَاءُ.'
         ),
       },
@@ -911,7 +911,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         number: '164',
         text: t(
           'Jibril accompanied the Prophet ﷺ upon Al-Buraq during the miraculous Night Journey (Isra’) from Makkah to Al-Quds and up into the Seven Heavens.',
-          'Gabriel accompagna le Prophète ﷺ sur Al-Bourâq lors du Voyage Nocturne de La Mecque à Jérusalem puis aux Cieux.',
+          'Gabriel accompagna le Prophète ﷺ sur Al-Bouraq lors du Voyage Nocturne de La Mecque à Jérusalem puis aux Cieux.',
           'صَحِبَ جِبْرِيلُ عَلَيْهِ السَّلَامُ النَّبِيَّ ﷺ عَلَى الْبُرَاقِ فِي لَيْلَةِ الْإِسْرَاءِ وَالْمِعْرَاجِ.'
         ),
       },
@@ -920,22 +920,22 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The luminous, white celestial steed of the Prophets whose stride reaches the furthest horizon of its gaze, carrying the Prophet Muhammad ﷺ across the deserts from Makkah to Jerusalem in a fraction of a night.',
       'La monture céleste immaculée dont chaque foulée atteint l’horizon de sa vue, portant le Prophète ﷺ de La Mecque à Jérusalem en un instant de la nuit.',
-      'دابة الإسراء النورانية البيضاء ذات الخطو الإعجازي الذي يقع حافرها عند منتهى بصرها، حملت خير خلق الله ﷺ بصحبة جبريل من المسجد الحرام إلى المسجد الأقصى.'
+      'دابة الإسراء البيضاء، يقع حافرها عند منتهى طرفها، حملت النبي ﷺ بصحبة جبريل من المسجد الحرام إلى المسجد الأقصى.'
     ),
     whatTheyDid: t(
       'On the momentous night of Al-Isra’ wal-Mi’raj, Angel Jibril brought Al-Buraq to the Prophet ﷺ at the Ka’bah. The creature shied slightly in awe of the Master of the First and the Last, until Jibril said to it: "Are you shying from Muhammad? None more honored by Allah has ever mounted you!" Al-Buraq sweat in reverent awe. The Prophet mounted it and in seconds it traversed the ancient caravan route, placing each hoof at the ultimate vanishing point of its vision. Upon reaching Bayt al-Maqdis, the Prophet ﷺ tied it to the historic ring at the Western Wall of the sanctuary, where earlier prophets had tied it, before leading all 124,000 prophets in prayer.',
-      'Lors de la nuit d’Al-Isra, Gabriel amena Al-Bourâq au Prophète ﷺ près de la Ka’ba. L’animal frémit de majesté, jusqu’à ce que Gabriel lui dise : « Te cabres-tu devant Muhammad ? Nul n’a été plus noble auprès d’Allah à te monter ! » Al-Bourâq transpira de vénération. Le Prophète le monta et franchit la péninsule arabique à la vitesse du regard, avant de l’attacher à l’anneau sacré du mont du Temple.',
-      'في ليلة الإسراء والمعراج، أتى جبريل عليه السلام بالبراق إلى النبي ﷺ، فاستصعبت الدابة هيبة وجلالاً، فقال لها جبريل: «أَبِمُحَمَّدٍ تَفْعَلِينَ هَذَا؟ فَمَا رَكِبَكِ أَحَدٌ أَكْرَمُ عَلَى اللَّهِ مِنْهُ!» ففاضت عرقاً خجلاً. فركبها النبي ﷺ وسار بها بسرعة تفوق سرعة الضوء، يضع حافره عند منتهى طرفه، حتى وافى بيت المقدس فربطه بالحلقة التي يربط بها الأنبياء وصلى بهم إماماً.'
+      'Lors de la nuit d’Al-Isra, Gabriel amena Al-Bouraq au Prophète ﷺ près de la Ka’ba. L’animal frémit de majesté, jusqu’à ce que Gabriel lui dise : « Te cabres-tu devant Muhammad ? Nul n’a été plus noble auprès d’Allah à te monter ! » Al-Bouraq transpira de vénération. Le Prophète le monta et franchit la péninsule arabique à la vitesse du regard, avant de l’attacher à l’anneau sacré du mont du Temple.',
+      'في ليلة الإسراء والمعراج، أتى جبريل عليه السلام بالبراق إلى النبي ﷺ، فاستصعبت الدابة هيبة وجلالًا، فقال لها جبريل: «أَبِمُحَمَّدٍ تَفْعَلِينَ هَذَا؟ فَمَا رَكِبَكِ أَحَدٌ أَكْرَمُ عَلَى اللَّهِ مِنْهُ!» ففاضت عرقًا خجلًا. فركبه النبي ﷺ، وهو يضع حافره عند منتهى طرفه، حتى أتى بيت المقدس فربطه بالحلقة التي يربط بها الأنبياء، وصلى بهم إمامًا.'
     ),
     physicalTraits: {
-      size: t('Intermediate scale between a donkey and a mule, glowing white luminosity', 'Taille intermédiaire entre l’âne et le mulet, éclat blanc pur', 'بين الحمار والبغل، أبيض ناصع يشع نوراً وسكينة'),
+      size: t('Intermediate scale between a donkey and a mule, glowing white luminosity', 'Taille intermédiaire entre l’âne et le mulet, éclat blanc pur', 'بين الحمار والبغل، أبيض ناصع يشع نورًا وسكينة'),
       habitat: t('Celestial realms; traversed terrestrial space from Makkah to Jerusalem', 'Royaumes célestes; a traversé l’espace terrestre de La Mecque à Jérusalem', 'الملأ الأعلى وعوالم القدس والسماء'),
-      uniqueFeature: t('Stride equivalent to the speed of vision; instantaneous trans-spatial travel', 'Foulée atteignant instantanément le point ultime du regard', 'خطوه عند منتهى طرف عينه، وسرعته الإعجازية الخارقة لقوانين الزمان والمكان'),
+      uniqueFeature: t('Stride equivalent to the speed of vision; instantaneous trans-spatial travel', 'Foulée atteignant instantanément le point ultime du regard', 'يضع خطوه عند منتهى بصره'),
     },
     motion: {
       animationType: 'gallop',
       strideLength: 'Speed-of-vision horizon jump (instantaneous displacement)',
-      paceDescription: t('Supersonic instantaneous spatial translation placing hoof at horizon edge', 'Translation spatiale instantanée à la vitesse de la perception visuelle', 'طيران وانتقال فوري يطوي الأرض طياً عند منتهى البصر'),
+      paceDescription: t('Supersonic instantaneous spatial translation placing hoof at horizon edge', 'Translation spatiale instantanée à la vitesse de la perception visuelle', 'طيران وانتقال فوري يطوي الأرض طيًا عند منتهى البصر'),
       soundOrSignal: t('Silent luminous glide accompanied by celestial serenity', 'Glissement silencieux de lumière pure', 'حركة نورانية صامتة لا صوت لها تخترق آفاق السماء'),
     },
     benefitsAndWisdom: {
@@ -946,7 +946,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       ),
       sunnahGuidance: t(
         'Tying Al-Buraq to the wall ring teaches the fundamental Sunnah principle of "Tying the Camel" (taking practical precautions alongside trusting Allah).',
-        'Le fait d’attacher Al-Bourâq enseigne le principe prophétique fondamental de joindre les causes matérielles à la confiance en Dieu.',
+        'Le fait d’attacher Al-Bouraq enseigne le principe prophétique fondamental de joindre les causes matérielles à la confiance en Dieu.',
         'ربط البراق بالحلقة درس عملي نبوي في الأخذ بالأسباب مع كمال التوكل على مسبب الأسباب.'
       ),
       scientificEcological: t(
@@ -974,12 +974,12 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The dense airborne squadrons sent by Allah over Makkah to defend the Ka’bah against the army of the Elephant, pelting the aggressors with clay pellets that reduced them to chewed straw.',
       'Les volées d’oiseaux dépêchées par Allah sur l’armée d’Abrahah, bombardant les envahisseurs de pierres d’argile cuite pour protéger la Ka’ba.',
-      'أسراب الطير المتتابعة التي أرسلها الله جنداً من السماء على جيش أبرهة، ترميهم بحجارة من سجيل منضود، فجعلتهم كأوراق الشجر اليابسة الممضوغة.'
+      'أسراب الطير المتتابعة التي أرسلها الله جندًا من السماء على جيش أبرهة، ترميهم بحجارة من سجيل منضود، فجعلتهم كأوراق الشجر اليابسة الممضوغة.'
     ),
     whatTheyDid: t(
       'When Abrahah’s elephant army refused to turn back from attacking the Ka’bah and the people of Makkah took refuge in the mountain peaks placing trust in Allah, Allah unleashed swarms of birds from the sea in dense, successive squadrons (Ababil). Each bird carried three pebbles of baked clay (Sijjil)—one in its beak and two in its talons. Flying over the armored battalions, they dropped the stones with pinpoint kinetic devastation, piercing shields, armor, and flesh, annihilating the invaders and preserving the sanctuary for the impending advent of the Prophet of Islam.',
       'Quand Abrahah s’obstina à détruire le sanctuaire, des nuées d’oiseaux parvinrent de la mer par vagues successives. Chaque oiseau portait trois cailloux d’argile pétrifiée : un au bec et deux aux serres. Ils lâchèrent leurs projectiles avec une force foudroyante qui traversa armures et montures, réduisant cette armée surpuissante à l’état de paille broyée.',
-      'حين احتشد جيش أبرهة واعتصم أهل مكة برؤوس الجبال سائلين رب البيت حماية بيته، أرسل الله طيراً جاءت من قِبل البحر جماعات متتابعة في أثر بعض كالإبل المؤبلة، مع كل طائر ثلاثة أحجار: حجر في منقاره وحجران في رجليه، أمثال الحمص والعدس. فحلقت فوقهم وقذفتهم بها، فما أصاب أحداً منهم حجر إلا نفذ من رأسه وخرق درعه وجسده حتى جعلهم الله كزرع أكلته الدواب وتفتت.'
+      'حين احتشد جيش أبرهة واعتصم أهل مكة برؤوس الجبال سائلين رب البيت حماية بيته، أرسل الله طيرًا جاءت من قِبل البحر جماعات يتبع بعضها بعضًا كالإبل المؤبلة، مع كل طائر ثلاثة أحجار: حجر في منقاره وحجران في رجليه، أمثال الحمص والعدس. فحلقت فوقهم وقذفتهم بها، فما أصاب أحدًا منهم حجر إلا نفذ من رأسه وخرق درعه وجسده حتى جعلهم الله كزرع أكلته الدواب وتفتت.'
     ),
     physicalTraits: {
       size: t('Swallow/swift-like swift tactical flight profile, 18–25 cm', 'Profil agile d’hirondelle ou de martinet, 20 cm', 'طير سريعة رشيقة تشبه الخطاطيف أو السنونوات البحرية'),
@@ -990,7 +990,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       animationType: 'fly',
       strideLength: 'High-speed coordinated dive-bombing vector',
       paceDescription: t('Precision high-speed formation dive release with synchronized bombing', 'Plongeon synchronisé à haute vitesse larguant leurs projectiles', 'انقضاض جوي سريع منسق برمي دقيق متتابع لا يخطئ هدفه'),
-      soundOrSignal: t('Rushing aerial wind vortex of synchronized wings', 'Vortex sonore des ailes fendant l’atmosphère', 'حفيف أجنحة كثيفة يملأ الأفق رعباً على المعتدين'),
+      soundOrSignal: t('Rushing aerial wind vortex of synchronized wings', 'Vortex sonore des ailes fendant l’atmosphère', 'حفيف أجنحة كثيفة يملأ الأفق رعبًا على المعتدين'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -1047,12 +1047,12 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     summary: t(
       'The pure domestic companion praised by the Prophet ﷺ as ritually clean (Tahira), where cruelty toward it brought Hellfire and compassion reflected the highest ethical ideals of Islam.',
       'Le compagnon domestique rituellement pur honoré par la Sunnah, dont la maltraitance valut l’Enfer et dont la bienveillance est un devoir sacré.',
-      'الحيوان الأليف الطاهر الذي بيّن النبي ﷺ طهارة سؤره وأنه من الطوافين في البيوت، وجعل حبسها وتعذيبها موجباً للنار والرحمة بها من شيم الأبرار.'
+      'الحيوان الأليف الطاهر الذي بيّن النبي ﷺ طهارة سؤره وأنه من الطوافين في البيوت، وجعل حبسها وتعذيبها موجبًا للنار والرحمة بها من شيم الأبرار.'
     ),
     whatTheyDid: t(
-      'The Prophet ﷺ elevated animal rights 1,400 years ago by delivering two monumental judgments regarding the cat. In the first, he revealed the divine punishment of a woman who cruelly imprisoned a cat until it starved. In the second, when a cat drank from his ablution vessel, he paused, let it quench its thirst fully, and made Wudu with the remaining water, declaring cats pure and cherished companions. The venerable companion Abd al-Rahman ibn Sakhr was famously nicknamed "Abu Hurairah" (Father of the Kitten) by the Prophet ﷺ because he cradled a small kitten in his sleeve.',
-      'Le Prophète ﷺ révolutionna l’éthique animale : il annonça la damnation d’une femme pour avoir affamé une chatte, et inversa les préjugés d’impureté en déclarant l’eau bue par un chat licite pour les ablutions. Le célèbre compagnon Abu Huraira reçut son surnom affectueux du Prophète lui-même pour avoir abrité un chaton sous sa manche.',
-      'أعلى النبي ﷺ من شأن الرحمة بالحيوان؛ فبين خطورة حبس الهرة حتى الموت واعتبره جريمة تدخل النار، وفي المقابل لما ولغت هرة في إناء وضوئه أمال لها الإناء حتى شربت ثم توضأ من سؤرها معلناً طهارتها. وأقر الصحابي الجليل أبا هريرة على كنيته لحمله قطة صغيرة في كمه وحنوّه عليها.'
+      'The Prophet ﷺ elevated animal rights 1,400 years ago by delivering two monumental judgments regarding the cat. In the first, he revealed the divine punishment of a woman who cruelly imprisoned a cat until it starved. In the second, when a cat drank from his ablution vessel, he paused, let it quench its thirst fully, and made Wudu with the remaining water, declaring cats pure and cherished companions. The venerable companion Abd al-Rahman ibn Sakhr was famously nicknamed "Abu Hurayrah" (Father of the Kitten) by the Prophet ﷺ because he cradled a small kitten in his sleeve.',
+      'Le Prophète ﷺ révolutionna l’éthique animale : il annonça la damnation d’une femme pour avoir affamé une chatte, et inversa les préjugés d’impureté en déclarant l’eau bue par un chat licite pour les ablutions. Le célèbre compagnon Abu Hurayra reçut son surnom affectueux du Prophète lui-même pour avoir abrité un chaton sous sa manche.',
+      'أعلى النبي ﷺ من شأن الرحمة بالحيوان؛ فأخبر أن امرأة دخلت النار في هرة حبستها حتى ماتت، ورُوي أنه أمال الإناء لهرة حتى شربت، ثم توضأ بفضلها وبيّن أنها ليست بنجس. وأقر الصحابي الجليل أبا هريرة على كنيته لحمله قطة صغيرة في كمه وحنوّه عليها.'
     ),
     physicalTraits: {
       size: t('25 cm height, 3–5 kg, flexible spine', '25 cm au garrot, 4 kg, colonne ultra-souple', 'طوله نحو 45 سم، ووزنه 3-5 كجم، وعموده الفقري فائق المرونة'),
@@ -1063,7 +1063,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       animationType: 'walk',
       strideLength: 'Silent direct-register velvet pacing',
       paceDescription: t('Silent padded velvet gait with rear paws stepping into front paw prints', 'Démarche feutrée quasi-silencieuse et bonds d’une prodigieuse agilité', 'مشية مخملية صامتة تضع فيها رجلها في موضع يدها بانسيابية مذهلة'),
-      soundOrSignal: t('Therapeutic low purr at 25–150 Hz promoting tissue healing', 'Ronronnement apaisant à 25-150 Hz favorisant la régénération tissulaire', 'خرخرة متواترة هادئة بتردد 25 إلى 140 هرتز ثبت علمياً أنها تخفف التوتر'),
+      soundOrSignal: t('Therapeutic low purr at 25–150 Hz promoting tissue healing', 'Ronronnement apaisant à 25-150 Hz favorisant la régénération tissulaire', 'خرخرة متواترة هادئة بتردد 25 إلى 140 هرتز ثبت علميًا أنها تخفف التوتر'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -1101,7 +1101,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
         number: '3251',
         text: t(
           'During the Hijrah, the Quraysh trackers reached Cave Thawr but saw a spider’s web over its mouth and turned back (Musnad Ahmad 3251; scholars differ on its grade). The report that two doves also nested there comes from weaker narrations and is not established.',
-          'Lors de l’Hégire, les poursuivants de Quraych arrivèrent à la grotte de Thawr mais virent une toile d’araignée à l’entrée et rebroussèrent chemin (Musnad Ahmad 3251 ; son degré est discuté). Le récit des deux colombes qui y auraient niché vient de narrations plus faibles et n’est pas établi.',
+          'Lors de l’Hégire, les poursuivants de Quraysh arrivèrent à la grotte de Thawr mais virent une toile d’araignée à l’entrée et rebroussèrent chemin (Musnad Ahmad 3251 ; son degré est discuté). Le récit des deux colombes qui y auraient niché vient de narrations plus faibles et n’est pas établi.',
           'فَأَمَرَ اللَّهُ تَعَالَى شَجَرَةً فَنَبَتَتْ، وَأَمَرَ الْعَنْكَبُوتَ فَنَسَجَتْ، وَأَمَرَ حَمَامَتَيْنِ فَبَاضَتَا عَلَى فَمِ الْغَارِ، فَصَرَفَ اللَّهُ بِذَلِكَ أَعْيُنَ الْمُشْرِكِينَ عَنْهُمَا.'
         ),
       },
@@ -1137,14 +1137,14 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     ),
     physicalTraits: {
       size: t('32–37 cm length, 64–72 cm wingspan', '32–37 cm de long, 64–72 cm d’envergure', 'طولها 32-37 سم، وامتداد جناحيها 64-72 سم'),
-      habitat: t('Rocky cliffs, ancient sanctuaries, desert oases, and mountain clefts', 'Falaises rocheuses, sanctuaires anciens, oasis désertiques', 'المنحدرات الصخرية، واحات النخيل، وجنبات الحرمين الشريفين'),
-      uniqueFeature: t('Iridescent neck plumage, incredible homing compass, and production of antioxidant crop milk', 'Plumage irisé au cou, compas magnétique inné et sécrétion de lait de jabot protecteur', 'ريش عنق قزحي متلألئ، بوصلة مغناطيسية فطرية، وإفراز لبن الحوصلة الغني بالمناعة'),
+      habitat: t('Rocky cliffs, ancient sanctuaries, desert oases, and mountain clefts', 'Falaises rocheuses, sanctuaires anciens, oasis désertiques', 'المنحدرات الصخرية وواحات النخيل وجنبات الحرمين الشريفين'),
+      uniqueFeature: t('Iridescent neck plumage, incredible homing compass, and production of antioxidant crop milk', 'Plumage irisé au cou, compas magnétique inné et sécrétion de lait de jabot protecteur', 'ريش عنق متلألئ بألوان قزحية، وبوصلة مغناطيسية فطرية، ولبن حوصلة يغذي به فراخه'),
     },
     motion: {
       animationType: 'fly',
       strideLength: 'Swift direct clapping flight up to 80 km/h',
       paceDescription: t('Graceful wing clapping and gliding with rapid horizontal speed', 'Vol battu direct et rapide avec d’amples planés', 'طيران سريع مستقيم مع رفرفة قوية وانزلاق هوائي انسيابي رشيق'),
-      soundOrSignal: t('Gentle repetitive "coo-coo-roo" cooing inspiring tranquility', 'Roucoulement doux et apaisant', 'هديل عذب رقيق "هدل" يبعث على الطمأنينة والسكينة'),
+      soundOrSignal: t('Gentle repetitive "coo-coo-roo" cooing inspiring tranquility', 'Roucoulement doux et apaisant', 'هديل عذب رقيق «هدل» يبعث على الطمأنينة والسكينة'),
     },
     benefitsAndWisdom: {
       spiritual: t(
@@ -1155,7 +1155,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
       sunnahGuidance: t(
         'Prophetic prohibition against harming nesting birds or separating a mother bird from her young; strict legal inviolability of birds within the sacred precincts of Mecca and Medina.',
         'Interdiction formelle de séparer une mère oiseau de ses petits et protection légale absolue dans les Sanctuaires sacrés.',
-        'النهي النبوي المشدد عن فجع الطير في فراخه أو صيد حمام الحرم، وتكريس مبدأ الرحمة الشاملة بكافة الكائنات الحية.'
+        'النهي النبوي المشدد عن فجع الطير في فراخه أو صيد حمام الحرم، وترسيخ الرحمة بالكائنات الحية كافة.'
       ),
       scientificEcological: t(
         'Strong magnetic and visual navigation lets pigeons home over hundreds of kilometres; they also spread seeds.',
@@ -1178,11 +1178,11 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     source: 'quran_and_sunnah',
     quranRefs: ['88:17-20', '16:5-7'],
     hadithRefs: [
-      { book: 'Bukhari', number: '2731', text: t4('At al-Hudaybiyah the Prophet’s ﷺ camel al-Qaswa’ knelt; he said she was held back by the One who held back the elephant.', 'À al-Hudaybiya, la chamelle du Prophète ﷺ, al-Qaswa’, s’agenouilla ; il dit qu’elle était retenue par Celui qui avait retenu l’éléphant.', 'بركت القصواء ناقة النبي ﷺ بالحديبية فقال: حبسها حابس الفيل.', 'En al-Hudaybiya la camella del Profeta ﷺ, al-Qaswa’, se arrodilló; dijo que la retenía Quien retuvo al elefante.') },
+      { book: 'Bukhari', number: '2731', text: t4('At al-Hudaybiyah the Prophet’s ﷺ camel al-Qaswa’ knelt; he said she was held back by the One who held back the elephant.', 'À al-Houdaybiya, la chamelle du Prophète ﷺ, al-Qaswa’, s’agenouilla ; il dit qu’elle était retenue par Celui qui avait retenu l’éléphant.', 'بركت القصواء ناقة النبي ﷺ بالحديبية فقال: حبسها حابس الفيل.', 'En al-Hudaybiya la camella del Profeta ﷺ, al-Qaswa’, se arrodilló; dijo que la retenía Quien retuvo al elefante.') },
     ],
     relatedProphets: ['salih', 'muhammad'],
     summary: t4(
-      'The Qur’an asks: “Do they not look at the camels, how they were created?” (88:17). Camels carried the Arabs, their trade, and the Prophet ﷺ on the Hijra.',
+      'The Qur’an asks: “Do they not look at the camels, how they were created?” (88:17). Camels carried the Arabs, their trade, and the Prophet ﷺ on the Hijrah.',
       'Le Coran demande : « Ne regardent-ils pas les chameaux, comment ils ont été créés ? » (88:17). Les chameaux portaient les Arabes, leur commerce, et le Prophète ﷺ lors de l’Hégire.',
       'يقول الله تعالى: «أفلا ينظرون إلى الإبل كيف خُلقت» (88:17). حملت الإبل العرب وتجارتهم، وحملت النبي ﷺ في هجرته.',
       'El Corán pregunta: «¿No miran a los camellos, cómo fueron creados?» (88:17). Los camellos llevaban a los árabes, su comercio y al Profeta ﷺ en la Hégira.',
@@ -1206,7 +1206,7 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     },
     benefitsAndWisdom: {
       spiritual: t('Looking with reflection at ordinary things leads to their Creator: the Qur’an starts with the camel.', 'Regarder avec réflexion les choses ordinaires mène à leur Créateur : le Coran commence par le chameau.', 'التأمل في المألوف يدل على خالقه، وقد بدأ القرآن بالإبل.'),
-      sunnahGuidance: t('The Prophet’s ﷺ camel al-Qaswa’ carried him; at al-Hudaybiyah he said she was held back by the One who held back the elephant (Bukhari 2731).', 'Sa chamelle al-Qaswa’ le portait ; à al-Hudaybiya il dit qu’elle était retenue par Celui qui avait retenu l’éléphant (Bukhari 2731).', 'كانت القصواء ناقته ﷺ، وقال يوم الحديبية: حبسها حابس الفيل (البخاري 2731).'),
+      sunnahGuidance: t('The Prophet’s ﷺ camel al-Qaswa’ carried him; at al-Hudaybiyah he said she was held back by the One who held back the elephant (Bukhari 2731).', 'Sa chamelle al-Qaswa’ le portait ; à al-Houdaybiya il dit qu’elle était retenue par Celui qui avait retenu l’éléphant (Bukhari 2731).', 'كانت القصواء ناقته ﷺ، وقال يوم الحديبية: حبسها حابس الفيل (البخاري 2731).'),
       scientificEcological: t('A camel can lose about a quarter of its body water and recover by drinking quickly; its body temperature rises during the day to save water.', 'Un chameau peut perdre environ un quart de l’eau de son corps et la récupérer en buvant vite ; sa température monte le jour pour économiser l’eau.', 'يتحمل الجمل فقدان نحو ربع ماء جسمه ثم يعوّضه سريعًا، وترتفع حرارته نهارًا ليقتصد في الماء.'),
       practicalBenefits: t('Milk, meat, wool, leather and transport where few animals survive.', 'Lait, viande, laine, cuir et transport là où peu d’animaux survivent.', 'اللبن واللحم والوبر والجلد والركوب حيث لا يعيش غيره.'),
     },
@@ -1467,13 +1467,13 @@ export const QURAN_SUNNAH_ANIMALS: AnimalEntry[] = [
     relatedProphets: ['dawud', 'sulayman', 'musa', 'muhammad'],
     summary: t4(
       'Sheep appear in the judgement of Dawud and Sulayman (21:78-79) and with Musa’s staff (20:18). Every prophet herded sheep (Bukhari 2262).',
-      'Les moutons apparaissent dans le jugement de Dawud et Sulayman (21:78-79) et avec le bâton de Musa (20:18). Tous les prophètes ont gardé des moutons (Bukhari 2262).',
+      'Les moutons apparaissent dans le jugement de Dawud et Soulayman (21:78-79) et avec le bâton de Musa (20:18). Tous les prophètes ont gardé des moutons (Bukhari 2262).',
       'وردت الغنم في حكم داود وسليمان (21:78-79) ومع عصا موسى (20:18)، وما من نبي إلا رعى الغنم (البخاري 2262).',
       'Las ovejas aparecen en el juicio de Dawud y Sulayman (21:78-79) y con el bastón de Musa (20:18). Todos los profetas pastorearon ovejas (Bujari 2262).',
     ),
     whatTheyDid: t4(
       'A flock strayed into a field at night and ate its crop. Dawud and Sulayman judged the case, and Allah gave Sulayman understanding of it (21:78-79). Musa beat down leaves for his sheep with his staff (20:18).',
-      'Un troupeau entra de nuit dans un champ et en mangea la récolte. Dawud et Sulayman jugèrent l’affaire, et Allah en donna la compréhension à Sulayman (21:78-79). Musa abattait avec son bâton des feuilles pour ses moutons (20:18).',
+      'Un troupeau entra de nuit dans un champ et en mangea la récolte. Dawud et Soulayman jugèrent l’affaire, et Allah en donna la compréhension à Soulayman (21:78-79). Musa abattait avec son bâton des feuilles pour ses moutons (20:18).',
       'نفشت غنم القوم في حرث ليلًا، فحكم فيه داود وسليمان، ففهّمها الله سليمان (21:78-79)، وكان موسى يهش بعصاه على غنمه (20:18).',
       'Un rebaño entró de noche en un campo y se comió la cosecha. Dawud y Sulayman juzgaron el caso, y Allah dio a Sulayman su comprensión (21:78-79). Musa hacía caer hojas para sus ovejas con su bastón (20:18).',
     ),
@@ -1568,7 +1568,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     summary: t(
       'The most frequently mentioned plant in the Holy Qur’an (over 20 times), provided miraculously to Maryam during childbirth, and celebrated in the Sunnah as the crown of wholesome foods and the daily protection of Ajwa.',
       'L’arbre le plus cité du Saint Coran (plus de 20 fois), offert à Marie pour son accouchement, et parure de la table prophétique.',
-      'أكثر النباتات ذكراً في القرآن الكريم (أكثر من عشرين موضعاً)، رزق الله به مريم عليها السلام عند المخاض، وجعله النبي ﷺ طعام الإفطار المبارك ووقاية بالعجوة.'
+      'أكثر النباتات ذكرًا في القرآن الكريم (أكثر من عشرين موضعًا)، رزق الله به مريم عليها السلام عند المخاض، وجعله النبي ﷺ طعام الإفطار المبارك ووقاية بالعجوة.'
     ),
     scriptureContext: t(
       'When labor pains gripped Maryam alone beside a dry date palm trunk, she cried out in agony. An angel called to her: "Grieve not; your Lord has placed beneath you a stream. And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates (Rutab). So eat and drink and be contented." The divine instruction delivered instant natural glucose, potassium, and oxytocin-mimicking compounds to relieve labor and stop postpartum hemorrhage.',
@@ -1576,7 +1576,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       'لما ألجأ المخاض مريم العذراء إلى جذع النخلة ونادت من شدة الكرب: ﴿يَا لَيْتَنِي مِتُّ قَبْلَ هَذَا وَكُنْتُ نَسْيًا مَنْسِيًّا﴾، ناداها الملك ألا تحزن، وقال لها: ﴿وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا * فَكُلِي وَاشْرَبِي وَقَرِّي عَيْنًا﴾. فأطعمها الله الرطب لما فيه من سكريات أحادية سهلة الامتصاص ومواد قابضة للرحم تخفف آلام الولادة وتمنع النزيف.'
     ),
     botanicalTraits: {
-      growthForm: t('Towering unbranched dioecious palm, 15–25 m height with feather fronds', 'Grand palmier dioïque couronné de palmes pennées de 4 mètres', 'شجرة باسقة معمرة يصل ارتفاعها إلى 25 متراً تعلوها قمة خضراء نضرة'),
+      growthForm: t('Towering unbranched dioecious palm, 15–25 m height with feather fronds', 'Grand palmier dioïque couronné de palmes pennées de 4 mètres', 'شجرة باسقة معمرة يصل ارتفاعها إلى 25 مترًا تعلوها قمة خضراء نضرة'),
       habitat: t('Arid desert oases with deep root access to groundwater', 'Oasis sahariennes aux racines plongeant vers les nappes phréatiques', 'واحات الصحراء ذات المياه الجوفية العميقة والحرارة المرتفعة'),
       tasteAndTexture: t('Rich caramel sweetness, melting soft flesh in Rutab and chewy firm in Tamr', 'Douceur miellée fondante pour le Rutab, chair charnue pour le Tamr', 'حلاوة عسلية غنية وملمس لين ذائب في الرطب ومتماسك مغذٍ في التمر'),
     },
@@ -1584,7 +1584,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       nutritional: t(
         'Dense natural simple sugars (fructose & glucose) requiring no metabolic digestion, 15+ minerals (high potassium, magnesium, iron, calcium), and insoluble dietary fiber.',
         'Sucres simples directement assimilables, 15 minéraux majeurs (potassium, magnésium, fer, zinc) et fibres solubles bienfaisantes.',
-        'سكريات أحادية سريعة الامتصاص تعيد توازن سكر الدم فوراً، وأكثر من 15 معدناً وفيتاميناً أهمها البوتاسيوم والمغنيسيوم والحديد.'
+        'سكريات أحادية سريعة الامتصاص تعيد توازن سكر الدم فورًا، وأكثر من 15 معدنًا وفيتامينًا أهمها البوتاسيوم والمغنيسيوم والحديد.'
       ),
       medicinalProphetic: t(
         'The hadith of the seven ‘Ajwa dates is a prophetic promise; scholars differ on whether it is limited to the dates of Madinah. It is not a proven medical treatment.',
@@ -1672,7 +1672,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     summary: t(
       'Honored with the opening divine oath of Surah At-Tin ("By the Fig and the Olive!"), revered as a complete, seedless-flesh fruit packing dense prebiotic fiber and bone-building minerals.',
       'Honoré par le serment divin inaugural de la sourate At-Tîn, fruit complet gorgé de minéraux et de fibres prébiotiques.',
-      'الفاكهة الكريمة التي استفتح الله بها القسم في سورة التين: ﴿وَالتِّينِ وَالزَّيْتُونِ﴾، تمتاز بلحمها النقي الذي لا قشر له ولا نوى مهدورة، وتعد صيدلية غنية بالألياف والمعادن.'
+      'الفاكهة الكريمة التي استفتح الله بها القسم في سورة التين: ﴿وَالتِّينِ وَالزَّيْتُونِ﴾، تؤكل كلها بلا نوى يُرمى، وهي غنية بالألياف والمعادن.'
     ),
     scriptureContext: t(
       'Allah opens Surah 95 swearing by two sacred fruits and two sacred locations: "By the Fig and the Olive, and Mount Sinai, and this secure city [Makkah]—We have certainly created man in the best of stature." Early Quranic commentators noted that the fig represents the lands of Damascus, Canaan, and northern holy sanctuaries, while the olive represents Jerusalem and Palestine.',
@@ -1698,7 +1698,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       spiritualWisdom: t(
         'Symbol of divine perfection in design: a whole fruit with no unedible pit, mirroring how man was fashioned in the finest stature (Ahsan Taqwim).',
         'Miroir de la perfection créée : un fruit sans déchet, reflétant l’harmonie de l’homme créé dans la plus noble stature.',
-        'آية في الإتقان الرباني؛ ثمرة تؤكل كلها ظاهراً وباطناً بلا هدر، وتوافق خلقة الإنسان في أحسن تقويم.'
+        'آية في الإتقان الرباني؛ ثمرة تؤكل كلها ظاهرًا وباطنًا بلا هدر، وتوافق خلقة الإنسان في أحسن تقويم.'
       ),
       modernScience: t(
         'Ficin enzyme assists protein breakdown; high antioxidant polyphenol content mitigates oxidative stress and protects vascular elasticity.',
@@ -1729,11 +1729,11 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     summary: t(
       'The crowned ruby fruit of the Gardens of Paradise, celebrated twice in Surah Al-An’am and once in Ar-Rahman; a therapeutic powerhouse for cardiovascular integrity and gastric lining.',
       'Le fruit royal des jardins du Paradis aux joyaux de rubis, protecteur universel du cœur et de la muqueuse gastrique.',
-      'فاكهة الجنات العالية المتوجة بالجمال، ذُكرت في سورة الرحمن وسورة الأنعام، حبها كالياقوت الأحمر، ودباغ شافٍ لجدار المعدة والقلب.'
+      'من فاكهة الجنة، ذُكر في سورتي الرحمن والأنعام، وحبّه كالياقوت الأحمر.'
     ),
     scriptureContext: t(
       'In Surah Ar-Rahman, Allah describes the lush twin Gardens of Paradise reserved for the righteous: "In both of them are fruit, and date palms, and pomegranates." In Surah Al-An’am, Allah invites reflection upon the orchards of similar and dissimilar pomegranates emerging from the same soil and water, showcasing miraculous diversity in creation.',
-      'Dans la sourate Ar-Rahmân, Dieu dépeint les délices du Paradis : « Dans les deux, il y aura des fruits, des palmiers et des grenadiers. » Dans la sourate Al-An’âm, Il nous convie à contempler les vergers de grenadiers semblables et dissemblables abreuvés de la même eau.',
+      'Dans la sourate Ar-Rahman, Dieu dépeint les délices du Paradis : « Dans les deux, il y aura des fruits, des palmiers et des grenadiers. » Dans la sourate Al-An’âm, Il nous convie à contempler les vergers de grenadiers semblables et dissemblables abreuvés de la même eau.',
       'وصف الله تعالى نعيم الجنة في سورة الرحمن فقال: ﴿فِيهِمَا فَاكِهَةٌ وَنَخْلٌ وَرُمَّانٌ﴾، وأمر بالتدبر في خلقه في سورة الأنعام: ﴿وَالزَّيْتُونَ وَالرُّمَّانَ مُشْتَبِهًا وَغَيْرَ مُتَشَابِهٍ انْظُرُوا إِلَى ثَمَرِهِ إِذَا أَثْمَرَ وَيَنْعِهِ إِنَّ فِي ذَلِكُمْ لَآيَاتٍ لِقَوْمٍ يُؤْمِنُونَ﴾.'
     ),
     botanicalTraits: {
@@ -1802,7 +1802,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       nutritional: t(
         'Natural bioavailable sugars, 180+ bioactive constituents, inhibines, inhibine hydrogen peroxide, defensin-1 peptide, amino acids, and minerals.',
         'Plus de 180 composants bioactifs, enzymes vivantes, défensine-1 antibactérienne et oligo-éléments.',
-        'يحوي أكثر من 180 مركباً حيوياً، وإنزيمات هاضمة، وببتيدات مناعية طبيعية تعقم الجسم وتغذيه.'
+        'يحوي أكثر من 180 مركبًا حيويًا، وإنزيمات هاضمة، وببتيدات مناعية طبيعية تعقم الجسم وتغذيه.'
       ),
       medicinalProphetic: t(
         'Prophetic first-line treatment for gastrointestinal disorders, throat inflammation, chronic cough, and infected burns; consumed with cold water on an empty stomach.',
@@ -1812,7 +1812,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       spiritualWisdom: t(
         'Unites sweetness with healing: reminding believers that divine truth is both delicious to the soul and curative to moral ailments.',
         'Unit la douceur au pouvoir guérisseur, à l’image de la Révélation douce au cœur et guérisseuse des maux.',
-        'يجمع بين لذة الطعم وشفاء الداء؛ مثلاً لنور القرآن الذي هو شفاء لما في الصدور ولذة لأرواح العارفين.'
+        'يجمع بين لذة الطعم وشفاء الداء؛ مثلًا لنور القرآن الذي هو شفاء لما في الصدور ولذة لأرواح العارفين.'
       ),
       modernScience: t(
         'Its acidity and high sugar concentration hold back bacterial growth; medical-grade honey is used in wound care.',
@@ -1857,7 +1857,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     scriptureContext: t(
       'The Prophet Muhammad ﷺ said this, as recorded in Sahih al-Bukhari and Sahih Muslim. A narrator in al-Bukhari (5687) describes crushing the seed with oil and putting drops in the nose. Scholars explain “every disease” as a great blessing, not as a replacement for medicine.',
       'Le Prophète ﷺ l’a dit, selon Sahih al-Bukhari et Sahih Muslim. Un narrateur chez al-Bukhari (5687) décrit l’écrasement des graines avec de l’huile et des gouttes dans le nez. Les savants comprennent « toute maladie » comme une grande bénédiction, non comme un substitut à la médecine.',
-      'قاله النبي ﷺ كما في صحيحي البخاري ومسلم، ووصف أحد الرواة عند البخاري (٥٦٨٧) سحقها بالزيت والتقطير منها في الأنف. ويفسّر العلماء «كل داء» ببركة عظيمة فيها، لا أنها تغني عن الطب.'
+      'قاله النبي ﷺ كما في صحيحي البخاري ومسلم، ووصف أحد الرواة عند البخاري (5687) سحقها بالزيت والتقطير منها في الأنف. ويفسّر العلماء «كل داء» ببركة عظيمة فيها، لا أنها تغني عن الطب.'
     ),
     botanicalTraits: {
       growthForm: t('Delicate annual flowering herb with finely divided leaves and pale blue blossoms, 30–60 cm', 'Plante annuelle gracieuse aux fleurs bleu ciel pâle, 40 cm', 'عشبة حولية رقيقة ذات أزهار زرقاء مبيضة وثمار كبسولية تضم بذيرات سوداء فاحمة'),
@@ -1914,7 +1914,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     scriptureContext: t(
       'When the whale cast Prophet Yunus onto the desolate coastal desert, his skin was peeling, raw, and vulnerable as a newborn infant. Allah says: "And We cast him onto the open shore while he was ill. And We caused to grow over him a gourd vine (Shajaratan min Yaqtin)." Its broad tender leaves provided soothing shade, flies and insects naturally shunned its scent, and its nourishing watery fruit healed his parched body until he recovered.',
       'Rejeté affaibli sur un rivage brûlant, Jonas avait la peau à vif. Allah fit jaillir au-dessus de lui une plante de courge : ses larges feuilles l’ombragèrent, son odeur écarta les mouches et insectes, et sa chair hydratante restaura sa santé.',
-      'لما ألقى الحوت يونس بالعراء وهو كهيئة الفرخ الممعوط ليس عليه ريش ولا شعر من حموضة بطن الحوت، أنبت الله عليه شجرة يقطين تظله وتبرد جلده: ﴿فَنَبَذْنَاهُ بِالْعَرَاءِ وَهُوَ سَقِيمٌ * وَأَنْبَتْنَا عَلَيْهِ شَجَرَةً مِنْ يَقْطِينٍ﴾. وتميزت بأن ورقها عريض يستر، ولا يقربه ذباب، وثمرها يؤكل نيئاً ومطبوخاً.'
+      'لما ألقى الحوت يونس بالعراء وهو كهيئة الفرخ الممعوط ليس عليه ريش ولا شعر من حموضة بطن الحوت، أنبت الله عليه شجرة يقطين تظله وتبرد جلده: ﴿فَنَبَذْنَاهُ بِالْعَرَاءِ وَهُوَ سَقِيمٌ * وَأَنْبَتْنَا عَلَيْهِ شَجَرَةً مِنْ يَقْطِينٍ﴾. وتميزت بأن ورقها عريض يستر، ولا يقربه ذباب، وثمرها يؤكل نيئًا ومطبوخًا.'
     ),
     botanicalTraits: {
       growthForm: t('Vigorous creeping or climbing vine with immense velvety leaves and golden trumpet flowers', 'Vigne rampante vigoureuse aux immenses feuilles veloutées protectrices', 'نبات عشبي زاحف سريع النمو ذو أوراق عريضة كالمظلات وأزهار صفراء كبيرة'),
@@ -1935,7 +1935,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       spiritualWisdom: t(
         'A testament to Allah’s gentle care (Al-Lateef): He did not merely save Yunus from the whale, but provided an exact biological canopy suited to his wounded condition.',
         'Témoignage de la délicatesse divine (Al-Latîf) qui prépare un remède végétal sur-mesure pour le serviteur éprouvé.',
-        'مظهر لاسم الله اللطيف؛ لم يكتفِ بإخراجه من بطن الحوت حتى أنبت له شجرة تظله وتغذيه وتمنع عنه الأذى رفقاً بضعفه.'
+        'مظهر لاسم الله اللطيف؛ لم يكتفِ بإخراجه من بطن الحوت حتى أنبت له شجرة تظله وتغذيه وتمنع عنه الأذى رفقًا بضعفه.'
       ),
       modernScience: t(
         'Pumpkin seed oil inhibits 5-alpha reductase to relieve benign prostatic hyperplasia (BPH); pulp cucurbitacins exert potent anti-inflammatory and cellular repair effects.',
@@ -1966,12 +1966,12 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     summary: t(
       'The sacred boundary tree of the Seventh Heaven (Sidrat al-Muntaha) where revelation culminates; thornless lote trees shade the dwellers of Paradise in Surah Al-Waqi’ah; its leaves are the canonical cleanser for ritual washing in the Sunnah.',
       'L’arbre frontière du septième ciel où s’arrête la connaissance des créatures; arbre sans épines du Paradis et purificateur rituel de la Sunnah.',
-      'شجرة المنتهى في أعلى السماوات العلى عندها جنة المأوى، وشجر الجنة المخضود بلا شوك، وأوراق الغسل والطهور التي أمر بها النبي ﷺ في غسل الميت والمحرم والتطهر.'
+      'سدرة المنتهى التي عندها جنة المأوى، والسدر المخضود الذي لا شوك فيه في الجنة، والشجرة التي أمر النبي ﷺ بغسل الميت بمائها وورقها.'
     ),
     scriptureContext: t(
       'In Surah An-Najm, the Prophet’s Mi’raj ascension reached its climax: "At the Lote Tree of the Utmost Boundary (Sidrat al-Muntaha), near it is the Garden of Refuge, when there covered the Lote Tree that which covered it!" In Surah Al-Waqi’ah, the companions of the Right Hand recline: "Amid thornless lote trees (Fi Sidrin Makhdud)." In the Sunnah, crushing green Sidr leaves between two stones produces a foaming lather used for purification.',
       'Dans la sourate An-Najm, le voyage céleste culmine : « Près du Jujubier de la Limite Suprême, près duquel est le Jardin du Refuge, au moment où le Jujubier était recouvert par ce qui le recouvrait ! » Dans la sourate Al-Wâqi’a : « Sous des jujubiers sans épines. » Ses feuilles écrasées moussent naturellement pour purifier les corps.',
-      'ارتبط السدر بأعلى مراتب القرب الإلهي في ليلة المعراج: ﴿عِنْدَ سِدْرَةِ الْمُنْتَهَى * عِنْدَهَا جَنَّةُ الْمَأْوَى * إِذْ يَغْشَى السِّدْرَةَ مَا يَغْشَى﴾. وجعله الله من نعيم أهل اليمين منزوع الشوك: ﴿فِي سِدْرٍ مَخْضُودٍ﴾. وفي السنة الشريفة أمر النبي ﷺ بغسل موتى المسلمين والمعتمرين بماء وسدر لتعقيمه وتطييب ريحه.'
+      'ذُكرت سدرة المنتهى في قصة المعراج في سورة النجم: ﴿عِنْدَ سِدْرَةِ الْمُنْتَهَى * عِنْدَهَا جَنَّةُ الْمَأْوَى * إِذْ يَغْشَى السِّدْرَةَ مَا يَغْشَى﴾. وجعله الله من نعيم أهل اليمين منزوع الشوك: ﴿فِي سِدْرٍ مَخْضُودٍ﴾. وأمر النبي ﷺ بغسل الميت بماء وسدر.'
     ),
     botanicalTraits: {
       growthForm: t('Thorny, deeply rooted evergreen desert tree yielding small sweet jujube berries (Nabq), 8–15 m', 'Arbre désertique robuste aux fruits doux (Nabq) et racines profondes', 'شجرة شوكية صحراوية صلبة تضرب جذورها في الصخر وتثمر ثمار النبق الحلوة'),
@@ -2023,7 +2023,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     summary: t(
       'The soothing, warm prophetic broth made from whole ground barley flour gently cooked with milk and sweetened with pure honey; prescribed by the Prophet ﷺ and Aisha (ra) to relieve sorrow, depression, and mental exhaustion.',
       'La préparation réconfortante d’orge complet mijoté au lait et au miel, prescrite par le Prophète ﷺ pour dissiper la tristesse et l’épuisement moral.',
-      'الحساء النبوي الرقيق المصنوع من دقيق الشعير بنخالته المغلي باللبن والمحلى بالعسل، وصفة نبوية معجزة أثبت العلم أنها تذهب الحزن وتريح الفؤاد بما تحويه من مغنيسيوم وتريبتوفان.'
+      'حساء رقيق من دقيق الشعير بنخالته، يُغلى باللبن ويُحلّى بالعسل. أخبر النبي ﷺ أنه يُجمّ فؤاد المريض ويذهب ببعض الحزن.'
     ),
     scriptureContext: t(
       'Whenever bereavement or illness struck a household in Madinah, Aisha (ra) would order a pot of Talbinah cooked. She would prepare Tharid (bread broth), pour the Talbinah over it, and tell the grieving: "Eat from it, for I heard the Prophet ﷺ testify that it relieves the heart of sorrow." Named "Talbinah" due to its soft white resemblance to milk (Laban).',
@@ -2039,7 +2039,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       nutritional: t(
         'High L-tryptophan (serotonin precursor), beta-glucan soluble fiber, magnesium, zinc, B-complex vitamins, and potassium.',
         'Riche en L-tryptophane (précurseur de la sérotonine), bêta-glucanes, magnésium et vitamines B.',
-        'غني بالحمض الأميني التريبتوفان المصنع لهرمون السعادة (السيروتونين)، والمغنيسيوم والبوتاسيوم وفيتامينات ب المركبة.'
+        'فيه التريبتوفان، وهو حمض أميني يصنع منه الجسم السيروتونين، والمغنيسيوم والبوتاسيوم وفيتامينات ب المركبة.'
       ),
       medicinalProphetic: t(
         'A comforting, easily digested food in grief and illness; barley beta-glucan helps lower cholesterol.',
@@ -2049,7 +2049,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       spiritualWisdom: t(
         'Embodies holistic prophetic medicine recognizing the profound psychosomatic link between nutrition, brain chemistry, and spiritual patience during grief.',
         'Démontre la médecine holistique prophétique reliant la biochimie cérébrale à l’apaisement spirituel du deuil.',
-        'إعجاز في الطب النفسي الجسدي؛ يربط بين تغذية الجسد وراحة الروح وانشراح الصدر في أوقات المصائب.'
+        'طعام يجمع بين تغذية الجسد ومواساة النفس في أوقات المصائب.'
       ),
       modernScience: t(
         'Barley beta-glucan has a recognised effect on cholesterol; its effect on mood is still being studied.',
@@ -2093,12 +2093,12 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     ),
     scriptureContext: t(
       'The Prophet ﷺ declared the kam’ah to be of the “manna”: food that comes without plowing or sowing, sprouting by itself in the desert after the autumn storms. A report in al-Tirmidhi says Abu Hurayrah used its water for an eye ailment; its chain is weak.',
-      'Le Prophète ﷺ a dit que la truffe fait partie de la « manne » : une nourriture qui vient sans labour ni semence, poussant d’elle-même dans le désert après les orages d’automne. Un récit chez at-Tirmidhi dit qu’Abou Hourayra employa son eau pour un mal d’yeux ; sa chaîne est faible.',
+      'Le Prophète ﷺ a dit que la truffe fait partie de la « manne » : une nourriture qui vient sans labour ni semence, poussant d’elle-même dans le désert après les orages d’automne. Un récit chez at-Tirmidhi dit qu’Abou Hurayra employa son eau pour un mal d’yeux ; sa chaîne est faible.',
       'قال النبي ﷺ إن الكمأة من المنّ: رزق يأتي بلا حرث ولا بذر، تنبت بنفسها في البادية بعد أمطار الخريف. وروى الترمذي أن أبا هريرة استعمل ماءها لعلة في العين، وإسناده ضعيف.'
     ),
     botanicalTraits: {
-      growthForm: t('Subterranean mycorrhizal desert fungus growing beneath cracking soil without stem or leaves', 'Champignon hypogé poussant sous la croûte du désert sans tige ni feuilles', 'فطر صحراوي لحمي ينمو متخفياً تحت سطح الرمال بتكافل مع جذور الرقروق'),
-      habitat: t('Arid gravel plains of the Arabian Peninsula, Sham, and North Africa after lightning storms', 'Plaines caillouteuses d’Arabie et du Sahara après les pluies d’orage', 'الصحارى العربية وبوادي الشام ونجد بعد أمطار "الوسم" الرعدية'),
+      growthForm: t('Subterranean mycorrhizal desert fungus growing beneath cracking soil without stem or leaves', 'Champignon hypogé poussant sous la croûte du désert sans tige ni feuilles', 'فطر صحراوي لحمي ينمو متخفيًا تحت سطح الرمال بتكافل مع جذور الرقروق'),
+      habitat: t('Arid gravel plains of the Arabian Peninsula, Sham, and North Africa after lightning storms', 'Plaines caillouteuses d’Arabie et du Sahara après les pluies d’orage', 'الصحارى العربية وبوادي الشام ونجد بعد أمطار «الوسم» الرعدية'),
       tasteAndTexture: t('Earthy, savory, mushroom-like umami flesh with firm tender texture', 'Saveur umami boisée délicate et texture ferme et fondante', 'طعم غني ترابي شهي يماثل الفطر الفاخر وقوام لحمي متماسك'),
     },
     benefits: {
@@ -2108,14 +2108,14 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         '20% بروتين نباتي كامل، غني بالحديد والفسفور والأحماض الأمينية الأساسية.'
       ),
       medicinalProphetic: t(
-        'Specific ophthalmic healing ("Shifa’un lil-Ayn"): prevents corneal fibrosis, resolves trachoma, halts optic nerve inflammation, and clears conjunctivitis.',
-        'Collyre naturel d’exception : enraye le trachome, prévient la fibrose cornéenne et désinfecte la conjonctive.',
-        'قطرة ربانية معقمة للعين؛ تمنع تليف القرنية، وتشفي من الرمد الحبيبي (التراخوما) والتهابات ملتحمة العين.'
+        'A cure for the eye according to the hadith; scholars explained how it was used, and today it should not be applied without medical advice.',
+        'Une guérison pour l’œil selon le hadith ; les savants ont expliqué comment l’employer, et aujourd’hui on ne l’applique pas sans avis médical.',
+        'شفاء للعين كما في الحديث، وقد بيّن العلماء كيفية استعماله، ولا يُستعمل اليوم إلا باستشارة طبيب.'
       ),
       spiritualWisdom: t(
         'Reminds humanity of pure divine sustenance (Manna) provided entirely free of human toil, and points toward light and clear vision.',
         'Symbole du don pur divin exempt d’effort humain et phare de clarté pour le regard.',
-        'برهان على كرم الرزاق الذي يخرج من بطن الرمال القاحلة غذاءً ودواءً خالصاً دون حرث ولا بذر.'
+        'برهان على كرم الرزاق الذي يخرج من بطن الرمال القاحلة غذاءً ودواءً خالصًا دون حرث ولا بذر.'
       ),
       modernScience: t(
         'Some laboratory studies have found antibacterial activity in desert-truffle extracts; it is not an approved eye treatment.',
@@ -2151,7 +2151,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     scriptureContext: t(
       'A mother brought her young child to the Prophet ﷺ having compressed his swollen uvula/tonsils painfully with her fingers. The Prophet ﷺ gently reproached her: "Why do you torment your children by pressing their palates? Upon you is this Indian wood (Qist), for in it are seven cures!" Prescribing it as a gentle nasal drops / snuff (Sa’oot) and oral suspension.',
       'Une mère amena son enfant souffrant de la gorge après lui avoir comprimé douloureusement le palais. Le Prophète ﷺ la reprit doucement : « Pourquoi tourmentez-vous vos enfants ? Utilisez ce bois indien (Qist), car il renferme sept remèdes ! »',
-      'دخلت امرأة على النبي ﷺ بابن لها قد أعلقت عليه من العذرة (ضغطت على حلقه بأصابعها لعلاج اللوزتين)، فقال: «عَلَامَ تَدْغَرْنَ أَوْلَادَكُنَّ بِهَذَا الدَّغْرِ؟ عَلَيْكُنَّ بِهَذَا الْعُودِ الْهِنْدِيِّ فَإِنَّ فِيهِ سَبْعَةَ أَشْفِيَةٍ». فأرشدهن إلى الاستعاط به رفقاً بالأطفال وعلاجاً جذرياً.'
+      'دخلت امرأة على النبي ﷺ بابن لها قد أعلقت عليه من العذرة (ضغطت على حلقه بأصابعها لعلاج اللوزتين)، فقال: «عَلَامَ تَدْغَرْنَ أَوْلَادَكُنَّ بِهَذَا الدَّغْرِ؟ عَلَيْكُنَّ بِهَذَا الْعُودِ الْهِنْدِيِّ فَإِنَّ فِيهِ سَبْعَةَ أَشْفِيَةٍ». فأرشدهن إلى الاستعاط به رفقًا بالأطفال.'
     ),
     botanicalTraits: {
       growthForm: t('Perennial alpine aromatic herb with robust medicinal rootstocks and purple florets, 1–2 m', 'Plante alpine pérenne aux rhizomes boisés parfumés et fleurs pourpres', 'عشبة جبلية معمرة ذات جذور خشبية عطرية قوية ورائحة زكية كافورية'),
@@ -2217,10 +2217,10 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     scriptureContext: t(
       'Mentioned in the Qur’an in Surah Saba as "Khamt" (Arak trees) yielding bitter fruit. In the Sunnah, the Siwak holds a towering status of daily hygiene: upon waking, before Wudu, before each of the 5 prayers, upon entering home, and before reciting Qur’an. In the final minutes of the Prophet’s earthly life, Abd al-Rahman entered with a fresh Siwak; the Prophet gazed at it longingly, so Aisha softened it with her saliva, and he brushed his teeth with vigor until his breath was clean and fragrant.',
       'Mentionné dans le Coran comme l’arbuste Khamt de Saba. Dans la Sunnah, son usage est constant avant chaque prière, au réveil et au retour au foyer. Sur son lit de mort, le Prophète ﷺ fixa du regard le Siwâk de son beau-frère; Aïcha l’amollit et le lui tendit pour qu’il se purifie les dents une dernière fois avant son élévation.',
-      'ذُكرت شجرته في سورة سبأ: ﴿وَبَدَّلْنَاهُمْ بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَيْ أُكُلٍ خَمْطٍ وَأَثْلٍ﴾. وكان النبي ﷺ يستاك إذا قام من النوم وعند كل وضوء وصلاة. وفي سكرات الموت الأخيرة، رأت عائشة رضي الله عنها بصره يرمق سواكاً في يد أخيها عبد الرحمن، فطيبته له واستنّ به أحسن استنان قبل أن يفارق الدنيا.'
+      'ذُكرت شجرته في سورة سبأ: ﴿وَبَدَّلْنَاهُمْ بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَيْ أُكُلٍ خَمْطٍ وَأَثْلٍ﴾. وكان النبي ﷺ يستاك إذا قام من النوم وعند كل وضوء وصلاة. وفي سكرات الموت الأخيرة، رأت عائشة رضي الله عنها بصره يرمق سواكًا في يد أخيها عبد الرحمن، فطيبته له واستنّ به أحسن استنان قبل أن يفارق الدنيا.'
     ),
     botanicalTraits: {
-      growthForm: t('Evergreen desert shrub with intertwined tortuous branches and fleshy leaves, 2–4 m', 'Arbuste désertique touffu aux branches entrelacées et racines spongieuses', 'شجيرة صحراوية خضراء معمرة ذات جذوع متشابكة وجذور تمتد أفقياً تحت الرمال'),
+      growthForm: t('Evergreen desert shrub with intertwined tortuous branches and fleshy leaves, 2–4 m', 'Arbuste désertique touffu aux branches entrelacées et racines spongieuses', 'شجيرة صحراوية خضراء معمرة ذات جذوع متشابكة وجذور تمتد أفقيًا تحت الرمال'),
       habitat: t('Arid coastal lowlands and sandy valleys of Western Arabia and Tihamah', 'Plaines littorales arides de Tihâma et oueds du Hedjaz', 'أودية تهامة وسهول البحر الأحمر وأودية مكة والمدينة'),
       tasteAndTexture: t('Pleasantly peppery and aromatic fibrous brush fibers releasing refreshing cleansing froth', 'Fibres spongieuses libérant une sève piquante fraîche et aromatique', 'ألياف شعيرية لينة تنفرج كالفرشاة تفرز مادة لاذعة معقمة تنعش الفم'),
     },
@@ -2233,7 +2233,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
       medicinalProphetic: t(
         'Prevents dental caries, strengthens and tones gingival margins, eliminates halitosis, inhibits dental plaque formation, and cleanses vocal cords.',
         'Prévient les caries, tonifie les gencives, élimine la plaque dentaire et rafraîchit l’haleine durablement.',
-        'يبيض الأسنان طبيعياً، ويشد اللثة المترهلة ويوقف نزيفها، ويقضي على بكتيريا تسوس الأسنان ورائحة الفم الكريهة.'
+        'يبيض الأسنان طبيعيًا، ويشد اللثة المترهلة ويوقف نزيفها، ويقضي على بكتيريا تسوس الأسنان ورائحة الفم الكريهة.'
       ),
       spiritualWisdom: t(
         'Cleanliness elevated to divine worship: pairing oral hygiene directly with prayer and divine remembrance.',
@@ -2241,9 +2241,9 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
         'الارتقاء بنظافة الجسد وطيب الرائحة لتكون عبادة وقربة إلى الله، وتطييب الفم الذي يتلو كلام الله.'
       ),
       modernScience: t(
-        'WHO (World Health Organization) endorsed Salvadora persica miswak as an exceptionally effective alternative to synthetic toothbrushes, yielding superior anti-plaque activity.',
-        'Recommandé par l’OMS : action antibactérienne supérieure aux brosses en nylon et baisse drastique de la gingivite.',
-        'اعتمدت منظمة الصحة العالمية (WHO) السواك أداة طبية فعالة في مكافحة تسوس الأسنان والتهابات اللثة تفوق الفرشاة البلاستيكية.'
+        'The WHO has recognized the use of the miswak (Salvadora persica) for oral hygiene, and several studies show that it reduces plaque.',
+        'L’OMS a reconnu l’usage du miswak (Salvadora persica) pour l’hygiène bucco-dentaire, et plusieurs études montrent qu’il réduit la plaque.',
+        'أقرّت منظمة الصحة العالمية استعمال السواك لنظافة الفم، وتبيّن دراسات عدة أنه يقلل البلاك.'
       ),
     },
   },
@@ -2263,7 +2263,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     ),
     scriptureContext: t(
       'In Surah Al-Insan (76:17), Allah describes the exalted rewards of the righteous servants: "And they will be given to drink therein a cup whose mixture is of ginger, from a spring therein named Salsabil." The warming, fragrant ginger balance contrasts with the cooling spring of camphor mentioned earlier in the surah, illustrating the perfect equilibrium of heavenly delights.',
-      'Dans la sourate Al-Insân, Dieu décrit le breuvage des élus : « Et ils y seront abreuvés d’une coupe dont le mélange sera de gingembre, puisé à une source nommée Salsabîl. » Cette épice chaleureuse équilibre la fraîcheur du camphre céleste.',
+      'Dans la sourate Al-Insan, Dieu décrit le breuvage des élus : « Et ils y seront abreuvés d’une coupe dont le mélange sera de gingembre, puisé à une source nommée Salsabîl. » Cette épice chaleureuse équilibre la fraîcheur du camphre céleste.',
       'وصف الله تعالى كرامة الأبرار في جنات النعيم فقال: ﴿وَيُسْقَوْنَ فِيهَا كَأْسًا كَانَ مِزَاجُهَا زَنْجَبِيلًا * عَيْنًا فِيهَا تُسَمَّى سَلْسَبِيلًا﴾، ليمزج لهم بين لذة البرودة ولذة الدفء العطري المنعش.'
     ),
     botanicalTraits: {
@@ -2274,7 +2274,7 @@ export const QURAN_SUNNAH_PLANTS: PlantFoodEntry[] = [
     benefits: {
       nutritional: t(
         'Abundant gingerols, shogaols, zingerone, paradols, essential zingiberene oils, and digestive enzymes.',
-        'Gingérols puissants, shogaols, zangibérène et enzymes digestives.',
+        'Gingérols puissants, shogaols, zingibérène et enzymes digestives.',
         'مركبات الجينجيرول والشوجاول والزنبرين، ومضادات الأكسدة المسخنة للجسم.'
       ),
       medicinalProphetic: t(

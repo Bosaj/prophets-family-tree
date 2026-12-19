@@ -124,7 +124,7 @@ export const SCRIPTURES: ProphetBook[] = [
     revealedEra: {
       en: '610 – 632 CE (23-year prophetic mission)',
       fr: '610 – 632 ap. J.-C. (23 ans de mission)',
-      ar: '610 – 632 م (على مدى ٢٣ عاماً نبوياً)',
+      ar: '610 – 632 م (على مدى 23 عامًا)',
     },
     revealedLocation: {
       en: 'Makkah al-Mukarramah (Cave of Hira) & Madinah al-Munawwarah',
@@ -162,12 +162,12 @@ export const SCRIPTURES: ProphetBook[] = [
     versionsSummary: {
       en: '1 Singular Consonantal Text (Rasm Uthmani) preserved identically worldwide, accompanied by the 10 Canonical Mutawatir Recitations (Qira’at) which represent phonetic vocalization traditions from the Prophet ﷺ.',
       fr: '1 Texte consonantique unique (Rasm Othmanien) préservé à l’identique dans le monde entier, accompagné des 10 Récitations canoniques (Qira’at) transmises de façon mutawatir.',
-      ar: 'نص إمام واحد موحد (الرسم العثماني) محفوظ حرفاً بحرف، تتفرع منه القراءات العشر المتواترة بالأسانيد المتصلة إلى رسول الله ﷺ دون أدنى تناقض أو اختلاف في المعنى.',
+      ar: 'نص إمام واحد موحد (الرسم العثماني) محفوظ حرفًا بحرف، تتفرع منه القراءات العشر المتواترة بالأسانيد المتصلة إلى رسول الله ﷺ دون أدنى تناقض أو اختلاف في المعنى.',
     },
     theologicalContext: {
       en: 'The Qur’an is the eternal, inimitable Word of Allah, preserved by Divine promise without alteration. Unlike earlier scriptures whose preservation was entrusted to their religious communities, Allah Himself guaranteed the preservation of the Qur’an. It serves as the Muhaymin (Criterion and Guardian) over all prior revelations.',
       fr: 'Le Coran est la Parole éternelle et inimitable d’Allah, préservée par promesse divine sans altération. Contrairement aux Écritures antérieures dont la garde avait été confiée aux hommes, Allah S’est Lui-même porté garant de la sauvegarde du Coran.',
-      ar: 'القرآن الكريم كلام الله المعجز، خاتم الكتب السماوية والمهيمن عليها. تكفل الله سبحانه بحفظه بنفسه فقال ﴿إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ﴾، فلم تمتد إليه يد التحريف ولا التبديل طوال أكثر من ١٤ قرناً.',
+      ar: 'القرآن الكريم كلام الله المعجز، خاتم الكتب السماوية والمهيمن عليها. تكفل الله سبحانه بحفظه بنفسه فقال ﴿إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ﴾، فلم تمتد إليه يد التحريف ولا التبديل طوال أكثر من 14 قرنًا.',
     },
     versions: [
       {
@@ -179,13 +179,13 @@ export const SCRIPTURES: ProphetBook[] = [
         },
         language: {
           en: 'Classical Arabic (Hijazi / Kufic script)',
-          fr: 'Arabe classique (écriture hijazi / koufique)',
+          fr: 'Arabe classique (écriture hijazi / coufique)',
           ar: 'العربية الفصحى (الخط الحجازي والكوفي المبكر)',
         },
         period: {
           en: '25 – 30 AH (646 – 651 CE) under Caliph Uthman ibn Affan',
           fr: '25 – 30 H (646 – 651 ap. J.-C.) sous le calife Othman',
-          ar: '٢٥ – ٣٠ هـ (٦٤٦ – ٦٥١ م) في عهد ذي النورين عثمان بن عفان رضي الله عنه',
+          ar: '25 – 30 هـ (646 – 651 م) في عهد ذي النورين عثمان بن عفان رضي الله عنه',
         },
         significance: {
           en: 'The singular universal written archetype compiled from Abu Bakr’s codex and direct oral/written witnesses of the Sahaba.',
@@ -200,12 +200,12 @@ export const SCRIPTURES: ProphetBook[] = [
         extantManuscripts: {
           en: 'Birmingham Manuscript (568–645 CE), Sana’a Palimpsest (1st c. AH), Topkapi Codex, Samarkand Tashkent Codex, Tübingen Fragment (649–675 CE).',
           fr: 'Manuscrit de Birmingham (568–645), Palimpseste de Sanaa (Ier s. H), Codex de Topkapi, Samarcande/Tachkent, Fragment de Tübingen.',
-          ar: 'مخطوطة برمنغهام (٥٦٨–٦٤٥ م)، رقوق صنعاء (القرن الأول هـ)، مصحف طوب قابي، مصحف سمرقند وطشقند، مصحف باريس الوطني.',
+          ar: 'مخطوطة برمنغهام (568–645 م)، رقوق صنعاء (القرن الأول هـ)، مصحف طوب قابي، مصحف سمرقند وطشقند، مصحف باريس الوطني.',
         },
         variantCountOrStatus: {
           en: '0 textual divergences; 100% word-for-word identity across all global manuscripts.',
           fr: '0 divergence textuelle ; conformité totale mot pour mot dans le monde.',
-          ar: 'صفر تناقض أو اختلاف ؛ تطابق تام بنسبة ١٠٠٪ في سائر مصاحف الأرض.',
+          ar: 'لا تناقض فيه ولا اختلاف: نص واحد في مصاحف الأرض كلها.',
         },
         theologicalPerspective: {
           en: 'Divine preservation fulfilled through human rigor, oral memory (Hifdh), and written codification.',
@@ -228,7 +228,7 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'Transmitted continuously from the Prophet ﷺ through the Sahaba and Tabi’in',
           fr: 'Transmises de façon ininterrompue depuis le Prophète ﷺ',
-          ar: 'متواترة بأسانيد كالشمس من رسول الله ﷺ إلى الصحابة ثم القراء العشرة ورواتهم',
+          ar: 'متواترة بأسانيد متصلة من رسول الله ﷺ إلى الصحابة ثم القراء العشرة ورواتهم',
         },
         significance: {
           en: 'Divine easement allowing phonetic nuances, vocal inflections (Imalah, Tashil, Idgham) reflecting the seven Ahruf without altering the message.',
@@ -243,7 +243,7 @@ export const SCRIPTURES: ProphetBook[] = [
         extantManuscripts: {
           en: 'Documented across millions of Mushafs with standard vocalization marks (Dabt). Hafs is recited by ~90% of Muslims, Warsh by ~9% in North/West Africa.',
           fr: 'Fixées dans des millions de manuscrits vocalisés. Hafs récité par ~90% des musulmans, Warsh par ~9% en Afrique du Nord et de l’Ouest.',
-          ar: 'مدونة في سائر مصاحف العالم المضبوطة بالشكل. يقرأ برواية حفص نحو ٩٠٪ وبرواية ورش وقالون والدوري في بلاد المغرب وإفريقيا.',
+          ar: 'مدونة في المصاحف المضبوطة بالشكل. يقرأ نحو 90% من المسلمين برواية حفص، ويُقرأ بروايات ورش وقالون والدوري في بلاد المغرب وأفريقيا.',
         },
         variantCountOrStatus: {
           en: '10 canonical readings, all mutually complementary and originating from the Prophet’s own recitation.',
@@ -253,7 +253,7 @@ export const SCRIPTURES: ProphetBook[] = [
         theologicalPerspective: {
           en: 'Each Qira’ah enriches theological depth and highlights stylistic beauty, proving the verbal miracle of the Qur’an.',
           fr: 'Chaque récitation enrichit le sens sans jamais contredire les autres, illustrant le miracle stylistique.',
-          ar: 'كل قراءة تزيد المعنى جلاءً وبياناً، وتبين الإعجاز البياني واللفظي للقرآن العظيم.',
+          ar: 'كل قراءة تزيد المعنى جلاءً وبيانًا، وتبين الإعجاز البياني واللفظي للقرآن العظيم.',
         },
       },
     ],
@@ -318,7 +318,7 @@ export const SCRIPTURES: ProphetBook[] = [
     versionsSummary: {
       en: '6 Major Textual Traditions & Recensions exist today with thousands of divergences: Masoretic Text (Rabbinic), Samaritan Pentateuch (~6,000 differences), Greek Septuagint, Dead Sea Scrolls fragments, Syriac Peshitta, and Aramaic Targums.',
       fr: '6 Traditions textuelles majeures existent aujourd’hui avec des milliers de variantes : Texte massorétique, Pentateuque samaritain (~6 000 variantes), Septante grecque, Manuscrits de la mer Morte, Peshitta syriaque et Targoums araméens.',
-      ar: '٦ تقاليد ومخطوطات نصية كبرى موجودة اليوم بينها آلاف الفروق: النص الماسوري الحاخامي، التوراة السامرية (تضم ~٦٠٠٠ فارق)، السبعينية اليونانية، مخطوطات قمران، البشيطا السريانية، والترجوم الآرامي.',
+      ar: '6 تقاليد نصية كبرى باقية اليوم، بينها آلاف الفروق: النص الماسوري، والتوراة السامرية (نحو 6000 فرق)، والسبعينية اليونانية، ومخطوطات قمران، والبشيطا السريانية، والترجوم الآرامي.',
     },
     theologicalContext: {
       en: 'Muslims believe that the original divine Torah revealed to Prophet Musa in the Tablets was authentic, containing divine commandments and prophecies of Prophet Muhammad ﷺ. Following the destruction of the First Temple and Babylonian exile, the text was reconstructed by Ezra (Uzair) and scribes, leading to redactions, human additions, and textual alterations (Tahrif).',
@@ -341,7 +341,7 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'Standardized between 7th – 10th centuries CE by the Masoretes',
           fr: 'Fixé entre le VIIe et le Xe siècle ap. J.-C. par les Massorètes',
-          ar: 'استقر في القرنين السابع إلى العاشر الميلاديين على يد ماسوريي طبرية',
+          ar: 'استقر في القرنين السابع إلى العاشر الميلاديين على يد علماء الماسورا في طبرية',
         },
         significance: {
           en: 'The definitive Hebrew text used in modern Judaism and most Protestant Old Testament translations.',
@@ -351,12 +351,12 @@ export const SCRIPTURES: ProphetBook[] = [
         description: {
           en: 'Consists of the 5 books of Moses (Genesis, Exodus, Leviticus, Numbers, Deuteronomy). Scribes inserted vowels and cantillation marks to fix the reading.',
           fr: 'Comprend les cinq livres du Pentateuque avec annotations critiques (Massorah).',
-          ar: 'يشتمل على أسفار موسى الخمسة، وضع له اللغويون اليهود علامات الإعراب والترتيل لتثبيت قراءته.',
+          ar: 'يشتمل على أسفار موسى الخمسة، وضع له اللغويون اليهود علامات الضبط والترتيل لتثبيت قراءته.',
         },
         extantManuscripts: {
           en: 'Aleppo Codex (ca. 920 CE, partially preserved), Leningrad Codex B19a (1008 CE, oldest complete Hebrew Bible).',
           fr: 'Codex d’Alep (vers 920 ap. J.-C.), Codex de Léningrad B19a (1008 ap. J.-C., plus ancienne Bible hébraïque complète).',
-          ar: 'مخطوطة حلب (نحو ٩٢٠ م)، مخطوطة لينينغراد (١٠٠٨ م، أقدم نسخة كاملة للعهد القديم العبري).',
+          ar: 'مخطوطة حلب (نحو 920 م)، مخطوطة لينينغراد (1008 م، أقدم نسخة كاملة للعهد القديم العبري).',
         },
         variantCountOrStatus: {
           en: 'Standardized consonantal text, but differs substantially from ancient Septuagint and Samaritan versions.',
@@ -389,7 +389,7 @@ export const SCRIPTURES: ProphetBook[] = [
         significance: {
           en: 'Contains approximately 6,000 differences from the Masoretic Text, around 1,900 of which agree with the Greek Septuagint against the Masoretic.',
           fr: 'Comporte environ 6 000 divergences avec le Texte massorétique, dont près de 1 900 concordent avec la Septante.',
-          ar: 'يحتوي على قرابة ٦٠٠٠ اختلاف مقارنة بالنص الماسوري، منها نحو ١٩٠٠ موضع يتفق فيها مع السبعينية ضد الماسوري.',
+          ar: 'يحتوي على قرابة 6000 اختلاف مقارنة بالنص الماسوري، منها نحو 1900 موضع يتفق فيها مع السبعينية ضد الماسوري.',
         },
         description: {
           en: 'Maintains that Mount Gerizim (near Nablus) is the divine sanctuary chosen by God, rather than Jerusalem (Zion).',
@@ -404,7 +404,7 @@ export const SCRIPTURES: ProphetBook[] = [
         variantCountOrStatus: {
           en: '~6,000 recorded textual differences from the Masoretic Torah, including major doctrinal alterations.',
           fr: '~6 000 variantes enregistrées, incluant des divergences théologiques majeures.',
-          ar: 'نحو ٦٠٠٠ فارق مسجل، منها اختلافات عقدية وجغرافية وأسماء الأعلام وأعمار الآباء.',
+          ar: 'نحو 6000 فارق مسجل، منها اختلافات عقدية وجغرافية وأسماء الأعلام وأعمار الآباء.',
         },
         theologicalPerspective: {
           en: 'Definitive historical proof of sectarian divergence and redaction in early biblical manuscripts.',
@@ -422,27 +422,27 @@ export const SCRIPTURES: ProphetBook[] = [
         language: {
           en: 'Koine Greek',
           fr: 'Grec koinè',
-          ar: 'اليونانية الكوينية (شائعة الإسكندرية)',
+          ar: 'اليونانية الكوينية (اللغة الشائعة في الإسكندرية)',
         },
         period: {
           en: '3rd century BCE (~285–247 BCE under Pharaoh Ptolemy II Philadelphus)',
           fr: 'IIIe siècle av. J.-C. sous Ptolémée II Philadelphe à Alexandrie',
-          ar: 'القرن الثالث قبل الميلاد (نحو ٢٨٠ ق.م) في عهد بطليموس الثاني بالإسكندرية',
+          ar: 'القرن الثالث قبل الميلاد (نحو 280 ق.م) في عهد بطليموس الثاني بالإسكندرية',
         },
         significance: {
           en: 'Translated by 72 Jewish scholars from Hebrew vorlage centuries older than the Masoretic Text; quoted extensively in the New Testament.',
           fr: 'Traduite par 72 érudits juifs d’Alexandrie à partir d’originaux hébreux plus anciens que le texte massorétique.',
-          ar: 'ترجمها ٧٢ حبراً يهودياً من أصول عبرية أقدم بقرون من النص الماسوري، اعتمد عليها النصارى الأوائل.',
+          ar: 'ترجمها 72 حبرًا يهوديًا من أصول عبرية أقدم بقرون من النص الماسوري، اعتمد عليها النصارى الأوائل.',
         },
         description: {
           en: 'Features drastically different chronologies for the patriarchs before and after the Flood (adding over 1,300 years compared to Masoretic MT).',
           fr: 'Présente des chronologies patriarcales très différentes (ajoute plus de 1 300 ans par rapport au TM).',
-          ar: 'تختلف في سلاسل الأنساب وأعمار الأنبياء قبل الطوفان وبعده بفارق يزيد عن ١٣٠٠ عام مقارنة بالنص الماسوري.',
+          ar: 'تختلف في سلاسل الأنساب وأعمار الأنبياء قبل الطوفان وبعده بفارق يزيد على 1300 عام مقارنة بالنص الماسوري.',
         },
         extantManuscripts: {
           en: 'Codex Vaticanus (4th c.), Codex Sinaiticus (4th c.), Papyrus Rylands 458 (2nd c. BCE), Papyrus Fouad 266.',
           fr: 'Codex Vaticanus (IVe s.), Codex Sinaiticus (IVe s.), Papyrus Rylands 458 (IIe s. av. J.-C.).',
-          ar: 'مخطوطة الفاتيكان (القرن الرابع م)، المخطوطة السينائية، بردية رايلاندز ٤٥٨ (القرن الثاني ق.م).',
+          ar: 'مخطوطة الفاتيكان (القرن الرابع م)، المخطوطة السينائية، بردية رايلاندز 458 (القرن الثاني ق.م).',
         },
         variantCountOrStatus: {
           en: 'Over 4,000 notable variations from Masoretic Hebrew; frequently reflects an independent pre-Rabbinic Hebrew Vorlage.',
@@ -470,7 +470,7 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: '3rd century BCE – 1st century CE (ca. 250 BCE – 68 CE)',
           fr: 'IIIe siècle av. J.-C. – Ier siècle ap. J.-C.',
-          ar: 'القرن الثالث قبل الميلاد إلى القرن الأول الميلادي (٢٥٠ ق.م – ٦٨ م)',
+          ar: 'القرن الثالث قبل الميلاد إلى القرن الأول الميلادي (250 ق.م – 68 م)',
         },
         significance: {
           en: 'Oldest known physical Hebrew biblical fragments found in 11 caves near Khirbet Qumran, revealing pre-standardization pluriformity.',
@@ -480,12 +480,12 @@ export const SCRIPTURES: ProphetBook[] = [
         description: {
           en: 'Includes fragments of every Torah book. Proves that Proto-Masoretic, Proto-Samaritan, and Septuagint-aligned Hebrew texts circulated simultaneously.',
           fr: 'Prouve que coexistaient des textes proto-massorétiques, proto-samaritains et proches de la Septante.',
-          ar: 'أثبتت أن نصوصاً أسلافاً للماسوري وللسامري وللسبعينية كانت تتداول جنباً إلى جنب دون قداسة حصرية لأحدها.',
+          ar: 'أثبتت أن نصوصًا تشبه الماسوري والسامري وأصل السبعينية كانت تُتداول جنبًا إلى جنب، دون أن ينفرد أحدها بالقداسة.',
         },
         extantManuscripts: {
           en: '4QpaleoExod^m, 4QExod-Lev^f, 4QDeut^q, 1QpaleoLev (Shrine of the Book, Jerusalem; Rockefeller Museum).',
           fr: 'Rouleaux des grottes 1, 4 et 11 conservés au Sanctuaire du Livre et au Musée Rockefeller.',
-          ar: 'لفائف المغارة ٤ والمغارة ١ والمغارة ١١ المحفوظة في متحف القدس ومتحف روكفلر.',
+          ar: 'لفائف المغارة 4 والمغارة 1 والمغارة 11 المحفوظة في متحف القدس ومتحف روكفلر.',
         },
         variantCountOrStatus: {
           en: 'Scores of distinct textual readings, variant paragraph breaks, and non-canonical sectarian additions.',
@@ -528,7 +528,7 @@ export const SCRIPTURES: ProphetBook[] = [
         extantManuscripts: {
           en: 'London Palimpsest (British Library Add MS 14425, dated 464 CE, one of the oldest dated biblical manuscripts in any language).',
           fr: 'British Library Add MS 14425 (daté de 464 ap. J.-C., l’un des plus anciens manuscrits bibliques datés au monde).',
-          ar: 'مخطوطة المتحف البريطاني (Add MS 14425 المؤرخة عام ٤٦٤ م، وهي من أقدم المخطوطات المؤرخة عالمياً).',
+          ar: 'مخطوطة المتحف البريطاني (Add MS 14425 المؤرخة عام 464 م، وهي من أقدم المخطوطات المؤرخة عالميًا).',
         },
         variantCountOrStatus: {
           en: 'Distinct readings harmonizing legal verses with early Mesopotamian Christian theology.',
@@ -566,7 +566,7 @@ export const SCRIPTURES: ProphetBook[] = [
         description: {
           en: 'Frequently paraphrases anthropomorphisms (replacing God with Memra / the Word of God) and inserts Aggadic rabbinic expansions directly into the text.',
           fr: 'Remplace les anthropomorphismes par le « Memra » (la Parole) et incorpore des récits midrashiques.',
-          ar: 'يتجنب التجسيم بإقحام لفظ "ميمرا" (كلمة الرب أو أمره)، ويدمج الروايات التفسيرية (المدراش) في صلب الآيات.',
+          ar: 'يتجنب التجسيم بإقحام لفظ «ميمرا» (كلمة الرب أو أمره)، ويدمج الروايات التفسيرية (المدراش) في صلب الآيات.',
         },
         extantManuscripts: {
           en: 'Vatican Neofiti 1, British Library Or. 2228, Cairo Genizah palimpsests.',
@@ -581,7 +581,7 @@ export const SCRIPTURES: ProphetBook[] = [
         theologicalPerspective: {
           en: 'Demonstrates how human commentary and oral traditions became fused into written scriptures over time.',
           fr: 'Montre comment les commentaires humains se sont mêlés au texte sacré.',
-          ar: 'دليل ملموس على كيفية اختلاط كلام الأحبار بكلام الوحي حتى صار عند القوم كتاباً واحداً.',
+          ar: 'دليل ملموس على كيفية اختلاط كلام الأحبار بكلام الوحي حتى صار عند القوم كتابًا واحدًا.',
         },
       },
     ],
@@ -596,8 +596,8 @@ export const SCRIPTURES: ProphetBook[] = [
     },
     title: {
       en: 'The Psalms (Az-Zabur)',
-      fr: 'Les Psaumes (Az-Zabour)',
-      ar: 'الزبور (مزامير داوود عليه السلام)',
+      fr: 'Les Psaumes (Az-Zabur)',
+      ar: 'الزبور (مزامير داود عليه السلام)',
     },
     transliteration: 'Az-Zabūr',
     originalLanguage: {
@@ -608,7 +608,7 @@ export const SCRIPTURES: ProphetBook[] = [
     revealedEra: {
       en: '~10th century BCE (United Monarchy of Israel and Judah, Jerusalem)',
       fr: '~Xe siècle av. J.-C. (Royaume de David, Jérusalem)',
-      ar: 'حوالي القرن العاشر قبل الميلاد (مملكة داوود في القدس الشريف)',
+      ar: 'حوالي القرن العاشر قبل الميلاد (مملكة داود في القدس الشريف)',
     },
     revealedLocation: {
       en: 'Al-Quds (Jerusalem / Mount Zion) & the Judean Hills',
@@ -646,12 +646,12 @@ export const SCRIPTURES: ProphetBook[] = [
     versionsSummary: {
       en: '5 Major Textual Traditions exist with varying psalm counts: Masoretic Tehillim (150 Psalms), Septuagint Psalter (151 Psalms), Dead Sea Scrolls 11QPs^a (contains unique non-canonical hymns), Syriac Peshitta Mazmore (155 Psalms), and Latin Vulgate Psalters.',
       fr: '5 Traditions majeures avec un nombre variable de psaumes : Tehillim massorétique (150 Psaumes), Septante (151 Psaumes), Rouleau 11QPs de Qumrân (hymnes inédits), Peshitta syriaque (155 Psaumes) et Psautiers latins.',
-      ar: '٥ تقاليد نصية كبرى تختلف في عدد المزامير وترتيبها: كتاب المزامير الماسوري (١٥٠ مزموراً)، المزامير السبعينية (١٥١ مزموراً)، لفيفة قمران الكبرى ١١QPs، المزامير السريانية (١٥٥ مزموراً)، والمزامير اللاتينية.',
+      ar: '5 تقاليد نصية كبرى تختلف في عدد المزامير وترتيبها: كتاب المزامير الماسوري (150 مزمورًا)، المزامير السبعينية (151 مزمورًا)، لفيفة قمران الكبرى 11QPs، المزامير السريانية (155 مزمورًا)، والمزامير اللاتينية.',
     },
     theologicalContext: {
       en: 'In Islamic belief, the Zabur revealed to Dawud was a divine scripture filled with praises, invocations, glorifications of Allah (Tasbih), and moral wisdom. The mountains and birds echoed his recitations. Over centuries, biblical psalms by multiple different authors (Asaph, sons of Korah, Solomon, Moses) were combined with David’s songs.',
-      fr: 'Dans la théologie musulmane, le Zabour était un recueil divin de louanges, d’invocations et d’exhortations que les montagnes et les oiseaux répétaient avec David. Avec le temps, les scribes ont réuni sous ce nom des poèmes de divers auteurs.',
-      ar: 'الزبور كتاب سماوي أوتيه داوود عليه السلام، كان فيه تسبيح وتمجيد لله ودعاء ومواعظ، كانت الجبال والطير تؤوب معه إذا رتل. وبمرور القرون جمع اليهود في سفر المزامير نصوصاً لمؤلفين متعددين (كآساف وبني قورح وسليمان وموسى وغيرهم) فاختلطت بمزامير داوود الأصلية.',
+      fr: 'Dans la théologie musulmane, le Zabur était un recueil divin de louanges, d’invocations et d’exhortations que les montagnes et les oiseaux répétaient avec David. Avec le temps, les scribes ont réuni sous ce nom des poèmes de divers auteurs.',
+      ar: 'الزبور كتاب سماوي أوتيه داود عليه السلام، كان فيه تسبيح وتمجيد لله ودعاء ومواعظ، كانت الجبال والطير تؤوب معه إذا رتل. وبمرور القرون جمع اليهود في سفر المزامير نصوصًا لمؤلفين متعددين (كآساف وبني قورح وسليمان وموسى وغيرهم) فاختلطت بمزامير داود الأصلية.',
     },
     versions: [
       {
@@ -659,7 +659,7 @@ export const SCRIPTURES: ProphetBook[] = [
         name: {
           en: 'Masoretic Tehillim (150 Psalms)',
           fr: 'Tehillim Hébraïque Massorétique (150 Psaumes)',
-          ar: 'المزامير العبرية الماسورية (١٥٠ مزموراً)',
+          ar: 'المزامير العبرية الماسورية (150 مزمورًا)',
         },
         language: {
           en: 'Biblical Hebrew',
@@ -674,12 +674,12 @@ export const SCRIPTURES: ProphetBook[] = [
         significance: {
           en: 'Canonical Psalter divided into 5 books mirroring the 5 books of Moses.',
           fr: 'Psautier canonique divisé en 5 livres en parallèle avec le Pentateuque.',
-          ar: 'مقسم إلى خمسة كتب، يضم ١٥٠ مزموراً نسب اليهود بعضها لداوود وبعضها لغيره.',
+          ar: 'مقسم إلى خمسة كتب، يضم 150 مزمورًا نسب اليهود بعضها لداود وبعضها لغيره.',
         },
         description: {
           en: 'Only 73 psalms carry the superscription "Of David" (L’David); others are explicitly attributed to Asaph, Korahites, Heman, Ethan, and Solomon.',
           fr: 'Seuls 73 psaumes portent le titre « De David » ; d’autres sont attribués à Asaph ou aux fils de Coré.',
-          ar: 'يحمل ٧٣ مزموراً فقط عنوان "لداود"، بينما نسبت بقية المزامير لمغنين وكهنة آخرين في المعبد.',
+          ar: 'يحمل 73 مزمورًا فقط عنوان «لداود»، بينما نسبت بقية المزامير لمغنين وكهنة آخرين في المعبد.',
         },
         extantManuscripts: {
           en: 'Aleppo Codex, Leningrad Codex B19a, Cambridge Genizah fragments.',
@@ -689,12 +689,12 @@ export const SCRIPTURES: ProphetBook[] = [
         variantCountOrStatus: {
           en: 'Ends at Psalm 150; rejects Psalm 151 as apocryphal.',
           fr: 'S’arrête au Psaume 150 ; exclut le Psaume 151.',
-          ar: 'يتوقف عند المزمور ١٥٠، ويرفض المزمور ١٥١ ويعده غير قانوني.',
+          ar: 'يتوقف عند المزمور 150، ويرفض المزمور 151 ويعده غير قانوني.',
         },
         theologicalPerspective: {
           en: 'Evidence that the biblical Psalter is a historical anthology rather than a single uninterrupted revelation.',
           fr: 'Démontre que le recueil actuel est une anthologie poétique composite.',
-          ar: 'دليل على أن السفر المتداول اليوم مجموعة شعرية تأليفية لعدة كتاب لا وحياً منزلاً مجرداً.',
+          ar: 'دليل على أن السفر المتداول اليوم مجموعة شعرية تأليفية لعدة كتاب لا وحيًا منزلًا مجردًا.',
         },
       },
       {
@@ -702,7 +702,7 @@ export const SCRIPTURES: ProphetBook[] = [
         name: {
           en: 'Septuagint Psalter (LXX - 151 Psalms)',
           fr: 'Psautier de la Septante (151 Psaumes)',
-          ar: 'مزامير السبعينية اليونانية (١٥١ مزموراً)',
+          ar: 'مزامير السبعينية اليونانية (151 مزمورًا)',
         },
         language: {
           en: 'Koine Greek',
@@ -717,12 +717,12 @@ export const SCRIPTURES: ProphetBook[] = [
         significance: {
           en: 'Includes Psalm 151 ("I was small among my brothers...") recounting David’s battle with Goliath; accepted as canonical by Eastern Orthodox and Coptic churches.',
           fr: 'Inclut le Psaume 151 racontant la victoire de David sur Goliath, canonique pour les Églises orthodoxes et coptes.',
-          ar: 'يحتوي على المزمور ١٥١ المروي عن داوود وهو يرعى غنم أبيه وقتله لجالوت، وتعتبره الكنائس الأرثوذكسية والقبطية سفراً مقدساً قانونياً.',
+          ar: 'يحتوي على المزمور 151 المروي عن داود وهو يرعى غنم أبيه وقتله لجالوت، وتعدّه الكنائس الأرثوذكسية والقبطية قانونيًّا.',
         },
         description: {
           en: 'Different numbering scheme from the Hebrew (e.g. Psalms 9 and 10 combined into one, Psalms 114 and 115 combined).',
           fr: 'Numérotation différente de la version hébraïque (psaumes fusionnés ou scindés).',
-          ar: 'يختلف في ترقيم المزامير عن العبري حيث يدمج بعض المزامير ويقسم أخرى فيختلف العد التراكمي.',
+          ar: 'يختلف في ترقيم المزامير عن العبري، إذ يدمج بعض المزامير ويقسم بعضها، فيختلف العد.',
         },
         extantManuscripts: {
           en: 'Codex Sinaiticus, Codex Alexandrinus, Papyrus Bodmer XXIV.',
@@ -732,7 +732,7 @@ export const SCRIPTURES: ProphetBook[] = [
         variantCountOrStatus: {
           en: '1 extra psalm + different structural numbering across 150 psalms.',
           fr: '1 psaume supplémentaire + numérotation divergente.',
-          ar: 'مزمور زائد كامل (١٥١) بالإضافة إلى تباين الترقيم والنصوص الداخلية.',
+          ar: 'مزمور زائد كامل (151) بالإضافة إلى تباين الترقيم والنصوص الداخلية.',
         },
         theologicalPerspective: {
           en: 'Reveals the lack of consensus on canonical boundaries among ancient Jewish and Christian sects.',
@@ -755,17 +755,17 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'ca. 30 – 50 CE (found in Qumran Cave 11 in 1956)',
           fr: 'vers 30 – 50 ap. J.-C. (découvert en 1956)',
-          ar: 'القرن الأول الميلادي (٣٠ – ٥٠ م) عُثر عليها في المغارة ١١ سنة ١٩٥٦ م',
+          ar: 'القرن الأول الميلادي (30 – 50 م) عُثر عليها في المغارة 11 سنة 1956 م',
         },
         significance: {
           en: 'Contains 48 compositions in an order radically different from the Masoretic Text, intermingling canonical psalms with non-biblical hymns and prose.',
           fr: 'Contient 48 compositions dans un ordre radicalement différent, mêlant psaumes canoniques et hymnes apocryphes.',
-          ar: 'تضم ٤٨ تكويناً شعرياً بترتيب مغاير تماماً للنص الماسوري، ممتزجة بأشعار لم يسمع بها أحد من قبل ونصوص نثرية عن داوود.',
+          ar: 'تضم 48 تكوينًا شعريًا بترتيب مغاير للنص الماسوري، ومعها أشعار لم تكن معروفة من قبل ونصوص نثرية عن داود.',
         },
         description: {
           en: 'Claims David composed 3,600 psalms and 450 songs. Contains the original Hebrew of Psalm 151, plus "Psalm 154" and "The Plea for Deliverance".',
           fr: 'Attribue à David 3 600 psaumes et 450 chants. Contient le texte hébreu original du Psaume 151 et du Psaume 154.',
-          ar: 'تزعم أن داوود ألف ٣٦٠٠ مزموراً و٤٥٠ ترنيمة للمحرقة، وتتضمن الأصل العبري للمزمور ١٥١ والمزمور ١٥٤ ودعاء النجاة.',
+          ar: 'تزعم أن داود ألف 3600 مزمورًا و450 ترنيمة للمحرقة، وتتضمن الأصل العبري للمزمور 151 والمزمور 154 ودعاء النجاة.',
         },
         extantManuscripts: {
           en: 'Scroll 11Q5 (Rockefeller Museum and Israel Museum, Jerusalem).',
@@ -775,12 +775,12 @@ export const SCRIPTURES: ProphetBook[] = [
         variantCountOrStatus: {
           en: 'Includes 7 non-canonical psalms and a completely rearranged sequence of the last third of the Psalter.',
           fr: 'Comprend 7 psaumes inconnus du canon rabbinique et un ordre inédit.',
-          ar: 'تحتوي على ٧ مزامير غير موجودة في كتب اليوم وترتيب متباين جذرياً.',
+          ar: 'تحتوي على 7 مزامير غير موجودة في كتب اليوم وترتيب متباين جذريًا.',
         },
         theologicalPerspective: {
           en: 'Undeniable physical evidence that the collection of Psalms was still an open, evolving corpus in the 1st century CE.',
           fr: 'Preuve matérielle que le recueil des psaumes était encore en gestation au Ier siècle.',
-          ar: 'دليل مادي أثري لا يقبل الشك على أن سفر المزامير كان نصاً مفتوحاً يزاد فيه وينقص حتى القرن الأول الميلادي.',
+          ar: 'دليل مادي أثري لا يقبل الشك على أن سفر المزامير كان نصًا مفتوحًا يزاد فيه وينقص حتى القرن الأول الميلادي.',
         },
       },
       {
@@ -788,7 +788,7 @@ export const SCRIPTURES: ProphetBook[] = [
         name: {
           en: 'Syriac Peshitta Mazmore (155 Psalms)',
           fr: 'Mazmouré Syriaque de la Peshitta (155 Psaumes)',
-          ar: 'المزامير السريانية للبشيطا (١٥٥ مزموراً)',
+          ar: 'المزامير السريانية للبشيطا (155 مزمورًا)',
         },
         language: {
           en: 'Classical Classical Syriac',
@@ -803,7 +803,7 @@ export const SCRIPTURES: ProphetBook[] = [
         significance: {
           en: 'Preserves 5 additional "Apocryphal Psalms" numbered 151 through 155, including the Prayer of Hezekiah and the Thanksgiving of David.',
           fr: 'Préserve 5 psaumes supplémentaires (Psaumes 151 à 155) utilisés dans la tradition syriaque.',
-          ar: 'تحفظ خمسة مزامير إضافية مرقمة من ١٥١ إلى ١٥٥، منها صلاة حزقيا وشكر داوود على الخلاص.',
+          ar: 'تحفظ خمسة مزامير إضافية مرقمة من 151 إلى 155، منها صلاة حزقيا وشكر داود على الخلاص.',
         },
         description: {
           en: 'Used across Eastern Syrian rites. Scholars rediscovered these extra psalms in the 18th and 19th centuries in medieval Syriac codices.',
@@ -841,7 +841,7 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: '383 – 405 CE by Jerome of Stridon',
           fr: '383 – 405 ap. J.-C. par saint Jérôme',
-          ar: '٣٨٣ – ٤٠٥ م على يد الراهب جيروم في بيت لحم',
+          ar: '383 – 405 م على يد الراهب جيروم في بيت لحم',
         },
         significance: {
           en: 'Jerome produced three distinct versions of the Psalms because the Latin texts circulating in the Roman Church were conflicting and corrupt.',
@@ -856,7 +856,7 @@ export const SCRIPTURES: ProphetBook[] = [
         extantManuscripts: {
           en: 'Codex Amiatinus (ca. 700 CE), Codex Sangallensis 18 (9th c.).',
           fr: 'Codex Amiatinus (vers 700), Psautier de Saint-Gall.',
-          ar: 'مخطوطة أمياتينوس (أقدم توراة لاتينية كاملة، ٧٠٠ م) ومخطوطات سانت غال.',
+          ar: 'مخطوطة أمياتينوس (أقدم توراة لاتينية كاملة، 700 م) ومخطوطات سانت غال.',
         },
         variantCountOrStatus: {
           en: '3 conflicting Latin recensions within the same Catholic Church tradition.',
@@ -866,7 +866,7 @@ export const SCRIPTURES: ProphetBook[] = [
         theologicalPerspective: {
           en: 'Jerome himself famously complained about scribal corruption, admitting "Tot sunt exemplaria paene quot codices" (There are almost as many distinct versions as there are codices).',
           fr: 'Jérôme lui-même déplorait : « Il y a presque autant de versions que de manuscrits ».',
-          ar: 'سجل جيروم في مقدماته شكواه التاريخية الشهيرة: "إن عدد النسخ المتضاربة يكاد يعادل عدد المخطوطات ذاتها".',
+          ar: 'سجل جيروم في مقدماته شكواه التاريخية الشهيرة: «إن عدد النسخ المتضاربة يكاد يعادل عدد المخطوطات ذاتها».',
         },
       },
     ],
@@ -893,7 +893,7 @@ export const SCRIPTURES: ProphetBook[] = [
     revealedEra: {
       en: '~27 – 33 CE (Jerusalem, Nazareth, Galilee, Judea)',
       fr: '~27 – 33 ap. J.-C. (Jérusalem, Nazareth, Galilée, Judée)',
-      ar: 'حوالي ٢٧ – ٣٣ م (القدس الشريف والناصرة وبحيرة طبريا والجليل)',
+      ar: 'حوالي 27 – 33 م (القدس الشريف والناصرة وبحيرة طبريا والجليل)',
     },
     revealedLocation: {
       en: 'Jerusalem (Bayt al-Maqdis), Galilee, & the Judean Hills',
@@ -931,12 +931,12 @@ export const SCRIPTURES: ProphetBook[] = [
     versionsSummary: {
       en: '8+ Major Historical Textual Witnesses & Collections: The 4 Canonical Gospels (Matthew, Mark, Luke, John in Koine Greek with >500,000 variants across 5,800+ manuscripts), Codex Sinaiticus, Codex Vaticanus, Codex Alexandrinus, Syriac Peshitta, Diatessaron Harmony, Gospel of Barnabas, and Nag Hammadi Gnostic Gospels.',
       fr: '8+ Témoins textuels et collections historiques : Les 4 Évangiles canoniques (en grec avec >500 000 variantes dans 5 800+ manuscrits), Codex Sinaiticus, Vaticanus, Alexandrinus, Peshitta syriaque, Diatessaron, Évangile de Barnabé et textes coptes de Nag Hammadi.',
-      ar: 'أكثر من ٨ شواهد ومجموعات نصية تاريخية كبرى: الأناجيل الأربعة القانونية (باليونانية وتضم أكثر من ٥٠٠ ألف اختلاف نصي في ٥٨٠٠ مخطوطة)، المخطوطة السينائية، الفاتيكانية، الإسكندرية، البشيطا السريانية، إنجيل الدياتسارون الموحد، إنجيل برنابا، وأناجيل نجع حمادي القبطية.',
+      ar: 'أكثر من 8 شواهد ومجموعات نصية تاريخية كبرى: الأناجيل الأربعة القانونية (باليونانية وتضم أكثر من 500 ألف اختلاف نصي في 5800 مخطوطة)، المخطوطة السينائية، الفاتيكانية، الإسكندرية، البشيطا السريانية، إنجيل الدياتسارون الموحد، إنجيل برنابا، وأناجيل نجع حمادي القبطية.',
     },
     theologicalContext: {
       en: 'The Quranic Injeel is a singular divine book revealed by Allah directly to Prophet Isa in his spoken language (Aramaic), confirming the Torah and announcing the coming of Prophet Muhammad ﷺ (Ahmad). Today, no single original Aramaic book of Jesus exists. Instead, the Christian Church canonized four anonymous biographical narratives written in Greek decades later by third-party authors, alongside divergent codices.',
       fr: 'L’Évangile selon le Coran est un livre divin unique accordé à Jésus dans sa langue parlée (l’araméen). Aujourd’hui, le livre originel est perdu ; le christianisme a canonisé quatre récits biographiques écrits en grec des décennies plus tard par différents auteurs.',
-      ar: 'الإنجيل القرآني كتاب إلهي واحد أنزله الله على عيسى بلسانه الآرامي فيه الهدى والنور والبشارة بنبي يأتي من بعده اسمه أحمد ﷺ. أما الأناجيل الموجودة اليوم فهي أربعة مؤلفات سيرية يونانية كتبها أناس بعد رفع المسيح بعقود، لا تحوي نص الإنجيل المجموع بل ذكريات وروايات شفهية اختلطت فيها العقائد الهلنستية والتثليث.',
+      ar: 'الإنجيل القرآني كتاب إلهي واحد أنزله الله على عيسى بلسانه الآرامي فيه الهدى والنور والبشارة بنبي يأتي من بعده اسمه أحمد ﷺ. أما الأناجيل الموجودة اليوم فهي أربعة مؤلفات سيرية يونانية كتبها أناس بعد رفع المسيح بعقود، لا تحوي نص الإنجيل المنزل، بل ذكريات وروايات شفهية اختلطت فيها العقائد الهلنستية والتثليث.',
     },
     versions: [
       {
@@ -954,12 +954,12 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'Written ca. 68 – 100 CE by Greek-speaking authors outside Palestine',
           fr: 'Rédigés entre 68 et 100 ap. J.-C. en dehors de Palestine',
-          ar: 'كتبت ما بين ٦٨ – ١٠٠ م على يد كتاب مجهولين في الشتات الروماني خارج فلسطين',
+          ar: 'كتبها ما بين 68 و100 م كتّاب مجهولون في أنحاء الدولة الرومانية خارج فلسطين',
         },
         significance: {
           en: 'Selected at 4th-century church councils (Athanasius Festal Letter 367 CE, Councils of Hippo & Carthage) out of dozens of circulating gospels.',
           fr: 'Fixés au IVe siècle lors des conciles (lettre d’Athanase en 367, conciles d’Hippone et de Carthage).',
-          ar: 'اقتصرت الكنيسة عليها في القرن الرابع الميلادي (مجمع قرطاج وهيبو ورسالة أثناسيوس سنة ٣٦٧ م) واستبعدت عشرات الأناجيل الأخرى.',
+          ar: 'اقتصرت الكنيسة عليها في القرن الرابع الميلادي (مجمع قرطاج وهيبو ورسالة أثناسيوس سنة 367 م) واستبعدت عشرات الأناجيل الأخرى.',
         },
         description: {
           en: 'Mark (shortest/earliest), Matthew (aimed at Jewish converts), Luke (investigative history for Theophilus), and John (high mystical Christology composed last).',
@@ -969,17 +969,17 @@ export const SCRIPTURES: ProphetBook[] = [
         extantManuscripts: {
           en: '>5,800 Greek manuscripts, >10,000 Latin manuscripts, earliest papyrus fragment is P52 (ca. 125–175 CE, size of a credit card).',
           fr: '>5 800 manuscrits grecs, le plus ancien fragment étant P52 (vers 125–175 ap. J.-C., quelques versets de Jean).',
-          ar: 'أكثر من ٥٨٠٠ مخطوطة يونانية، أقدمها قصاصة بردية P52 (بحجم بطاقة صغيرة وتضم كلمات معدودة من إنجيل يوحنا).',
+          ar: 'أكثر من 5800 مخطوطة يونانية، أقدمها قصاصة بردية P52 (بحجم بطاقة صغيرة وتضم كلمات معدودة من إنجيل يوحنا).',
         },
         variantCountOrStatus: {
           en: 'Scholars (e.g. Bart Ehrman, Bruce Metzger) document between 400,000 and 500,000 textual variants across Greek manuscripts.',
           fr: 'Entre 400 000 et 500 000 variantes textuelles recensées dans les manuscrits grecs.',
-          ar: 'أكثر من ٥٠٠ ألف اختلاف وقراءة نصية متضاربة في المخطوطات اليونانية (أكثر من عدد كلمات العهد الجديد نفسه!).',
+          ar: 'أكثر من 500 ألف اختلاف وقراءة نصية متضاربة في المخطوطات اليونانية (أكثر من عدد كلمات العهد الجديد نفسه!).',
         },
         theologicalPerspective: {
           en: 'Includes famous late forged additions like the Johannine Comma (1 John 5:7 inventing the Trinity) and the Long Ending of Mark (Mark 16:9-20).',
           fr: 'Comprend des ajouts tardifs avérés, tels que la finale de Marc (16:9-20) et la péricope de la femme adultère.',
-          ar: 'تحتوي على نصوص مزورة أضيفت لاحقاً وحذفتها الترجمات النقدية الحديثة (مثل فاصلة يوحنا التثليثية ونهاية إنجيل مرقس وقصة الزانية).',
+          ar: 'تحتوي على نصوص مزورة أضيفت لاحقًا وحذفتها الترجمات النقدية الحديثة (مثل فاصلة يوحنا التثليثية ونهاية إنجيل مرقس وقصة الزانية).',
         },
       },
       {
@@ -992,37 +992,37 @@ export const SCRIPTURES: ProphetBook[] = [
         language: {
           en: 'Koine Greek in uncial script',
           fr: 'Grec oncial majuscule',
-          ar: 'اليونانية بالخط البوصي الكبير غير المنقوط',
+          ar: 'اليونانية بالحروف الكبيرة دون فواصل بين الكلمات',
         },
         period: {
           en: 'ca. 330 – 360 CE, reign of Emperor Constantine or Constantius II',
           fr: 'vers 330 – 360 ap. J.-C.',
-          ar: 'حوالي ٣٣٠ – ٣٦٠ م، زمن الإمبراطور قسطنطين',
+          ar: 'حوالي 330 – 360 م، زمن الإمبراطور قسطنطين',
         },
         significance: {
           en: 'The earliest complete manuscript of the New Testament in existence, discovered in 1844 by Constantine von Tischendorf at Saint Catherine’s Monastery, Sinai.',
           fr: 'Le plus ancien manuscrit complet du Nouveau Testament, découvert en 1844 au monastère Sainte-Catherine du Sinaï.',
-          ar: 'أقدم مخطوطة كاملة للعهد الجديد باقية في العالم، اكتشفها تشيندروف عام ١٨٤٤ في دير سانت كاترين بسيناء.',
+          ar: 'أقدم مخطوطة كاملة للعهد الجديد باقية في العالم، اكتشفها تشيندروف عام 1844 في دير سانت كاترين بسيناء.',
         },
         description: {
           en: 'Contains books that were later rejected as non-canonical (Epistle of Barnabas and the Shepherd of Hermas) and omits the resurrection appearances at the end of Mark 16.',
           fr: 'Comprend des livres apocryphes (Épître de Barnabé, Pasteur d’Hermas) et omet la finale de Marc (16:9-20).',
-          ar: 'تضم أسفاراً استبعدتها الكنيسة لاحقاً واعتبرتها محرفة (مثل رسالة برنابا وراعي هرمس)، وتنتهي عند مرقس ١٦: ٨ دون قيامة المسيح!',
+          ar: 'تضم أسفارًا استبعدتها الكنيسة لاحقًا وعدّتها غير قانونية (مثل رسالة برنابا وراعي هرمس)، وتنتهي عند مرقس 16: 8 دون قيامة المسيح!',
         },
         extantManuscripts: {
           en: 'British Library (Add MS 43725), with portions in Leipzig, Saint Petersburg, and Sinai.',
           fr: 'British Library (Londres), parties à Leipzig, Saint-Pétersbourg et au Sinaï.',
-          ar: 'المكتبة البريطانية بلندن، وأجزاء في لايبزيغ وسانت بطرسبرغ وسينا.',
+          ar: 'المكتبة البريطانية بلندن، وأجزاء في لايبزيغ وسانت بطرسبرغ وسيناء.',
         },
         variantCountOrStatus: {
           en: 'Contains thousands of scribal corrections (over 23,000 corrections throughout the codex made by at least 9 different correctors).',
           fr: 'Contient plus de 23 000 corrections manuscrites effectuées par au moins 9 correcteurs successifs.',
-          ar: 'تحتوي على أكثر من ٢٣ ألف تصحيح وشطب قام به تسعة نساخ ومصححين تعاقبوا على تبديل كلماتها عبر العصور.',
+          ar: 'فيها أكثر من 23 ألف تصحيح وشطب، كتبها نسّاخ ومصححون تعاقبوا عليها عبر العصور.',
         },
         theologicalPerspective: {
           en: 'Physical proof that early Christians had differing canons and that the biblical text was constantly amended by scribes.',
           fr: 'Preuve concrète que le canon chrétien primitif n’était pas fixé et était continuellement modifié.',
-          ar: 'برهان حسي لا يدحض على أن النص المسيحي تعرض للشطب والإقحام والتصحيح والتعديل بالأقلام عبر القرون.',
+          ar: 'برهان حسي لا يدحض على أن النص المسيحي تعرض للشطب والإضافة والتصحيح عبر القرون.',
         },
       },
       {
@@ -1040,7 +1040,7 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'Early 4th century CE',
           fr: 'Début du IVe siècle ap. J.-C.',
-          ar: 'أوائل القرن الرابع الميلادي (حوالي ٣٠٠ – ٣٢٥ م)',
+          ar: 'أوائل القرن الرابع الميلادي (حوالي 300 – 325 م)',
         },
         significance: {
           en: 'One of the oldest and most authoritative witnesses to the Alexandrian text-type, preserved in the Vatican Library since at least 1475.',
@@ -1050,12 +1050,12 @@ export const SCRIPTURES: ProphetBook[] = [
         description: {
           en: 'Lacks 1 and 2 Timothy, Titus, Philemon, Revelation, and portions of Hebrews and Genesis. Scribes left an empty blank column at the end of Mark, indicating awareness of missing text.',
           fr: 'Omet l’Apocalypse, les épîtres pastorales et la fin de Marc (laissant une colonne vide significative).',
-          ar: 'ناقصة الأسفار الرعوية وسفر الرؤيا، وترك الناسخ عموداً فارغاً عمداً عند نهاية إنجيل مرقس دلالة على علمه بأن نهاية الإنجيل مبتورة.',
+          ar: 'ناقصة الأسفار الرعوية وسفر الرؤيا، وترك الناسخ عمودًا فارغًا عمدًا عند نهاية إنجيل مرقس دلالة على علمه بأن نهاية الإنجيل مبتورة.',
         },
         extantManuscripts: {
           en: 'Vatican Apostolic Library, Codex Vaticanus Graecus 1209.',
           fr: 'Bibliothèque apostolique vaticane (MS Gr. 1209).',
-          ar: 'المكتبة الفاتيكانية، المخطوطة اليونانية ١٢٠٩.',
+          ar: 'المكتبة الفاتيكانية، المخطوطة اليونانية 1209.',
         },
         variantCountOrStatus: {
           en: 'Differs in thousands of places from the Textus Receptus (King James basis) and from Codex Sinaiticus.',
@@ -1083,12 +1083,12 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'ca. 400 – 440 CE, Egypt / Alexandria',
           fr: 'vers 400 – 440 ap. J.-C. en Égypte',
-          ar: 'حوالي ٤٠٠ – ٤٤٠ م في الإسكندرية بمصر',
+          ar: 'حوالي 400 – 440 م في الإسكندرية بمصر',
         },
         significance: {
           en: 'First of the great uncial bibles to be studied by European scholars when Patriarch Cyril Lucaris gifted it to King Charles I in 1627.',
           fr: 'Premier grand codex biblique étudié en Europe après son don au roi Charles Ier en 1627.',
-          ar: 'أول مخطوطة كبرى درست في أوروبا بعد أن أهداها بطريرك القسطنطينية كيرلس لوكاريس لملك إنجلترا سنة ١٦٢٧ م.',
+          ar: 'أول مخطوطة كبرى درست في أوروبا بعد أن أهداها بطريرك القسطنطينية كيرلس لوكاريس إلى ملك إنجلترا سنة 1627 م.',
         },
         description: {
           en: 'Contains the complete Greek Old and New Testaments, plus the 1st and 2nd Epistles of Clement and the Psalms of Solomon.',
@@ -1103,7 +1103,7 @@ export const SCRIPTURES: ProphetBook[] = [
         variantCountOrStatus: {
           en: 'Represents the emerging Byzantine text-type in the Gospels, showing gradual textual expansion and harmonizing.',
           fr: 'Représente le texte byzantin naissant avec ses tendances à l’harmonisation.',
-          ar: 'تمثل بداية النص البيزنطي الذي توسع فيه النساخ لدمج الروايات المتضاربة وتنعيم العبارات.',
+          ar: 'تمثل بداية النص البيزنطي الذي توسع فيه النساخ لدمج الروايات المتضاربة وتهذيب العبارات.',
         },
         theologicalPerspective: {
           en: 'Shows the chronological evolution of the text as scribes smoothed awkward readings across subsequent centuries.',
@@ -1126,27 +1126,27 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'ca. 411 – 435 CE under Rabbula, Bishop of Edessa',
           fr: 'vers 411 – 435 ap. J.-C. sous l’évêque Rabbula',
-          ar: 'القرن الخامس الميلادي (حوالي ٤١١ – ٤٣٥ م) في عهد أسقف الرها رابولا',
+          ar: 'القرن الخامس الميلادي (حوالي 411 – 435 م) في عهد أسقف الرها رابولا',
         },
         significance: {
           en: 'The standard New Testament for the Church of the East and Syrian Orthodox churches, closer geographically and linguistically to Jesus’ Aramaic milieu.',
           fr: 'Texte officiel des Églises syriaques et assyriennes, plus proche géographiquement du milieu sémitique de Jésus.',
-          ar: 'النص الرسمي المعتمد في كنائس المشرق العربي، وهو أقرب بيئياً ولغوياً إلى اللسان الآرامي الأصلي ليسوع.',
+          ar: 'النص الرسمي المعتمد في كنائس المشرق العربي، وهو أقرب بيئيًا ولغويًا إلى اللسان الآرامي الأصلي ليسوع.',
         },
         description: {
           en: 'Historically rejects and excludes 5 canonical Western books: 2 Peter, 2 John, 3 John, Jude, and Revelation (the Apocalypse).',
           fr: 'Exclut historiquement 5 livres canoniques occidentaux : 2 Pierre, 2 et 3 Jean, Jude et l’Apocalypse.',
-          ar: 'تستبعد خمسة أسفار كاملة تعتبرها الكنائس الغربية مقدسة: رسالة بطرس الثانية، ورسالتي يوحنا ٢ و٣، ورسالة يهوذا، وسفر الرؤيا!',
+          ar: 'تستبعد خمسة أسفار تعدّها الكنائس الغربية مقدسة: رسالة بطرس الثانية، ورسالتا يوحنا الثانية والثالثة، ورسالة يهوذا، وسفر الرؤيا.',
         },
         extantManuscripts: {
           en: 'Over 350 ancient Syriac manuscripts, including British Library Add MS 14470 (5th/6th c.).',
           fr: 'Plus de 350 manuscrits anciens à Londres, Paris, Vatican et Damas.',
-          ar: 'أكثر من ٣٥٠ مخطوطة سريانية قديمة في مكتبات باريس ولندن والفاتيكان ودير السريان بوادي النطرون.',
+          ar: 'أكثر من 350 مخطوطة سريانية قديمة في مكتبات باريس ولندن والفاتيكان ودير السريان بوادي النطرون.',
         },
         variantCountOrStatus: {
           en: 'Only 22 books in its traditional canon rather than the 27 books of the Western New Testament.',
           fr: '22 livres dans son canon historique au lieu de 27.',
-          ar: 'يقتصر قانونها التاريخي على ٢٢ سفراً فقط بدلاً من ٢٧ سفراً في العهد الجديد الغربي.',
+          ar: 'يقتصر قانونها التاريخي على 22 سفرًا فقط بدلًا من 27 سفرًا في العهد الجديد الغربي.',
         },
         theologicalPerspective: {
           en: 'Major historical proof that even fundamental book counts of the New Testament differed across ancient Christian geographical centers.',
@@ -1169,7 +1169,7 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'ca. 160 – 175 CE (composed in Rome/Syria)',
           fr: 'vers 160 – 175 ap. J.-C.',
-          ar: 'حوالي ١٦٠ – ١٧٥ م على يد اللاهوتي السوري تاتيان تلميذ يوستينوس الشهيد',
+          ar: 'حوالي 160 – 175 م على يد اللاهوتي السوري تاتيان تلميذ يوستينوس الشهيد',
         },
         significance: {
           en: 'Merged all four conflicting Gospels into a single seamless continuous narrative. It served as the official liturgical text of Syrian Christians for over 250 years until banned and burned by Bishop Rabbula in the 5th century.',
@@ -1179,17 +1179,17 @@ export const SCRIPTURES: ProphetBook[] = [
         description: {
           en: 'Synthesized contradictory chronologies and events from the four separate gospels into a single composite work ("Through Four").',
           fr: 'Harmonisait les contradictions flagrantes entre les quatre évangiles séparés.',
-          ar: 'أزال التناقضات الصريحة بين الأناجيل في قصة الميلاد والمحاكمة والصلب وجمعها في مصحف إنجيلي واحد.',
+          ar: 'أزال التناقضات الصريحة بين الأناجيل في قصة الميلاد والمحاكمة والصلب وجمعها في كتاب واحد.',
         },
         extantManuscripts: {
           en: 'Dura-Europos parchment fragment 0212 (ca. 200–250 CE, found in Syria in 1933), Ephrem the Syrian’s Commentary on the Diatessaron (Chester Beatty MS 709), Arabic Diatessaron (Vatican MS 14).',
           fr: 'Fragment de Doura-Europos (vers 250 ap. J.-C.), Commentaire d’Éphrem le Syrien, Diatessaron arabe.',
-          ar: 'رقاقة دورا أوربوس المكتشفة في سوريا (حوالي ٢٥٠ م)، وشرح القديس مار أفرام السرياني، ومخطوطة الدياتسارون العربية بالفاتيكان.',
+          ar: 'رقاقة دورا أوربوس المكتشفة في سوريا (حوالي 250 م)، وشرح القديس مار أفرام السرياني، ومخطوطة الدياتسارون العربية بالفاتيكان.',
         },
         variantCountOrStatus: {
           en: 'Eliminated genealogies and resolved divergent trial scenes into a unified hybrid text.',
           fr: 'Supprimait les généalogies divergentes de Matthieu et Luc.',
-          ar: 'حذف سلسلتي النسب المتضاربتين في إنجيلي متى ولوقا، وقدم سياقاً موحداً منقحاً.',
+          ar: 'حذف سلسلتي النسب المتضاربتين في إنجيلي متى ولوقا، وقدم سياقًا موحدًا منقحًا.',
         },
         theologicalPerspective: {
           en: 'Shows that early Christians felt the acute problem of four contradictory gospels and attempted to replace them with a single text.',
@@ -1217,22 +1217,22 @@ export const SCRIPTURES: ProphetBook[] = [
         significance: {
           en: 'Famous for explicitly denying the divinity and crucifixion of Jesus (stating Judas Iscariot was transformed to look like Jesus and crucified in his stead) and announcing the Prophet Muhammad ﷺ by name.',
           fr: 'Célèbre pour nier la divinité et la crucifixion de Jésus, affirmant que Judas a été crucifié à sa place et annonçant le Prophète Muhammad par son nom.',
-          ar: 'اشتهر بتوافقه الفريد مع القرآن الكريم في نفي ألوهية المسيح ونفي صلبه (مبيناً أن الشبه ألقي على يهوذا الإسخريوطي فصلب مكانه) وبشارته الصريحة بخاتم المرسلين محمد ﷺ باسمه.',
+          ar: 'اشتهر بتوافقه الفريد مع القرآن الكريم في نفي ألوهية المسيح ونفي صلبه (مبينًا أن الشبه ألقي على يهوذا الإسخريوطي فصلب مكانه) وبشارته الصريحة بخاتم المرسلين محمد ﷺ باسمه.',
         },
         description: {
           en: 'Presents Jesus as a prophet of strict monotheism (Tawhid) who rejected worship of himself and corrected the corruptions introduced by Paul.',
           fr: 'Présente Jésus comme un prophète strict monothéiste rejetant toute divinisation.',
-          ar: 'يصور عيسى نبياً مرسلاً يدعو إلى التوحيد الخالص، ويحذر من ابتداع بولس في تحريف الدين وإسقاط الشريعة والختان.',
+          ar: 'يصور عيسى نبيًا مرسلًا يدعو إلى التوحيد الخالص، ويحذر من ابتداع بولس في تحريف الدين وإسقاط الشريعة والختان.',
         },
         extantManuscripts: {
           en: 'National Library of Vienna (Cod. 2662, Italian complete MS), Sydney Fisher Library (Spanish fragment transcript).',
           fr: 'Bibliothèque nationale de Vienne (Cod. 2662, en italien), manuscrit espagnol de Sydney.',
-          ar: 'المكتبة الوطنية في فيينا (Cod. 2662 باللغة الإيطالية كاملاً) ومخطوطة سيدني باللغة الإسبانية.',
+          ar: 'المكتبة الوطنية في فيينا (Cod. 2662 باللغة الإيطالية كاملًا) ومخطوطة سيدني باللغة الإسبانية.',
         },
         variantCountOrStatus: {
           en: 'Rejected by mainstream Christianity; highly cited in comparative religion and Islamic apologetics.',
           fr: 'Rejeté par le christianisme traditionnel ; largement discuté en apologétique musulmane.',
-          ar: 'مرفوض كلياً لدى الكنائس المسيحية، ويحتج به الباحثون في مقارنة الأديان كشاهد على التيارات النصرانية الموحدة الرافضة للتثليث.',
+          ar: 'مرفوض كليًا لدى الكنائس المسيحية، ويذكره بعض الباحثين في مقارنة الأديان شاهدًا على التيارات النصرانية الموحدة الرافضة للتثليث.',
         },
         theologicalPerspective: {
           en: 'Reflects the survival of early Judeo-Christian monotheistic currents (Ebionites, Nazarenes) that resisted Pauline trinitarian dogma.',
@@ -1255,17 +1255,17 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'Hidden ca. 367 CE in sealed earthenware jars; discovered in Upper Egypt in 1945',
           fr: 'Enterrés vers 367 ap. J.-C. ; découverts en 1945 en Haute-Égypte',
-          ar: 'دفنت في جرار فخارية سنة ٣٦٧ م في مغارات جبل الطارف بصعيد مصر، واكتشفت عام ١٩٤٥ م',
+          ar: 'دفنت في جرار فخارية سنة 367 م في مغارات جبل الطارف بصعيد مصر، واكتشفت عام 1945 م',
         },
         significance: {
           en: '13 leather-bound papyrus codices containing 52 ancient treatises, including the complete Gospel of Thomas (114 secret sayings of Jesus), hidden after Bishop Athanasius ordered the destruction of non-canonical books in 367 CE.',
           fr: '52 traités dont l’Évangile de Thomas, cachés suite au décret d’Athanase ordonnant la destruction des apocryphes en 367.',
-          ar: '٥٢ كتاباً وسفراً أثرياً محفوظاً في ١٣ مجلداً جلدياً، خبأها الرهبان بعد أمر أثناسيوس بحرق الأناجيل غير القانونية سنة ٣٦٧ م.',
+          ar: '52 كتابًا وسفرًا أثريًا محفوظًا في 13 مجلدًا جلديًا، خبأها الرهبان بعد أمر أثناسيوس بحرق الأناجيل غير القانونية سنة 367 م.',
         },
         description: {
           en: 'Lacks the narrative of the crucifixion as an atonement for sins; focuses instead on divine wisdom, ascetic illumination, and inner light.',
           fr: 'Se concentre sur la sagesse ésotérique et la lumière intérieure plutôt que sur la mort expiatoire.',
-          ar: 'تركز على الحكمة والتسبيح والزهد والمعرفة النورانية بدلاً من عقيدة الفداء والصلب والخطيئة الأصلية.',
+          ar: 'تركز على الحكمة والتسبيح والزهد والمعرفة النورانية بدلًا من عقيدة الفداء والصلب والخطيئة الأصلية.',
         },
         extantManuscripts: {
           en: 'Coptic Museum, Cairo, Egypt (Nag Hammadi Codices I through XIII).',
@@ -1275,12 +1275,12 @@ export const SCRIPTURES: ProphetBook[] = [
         variantCountOrStatus: {
           en: 'Entirely independent non-synoptic collections of sayings attributed to Jesus.',
           fr: 'Recueils de paroles de Jésus totalement indépendants des évangiles canoniques.',
-          ar: 'مجموعة مستقلة تضم ١١٤ حكمة وقولاً مأثوراً عن المسيح تختلف عن البنية الكنسية التقليدية.',
+          ar: 'مجموعة مستقلة تضم 114 حكمة وقولًا مأثورًا عن المسيح تختلف عن البنية الكنسية التقليدية.',
         },
         theologicalPerspective: {
           en: 'Sensational 20th-century archaeology confirming that earliest Christianity was a mosaic of conflicting gospels and theological visions before imperial Roman enforcement.',
           fr: 'Confirmation archéologique majeure que le christianisme primitif était foisonnant et divisé avant l’imposition du dogme romain.',
-          ar: 'أعظم اكتشاف أثري في القرن العشرين أثبت أن القرن الأول والثاني شهدا عشرات الأناجيل المتصارعة قبل أن تفرض الإمبراطورية الرومانية رأيها بالقوة.',
+          ar: 'أعظم اكتشاف أثري في القرن العشرين أثبت أن القرون الأولى شهدت عشرات الأناجيل المتصارعة قبل أن تفرض الإمبراطورية الرومانية رأيها بالقوة.',
         },
       },
     ],
@@ -1337,12 +1337,12 @@ export const SCRIPTURES: ProphetBook[] = [
     versionsSummary: {
       en: '4 traditions and records: the lost divine original (al-Asl al-Mafqud), the Testament of Abraham (Greek, Coptic and Arabic recensions), the Apocalypse of Abraham (Old Slavonic, from a Semitic original), and a long hadith of Abu Dharr in Sahih Ibn Hibban that many hadith critics grade very weak.',
       fr: '4 traditions et témoins : l’original divin perdu, le Testament d’Abraham (recensions grecque, copte, arabe), l’Apocalypse d’Abraham (slave) et un long hadith d’Abou Dharr chez Ibn Hibban, que de nombreux critiques du hadith jugent très faible.',
-      ar: '٤ شواهد وتقاليد تاريخية: الأصل الإلهي المفقود، ووصية إبراهيم (برواياتها اليونانية والقبطية والعربية)، ورؤيا إبراهيم (السلافية عن أصل سامي)، وحديث أبي ذر الطويل عند ابن حبان، وقد ضعّفه كثير من نقاد الحديث جدًّا.',
+      ar: '4 شواهد وتقاليد تاريخية: الأصل الإلهي المفقود، ووصية إبراهيم (برواياتها اليونانية والقبطية والعربية)، ورؤيا إبراهيم (السلافية عن أصل سامي)، وحديث أبي ذر الطويل عند ابن حبان، وقد ضعّفه كثير من نقاد الحديث جدًّا.',
     },
     theologicalContext: {
       en: 'The Scrolls of Abraham are among the oldest revelations the Qur’an names (87:18-19, 53:36-37), carrying pure monotheism (Hanifiyyah) and moral wisdom. The scrolls were lost over the millennia; the Qur’an summarises part of their message. A long hadith attributed to Abu Dharr (Ibn Hibban 361) describes further maxims, but its chain is very weak according to many specialists.',
       fr: 'Les Feuillets d’Abraham comptent parmi les plus anciennes révélations nommées par le Coran (87:18-19, 53:36-37), porteurs du monothéisme pur (Hanifiyya) et de sagesse morale. Ils se sont perdus au fil des millénaires ; le Coran en résume une partie. Un long hadith attribué à Abou Dharr (Ibn Hibban 361) en décrit d’autres maximes, mais sa chaîne est très faible selon de nombreux spécialistes.',
-      ar: 'صحف إبراهيم من أقدم ما سمّاه القرآن من الكتب (الأعلى ١٨-١٩، النجم ٣٦-٣٧)، وفيها الحنيفية والحكمة. وقد ضاعت بتقادم القرون، ولخّص القرآن بعض ما فيها. وفي حديث أبي ذر الطويل عند ابن حبان (٣٦١) وصف لحِكَم أخرى، لكن إسناده ضعيف جدًّا عند كثير من المحدثين.',
+      ar: 'صحف إبراهيم من أقدم ما سمّاه القرآن من الكتب (الأعلى 18-19، النجم 36-37)، وفيها الحنيفية والحكمة. وقد ضاعت بتقادم القرون، ولخّص القرآن بعض ما فيها. وفي حديث أبي ذر الطويل عند ابن حبان (361) وصف لحِكَم أخرى، لكن إسناده ضعيف جدًّا عند كثير من المحدثين.',
     },
     versions: [
       {
@@ -1370,7 +1370,7 @@ export const SCRIPTURES: ProphetBook[] = [
         description: {
           en: 'A long hadith of Abu Dharr in Ibn Hibban (361), very weak according to many specialists, says Allah revealed ten scrolls to Abraham, full of proverbs and warnings against tyranny.',
           fr: 'Selon un long hadith d’Abou Dharr chez Ibn Hibban (n°361), très faible selon de nombreux spécialistes, Allah fit descendre dix feuillets sur Abraham.',
-          ar: 'في حديث أبي ذر الطويل عند ابن حبان (٣٦١)، وإسناده ضعيف جدًّا عند كثير من المحدثين: «قلت يا رسول الله: فما كانت صحف إبراهيم؟ قال: كانت أمثالًا كلها...».',
+          ar: 'في حديث أبي ذر الطويل عند ابن حبان (361)، وإسناده ضعيف جدًّا عند كثير من المحدثين: «قلت يا رسول الله: فما كانت صحف إبراهيم؟ قال: كانت أمثالًا كلها...».',
         },
         extantManuscripts: {
           en: 'No surviving physical manuscripts from the 2nd millennium BCE.',
@@ -1380,7 +1380,7 @@ export const SCRIPTURES: ProphetBook[] = [
         variantCountOrStatus: {
           en: 'Extinct as an independent complete book; remembered in scripture and tradition.',
           fr: 'Disparue en tant qu’ouvrage complet autonome.',
-          ar: 'مفقودة ككتاب مادي كامل، محفوظة الذكر والمضمون في الوحي الخاتم.',
+          ar: 'نصها مفقود، وبقي ذكرها وبعض مضمونها في القرآن.',
         },
         theologicalPerspective: {
           en: 'Affirms that divine revelation began with ethical clarity and pure monotheism long before written legal codes.',
@@ -1446,22 +1446,22 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'Late 1st – 2nd century CE (following the Roman destruction of the Second Temple)',
           fr: 'Fin du Ier – IIe siècle ap. J.-C.',
-          ar: 'أواخر القرن الأول الميلادي (بعد خراب أورشليم سنة ٧٠ م)',
+          ar: 'أواخر القرن الأول الميلادي (بعد خراب أورشليم سنة 70 م)',
         },
         significance: {
           en: 'Contains an extraordinary account of young Abraham rejecting the idols carved by his father Terah (Azar) and witnessing their destruction by fire, closely paralleling the Quranic narrative in Surah Al-Anbiya.',
           fr: 'Raconte la jeunesse d’Abraham rejetant les idoles de son père Terah (Azar), en résonance frappante avec le récit coranique.',
-          ar: 'يحتوي على قصة إبراهيم في شبابه وتكسيره لأصنام أبيه تارح (آزر) ونفوره من عبادتها واحتراق بيت الأصنام، وهو ما يطابق سورة الأنبياء والأنعام بصورة مذهلة!',
+          ar: 'يحتوي على قصة إبراهيم في شبابه وتكسيره لأصنام أبيه تارح (آزر) ونفوره من عبادتها واحتراق بيت الأصنام، وهو قريب مما في سورتي الأنبياء والأنعام.',
         },
         description: {
           en: 'Preserved exclusively in Old Slavonic manuscripts within the Russian and South Slavic Codex collections (Uspenskij Sbornik).',
           fr: 'Préservé uniquement dans les recueils médiévaux russes et slaves du Sud.',
-          ar: 'محفوظ في المخطوطات السلافية الروسية القديمة (مجموعة أوسبنسكي بالموسكوب).',
+          ar: 'محفوظ في المخطوطات السلافية الروسية القديمة (مجموعة أوسبنسكي في موسكو).',
         },
         extantManuscripts: {
           en: 'Synodal Collection MS 945 (14th c., State Historical Museum, Moscow).',
           fr: 'Collection Synodale MS 945 (XIVe s., Musée historique d’État, Moscou).',
-          ar: 'المتحف التاريخي بموسكو (مخطوطة المجمع السينودسي رقم ٩٤٥).',
+          ar: 'المتحف التاريخي بموسكو (مخطوطة المجمع السينودسي رقم 945).',
         },
         variantCountOrStatus: {
           en: 'Single primary textual recension preserved in Slavonic codices.',
@@ -1499,7 +1499,7 @@ export const SCRIPTURES: ProphetBook[] = [
         description: {
           en: 'Quotes the wisdom of the scrolls: "A ruler must not be deceived by power... An intelligent person must divide his day into four hours: an hour to supplicate his Lord, an hour to examine his deeds, an hour to contemplate Allah’s creation, and an hour to earn lawful sustenance."',
           fr: 'Détaille les maximes des feuillets : le sage doit partager son temps entre l’adoration, l’examen de conscience, la méditation et la recherche de subsistance licite.',
-          ar: 'تضمنت الحكمة البالغة: "وعلى العاقل ما لم يكن مغلوباً أن يكون له ساعات: ساعة يناجي فيها ربه، وساعة يحاسب فيها نفسه، وساعة يفكر فيها في صنع الله، وساعة يخلو فيها لحاجته من المطعم والمشرب... وعلى العاقل أن يكون بصيراً بزمانه، مقبلاً على شأنه، حافظاً للسانه...".',
+          ar: 'تضمنت الحكمة البالغة: «وعلى العاقل ما لم يكن مغلوبًا أن يكون له ساعات: ساعة يناجي فيها ربه، وساعة يحاسب فيها نفسه، وساعة يفكر فيها في صنع الله، وساعة يخلو فيها لحاجته من المطعم والمشرب... وعلى العاقل أن يكون بصيرًا بزمانه، مقبلًا على شأنه، حافظًا للسانه...».',
         },
         extantManuscripts: {
           en: 'Sahih Ibn Hibban (#361), Kitab al-Arba’in by Al-Ajurri, Shu’ab al-Iman by Al-Bayhaqi, Al-Bidayah wa al-Nihayah by Ibn Kathir.',
@@ -1563,7 +1563,7 @@ export const SCRIPTURES: ProphetBook[] = [
     versionsSummary: {
       en: '3 records: the thirty scrolls named in the long hadith of Abu Dharr (Ibn Hibban 361, with a very weak chain), Ethiopic 1 Enoch (Book of the Watchers and Astronomical Book), and Slavonic 2 Enoch (Secrets of Enoch).',
       fr: '3 témoins : les trente feuillets cités dans le long hadith d’Abou Dharr (Ibn Hibban 361, à la chaîne très faible), le Livre d’Hénoch éthiopien (1 Hénoch) et le Livre des secrets d’Hénoch slave (2 Hénoch).',
-      ar: '٣ شواهد: الصحف الثلاثون المذكورة في حديث أبي ذر الطويل (ابن حبان ٣٦١، وإسناده ضعيف جدًّا)، وسفر أخنوخ الحبشي الأول، وسفر أسرار أخنوخ السلافي الثاني.',
+      ar: '3 شواهد: الصحف الثلاثون المذكورة في حديث أبي ذر الطويل (ابن حبان 361، وإسناده ضعيف جدًّا)، وسفر أخنوخ الحبشي الأول، وسفر أسرار أخنوخ السلافي الثاني.',
     },
     theologicalContext: {
       en: 'Tradition says Prophet Idris (identified with Enoch) was the first to write with the pen and was given knowledge of the stars. The hadith of Abu Dharr that gives him thirty scrolls is very weak according to many specialists.',
@@ -1591,7 +1591,7 @@ export const SCRIPTURES: ProphetBook[] = [
         significance: {
           en: 'In Ibn Hibban (361): “How many books did Allah reveal? He said: one hundred and four… upon Idris thirty scrolls.” The chain is very weak according to many specialists.',
           fr: 'Chez Ibn Hibban (n°361) : 104 livres révélés, dont 30 sur Idris. La chaîne est très faible selon de nombreux spécialistes.',
-          ar: 'عند ابن حبان (٣٦١): «قلت يا رسول الله كم كتابًا أنزل الله؟ قال: مائة كتاب وأربعة كتب... وأنزل على أخنوخ ثلاثين صحيفة». وإسناده ضعيف جدًّا عند كثير من المحدثين.',
+          ar: 'عند ابن حبان (361): «قلت يا رسول الله كم كتابًا أنزل الله؟ قال: مائة كتاب وأربعة كتب... وأنزل على أخنوخ ثلاثين صحيفة». وإسناده ضعيف جدًّا عند كثير من المحدثين.',
         },
         description: {
           en: 'Tradition presents them as the first written guidance, teaching writing, measure and moral limits.',
@@ -1619,7 +1619,7 @@ export const SCRIPTURES: ProphetBook[] = [
         name: {
           en: 'Ethiopic Book of Enoch (1 Enoch)',
           fr: 'Livre d’Hénoch Éthiopien (1 Hénoch)',
-          ar: 'سفر أخنوخ الحبشي الأول (١ أخنوخ)',
+          ar: 'سفر أخنوخ الحبشي الأول (1 أخنوخ)',
         },
         language: {
           en: 'Ge’ez (Ethiopic) translated from Aramaic and Greek',
@@ -1662,7 +1662,7 @@ export const SCRIPTURES: ProphetBook[] = [
         name: {
           en: 'Slavonic Book of the Secrets of Enoch (2 Enoch)',
           fr: 'Livre des Secrets d’Hénoch (2 Hénoch)',
-          ar: 'سفر أسرار أخنوخ السلافي الثاني (٢ أخنوخ)',
+          ar: 'سفر أسرار أخنوخ السلافي الثاني (2 أخنوخ)',
         },
         language: {
           en: 'Old Church Slavonic',
@@ -1682,12 +1682,12 @@ export const SCRIPTURES: ProphetBook[] = [
         description: {
           en: 'Emphasizes kindness, avoidance of bloodguilt, and charity, paralleling the Quranic description of Idris as "a man of truth and a prophet".',
           fr: 'Met l’accent sur la miséricorde, la prière et la droiture morale.',
-          ar: 'يركز على الصدق والعدل والإحسان، مؤكداً وصف القرآن لإدريس بأنه ﴿كَانَ صِدِّيقًا نَّبِيًّا﴾.',
+          ar: 'يركز على الصدق والعدل والإحسان، مؤكدًا وصف القرآن لإدريس بأنه ﴿كَانَ صِدِّيقًا نَّبِيًّا﴾.',
         },
         extantManuscripts: {
           en: 'Belgrade National Library MS (destroyed in WWII), South Slavic and Russian codices.',
           fr: 'Codex slaves conservés en Russie et en Serbie.',
-          ar: 'مخطوطات كنسية جنوب سلافية وروسية قديمة.',
+          ar: 'مخطوطات كنسية قديمة، سلافية جنوبية وروسية.',
         },
         variantCountOrStatus: {
           en: 'Preserved in longer and shorter recensions in Slavic literature.',
@@ -1707,13 +1707,13 @@ export const SCRIPTURES: ProphetBook[] = [
     prophetId: 'shith',
     prophetName: {
       en: 'Shith (Seth) عليه السلام',
-      fr: 'Seth (Chith) عليه السلام',
+      fr: 'Seth (Shith) عليه السلام',
       ar: 'شِيثُ هِبَةُ اللَّهِ عليه السلام',
     },
     title: {
       en: 'The 50 Scrolls of Seth (Suhuf Shith)',
-      fr: 'Les 50 Feuillets de Seth (Suhuf Chith)',
-      ar: 'صُحُفُ شِيثَ عليه السلام (٥٠ صحيفة)',
+      fr: 'Les 50 Feuillets de Seth (Suhuf Shith)',
+      ar: 'صُحُفُ شِيثَ عليه السلام (50 صحيفة)',
     },
     transliteration: 'Ṣuḥuf Shīth',
     originalLanguage: {
@@ -1746,7 +1746,7 @@ export const SCRIPTURES: ProphetBook[] = [
     versionsSummary: {
       en: '2 records: the fifty scrolls named in the long hadith of Abu Dharr (Ibn Hibban 361, with a very weak chain) and ancient Near-Eastern Sethian traditions.',
       fr: '2 témoins : les cinquante feuillets cités dans le long hadith d’Abou Dharr (Ibn Hibban 361, à la chaîne très faible) et les traditions séthiennes antiques.',
-      ar: 'شاهدان: الصحف الخمسون المذكورة في حديث أبي ذر الطويل (ابن حبان ٣٦١، وإسناده ضعيف جدًّا)، وموروثات الكتب الشيثية القديمة.',
+      ar: 'شاهدان: الصحف الخمسون المذكورة في حديث أبي ذر الطويل (ابن حبان 361، وإسناده ضعيف جدًّا)، وموروثات الكتب الشيثية القديمة.',
     },
     theologicalContext: {
       en: 'Shith (Seth, “gift of Allah”) was born to Adam and Hawwa after the murder of Habil. According to the historians he succeeded his father as guide of humankind. The hadith of Abu Dharr that gives him fifty scrolls is very weak according to many specialists.',
@@ -1769,7 +1769,7 @@ export const SCRIPTURES: ProphetBook[] = [
         period: {
           en: 'Narration in Sahih Ibn Hibban (361), with a very weak chain',
           fr: 'Rapporté par Ibn Hibban (n°361), chaîne très faible',
-          ar: 'رواه ابن حبان (٣٦١) بإسناد ضعيف جدًّا',
+          ar: 'رواه ابن حبان (361) بإسناد ضعيف جدًّا',
         },
         significance: {
           en: 'It says: “Allah revealed fifty scrolls to Shith.”',
@@ -1784,7 +1784,7 @@ export const SCRIPTURES: ProphetBook[] = [
         extantManuscripts: {
           en: 'Transmitted in Sahih Ibn Hibban, Al-Tabari, and Ibn Kathir.',
           fr: 'Consigné dans les recueils islamiques classiques.',
-          ar: 'مدونة في كتب الصحاح والآثار والتاريخ الإسلامي المعتمد.',
+          ar: 'مذكورة في بعض كتب الآثار والتاريخ الإسلامي.',
         },
         variantCountOrStatus: {
           en: 'A narration with a weak chain; the Qur’an does not mention scrolls of Shith.',
@@ -1817,7 +1817,7 @@ export const SCRIPTURES: ProphetBook[] = [
         significance: {
           en: 'Ancient Near Eastern religious groups ("The Sons of Seth") who maintained that Seth was given celestial tablets preserving the true primordial wisdom.',
           fr: 'Groupes antiques vénérant Seth comme le dépositaire de la sagesse primordiale.',
-          ar: 'طوائف مشرقية قديمة ("بنو شيث") اعتقدت أن شيث تلقى ألواح الحكمة الأولى التي لا تبلى.',
+          ar: 'طوائف مشرقية قديمة («بنو شيث») اعتقدت أن شيث تلقى ألواح الحكمة الأولى التي لا تبلى.',
         },
         description: {
           en: 'Includes The Second Treatise of the Great Seth and The Three Steles of Seth, describing the righteous generation who preserved the truth.',
@@ -1827,7 +1827,7 @@ export const SCRIPTURES: ProphetBook[] = [
         extantManuscripts: {
           en: 'Nag Hammadi Codex VII (Coptic Museum, Cairo).',
           fr: 'Codex VII de Nag Hammadi (Le Caire).',
-          ar: 'مخطوطة نجع حمادي رقم ٧ بالمتحف القبطي بالقاهرة.',
+          ar: 'مخطوطة نجع حمادي رقم 7 بالمتحف القبطي بالقاهرة.',
         },
         variantCountOrStatus: {
           en: 'Apocryphal historical remnants confirming the ancient memory of Seth’s scriptures.',
