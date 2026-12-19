@@ -23,7 +23,7 @@ import { SCRIPTURES } from '../src/data/scriptures.ts'
 const PORT = 4179
 const REMOTE = process.env.AUDIT_URL
 const BASE = REMOTE ?? `http://127.0.0.1:${PORT}`
-const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/map?people=all', '/map?people=ad', '/peoples', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/hadith', '/404-check']
+const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/map?people=all', '/map?people=ad', '/map?spread=all', '/map?spread=amazigh', '/peoples', '/peoples/today', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/hadith', '/404-check']
 const PEOPLE = peopleCore.map((p) => `/p/${p.id}`)
 const BOOKS = SCRIPTURES.map((b) => `/scriptures?book=${b.id}`)
 const ROUTES = process.env.AUDIT_ROUTES?.split(',') ?? [...MAIN, ...BOOKS, ...PEOPLE]

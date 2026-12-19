@@ -21,6 +21,7 @@ import {
   ShieldCheck,
   SlidersHorizontal,
   Users,
+  Globe2,
 } from 'lucide-react'
 import type L from 'leaflet'
 import { tx, useI18n } from '../i18n'
@@ -36,13 +37,16 @@ import {
   type SiteSourceText,
 } from '../data/archaeologySites'
 import { nationById, NATIONS, type Nation } from '../data/nations'
+import { PEOPLES_TODAY, peopleTodayById, type PeopleToday } from '../data/peoplesToday'
 import { buildMapPosterSvg, downloadSvgPoster, printPosterAsPdf } from '../lib/posterExport'
 import { hrefOf } from '../lib/router'
+import { SPREAD_OUTCOME, ToldText } from './peoplesShared'
 import { A, FactText, q, Scene, WithQuran } from './ui'
 
 /** Peoples whose place can be given, drawn as approximate areas (`/map?people=all` or `?people=<id>`). */
 const MAPPED_NATIONS = NATIONS.filter((n) => n.map)
 const NATION_COLOR = '#a78bfa'
+const SPREAD_COLOR = '#2dd4bf'
 
 type MapStyle = 'satellite' | 'dark' | 'terrain'
 type SiteCategory = 'all' | 'sanctuary' | 'mountain' | 'well' | 'city'
@@ -515,9 +519,9 @@ const BASE_SACRED_SITES: SacredSitePin[] = [
     type: 'sanctuary',
     lat: 41.0478,
     lng: 28.9342,
-    desc: { en: 'Resting place of the venerable companion Abu Ayyub al-Ansari who hosted the Prophet in Madinah, beside the imperial seat of the Ottoman Caliphate on the Bosphorus.', fr: 'Mausolée du vénérable compagnon Abou Ayyoub al-Ansari qui accueillit le Prophète à Médine, aux côtés du siège impérial ottoman sur le Bosphore.', ar: 'مرقد الصحابي البدري الجليل أبي أيوب الأنصاري مضيف رسول الله ﷺ، في قلب عاصمة الخلافة العثمانية بإسطنبول حيث تحقق الوعد النبوي الشريف.', es: "Lugar de reposo del venerable Compañero Abu Ayyub al-Ansari, que hospedó al Profeta en Medina, junto a la sede imperial del califato otomano a orillas del Bósforo." },
+    desc: { en: 'Resting place of the venerable companion Abu Ayyub al-Ansari who hosted the Prophet in Madinah, beside the imperial seat of the Ottoman Caliphate on the Bosphorus.', fr: 'Mausolée du vénérable compagnon Abou Ayyoub al-Ansari qui accueillit le Prophète à Médine, aux côtés du siège impérial ottoman sur le Bosphore.', ar: 'مرقد الصحابي البدري الجليل أبي أيوب الأنصاري مضيف رسول الله ﷺ، في قلب عاصمة الخلافة العثمانية بإسطنبول.', es: "Lugar de reposo del venerable Compañero Abu Ayyub al-Ansari, que hospedó al Profeta en Medina, junto a la sede imperial del califato otomano a orillas del Bósforo." },
     prophetId: 'muhammad',
-    quranRef: 'Musnad Ahmad 18977',
+    quranRef: 'Musnad Ahmad 18957',
   },
 ]
 
@@ -1019,9 +1023,9 @@ const BASE_ROUTES: PropheticRoute[] = [
     prophetId: 'muhammad',
     period: { en: '11–41 AH (632–661 CE)', fr: '11–41 H (632–661)', ar: '11–41 هـ (632–661 م)', es: "11–41 H (632–661)" },
     desc: {
-      en: 'Under Abu Bakr, Umar, Uthman, and Ali (may Allah be pleased with them), the companions dismantled tyrannical imperial rule, toppled the Sasanian Persian empire, and liberated Jerusalem and Egypt with unprecedented justice.',
-      fr: 'Sous les quatre premiers califes, les compagnons libèrent le Levant, la Mésopotamie, la Perse et l’Égypte, instaurant la justice et garantissant la liberté religieuse.',
-      ar: 'في خلافة أبي بكر وعمر وعثمان وعلي رضي الله عنهم، دحر الجبروت الساساني وتحرير الشام ومصر وفتح بيت المقدس بالعدل والتسامح الفريد.', es: "Con Abu Bakr, ‘Umar, ‘Uzman y ‘Ali (Allah esté complacido con ellos), los Compañeros derribaron el dominio imperial tiránico, derrocaron el imperio persa sasánida y liberaron Jerusalén y Egipto con una justicia sin precedentes." },
+      en: 'Under Abu Bakr, Umar, Uthman, and Ali (may Allah be pleased with them), the Muslim armies defeated the Sasanian empire and took Syria, Jerusalem and Egypt from Byzantium. Most people there kept their religion for generations.',
+      fr: 'Sous les quatre premiers califes, les armées musulmanes vainquirent l’empire sassanide et prirent à Byzance la Syrie, Jérusalem et l’Égypte. La plupart des habitants y gardèrent leur religion pendant des générations.',
+      ar: 'في خلافة أبي بكر وعمر وعثمان وعلي رضي الله عنهم، هزمت جيوش المسلمين الدولة الساسانية وأخذت الشام وبيت المقدس ومصر من البيزنطيين. وبقي أكثر أهلها على أديانهم أجيالًا.', es: "Con Abu Bakr, ‘Umar, ‘Uzman y ‘Ali (Allah esté complacido con ellos), los ejércitos musulmanes vencieron al imperio sasánida y tomaron a Bizancio Siria, Jerusalén y Egipto. La mayoría de sus habitantes conservó su religión durante generaciones." },
     coords: [
       [24.4686, 39.6108], // Madinah
       [32.7483, 35.8690], // Yarmouk
@@ -1039,7 +1043,7 @@ const BASE_ROUTES: PropheticRoute[] = [
         name: { en: 'Battle of the Yarmouk Valley (15 AH)', fr: 'Bataille du Yarmouk (15 H)', ar: 'معركة اليرموك الخالدة (15 هـ)', es: 'Batalla del valle del Yarmuk (15 H)' },
         lat: 32.7483,
         lng: 35.8690,
-        desc: { en: 'Khalid ibn al-Walid and Abu Ubaydah vanquished the massive imperial Byzantine army, liberating Syria.', fr: 'Khalid ibn al-Walid triomphe de la grande armée byzantine, scellant le destin de la Syrie.', ar: 'ملحمة سيف الله خالد بن الوليد وأبي عبيدة التي حطمت أركان الهيمنة البيزنطية بالشام.', es: "Jalid ibn al-Walid y Abu ‘Ubayda vencieron al enorme ejército imperial bizantino y liberaron Siria." },
+        desc: { en: 'Khalid ibn al-Walid and Abu Ubaydah defeated the Byzantine army, and Syria came under Muslim rule.', fr: 'Khalid ibn al-Walid bat l’armée byzantine, et la Syrie passe sous pouvoir musulman.', ar: 'هزم خالد بن الوليد وأبو عبيدة الجيش البيزنطي، ودخلت الشام تحت الحكم الإسلامي.', es: "Jalid ibn al-Walid y Abu ‘Ubayda vencieron al ejército bizantino, y Siria pasó a gobierno musulmán." },
         quranRef: 'Tarikh at-Tabari',
       },
       {
@@ -1053,7 +1057,7 @@ const BASE_ROUTES: PropheticRoute[] = [
         name: { en: 'Battle of al-Qadisiyyah & Al-Mada’in (15–16 AH)', fr: 'Bataille d’al-Qadisiyyah et Ctésiphon', ar: 'القادسية وفتح المدائن عاصمة الأكاسرة', es: 'Batalla de al-Qadisiyya y al-Mada’in (15–16 H)' },
         lat: 31.9833,
         lng: 44.5333,
-        desc: { en: 'Sa‘d ibn Abi Waqqas broke the core Persian military, liberating Iraq and entering the White Palace of Ctesiphon.', fr: 'Sa‘d ibn Abi Waqqas défait l’armée sassanide et libère l’Irak.', ar: 'قيادة سعد بن أبي وقاص لدحر جيش رستم وتحرير العراق ودخول إيوان كسرى مصداقا لبشارة النبي ﷺ.', es: "Sa‘d ibn Abi Waqqas quebró el núcleo del ejército persa, liberó Irak y entró en el Palacio Blanco de Ctesifonte." },
+        desc: { en: 'Sa‘d ibn Abi Waqqas defeated the Persian army, took Iraq and entered the White Palace of Ctesiphon.', fr: 'Sa‘d ibn Abi Waqqas défait l’armée sassanide, prend l’Irak et entre dans le Palais blanc de Ctésiphon.', ar: 'قيادة سعد بن أبي وقاص لهزيمة جيش رستم وفتح العراق ودخول القصر الأبيض في المدائن.', es: "Sa‘d ibn Abi Waqqas venció al ejército persa, tomó Irak y entró en el Palacio Blanco de Ctesifonte." },
         quranRef: 'Sahih Muslim 2918',
       },
       {
@@ -1064,10 +1068,10 @@ const BASE_ROUTES: PropheticRoute[] = [
         quranRef: 'Siyar A‘lam an-Nubala',
       },
       {
-        name: { en: 'Liberation of Egypt & Foundation of Fustat (20–21 AH)', fr: 'Libération de l’Égypte et Fustat', ar: 'فتح مصر وبناء الفسطاط (20–21 هـ)', es: 'Apertura de Egipto y fundación de Fustat (20–21 H)' },
+        name: { en: 'Opening of Egypt & Foundation of Fustat (20–21 AH)', fr: 'Ouverture de l’Égypte et fondation de Fustat', ar: 'فتح مصر وبناء الفسطاط (20–21 هـ)', es: 'Apertura de Egipto y fundación de Fustat (20–21 H)' },
         lat: 30.0101,
         lng: 31.2331,
-        desc: { en: '‘Amr ibn al-‘Aas freed the Coptic Christians from Byzantine religious persecution and built the first great mosque of Egypt.', fr: '‘Amr ibn al-‘Aas libère les coptes d’Égypte de l’oppression byzantine et fonde la première grande mosquée d’Égypte.', ar: 'تحرير عمرو بن العاص لأهل مصر وقباطها من ظلم الرومان وتأسيس الفسطاط وأول جامع كبير بمصر.', es: "‘Amr ibn al-‘As liberó a los cristianos coptos de la persecución religiosa bizantina y construyó la primera gran mezquita de Egipto." },
+        desc: { en: '‘Amr ibn al-‘Aas took Egypt from the Byzantines, founded Fustat and built the first great mosque of Egypt. Most Egyptians stayed Christian for centuries.', fr: '‘Amr ibn al-‘Aas prend l’Égypte aux Byzantins, fonde Fustat et bâtit la première grande mosquée du pays. La plupart des Égyptiens restèrent chrétiens pendant des siècles.', ar: 'أخذ عمرو بن العاص مصر من البيزنطيين وأسس الفسطاط وبنى أول جامع كبير بها. وبقي أكثر المصريين نصارى قرونًا.', es: "‘Amr ibn al-‘As tomó Egipto a los bizantinos, fundó Fustat y construyó la primera gran mezquita del país. La mayoría de los egipcios siguió siendo cristiana durante siglos." },
         quranRef: 'Husn al-Muhadarah',
       },
     ],
@@ -1125,7 +1129,7 @@ const BASE_ROUTES: PropheticRoute[] = [
         name: { en: 'Cordoba (The Jewel of the World)', fr: 'Cordoue (Parure du Monde)', ar: 'قرطبة (عروس الأندلس وقبلة العلماء)', es: 'Córdoba (la joya del mundo)' },
         lat: 37.8790,
         lng: -4.7794,
-        desc: { en: 'The most cultivated city in medieval Europe with 70 libraries, paved streets, and harmonious scientific scholarship.', fr: 'La cité la plus lettrée de l’Europe médiévale avec ses bibliothèques et ses universités.', ar: 'قاعدة الأندلس الفكرية والعلمية التي أضاءت ظلام أوروبا بمكتباتها السبعين وجامعها المعظم.', es: "La ciudad más culta de la Europa medieval, con 70 bibliotecas, calles pavimentadas y una armoniosa vida científica." },
+        desc: { en: 'The most cultivated city in medieval Europe with 70 libraries, paved streets, and harmonious scientific scholarship.', fr: 'La cité la plus lettrée de l’Europe médiévale avec ses bibliothèques et ses universités.', ar: 'قاعدة الأندلس الفكرية والعلمية في أوروبا العصور الوسطى، بمكتباتها وجامعها الكبير.', es: "La ciudad más culta de la Europa medieval, con 70 bibliotecas, calles pavimentadas y una armoniosa vida científica." },
         quranRef: 'Al-Hulal al-Mawshiyyah',
       },
       {
@@ -1154,9 +1158,9 @@ const BASE_ROUTES: PropheticRoute[] = [
     prophetId: 'muhammad',
     period: { en: '132–656 AH (750–1258 CE)', fr: '132–656 H (750–1258)', ar: '132–656 هـ (750–1258 م)', es: "132–656 H (750–1258)" },
     desc: {
-      en: 'The peaceful diffusion of Islam through upright merchant ethics, mathematics, medicine, and seafaring across the Indian Ocean: reaching East Africa (Zanzibar), India (Kerala), and Southeast Asia (Sumatra, Malacca, Canton).',
-      fr: 'Diffusion pacifique par le commerce éthique et la science le long de l’océan Indien : vers l’Afrique de l’Est, l’Inde et l’Asie du Sud-Est.',
-      ar: 'انتشار الإسلام السلمي بالأخلاق الرفيعة والتجارة البحرية والعلوم: من موانئ البصرة وعمان إلى زنجبار وكيرلا وسومطرة وملاكا وموانئ كانتون.', es: "La difusión pacífica del islam mediante la ética comercial, las matemáticas, la medicina y la navegación por el océano Índico: hasta África oriental (Zanzíbar), la India (Kerala) y el Sudeste Asiático (Sumatra, Malaca, Cantón)." },
+      en: 'The spread of Islam, mostly peaceful, with trade, teachers and seafaring across the Indian Ocean: reaching East Africa (Zanzibar), India (Kerala), and Southeast Asia (Sumatra, Malacca, Canton).',
+      fr: 'Diffusion surtout pacifique, par le commerce, les maîtres et la navigation, le long de l’océan Indien : vers l’Afrique de l’Est, l’Inde et l’Asie du Sud-Est.',
+      ar: 'انتشار الإسلام، وكان سلميًا في معظمه، مع التجارة والمعلمين والملاحة عبر المحيط الهندي: من موانئ البصرة وعمان إلى زنجبار وكيرلا وسومطرة وملاكا وموانئ كانتون.', es: "La difusión del islam, sobre todo pacífica, con el comercio, los maestros y la navegación por el océano Índico: hasta África oriental (Zanzíbar), la India (Kerala) y el Sudeste Asiático (Sumatra, Malaca, Cantón)." },
     coords: [
       [33.3406, 44.4010], // Baghdad
       [30.5081, 47.7835], // Basra
@@ -1194,7 +1198,7 @@ const BASE_ROUTES: PropheticRoute[] = [
         name: { en: 'Samudera Pasai & Malacca (Malay Archipelago)', fr: 'Samudera Pasai et Malacca (Insulinde)', ar: 'سلطنة باساي ومضيق ملاكا (إندونيسيا وماليزيا)', es: 'Samudera Pasai y Malaca (archipiélago malayo)' },
         lat: 2.1896,
         lng: 102.2501,
-        desc: { en: 'Trade guilds and Sufi teachers introduced Islam to Indonesia and Malaysia with no military force, creating the world’s largest Muslim population.', fr: 'L’Islam se répand en Indonésie et en Malaisie uniquement par l’exemplarité des marchands et des maîtres soufis.', ar: 'انتشار الإسلام السلمي بالقدوة الحسنة في إندونيسيا وماليزيا، لتشكل اليوم أكبر كتلة سكانية للمسلمين.', es: "Gremios de comerciantes y maestros sufíes llevaron el islam a Indonesia y Malasia sin fuerza militar, formando la mayor población musulmana del mundo." },
+        desc: { en: 'Trade guilds and Sufi teachers brought Islam to Indonesia and Malaysia, slowly and mostly in peace, though some sultanates also went to war. Indonesia has more Muslims than any other country today.', fr: 'Marchands et maîtres soufis portèrent l’islam en Indonésie et en Malaisie, lentement et surtout en paix, même si certains sultanats firent aussi la guerre. Aucun pays n’a plus de musulmans que l’Indonésie aujourd’hui.', ar: 'حمل التجار وشيوخ الصوفية الإسلام إلى إندونيسيا وماليزيا ببطء وبسلم في الغالب، وإن خاضت بعض السلطنات حروبًا. وإندونيسيا اليوم أكثر البلدان مسلمين.', es: "Gremios de comerciantes y maestros sufíes llevaron el islam a Indonesia y Malasia, despacio y sobre todo en paz, aunque algunos sultanatos también hicieron la guerra. Ningún país tiene hoy más musulmanes que Indonesia." },
         quranRef: 'Hikayat Raja-raja Pasai',
       },
       {
@@ -1242,8 +1246,8 @@ const BASE_ROUTES: PropheticRoute[] = [
         name: { en: 'Opening of Istanbul / Constantinople (857 AH / 1453 CE)', fr: 'Ouverture d’Istanbul (857 H / 1453)', ar: 'فتح القسطنطينية (857 هـ / 1453 م)', es: 'Apertura de Estambul / Constantinopla (857 H / 1453)' },
         lat: 41.0082,
         lng: 28.9784,
-        desc: { en: 'Sultan Mehmed the Conqueror fulfilled the prophetic glad tidings, transforming the city into the glorious capital of Islam.', fr: 'Le sultan Mehmed le Conquérant accomplit la prophétie, faisant d’Istanbul la capitale du califat.', ar: 'تحقق البشارة النبوية على يد السلطان محمد الفاتح: "لتفتحن القسطنطينية، فلنعم الأمير أميرها ولنعم الجيش ذلك الجيش".', es: "El sultán Mehmed el Conquistador cumplió la buena nueva profética y convirtió la ciudad en la gloriosa capital del islam." },
-        quranRef: 'Musnad Ahmad 18977',
+        desc: { en: 'Sultan Mehmed II took the city from the Byzantines and made it the Ottoman capital. A report in Musnad Ahmad praises whoever opens it: al-Hakim called its chain sound, the editors of the Musnad call it weak.', fr: 'Le sultan Mehmed II prit la ville aux Byzantins et en fit la capitale ottomane. Un récit du Musnad d’Ahmad loue celui qui l’ouvrira : al-Hakim en jugea la chaîne authentique, les éditeurs du Musnad la jugent faible.', ar: 'أخذ السلطان محمد الفاتح المدينة من البيزنطيين وجعلها عاصمة العثمانيين. وفي مسند أحمد حديث في الثناء على فاتحها: صحّح الحاكم إسناده، وضعّفه محققو المسند.', es: "El sultán Mehmed II tomó la ciudad a los bizantinos y la convirtió en la capital otomana. Un relato del Musnad de Ahmad elogia a quien la abra: al-Hakim dio por auténtica su cadena, los editores del Musnad la consideran débil." },
+        quranRef: 'Musnad Ahmad 18957',
       },
       {
         name: { en: 'Sarajevo & Mostar (Heart of the Balkans)', fr: 'Sarajevo et Mostar (Cœur des Balkans)', ar: 'سراييفو وموستار (جوهرة البلقان الإسلامي)', es: 'Sarajevo y Mostar (corazón de los Balcanes)' },
@@ -1307,7 +1311,7 @@ function declutterLabels(root: HTMLElement | null) {
   }
 }
 
-export function TopographyMap({ focus, people }: { focus?: string; people?: string }) {
+export function TopographyMap({ focus, people, spread }: { focus?: string; people?: string; spread?: string }) {
   const { t, pick, lang } = useI18n()
   const [filtersOpen, setFiltersOpen] = useState(false)
   const mapContainer = useRef<HTMLDivElement>(null)
@@ -1321,10 +1325,15 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
   const [siteCategory, setSiteCategory] = useState<SiteCategory>('all')
   const [activeEra, setActiveEra] = useState<string>('all')
   // A link to the peoples opens their layer alone, so the areas are not hidden under sites and routes.
-  const [showSites, setShowSites] = useState(!people)
-  const [showRoutes, setShowRoutes] = useState(!people)
+  const [showSites, setShowSites] = useState(!people && !spread)
+  const [showRoutes, setShowRoutes] = useState(!people && !spread)
   const [showNations, setShowNations] = useState(Boolean(people))
   const [selectedNationId, setSelectedNationId] = useState<string | null>(people && nationById.get(people)?.map ? people : null)
+  // Peoples of today: one place and one date for each (`/map?spread=all` or `?spread=<id>`). The prophets' pins
+  // are left out when the map opens on this layer, centuries after them.
+  const [showSpread, setShowSpread] = useState(Boolean(spread))
+  const [selectedSpreadId, setSelectedSpreadId] = useState<string | null>(spread && peopleTodayById.has(spread) ? spread : null)
+  const [showProphets, setShowProphets] = useState(!spread)
   const [showRouteList, setShowRouteList] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
   const [mapReady, setMapReady] = useState(false)
@@ -1355,7 +1364,8 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
     : undefined
   const selectedRoute = useMemo(() => ROUTES.find((r) => r.id === selectedRouteId), [selectedRouteId])
   const selectedNation = selectedNationId ? nationById.get(selectedNationId) : undefined
-  const drawerOpen = Boolean(selectedPerson || selectedSite || selectedRoute || selectedNation)
+  const selectedSpread = selectedSpreadId ? peopleTodayById.get(selectedSpreadId) : undefined
+  const drawerOpen = Boolean(selectedPerson || selectedSite || selectedRoute || selectedNation || selectedSpread)
 
   // Filtered sacred sites according to category
   const filteredSites = useMemo(() => {
@@ -1435,7 +1445,8 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
       const map = Leaflet.map(mapContainer.current, {
         center: initialCenter,
         zoom: initialZoom,
-        minZoom: 3,
+        // The peoples of today reach from the Americas to China
+        minZoom: spread ? 2 : 3,
         maxZoom: 17,
         zoomControl: false,
         attributionControl: false,
@@ -1555,11 +1566,15 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
       if (layersRef.current.nationsGroup) {
         map.removeLayer(layersRef.current.nationsGroup)
       }
+      if (layersRef.current.spreadGroup) {
+        map.removeLayer(layersRef.current.spreadGroup)
+      }
 
       const markersGroup = Leaflet.layerGroup()
       const sitesGroup = Leaflet.layerGroup()
       const routesGroup = Leaflet.layerGroup()
       const nationsGroup = Leaflet.layerGroup()
+      const spreadGroup = Leaflet.layerGroup()
 
       // 0. Peoples: approximate areas, under everything else
       if (showNations) {
@@ -1589,6 +1604,27 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
           })
           label.on('click', () => selectNation(n))
           label.addTo(nationsGroup)
+        })
+      }
+
+      // 0b. Peoples of today: one dated point each, never an area
+      if (showSpread) {
+        PEOPLES_TODAY.forEach((p) => {
+          const isSelected = selectedSpreadId === p.id
+          const { hex } = SPREAD_OUTCOME[p.outcome]
+          const size = isSelected ? 20 : 14
+          const pin = Leaflet.marker([p.point.lat, p.point.lng], {
+            keyboard: true,
+            title: `${pick(p.name)} · ${pick(p.point.date)}`,
+            zIndexOffset: isSelected ? 1000 : 0,
+            icon: Leaflet.divIcon({
+              className: 'spread-pin',
+              iconSize: [size, size],
+              html: `<div style="position:relative;width:${size}px;height:${size}px;border-radius:50%;background:${hex};border:2px solid #080b1c;box-shadow:0 0 0 2px ${hex}66"></div><div class="map-pin-label" data-priority="${isSelected ? 4 : 3}" style="position:absolute;bottom:${size + 5}px;left:50%;transform:translateX(-50%);white-space:nowrap;border-radius:999px;padding:3px 9px;background:#06201ee6;border:1px solid ${SPREAD_COLOR};color:#ccfbf1;font-weight:600;font-size:${lang === 'ar' ? '13px' : '11px'};font-family:${lang === 'ar' ? "'Reem Kufi Variable', serif" : 'inherit'}">${pick(p.name)} · ${pick(p.point.date)}</div>`,
+            }),
+          })
+          pin.on('click', () => selectSpread(p))
+          pin.addTo(spreadGroup)
         })
       }
 
@@ -1720,6 +1756,7 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
             setSelectedId(null)
             setSelectedRouteId(null)
             setSelectedNationId(null)
+            setSelectedSpreadId(null)
             map.flyTo([site.lat, site.lng], Math.max(map.getZoom(), 8), { duration: 1 })
           })
           marker.bindTooltip(
@@ -1733,7 +1770,7 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
       // 3. Prophet Markers
       prophets.forEach((p) => {
         if (!p.topography?.mapCoordinates) return
-        const isVisible = activeProphetIds.has(p.id)
+        const isVisible = showProphets && activeProphetIds.has(p.id)
         if (!isVisible) return
 
         const { lat, lng } = p.topography.mapCoordinates
@@ -1789,12 +1826,14 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
           setSelectedSite(null)
           setSelectedRouteId(null)
           setSelectedNationId(null)
+          setSelectedSpreadId(null)
           map.flyTo([lat, lng], Math.max(map.getZoom(), 7), { duration: 1.2 })
         })
         marker.addTo(markersGroup)
       })
 
       nationsGroup.addTo(map)
+      spreadGroup.addTo(map)
       markersGroup.addTo(map)
       sitesGroup.addTo(map)
       routesGroup.addTo(map)
@@ -1804,11 +1843,12 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
       layersRef.current.sitesGroup = sitesGroup
       layersRef.current.routesGroup = routesGroup
       layersRef.current.nationsGroup = nationsGroup
+      layersRef.current.spreadGroup = spreadGroup
     })
     return () => {
       cancelled = true
     }
-  }, [activeProphetIds, selectedId, selectedSite, selectedRouteId, filteredSites, showSites, showRoutes, showNations, selectedNationId, mapReady, lang, selectedRoute])
+  }, [activeProphetIds, selectedId, selectedSite, selectedRouteId, filteredSites, showSites, showRoutes, showNations, selectedNationId, showSpread, selectedSpreadId, showProphets, mapReady, lang, selectedRoute])
 
   // Center on initial focus if provided
   useEffect(() => {
@@ -1838,12 +1878,47 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
 
   const selectNation = (n: Nation) => {
     setSelectedNationId(n.id)
+    setSelectedSpreadId(null)
     setSelectedId(null)
     setSelectedSite(null)
     setSelectedRouteId(null)
     setSearchQuery('')
     flyToNation(n)
   }
+
+  const flyToSpread = (p: PeopleToday, duration = 1.2) => {
+    const map = mapInstance.current
+    if (!map) return
+    const zoom = 5
+    const point = map.project([p.point.lat, p.point.lng], zoom)
+    const size = map.getSize()
+    const side = document.documentElement.dir === 'rtl' ? -1 : 1
+    const centre = size.x < 640 ? point.add([0, size.y * 0.25]) : point.add([side * 200, 0])
+    map.flyTo(map.unproject(centre, zoom), zoom, { duration })
+  }
+
+  const selectSpread = (p: PeopleToday) => {
+    setSelectedSpreadId(p.id)
+    setSelectedNationId(null)
+    setSelectedId(null)
+    setSelectedSite(null)
+    setSelectedRouteId(null)
+    setSearchQuery('')
+    flyToSpread(p)
+  }
+
+  /** From al-Andalus to China and down to Kilwa; the Americas are one drag to the west. */
+  const showOldWorld = (animate: boolean) => {
+    mapInstance.current?.fitBounds([[-8, -10], [58, 122]], { animate, paddingTopLeft: [10, 120], paddingBottomRight: [10, 20], maxZoom: 5 })
+  }
+
+  // Opened from the page about the peoples of today.
+  useEffect(() => {
+    if (!spread || !mapReady) return
+    const p = peopleTodayById.get(spread)
+    if (p) flyToSpread(p, 1.5)
+    else showOldWorld(false)
+  }, [spread, mapReady])
 
   // Opened from the peoples page: go to that people, or to the whole region.
   useEffect(() => {
@@ -1853,10 +1928,12 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
   }, [people, mapReady])
 
   const flyToProphet = (p: Person | PersonSummary) => {
+    setShowProphets(true)
     setSelectedId(p.id)
     setSelectedSite(null)
     setSelectedRouteId(null)
     setSelectedNationId(null)
+    setSelectedSpreadId(null)
     setSearchQuery('')
     if (p.topography?.mapCoordinates && mapInstance.current) {
       mapInstance.current.flyTo(
@@ -1872,6 +1949,7 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
     setSelectedId(null)
     setSelectedRouteId(null)
     setSelectedNationId(null)
+    setSelectedSpreadId(null)
     setSearchQuery('')
     if (mapInstance.current) {
       mapInstance.current.flyTo([site.lat, site.lng], 8, { duration: 1.2 })
@@ -1883,6 +1961,7 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
     setSelectedId(null)
     setSelectedSite(null)
     setSelectedNationId(null)
+    setSelectedSpreadId(null)
     setShowRouteList(false)
     setSearchQuery('')
 
@@ -1906,6 +1985,7 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
     setSelectedSite(null)
     setSelectedRouteId(null)
     setSelectedNationId(null)
+    setSelectedSpreadId(null)
     if (mapInstance.current) {
       mapInstance.current.flyTo([27.0, 39.5], 5, { duration: 1 })
     }
@@ -1997,6 +2077,7 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
             onClick={() => {
               setShowNations((v) => !v)
               setSelectedNationId(null)
+              setSelectedSpreadId(null)
             }}
             className={`rounded-full px-3 py-1 font-medium transition-colors ${
               showNations ? 'bg-violet-400/20 text-violet-200' : 'text-ink-2 hover:text-ink'
@@ -2007,6 +2088,26 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
             <span>{t('mapPeoples')}</span>
             <span className="ms-1.5 rounded-full bg-violet-400/30 px-1.5 py-0.2 text-[0.65rem] font-bold">
               {MAPPED_NATIONS.length}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            aria-pressed={showSpread}
+            onClick={() => {
+              setShowSpread((v) => !v)
+              setShowProphets(true)
+              setSelectedSpreadId(null)
+            }}
+            className={`rounded-full px-3 py-1 font-medium transition-colors ${
+              showSpread ? 'bg-teal-400/20 text-teal-200' : 'text-ink-2 hover:text-ink'
+            }`}
+            title={tx(lang, 'Show or hide the peoples of today, one place and one date each', 'Afficher ou masquer les peuples d’aujourd’hui, un lieu et une date chacun', 'إظهار شعوب اليوم أو إخفاؤها، لكل شعب مكان وتاريخ', 'Mostrar u ocultar los pueblos de hoy, un lugar y una fecha cada uno')}
+          >
+            <Globe2 className="me-1 inline size-3" />
+            <span>{t('mapSpread')}</span>
+            <span className="ms-1.5 rounded-full bg-teal-400/30 px-1.5 py-0.2 text-[0.65rem] font-bold">
+              {PEOPLES_TODAY.length}
             </span>
           </button>
 
@@ -2171,7 +2272,10 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
             <button
               key={era.id}
               type="button"
-              onClick={() => setActiveEra(era.id)}
+              onClick={() => {
+                setActiveEra(era.id)
+                setShowProphets(true)
+              }}
               className={`rounded-xl px-2.5 py-0.5 text-xs transition-colors ${
                 activeEra === era.id
                   ? 'border border-gold/40 bg-gold/25 text-gold-2 font-bold shadow-sm'
@@ -2455,6 +2559,36 @@ export function TopographyMap({ focus, people }: { focus?: string; people?: stri
           </div>
           <A href={`/peoples#${selectedNation.id}`} className="btn btn-gold mt-4 justify-center text-sm">
             {tx(lang, 'Read their story', 'Lire leur histoire', 'اقرأ قصتهم', 'Leer su historia')}
+          </A>
+        </aside>
+      )}
+
+      {/* Selected People of Today Drawer */}
+      {selectedSpread && !selectedPerson && !selectedSite && !selectedRoute && !selectedNation && (
+        <aside className="glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[60vh] flex-col rounded-3xl border border-teal-400/40 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-auto sm:max-h-[75vh] sm:w-[400px]">
+          <div className="flex items-start justify-between gap-3">
+            <div className="min-w-0">
+              <span className={`rounded-full border px-2.5 py-0.5 text-[0.7rem] font-semibold ${SPREAD_OUTCOME[selectedSpread.outcome].chip}`}>{q(pick(SPREAD_OUTCOME[selectedSpread.outcome].label))}</span>
+              <h3 className="mt-2 text-lg font-bold text-ink sm:text-xl">{q(pick(selectedSpread.name))}</h3>
+              <p className="mt-1 text-sm text-teal-200">
+                {q(pick(selectedSpread.point.label))} · {q(pick(selectedSpread.point.date))}
+              </p>
+            </div>
+            <button
+              type="button"
+              aria-label={t('close')}
+              onClick={() => setSelectedSpreadId(null)}
+              className="rounded-full p-1 text-ink-3 hover:bg-white/10 hover:text-ink"
+            >
+              <X className="size-4" />
+            </button>
+          </div>
+          <div className="mt-4 min-h-0 flex-1 space-y-4 overflow-y-auto pe-1 text-sm">
+            <ToldText told={selectedSpread.arrival} />
+            <p className="text-xs text-ink-3">{tx(lang, 'One place and one date, not a border.', 'Un lieu et une date, pas une frontière.', 'مكان وتاريخ، لا حدود.', 'Un lugar y una fecha, no una frontera.')}</p>
+          </div>
+          <A href={`/peoples/today#${selectedSpread.id}`} className="btn btn-gold mt-4 justify-center text-sm">
+            {tx(lang, 'Read more about them', 'En savoir plus sur eux', 'اقرأ المزيد عنهم', 'Leer más sobre ellos')}
           </A>
         </aside>
       )}

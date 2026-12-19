@@ -4,7 +4,26 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
-## [2.17.0] — 2026-12-18
+## [2.18.0] — 2026-12-19
+
+### Added
+
+- **Peoples of today and Islam** (`/peoples/today`): 21 peoples, from the Arabs, Jews, Copts and Persians to the Amazigh, West Africans, Indonesians, the Hui of China and the enslaved Muslims of the Americas. For each one: what they believed before, how Islam came, who kept another faith, and what remains today. Every statement links to its source (80 sources) (#61).
+- **What the Qur’an asks first:** no compulsion in religion (2:256, 10:99), kindness and justice (60:8), a message for all people (34:28, 62:3) and a judgement that belongs to Allah (22:17), with the hadith on protected people (al-Bukhari 3166). What the Qur’an and the hadith say keeps its level and stays apart from history.
+- **How Islam travelled:** trade, teachers, a ruler first, Muslim rule, captivity, and force at times, as historians describe them.
+- **A place and a date for each on the map** (`/map?spread=all`, or one people such as `/map?spread=hui`): a point, never a border.
+- One more cited hadith carries a HadeethEnc.com link (159 of 396).
+
+### Changed
+
+- The map’s routes on the spread of Islam said that lands were “liberated”, that Islam reached Indonesia “with no military force” and that the conquest of Constantinople “fulfilled” a prophecy. They now say what happened, and that scholars differ on the grade of that report.
+
+### Fixed
+
+- The note on Tubba‘ gave Ibn Kathir’s words as his own: he reports them from Ka‘b.
+- The report on Constantinople in Musnad Ahmad is number 18957, not 18977.
+
+## [2.17.0] — 2026-12-19
 
 ### Added
 

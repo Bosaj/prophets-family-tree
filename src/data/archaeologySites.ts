@@ -436,10 +436,10 @@ export const SITE_SOURCE_META: Record<string, SiteSourceMetadata> = {
   istanbul_eyup_hagia: {
     sourceLevel: 'archaeology',
     source: {
-      en: 'Musnad Ahmad 18977, Ibn Sa‘d (at-Tabaqat), & Ottoman endowment records of Sultan Mehmed II (863 AH / 1458 CE) at Eyüp Sultan and Hagia Sophia on the Golden Horn.',
-      fr: 'Musnad Ahmad 18977, Ibn Sa‘d (at-Tabaqat) et registres de waqf du sultan Mehmed II (863 H / 1458) à Eyüp Sultan et Sainte-Sophie.',
-      ar: 'مسند أحمد (18977) وطبقات ابن سعد ووقفيات السلطان محمد الفاتح (863 هـ / 1458 م) في جامع أيوب سلطان وآيا صوفيا بإسطنبول.',
-      es: 'Musnad Ahmad 18977 y registros históricos otomanos de Eyüp Sultan y Santa Sofía en Estambul.',
+      en: 'Musnad Ahmad 18957, Ibn Sa‘d (at-Tabaqat), & Ottoman endowment records of Sultan Mehmed II (863 AH / 1458 CE) at Eyüp Sultan and Hagia Sophia on the Golden Horn.',
+      fr: 'Musnad Ahmad 18957, Ibn Sa‘d (at-Tabaqat) et registres de waqf du sultan Mehmed II (863 H / 1458) à Eyüp Sultan et Sainte-Sophie.',
+      ar: 'مسند أحمد (18957) وطبقات ابن سعد ووقفيات السلطان محمد الفاتح (863 هـ / 1458 م) في جامع أيوب سلطان وآيا صوفيا بإسطنبول.',
+      es: 'Musnad Ahmad 18957 y registros históricos otomanos de Eyüp Sultan y Santa Sofía en Estambul.',
     },
   },
 }

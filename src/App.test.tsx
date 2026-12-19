@@ -4,6 +4,7 @@ import { I18nProvider } from './i18n'
 import App from './App'
 import { navigate } from './lib/router'
 import { NATIONS } from './data/nations'
+import { PEOPLES_TODAY } from './data/peoplesToday'
 
 const renderAt = async (path: string, lang: 'en' | 'fr' | 'ar' | 'es' = 'en') => {
   navigate(path, { replace: true })
@@ -93,13 +94,35 @@ describe('App', () => {
 
   it('opens the map on one people, and a profile links to his people', async () => {
     const view = await renderAt('/map?people=thamud')
-    expect(screen.getByRole('button', { name: /Peoples/ })).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByRole('button', { name: /^Peoples ?\d/ })).toHaveAttribute('aria-pressed', 'true')
     expect(screen.getByText('Read their story').closest('a')).toHaveAttribute('href', '/peoples#thamud')
     await userEvent.click(screen.getByRole('button', { name: 'Close' }))
     expect(screen.queryByText('Read their story')).toBeNull()
     view.unmount()
     await renderAt('/p/salih')
     await waitFor(() => expect(document.querySelector('a[href="/peoples#thamud"]')).toHaveTextContent('Thamud'))
+  })
+
+  it('renders the peoples of today, each with its history and sources', async () => {
+    await renderAt('/peoples/today')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Peoples of today and Islam')
+    for (const p of PEOPLES_TODAY) {
+      const card = document.getElementById(p.id)!
+      expect(card).toHaveTextContent(p.before.t.en)
+      expect(card).toHaveTextContent(p.arrival.t.en)
+      expect(within(card).getByText('On the map').closest('a')).toHaveAttribute('href', `/map?spread=${p.id}`)
+    }
+    expect(screen.getByRole('link', { name: 'Peoples of today' })).toHaveAttribute('aria-current', 'page')
+    expect(within(document.getElementById('rum_today')!).getByText(/Their page among/).closest('a')).toHaveAttribute('href', '/peoples#rum')
+  })
+
+  it('opens the map on one people of today', async () => {
+    await renderAt('/map?spread=hui')
+    expect(screen.getByRole('button', { name: /Peoples of today/ })).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByRole('heading', { name: 'The Hui of China' })).toBeInTheDocument()
+    expect(screen.getByText('Read more about them').closest('a')).toHaveAttribute('href', '/peoples/today#hui')
+    await userEvent.click(screen.getByRole('button', { name: 'Close' }))
+    expect(screen.queryByText('Read more about them')).toBeNull()
   })
 
   it('leaving the map while Leaflet is still loading does not touch the removed map', async () => {

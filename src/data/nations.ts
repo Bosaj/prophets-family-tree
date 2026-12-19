@@ -943,10 +943,10 @@ export const NATIONS: Nation[] = [
     note: f(
       'tradition',
       t(
-        'Ibn Kathir notes that the Qur’an blames his people and not Tubba‘ himself, whom reports describe as a believer.',
-        'Ibn Kathir note que le Coran blâme son peuple et non Tubba‘ lui-même, que des récits décrivent comme croyant.',
-        'ذكر ابن كثير أن القرآن ذمّ قومه ولم يذمه هو، وفي الأخبار أنه كان مؤمنًا.',
-        'Ibn Kazir señala que el Corán censura a su pueblo y no al propio Tubba‘, a quien los relatos describen como creyente.',
+        'Ibn Kathir reports from Ka‘b that Allah blamed his people and not Tubba‘ himself, whom other reports describe as a righteous man.',
+        'Ibn Kathir rapporte de Ka‘b qu’Allah a blâmé son peuple et non Tubba‘ lui-même, que d’autres récits décrivent comme un homme vertueux.',
+        'نقل ابن كثير عن كعب أن الله ذمّ قومه ولم يذمه، وفي أخبار أخرى أنه كان رجلًا صالحًا.',
+        'Ibn Kazir transmite de Ka‘b que Allah censuró a su pueblo y no al propio Tubba‘, a quien otros relatos describen como un hombre justo.',
       ),
       'book:ibnkathir',
     ),
