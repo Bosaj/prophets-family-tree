@@ -30,7 +30,7 @@ interface EraGroup {
 
 const ERAS: EraGroup[] = [
   { id: 'all', title: { en: 'All Eras', fr: 'Toutes les époques', ar: 'جميع العصور', es: 'Todas las épocas' }, range: [1, 19] },
-  { id: 'pre_adam', title: { en: 'Before Adam (Jinn & Pre-Humans)', fr: 'Avant Adam (Djinns & Hinn)', ar: 'عالم ما قبل آدم (الجن، الحن، والبن)', es: 'Antes de Adán (los genios y los relatos)' }, range: [0, 0] },
+  { id: 'pre_adam', title: { en: 'Before Adam (Jinn & Pre-Humans)', fr: 'Avant Adam (Djinns & Hinn)', ar: 'عالم ما قبل آدم (الجن، وأخبار الحن والبن)', es: 'Antes de Adán (los genios y los relatos)' }, range: [0, 0] },
   { id: 'dawn', title: { en: 'Dawn of Humankind', fr: 'L’aube de l’humanité', ar: 'فجر البشرية والطوفان', es: 'El comienzo de la humanidad' }, range: [1, 3] },
   { id: 'arab', title: { en: 'Ancient Arab Prophets', fr: 'Prophètes arabes anciens', ar: 'الأنبياء العرب القدماء', es: 'Antiguos profetas árabes' }, range: [4, 5] },
   { id: 'patriarchs', title: { en: 'The Patriarchal Era', fr: 'L’époque patriarcale', ar: 'عصر الخليل إبراهيم والآباء', es: 'La época de los patriarcas' }, range: [6, 10] },
@@ -209,7 +209,7 @@ function PreAdamSection({ activeEra }: { activeEra: string }) {
               </span>
             </div>
             <h2 className="text-xl sm:text-2xl font-bold text-ink mt-1">
-              {tx(lang, 'Before Adam & Iblis: the jinn, and the reports of Hinn, Binn & Nasnas', 'Avant Adam et Iblis : les djinns, et les récits sur les Hinn, Binn et Nasnas', 'ما قبل آدم عليه السلام وإبليس: الجن، وأخبار الحن والبن والنسناس', 'Antes de Adán e Iblis: los genios, y los relatos sobre los Hinn, Binn y Nasnas')}
+              {tx(lang, 'Before Adam & Iblis: the jinn, and the reports of Hinn, Binn & Nasnas', 'Avant Adam et Iblis : les djinns, et les récits sur les Hinn, Binn et Nasnas', 'ما قبل آدم عليه السلام وإبليس: الجن، وأخبار الحن والبن والنسناس', 'Antes de Adán e Iblís: los genios, y los relatos sobre los Hinn, Binn y Nasnas')}
             </h2>
             <p className="text-xs sm:text-sm text-ink-2 mt-1 leading-relaxed max-w-2xl">
               {tx(lang, 'Prophet Adam (peace be upon him) is the Father of Humankind, created directly from clay. The Qur’an says the jinn were created before him, from smokeless fire (15:27). Early historians (al-Tabari, Ibn Kathir) also relay reports, neither Qur’anic nor authentic, about creatures called Hinn, Binn and Nasnas: they are not established.', 'Le prophète Adam (paix sur lui) est le père de l’humanité, créé directement d’argile. Le Coran dit que les djinns furent créés avant lui, d’un feu sans fumée (15:27). Des historiens anciens (at-Tabari, Ibn Kathir) rapportent en outre des récits, ni coraniques ni authentiques, sur des créatures appelées Hinn, Binn et Nasnas : ils restent non établis.', 'آدم عليه السلام أبو البشر، خُلق من طين. وفي القرآن أن الجان خُلق قبله من نار السموم (15:27). وأورد بعض المؤرخين كالطبري وابن كثير أخبارًا عن الحن والبن والنسناس، ليست في القرآن ولا في حديث صحيح، فهي لا تثبت.', 'El profeta Adán (la paz sea con él) es el padre de la humanidad, creado directamente de arcilla. El Corán dice que los genios fueron creados antes que él, de fuego sin humo (15:27). Historiadores antiguos (at-Tabari, Ibn Kazir) recogen además relatos, ni coránicos ni auténticos, sobre criaturas llamadas Hinn, Binn y Nasnas: no están establecidos.')}
@@ -329,7 +329,7 @@ function PreAdamSection({ activeEra }: { activeEra: string }) {
                         <h4 className="text-xs font-bold text-sky-200 uppercase tracking-wider flex items-center gap-1.5 mb-1">
                           <Sparkles className="size-3.5 text-gold" />
                           <span>
-                            {tx(lang, 'Great Archangels in the Qur’an & Sunnah & How They Look', 'Les grands anges dans le Coran et la Sunna, et leur description', 'أشهر الملائكة في القرآن والسنة ومظهرهم المهيب (كيف يبدون)', 'Los grandes ángeles en el Corán y la Sunna, y su descripción')}
+                            {tx(lang, 'Great Archangels in the Qur’an & Sunnah & How They Look', 'Les grands anges dans le Coran et la Sunna, et leur description', 'أشهر الملائكة في القرآن والسنة وما ورد في هيئاتهم', 'Los grandes ángeles en el Corán y la Sunna, y su descripción')}
                           </span>
                         </h4>
                         <p className="text-[0.72rem] text-ink-2">
@@ -366,7 +366,7 @@ function PreAdamSection({ activeEra }: { activeEra: string }) {
 
                             <div className="rounded-lg bg-white/[0.04] p-2.5 border border-white/5 text-[0.73rem] text-ink leading-relaxed">
                               <strong className="text-amber-300 block mb-1">
-                                {tx(lang, 'Appearance in Qur’an & Sunnah (How They Look):', 'Description dans le Coran et la Sunna :', 'المظهر والهيئة في القرآن والسنة (كيف يبدون):', 'Descripción en el Corán y la Sunna:')}
+                                {tx(lang, 'Appearance in Qur’an & Sunnah (How They Look):', 'Description dans le Coran et la Sunna :', 'الهيئة كما وردت في القرآن والسنة:', 'Descripción en el Corán y la Sunna:')}
                               </strong>
                               {q(pick(angel.appearance))}
                             </div>

@@ -179,7 +179,7 @@ export function AwqatView() {
                   <li key={p.id} className={`rounded-2xl border px-3 py-2 text-center ${isNext ? 'border-gold/60 bg-gold/10' : 'border-white/10 bg-white/[0.02]'}`}>
                     <span className={`block text-xs ${p.id === 'sunrise' ? 'text-ink-3' : 'text-ink-2'}`}>{q(pick(p.name))}</span>
                     <span className="block text-lg font-semibold tabular-nums text-ink">{fmt.format(at)}</span>
-                    {p.fard && <span className="block text-[0.65rem] text-ink-3">{p.fard} {q(pick(UI.rakahs))}</span>}
+                    {p.fard && <span className="block text-[0.65rem] text-ink-3">{lang === 'ar' && p.fard === 2 ? 'ركعتان' : <>{p.fard} {q(pick(UI.rakahs))}</>}</span>}
                   </li>
                 )
               })}

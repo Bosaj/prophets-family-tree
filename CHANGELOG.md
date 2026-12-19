@@ -17,6 +17,9 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 ### Changed
 
 - The map’s routes on the spread of Islam said that lands were “liberated”, that Islam reached Indonesia “with no military force” and that the conquest of Constantinople “fulfilled” a prophecy. They now say what happened, and that scholars differ on the grade of that report.
+- **The Arabic of the whole site was reread, text by text**, for grammar, spelling and style: the prophets, the companions, the righteous, the Books, nature, science, prayer, calendar, supplications, map and interface. Verses and hadith were not touched: a script compared them before and after.
+- The four languages now say the same thing on points where one was more careful: Mehmed II and the report on Constantinople (its chain is disputed), the passing of the Caliphate to Selim I (historians debate it), the mosquito, the miswak, honey and black seed.
+- One spelling for each name inside each language, sentence case for French titles, and one way to write dates and numbers in Arabic.
 
 ### Fixed
 
@@ -24,6 +27,11 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 - The report on Constantinople in Musnad Ahmad is number 18957, not 18977.
 - The map is one world that loops. Sliding past its edge used to show more copies of the world with no pins, areas or routes; they now follow the view, and the map no longer zooms out to two copies or slides past the poles.
 - Opening a card on the map no longer erases the map’s own styles, which broke sliding by touch afterwards.
+- The desert truffle card claimed that its water treats trachoma and other eye diseases, against the card’s own warning. It now gives the hadith and says to ask a doctor.
+- Arabic counted nouns follow the number: “يومين”, “3 أيام”, “11 يومًا”, “100 مرة”.
+- Wrong words in Arabic: Talut was called an angel (ملَك) instead of a king, Zakariya’s service of the sanctuary was called soothsaying (كهانة), and creation before Adam was called eternal (أزلي).
+- Idris in the fourth heaven was credited to the Qur’an; it comes from the hadith of the Mi‘raj.
+- The quote “Go, you are free” at the conquest of Makkah was removed from the Arabic text: its chain is weak.
 
 ## [2.17.0] — 2026-12-19
 

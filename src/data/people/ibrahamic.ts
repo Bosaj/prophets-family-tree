@@ -47,7 +47,7 @@ export const ibrahamicPeople: Person[] = [
     ),
     verses: ['6:74-83', '21:51-73', '14:35-41', '37:83-113', '2:124-131'],
     topography: {
-      region: t("Mesopotamia (Ur) to Harran, Canaan (Hebron), Egypt, and Al-Hijaz (Makkah)", "Mésopotamie (Ur), Harran, Canaan (Hébron), Égypte et Hedjaz (La Mecque)", "بلاد الرافدين (أور)، حران، كنعان (الخليل)، مصر، والحجاز (مكة المكرمة)"),
+      region: t("Mesopotamia (Ur) to Harran, Canaan (Hebron), Egypt, and Al-Hijaz (Makkah)", "Mésopotamie (Ur), Harran, Canaan (Hébron), Égypte et Hedjaz (La Mecque)", "بلاد الرافدين (أور) وحرّان وكنعان (الخليل) ومصر والحجاز (مكة المكرمة)"),
       modernCountries: t("Iraq, Turkey, Syria, Palestine, Egypt, Saudi Arabia", "Irak, Turquie, Syrie, Palestine, Égypte, Arabie Saoudite", "العراق، تركيا، سوريا، فلسطين، مصر، المملكة العربية السعودية"),
       mapCoordinates: { lat: 31.5247, lng: 35.1107 },
       missionRoute: t("The epic patriarchal journey from Babylon and Harran across the Levant to Egypt, establishing the Ka‘bah sanctuary in Makkah and resting in Hebron.", "Le voyage patriarcal depuis Babylone et Harran à travers le Levant jusqu’en Égypte, fondant le sanctuaire de la Ka‘bah à La Mecque et reposant à Hébron.", "رحلة خليل الرحمن الممتدة من بابل وحران إلى الشام ومصر، وبناء الكعبة في مكة والاستقرار في الخليل."),
@@ -56,7 +56,7 @@ export const ibrahamicPeople: Person[] = [
         {
           name: t("The Holy Ka‘bah (Bakkah)", "La Sainte Ka‘bah (Bakkah)", "الكعبة المشرفة (بكة)"),
           type: 'sanctuary',
-          desc: t("The primordial House of Monotheism raised with his son Ismail upon ancient foundations.", "La Maison originelle du Monothéisme réédifiée avec son fils Ismaïl.", "البيت العتيق الذي رفع قواعده مع ابنه إسماعيل ليكون مثابة للناس وأمناً."),
+          desc: t("The primordial House of Monotheism raised with his son Ismail upon ancient foundations.", "La Maison originelle du Monothéisme réédifiée avec son fils Ismaïl.", "البيت العتيق الذي رفع قواعده مع ابنه إسماعيل ليكون مثابة للناس وأمنًا."),
         },
         {
           name: t("Maqam Ibrahim (Station of Abraham)", "Maqam Ibrahim (Station d’Abraham)", "مقام إبراهيم"),
@@ -79,12 +79,12 @@ export const ibrahamicPeople: Person[] = [
       t(
         "With daring courage, he shattered the temple idols with his own hands, confronting the tyrant Nimrod in public debate over who controls life and resurrection. Cast into a monumental blazing furnace, Allah rendered the roaring inferno \"cool and peaceful\" for Ibrahim, preserving His friend unharmed to embark upon sacred migrations across the Fertile Crescent.",
         "Avec une audace héroïque, il brisa les idoles du temple et défia publiquement le tyran Nemrod. Précipité dans un bûcher colossal, il fut protégé par l’ordre divin intimant au feu d’être « fraîcheur et paix pour Ibrahim », inaugurant ses grandes migrations à travers le Croissant fertile.",
-        "حطّم أصنام قومه بيده وناظر النمرود في ربه، فألقوه في نار عظيمة فقال حسبي الله ونعم الوكيل، فقال الله: ﴿يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَى إِبْرَاهِيمَ﴾، وخرج سالماً وهاجر في سبيل دينه.",
+        "حطّم أصنام قومه بيده وناظر النمرود في ربه، فألقوه في نار عظيمة فقال حسبي الله ونعم الوكيل، فقال الله: ﴿يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَى إِبْرَاهِيمَ﴾، وخرج سالمًا وهاجر في سبيل دينه.",
       ),
       t(
         "Enduring supreme trials—from leaving infant Ismail and Hajar in the barren desert of Bakkah to submitting to the sacrifice of his beloved son—he earned the title of Imam of Humankind. Together with Ismail, he raised the pillars of the Holy Ka‘bah, proclaiming the eternal call to Hajj that draws millions of pilgrims through every age.",
         "Triomphant des épreuves les plus sublimes — de l’abandon d’Ismaïl et Hajar dans la vallée déserte de Bakkah jusqu’à la soumission au sacrifice de son fils unique — il devint le guide des nations. Avec Ismaïl, il bâtit la Ka‘bah et proclama l’appel au Pèlerinage qui résonne à travers les siècles.",
-        "ابتُلي بالهجرة وترك هاجر وإسماعيل بواد غير ذي زرع، وأُمِر بذبح ولده فاستسلما لأمر الله ففداه بذبح عظيم، ثم بنى مع إسماعيل الكعبة المشرفة وأذّن في الناس بالحج، وجعله الله إماماً للناس.",
+        "ابتُلي بالهجرة وترك هاجر وإسماعيل بواد غير ذي زرع، وأُمِر بذبح ولده فاستسلما لأمر الله ففداه بذبح عظيم، ثم بنى مع إسماعيل الكعبة المشرفة وأذّن في الناس بالحج، وجعله الله إمامًا للناس.",
       ),
     ],
     image: 'ibrahim',
@@ -126,7 +126,7 @@ export const ibrahamicPeople: Person[] = [
         {
           name: t("The Dead Sea Basin (Bahr Lut)", "Le bassin de la Mer Morte (Bahr Lout)", "حوض البحر الميت (بحر لوط)"),
           type: 'sea',
-          desc: t("The deep depression where the overthrown cities of Sodom were turned upside down under rain of brimstone.", "La dépression marine où les cités perverses furent englouties et renversées.", "المنخفض الأعمق على سطح الأرض حيث انقلبت مدائن المؤتفكة بحجارة من سجيل."),
+          desc: t("The deep depression where the overthrown cities of Sodom were turned upside down under rain of brimstone.", "La dépression marine où les cités perverses furent englouties et renversées.", "أخفض موضع على سطح الأرض، وفيه قُلبت قرى المؤتفكة وأُمطرت حجارة من سجيل."),
         },
         {
           name: t("Sanctuary of Bani Na‘im", "Sanctuaire de Bani Na‘im", "مقام النبي لوط (بني نعيم)"),
@@ -139,17 +139,17 @@ export const ibrahamicPeople: Person[] = [
       t(
         "Lut was the nephew of Ibrahim, accompanying him on his momentous migration from Ur to the Levant. He was commissioned as a prophet to the thriving cities of the Jordan Plain (the Pentapolis, centered on Sodom), whose inhabitants had pioneered unnatural obscenities, highway robbery, and public corruption unknown to prior generations.",
         "Lut, neveu d’Abraham, l’accompagna dans sa migration depuis Ur vers le Levant. Il fut envoyé comme prophète aux cités opulentes de la plaine du Jourdain (centrées sur Sodome), dont les habitants avaient inventé des turpitudes inouïes, coupant les routes et commettant l’infamie en public.",
-        "لوط عليه السلام ابن أخي إبراهيم الخليل، آمن معه وهاجر برفقته إلى الشام، ثم بعثه الله نبياً إلى أهل سدوم في غور الأردن، وكانوا يقطعون السبيل ويأتون في ناديهم المنكر ويأتون الفاحشة ما سبقهم بها من أحد من العالمين.",
+        "لوط عليه السلام ابن أخي إبراهيم الخليل، آمن معه وهاجر برفقته إلى الشام، ثم بعثه الله نبيًا إلى أهل سدوم في غور الأردن، وكانوا يقطعون السبيل ويأتون في ناديهم المنكر ويأتون الفاحشة ما سبقهم بها من أحد من العالمين.",
       ),
       t(
         "For years, Lut stood alone in their assemblies, counseling them with profound dignity to fear Allah and honor lawful marital relations. Instead of repenting, the townspeople threatened him with expulsion, claiming disdainfully: \"Drive them from your city; indeed, they are people who keep themselves pure.\"",
         "Des années durant, Lut les conjura d’abandonner leurs turpitudes et de respecter les lois divines du mariage. Les citadins insolents le menacèrent d’exil, raillant sa pureté et son refus de leurs vices.",
-        "قام فيهم ناصحاً ومعلماً وذكّرهم بحرمات الله وفطرته النقية، فما كان جواب قومه إلا أن قالوا ﴿أَخْرِجُوهُم مِّن قَرْيَتِكُمْ إِنَّهُمْ أُنَاسٌ يَتَطَهَّرُونَ﴾ وتوعدوه بالبطش والطرد.",
+        "قام فيهم ناصحًا ومعلمًا وذكّرهم بحرمات الله وفطرته النقية، فما كان جواب قومه إلا أن قالوا ﴿أَخْرِجُوهُم مِّن قَرْيَتِكُمْ إِنَّهُمْ أُنَاسٌ يَتَطَهَّرُونَ﴾ وتوعدوه بالبطش والطرد.",
       ),
       t(
         "Divine retribution arrived in the form of honored angelic messengers. When the degenerate crowd besieged Lut’s residence demanding the guests, the angels blinded the aggressors, directing Lut to depart into the night with his righteous daughters. At daybreak, a devastating inverted tremor and shower of baked stones (*sijjil*) obliterated the transgressors, leaving a permanent sign for humanity.",
         "Le châtiment s’abattit par l’entremise d’anges envoyés sous forme d’hôtes splendides. Lorsque la foule voulut s’en prendre à eux, les anges les aveuglèrent et ordonnèrent à Lut de fuir de nuit. À l’aube, la cité fut renversée sous une pluie de pierres d’argile cuite.",
-        "جاءت الملائكة في صورة ضيوف كرام، فلما تجمهر القوم طامسين أعينهم أخبروه أنهم رسل ربه، وأمروه أن يسري بأهله بقطع من الليل ولا يلتفت منهم أحد، فلما أشرقت الشمس جعل الله عاليها سافلها وأمطر عليها حجارة من سجيل منضود.",
+        "جاءت الملائكة في صورة ضيوف كرام، فلما أقبل القوم يريدونهم طمس الله أعينهم، وأخبرته الملائكة أنهم رسل ربه، وأمروه أن يسري بأهله بقطع من الليل ولا يلتفت منهم أحد، فلما أشرقت الشمس جعل الله عاليها سافلها وأمطر عليها حجارة من سجيل منضود.",
       ),
     ],
     image: 'lut',
@@ -182,7 +182,7 @@ export const ibrahamicPeople: Person[] = [
       region: t("Al-Hijaz (Makkah Al-Mukarramah / The Valley of Paran)", "Le Hedjaz (La Mecque / La Vallée de Paran)", "الحجاز (مكة المكرمة / وادي بكة)"),
       modernCountries: t("Saudi Arabia", "Arabie Saoudite", "المملكة العربية السعودية"),
       mapCoordinates: { lat: 21.4225, lng: 39.8262 },
-      missionRoute: t("Brought as an infant to the barren valley of Makkah; grew up among the Arab tribe of Jurhum, becoming the patriarch of the Adnanite Arabs.", "Conduit nourrisson dans la vallée aride de La Mecque ; grandit parmi la tribu arabe de Jurhum et devint l’ancêtre des Arabes adnanites.", "استقر رضيعاً في واد غير ذي زرع بمكة، ونشأ بين قبيلة جُرهُم العربية وتزوج منهم فكان أصل العرب المستعربة."),
+      missionRoute: t("Brought as an infant to the barren valley of Makkah; grew up among the Arab tribe of Jurhum, becoming the patriarch of the Adnanite Arabs.", "Conduit nourrisson dans la vallée aride de La Mecque ; grandit parmi la tribu arabe de Jurhum et devint l’ancêtre des Arabes adnanites.", "استقر رضيعًا في واد غير ذي زرع بمكة، ونشأ بين قبيلة جُرهُم العربية وتزوج منهم فكان أصل العرب المستعربة."),
       burialSite: f('tradition', t("Tradition places his tomb inside the semi-circular stone enclosure (Al-Hijr / Hateem) adjacent to the Ka‘bah in Makkah.", "La tradition situe son tombeau dans l’enceinte semi-circulaire (Al-Hijr / Hateem) adjacente à la Ka‘bah à La Mecque.", "تذكر المصادر التاريخية دفنه في حِجر إسماعيل (الحطيم) بجوار الكعبة المشرفة بالمسجد الحرام."), 'book:qisas'),
       sacredSites: [
         {
@@ -191,22 +191,22 @@ export const ibrahamicPeople: Person[] = [
           desc: t("The miraculous freshwater spring that burst beneath baby Ismail’s heels through angel Jibril.", "La source miraculeuse qui jaillit sous les talons d’Ismaïl nourrisson par l’aile de l’ange Jibril.", "العين العذبة المباركة التي تفجرت تحت قدمي إسماعيل بسعي أمه هاجر بين الصفا والمروة."),
         },
         {
-          name: t("The Hills of As-Safa and Al-Marwah", "Les collines de Safa et Marwah", "الصفا والمروة"),
+          name: t("The Hills of As-Safa and Al-Marwah", "Les collines de Safa et Marwa", "الصفا والمروة"),
           type: 'sanctuary',
-          desc: t("The two rocky eminences between which Hajar ran seven times seeking water for her thirsty son.", "Les deux collines sacrées parcourues sept fois par Hajar en quête d’eau pour son enfant.", "المشاعر المقدسة التي سعت بينهما هاجر سبع مرات فأضحت شعيرة من شعائر الحج والعمرة."),
+          desc: t("The two rocky eminences between which Hajar ran seven times seeking water for her thirsty son.", "Les deux collines sacrées parcourues sept fois par Hajar en quête d’eau pour son enfant.", "الجبلان اللذان سعت بينهما هاجر سبع مرات، فصار السعي بينهما من شعائر الحج والعمرة."),
         },
         {
           name: t("Hijr Ismail (Al-Hateem)", "Hijr Ismaïl (Al-Hatim)", "حِجر إسماعيل (الحطيم)"),
           type: 'sanctuary',
-          desc: t("The sacred curved wall encompassing the original area of the Ka‘bah constructed by Ibrahim and Ismail.", "L’enclos semi-circulaire marquant les fondations originelles de la Ka‘bah.", "الحائط المقوس المبارك المحاذي للكعبة المشرفة ويعد جزءاً أصيلاً منها."),
+          desc: t("The sacred curved wall encompassing the original area of the Ka‘bah constructed by Ibrahim and Ismail.", "L’enclos semi-circulaire marquant les fondations originelles de la Ka‘bah.", "الحائط المقوس المبارك المحاذي للكعبة المشرفة ويعد جزءًا أصيلًا منها."),
         },
       ],
     },
     biography: [
       t(
         "Ismail, the eldest son of Ibrahim born to Hajar in his father’s twilight years, was chosen for a monumental destiny. While still nursing, he was taken to an uncultivated desert canyon in Makkah. When water vanished and Hajar ran between Safa and Marwah, the angel Jibril struck the earth, causing the miraculous spring of Zamzam to gush forth.",
-        "Ismaïl, fils aîné d’Abraham enfanté par Hajar dans la vieillesse de son père, était voué à un destin grandiose. Déposé encore nourrisson dans la gorge aride de La Mecque, la source de Zamzam jaillit miraculeusement sous ses pieds alors que sa mère cherchait du secours entre Safa et Marwah.",
-        "إسماعيل هو بكر خليل الرحمن من زوجته هاجر وُلد له على كبر، حُمل رضيعاً إلى بطحاء مكة المقفرة فاستجاب الله دعاء إبراهيم وفجّر لهما ماء زمزم العذب، وأقبلت قبائل جرهم فاستأذنت للسكن حول الماء فأنست بهم مكة.",
+        "Ismaïl, fils aîné d’Abraham enfanté par Hajar dans la vieillesse de son père, était voué à un destin grandiose. Déposé encore nourrisson dans la gorge aride de La Mecque, la source de Zamzam jaillit miraculeusement sous ses pieds alors que sa mère cherchait du secours entre Safa et Marwa.",
+        "إسماعيل هو بكر خليل الرحمن من زوجته هاجر وُلد له على كبر، حُمل رضيعًا إلى بطحاء مكة المقفرة فاستجاب الله دعاء إبراهيم وفجّر لهما ماء زمزم العذب، وأقبلت قبائل جرهم فاستأذنت في السكن حول الماء فأنست بهم مكة.",
       ),
       t(
         "Reaching youthful maturity, he demonstrated the pinnacle of filial obedience and religious devotion. When Ibrahim beheld a divine vision commanding the sacrifice of his beloved son, Ismail responded with serene surrender: \"O my father, do as you are commanded; you will find me, if Allah wills, of the steadfast.\" At the moment of submission, Allah ransomed him with a noble sacrifice.",
@@ -244,7 +244,7 @@ export const ibrahamicPeople: Person[] = [
       region: t("The Highlands of Canaan (Hebron / Beersheba / Southern Levant)", "Les hauteurs de Canaan (Hébron / Beer-Sheva / Levant méridional)", "مرتفعات كنعان (الخليل / بئر السبع / جنوب بلاد الشام)"),
       modernCountries: t("Palestine, Jordan", "Palestine, Jordanie", "فلسطين، الأردن"),
       mapCoordinates: { lat: 31.525, lng: 35.111 },
-      missionRoute: t("Centered across the pastoral plains of Canaan between Hebron and Beersheba, stewarding the Abrahamic message throughout the Levant.", "Établi dans les plaines pastorales de Canaan entre Hébron et Beer-Sheva, perpétuant le message abrahamique au Levant.", "قامت دعوته في ربوع أرض كنعان بين الخليل وبئر السبع والقدس متمماً لرسالة والده إبراهيم."),
+      missionRoute: t("Centered across the pastoral plains of Canaan between Hebron and Beersheba, stewarding the Abrahamic message throughout the Levant.", "Établi dans les plaines pastorales de Canaan entre Hébron et Beer-Sheva, perpétuant le message abrahamique au Levant.", "قامت دعوته في ربوع أرض كنعان بين الخليل وبئر السبع والقدس متممًا لرسالة والده إبراهيم."),
       burialSite: f('tradition', t("Interred within the Cave of Machpelah at the Ibrahimi Sanctuary in Hebron beside his father Ibrahim and wife Rifqah.", "Inhumé dans la grotte de Macpéla au Sanctuaire d’Hébron auprès de son père Abraham et de son épouse Rébecca.", "مدفون داخل مغارة المكفيلة بالحرم الإبراهيمي في الخليل بجوار أبيه إبراهيم وزوجته رفقة."), 'book:historians'),
       sacredSites: [
         {
@@ -255,7 +255,7 @@ export const ibrahamicPeople: Person[] = [
         {
           name: t("Pastoral Wells of Beersheba (Bi’r as-Saba‘)", "Puits de Beer-Sheva", "آبار بئر السبع"),
           type: 'well',
-          desc: t("Historic water wells excavated in the southern Negev where Ishaq pastured flocks and prayed.", "Puits antiques du Néguev où Isaac faisait paître ses troupeaux et priait.", "الآبار القديمة المباركة التي حفرها إسحاق ورعى حولها ماشيته متعبداً لله."),
+          desc: t("Historic water wells excavated in the southern Negev where Ishaq pastured flocks and prayed.", "Puits antiques du Néguev où Isaac faisait paître ses troupeaux et priait.", "الآبار القديمة المباركة التي حفرها إسحاق ورعى حولها ماشيته متعبدًا لله."),
         },
       ],
     },
@@ -263,12 +263,12 @@ export const ibrahamicPeople: Person[] = [
       t(
         "Ishaq was heralded to Ibrahim and Sarah by visiting angels on their way to Sodom. Sarah, advanced in extreme old age and barren her whole life, laughed in astonishment at the divine tidings. The angels comforted her: \"Do you wonder at the decree of Allah? The mercy of Allah and His blessings be upon you, people of the house.\"",
         "Ishaq fut annoncé à Abraham et Sara par les anges cheminant vers Sodome. Sara, très âgée et stérile, rit d’étonnement devant la nouvelle. Les anges la rassurèrent : « T’étonnes-tu de l’ordre d’Allah ? Que la miséricorde et les bénédictions d’Allah soient sur vous, gens de cette demeure ! »",
-        "بشّرت الملائكة إبراهيم وزوجته سارة بإسحاق بعد أن بلغا من الكبر عتياً وكانت سارة عاقراً، فضحكت وتعجبت ﴿قَالَتْ يَا وَيْلَتَىٰ أَأَلِدُ وَأَنَا عَجُوزٌ وَهَٰذَا بَعْلِي شَيْخًا﴾ فأجابت الملائكة بأن أمر الله لا يعجزه شيء.",
+        "بشّرت الملائكة إبراهيم وزوجته سارة بإسحاق بعد أن بلغا من الكبر عتيًا وكانت سارة عاقرًا، فضحكت وتعجبت ﴿قَالَتْ يَا وَيْلَتَىٰ أَأَلِدُ وَأَنَا عَجُوزٌ وَهَٰذَا بَعْلِي شَيْخًا﴾ فأجابت الملائكة بأن أمر الله لا يعجزه شيء.",
       ),
       t(
         "Growing up under the spiritual guidance of Ibrahim, Ishaq was endowed with profound righteousness, wisdom, and steadfast devotion. He was appointed a prophet over the peoples of Canaan, upholding the monotheistic covenants and leading his community with gentleness and judicial justice.",
         "Élevé sous la conduite spirituelle d’Abraham, Isaac fut doté d’une piété et d’une sagesse remarquables. Établi prophète parmi les peuples de Canaan, il maintint les pactes monothéistes et guida sa communauté avec équité et bienveillance.",
-        "نشأ إسحاق في كنف النبوة والتوحيد الخالص، وآتاه الله العلم والحكمة وجعله نبياً صالحاً ومباركاً على قومه في بلاد الشام وفلسطين، يدعو إلى عبادة الله الواحد ويقضي بالعدل.",
+        "نشأ إسحاق في كنف النبوة والتوحيد الخالص، وآتاه الله العلم والحكمة وجعله نبيًا صالحًا ومباركًا على قومه في بلاد الشام وفلسطين، يدعو إلى عبادة الله الواحد ويقضي بالعدل.",
       ),
       t(
         "The Qur’an repeatedly honors Ishaq as a paragon of worship: \"And We remembered Our servants, Abraham, Isaac, and Jacob, men of strength and religious insight.\" Through his son Yaqub, he became the direct ancestor of the vast prophetic lineage of the Children of Israel.",
@@ -326,17 +326,17 @@ export const ibrahamicPeople: Person[] = [
       t(
         "Yaqub (also named Isra’il) was the son of Ishaq and grandson of Ibrahim. Chosen by divine grace for the mantle of prophecy, he fathered twelve sons who became the patriarchal progenitors of the Twelve Tribes of Israel. Known for deep spiritual forbearance, his home was a bastion of monotheistic discipline.",
         "Yaqub (également nommé Israël), fils d’Isaac et petit-fils d’Abraham, fut choisi par la grâce divine pour la prophétie. Père de douze fils, ancêtres des douze tribus d’Israël, il incarna la foi ardente et la persévérance spirituelle.",
-        "يعقوب عليه السلام هو إسرائيل، ابن إسحاق بن إبراهيم، خصه الله بالنبوة والحكمة ورزقه اثني عشر ولداً صاروا أجداد أسباط بني إسرائيل، وعُرف بشدة التوكل وصبره العظيم على البلاء.",
+        "يعقوب عليه السلام هو إسرائيل، ابن إسحاق بن إبراهيم، خصه الله بالنبوة والحكمة ورزقه اثني عشر ولدًا صاروا أجداد أسباط بني إسرائيل، وعُرف بشدة التوكل وصبره العظيم على البلاء.",
       ),
       t(
         "Enduring decades of profound grief when his jealous elder sons cast young Yusuf into a hidden well and presented his blood-stained shirt, Yaqub exhibited supreme exemplary patience (*Sabrun Jamil*). Weeping until his eyesight dimmed with cataract, he maintained utter confidence in divine restoration, declaring: \"I only complain of my suffering and my grief to Allah.\"",
         "Frappé par la douleur indicible quand ses fils aînés jetèrent le jeune Joseph dans un puits et lui rapportèrent sa tunique tachée de sang, Jacob manifesta une patience sublime (*Sabroun Jamil*). Pleurant jusqu’à perdre la vue, il ne cessa d’espérer : « Je ne me plains de mon déchirement et de ma peine qu’à Allah ».",
-        "ابتُلي بفقد ابنه الحبيب يوسف بعد كيد إخوته وإلقائه في الجب، فحزن حزناً شديداً وابيضت عيناه من البكاء فهو كظيم، ولم ييأس من روح الله قط بل قال: ﴿فَصَبْرٌ جَمِيلٌ وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ﴾ و﴿إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ﴾.",
+        "ابتُلي بفقد ابنه الحبيب يوسف بعد كيد إخوته وإلقائه في الجب، فحزن حزنًا شديدًا وابيضت عيناه من البكاء فهو كظيم، ولم ييأس من روح الله قط بل قال: ﴿فَصَبْرٌ جَمِيلٌ وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ﴾ و﴿إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ﴾.",
       ),
       t(
         "His magnificent reliance was rewarded when Yusuf’s shirt was cast across his face, restoring his sight instantly. Traveling to Egypt at Yusuf’s invitation, he was reunited with tears of joy, witnessing his son’s royal honor. On his deathbed, he gathered his sons to extract their eternal commitment: \"We shall worship your God and the God of your fathers, Ibrahim, Ismail, and Ishaq, the One God.\"",
         "Sa foi absolue fut couronnée lorsque la tunique de Joseph, appliquée sur ses yeux, lui rendit la vue. Invité en Égypte, il embrassa son fils avec larmes et glorifia Dieu. Sur son lit de mort, il recueillit le serment de ses enfants d’adorer le Dieu Unique.",
-        "كافأه الله بعودة بصره حين أُلقي قميص يوسف على وجهه فارتد بصيراً، ودخل مصر معززاً مكرماً وخرّ له بنوه سجداً تعظيماً، وحين حضره الموت جمع بنيه وسألهم: ﴿مَا تَعْبُدُونَ مِن بَعْدِي قَالُوا نَعْبُدُ إِلَٰهَكَ وَإِلَٰهَ آبَائِكَ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ إِلَٰهًا وَاحِدًا﴾.",
+        "كافأه الله بعودة بصره حين أُلقي قميص يوسف على وجهه فارتد بصيرًا، ودخل مصر معززًا مكرمًا وخرّوا ليوسف سجّدًا تحيةً له، وحين حضر يعقوبَ الموت جمع بنيه وسألهم: ﴿مَا تَعْبُدُونَ مِن بَعْدِي قَالُوا نَعْبُدُ إِلَٰهَكَ وَإِلَٰهَ آبَائِكَ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ إِلَٰهًا وَاحِدًا﴾.",
       ),
     ],
     image: 'yaqub',
@@ -371,13 +371,13 @@ export const ibrahamicPeople: Person[] = [
       region: t("Canaan (Jubb Yusuf / Dothan) to Ancient Egypt (Memphis / Nile Valley)", "Canaan (Jubb Youssef / Dothan) vers l’Égypte Antique (Memphis / Vallée du Nil)", "أرض كنعان (جب يوسف / دوثان) إلى مصر القديمة (منف / وادي النيل)"),
       modernCountries: t("Palestine, Egypt", "Palestine, Égypte", "فلسطين، مصر"),
       mapCoordinates: { lat: 29.8499, lng: 31.2544 },
-      missionRoute: t("Carried as a youth from the well of Canaan by a merchant caravan into the royal courts and prisons of Egypt, rising to govern the national treasury.", "Vendu adolescent depuis le puits de Canaan par une caravane vers les palais et prisons d’Égypte, accédant à la direction du Trésor.", "حُمل أسيراً من بئر كنعان مع قافلة تجارية إلى بلاط مصر وسجونها، حتى مكّن الله له وزيراً على خزائن الأرض."),
-      burialSite: f('tradition', t("Initially interred along the Nile in Egypt, his sarcophagus was later carried by Musa to Canaan (Shechem / Nablus or Hebron).", "Inhumé initialement au bord du Nil en Égypte, son cercueil fut ensuite transporté par Moïse vers Canaan (Sichem ou Hébron).", "وُضع جثمانه أولاً في مصر في تابوت، ثم حمله موسى عليه السلام عند الخروج ليدفنه في أرض الشام (نابلس أو الخليل)."), 'book:historians'),
+      missionRoute: t("Carried as a youth from the well of Canaan by a merchant caravan into the royal courts and prisons of Egypt, rising to govern the national treasury.", "Vendu adolescent depuis le puits de Canaan par une caravane vers les palais et prisons d’Égypte, accédant à la direction du Trésor.", "حُمل أسيرًا من بئر كنعان مع قافلة تجارية إلى بلاط مصر وسجونها، حتى مكّن الله له في الأرض وجُعل على خزائنها."),
+      burialSite: f('tradition', t("Initially interred along the Nile in Egypt, his sarcophagus was later carried by Musa to Canaan (Shechem / Nablus or Hebron).", "Inhumé initialement au bord du Nil en Égypte, son cercueil fut ensuite transporté par Moïse vers Canaan (Sichem ou Hébron).", "وُضع جثمانه أولًا في مصر في تابوت، ثم حمله موسى عليه السلام عند الخروج ليدفنه في أرض الشام (نابلس أو الخليل)."), 'book:historians'),
       sacredSites: [
         {
           name: t("Jubb Yusuf (The Well of Joseph)", "Le Puits de Joseph (Jubb Youssef)", "جُبّ يوسف"),
           type: 'well',
-          desc: t("The deep cistern in northern Palestine where Yusuf’s jealous brothers cast him before caravan merchants retrieved him.", "La citerne de Canaan où ses frères jaloux l’abandonnèrent avant qu’une caravane ne le recueille.", "البئر العميقة التي ألقاه فيها إخوته حسداً من عند أنفسهم فالتقطه بعض السيارة."),
+          desc: t("The deep cistern in northern Palestine where Yusuf’s jealous brothers cast him before caravan merchants retrieved him.", "La citerne de Canaan où ses frères jaloux l’abandonnèrent avant qu’une caravane ne le recueille.", "البئر العميقة التي ألقاه فيها إخوته حسدًا من عند أنفسهم فالتقطه بعض السيارة."),
         },
         {
           name: t("The Royal Granaries of Memphis", "Les greniers royaux de Memphis", "خزائن مصر وصوامع الغلال"),
@@ -390,17 +390,17 @@ export const ibrahamicPeople: Person[] = [
       t(
         "Yusuf, endowed with breathtaking physical and spiritual beauty (*shatr al-husn*), was granted prophetic dreams in early childhood, seeing eleven stars, the sun, and the moon prostrating to him. Envied by his older brothers, he was cast into the dark depths of a deserted well and sold in Egypt as a household slave to the chief minister (*Al-Aziz*).",
         "Doté d’une beauté sublime et de la moitié de la grâce humaine, Joseph eut dès l’enfance la vision prophétique de onze étoiles, du soleil et de la lune prosternés devant lui. Jalousé par ses frères, il fut jeté dans un puits puis vendu en Égypte comme serviteur chez le grand intendant (*Al-Aziz*).",
-        "يوسف الصديق أوتي شطر الحسن، رأى في صغره أحد عشر كوكباً والشمس والقمر له ساجدين، فكاده إخوته وألقوه في غيابت الجب، فاشترته قافلة وباعوه في مصر بثمن بخس إلى عزيز مصر ليكرم مثواه.",
+        "يوسف الصديق أوتي شطر الحسن، رأى في صغره أحد عشر كوكبًا والشمس والقمر له ساجدين، فكاده إخوته وألقوه في غيابت الجب، فالتقطته قافلة وبيع بثمن بخس، فاشتراه عزيز مصر وأوصى امرأته أن تكرم مثواه.",
       ),
       t(
         "Tested by the illicit advances of his master’s wife, Yusuf chose years of unjust dungeon imprisonment rather than compromise his chastity and fear of Allah. In prison, he faithfully interpreted dreams and proclaimed divine monotheism, eventually interpreting Pharaoh’s confounding vision of seven fat cows devoured by seven lean cows as a coming seven-year agricultural famine.",
         "Éprouvé par les avances passionnées de la femme de son maître, il préféra la prison plutôt que de faillir à sa foi. En captivité, il interpréta les songes et proclama le Dieu Unique, déchiffrant plus tard le songe du souverain annonçant sept années d’abondance suivies de sept années de terrible sécheresse.",
-        "راودته امرأة العزيز فاستعصم وقال معاذ الله، وفضّل السجن ظلماً على معصية ربه، فلبث في السجن بضع سنين يدعو رفقاءه إلى التوحيد، حتى فسّر للملك رؤيا البقرات العجاف والسمان بنجاة مصر بحكمة وادخار سبع سنين.",
+        "راودته امرأة العزيز فاستعصم وقال معاذ الله، وآثر السجن على معصية ربه، فلبث في السجن بضع سنين يدعو رفقاءه إلى التوحيد، حتى عبّر للملك رؤيا البقرات السمان والعجاف، وأشار بادخار حصاد سبع سنين، فنجت مصر.",
       ),
       t(
         "Vindicated of all false accusation, Yusuf was elevated as supreme Treasurer (*Hafizun ‘Alim*) of Egypt. When his brothers arrived from Canaan desperate for grain, he treated them with magnanimity, reconciled his family, and fulfilled his childhood dream as his parents and brothers bowed before him in gratitude to Allah.",
         "Innocenté avec éclat, il fut nommé gouverneur du Trésor d’Égypte. Lorsque ses frères vinrent chercher des vivres, il leur pardonna avec grandeur, réunit sa famille et vit son rêve d’enfance s’accomplir lorsque tous se prosternèrent devant lui en louange à Dieu.",
-        "برأه الله ومكنه الملك في الأرض وجعله على خزائنها، فلما جاءه إخوته ممتارين عرفهم وهم له منكرون، فعفا عنهم وقال ﴿لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ يَغْفِرُ اللَّهُ لَكُمْ﴾، وجمع شمله بأبويه وإخوته وخروا له سجداً شكراً لله.",
+        "برأه الله ومكنه الملك في الأرض وجعله على خزائنها، فلما جاءه إخوته ممتارين عرفهم وهم له منكرون، فعفا عنهم وقال ﴿لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ يَغْفِرُ اللَّهُ لَكُمْ﴾، وجمع شمله بأبويه وإخوته وخروا له سجدًا شكرًا لله.",
       ),
     ],
     image: 'yusuf',
@@ -439,7 +439,7 @@ export const ibrahamicPeople: Person[] = [
       burialSite: f('tradition', t("Traditions locate his tomb in Sheikh Saad (Hauran, Syria) or near Salalah (Dhofar, Oman).", "Les traditions situent son tombeau à Sheikh Saad (Hauran, Syrie) ou près de Salalah (Dhofar, Oman).", "تذكر الروايات ضريحه في قرية الشيخ سعد بحوران في سوريا، وثمة مقام شهير في جبل إتين بصلالة في عُمان."), 'book:qisas'),
       sacredSites: [
         {
-          name: t("The Spring of Divine Healing (Ayn Ayyub)", "La source de guérison (Ayn Ayyoub)", "عين ماء أيوب المباركة"),
+          name: t("The Spring of Divine Healing (Ayn Ayyub)", "La source de guérison (Ayn Ayyub)", "عين ماء أيوب المباركة"),
           type: 'well',
           desc: t("The cool subterranean spring commanded by Allah: \"Strike the ground with your foot: here is a cool bath and a drink.\"", "La source miraculeuse jaillie sous le pied d’Ayyub sur ordre divin pour purifier et guérir.", "النبع البارد العذب الذي انفجر بأمر الله حين ركض أيوب برجله فاغتسل منه وشرب فبرأ بإذن الله."),
         },
@@ -454,17 +454,17 @@ export const ibrahamicPeople: Person[] = [
       t(
         "Ayyub was a prosperous and noble descendant of Ibrahim living in the fertile lands of Hauran. Blessed with abundant wealth, vast livestock, fertile estates, numerous sons and daughters, and widespread community reverence, he remained exceptionally grateful, generously feeding orphans, widows, and strangers.",
         "Ayyub, noble descendant d’Abraham, prospérait dans les terres fertiles de Hauran. Comblé de richesses, de troupeaux immenses, d’enfants aimants et du respect de tous, il consacrait sa vie à nourrir les orphelins, vêtir les indigents et louer Dieu sans cesse.",
-        "كان أيوب عليه السلام من سلالة إبراهيم الخليل، غنياً شاكراً، آتاه الله المال الوافر والأنعام والأراضي في حوران، ورزقه بنين وبنات، وكان براً تقياً يطعم المسكين ويكفل اليتيم ويثني على الله آناء الليل وأطراف النهار.",
+        "كان أيوب عليه السلام من سلالة إبراهيم الخليل، غنيًا شاكرًا، آتاه الله المال الوافر والأنعام والأراضي في حوران، ورزقه بنين وبنات، وكان برًا تقيًا يطعم المسكين ويكفل اليتيم ويثني على الله آناء الليل وأطراف النهار.",
       ),
       t(
         "He was subjected to a trial that became the lasting measure of human patience (*Sabr*). One after another his herds perished, his farms were ruined, his children died, and a severe illness struck his body, leaving his heart and tongue to praise his Creator. Abandoned by acquaintances, his faithful wife stayed at his side.",
         "Il fut frappé d’une épreuve devenue la mesure durable de la patience (*Sabr*). Ses troupeaux périrent, ses terres furent ruinées, ses enfants moururent et une grave maladie atteignit son corps, ne lui laissant que le cœur et la langue pour louer son Créateur. Abandonné de ses proches, son épouse fidèle resta à ses côtés.",
-        "ابتلاه الله بذهاب ماله وهلاك أنعامه وموت أولاده جميعاً، ثم ابتُلي في جسده بالمرض الشديد حتى انقطع عنه الناس إلا زوجته الوفية التي قامت على خدمته، فما ازداد إلا شكراً وذكراً وصبراً لا يتزعزع.",
+        "ابتلاه الله بذهاب ماله وهلاك أنعامه وموت أولاده جميعًا، ثم ابتُلي في جسده بالمرض الشديد حتى انقطع عنه الناس إلا زوجته الوفية التي قامت على خدمته، فما ازداد إلا شكرًا وذكرًا وصبرًا لا يتزعزع.",
       ),
       t(
         "After years of unwavering composure without a single complaint, he made a gentle plea: \"Adversity has touched me, and You are the Most Merciful of the merciful.\" Commanded to strike the earth with his heel, a cool spring burst forth, completely curing his internal and external ailments. Allah restored double his family and wealth, praising him: \"Truly We found him patient—an excellent servant! Indeed, he was constantly turning to Us.\"",
         "Après des années d’épreuve sans jamais faillir, il formula une humble prière : « Le malheur m’a touché, et Tu es le plus Miséricordieux des miséricordieux ». Dieu lui ordonna de frapper le sol du pied : une source fraîche jaillit, le guérissant instantanément et lui rendant ses biens et sa famille au centuple.",
-        "نادى ربه بأدب نبوي رفيع: ﴿أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ﴾، فأمره الله أن يركض برجله، فانفجرت عين ماء بارد اغتسل منها وشرب، فذهب عنه كل داء، وأخلف الله عليه أهله وماله مثلهم معهم، ﴿إِنَّا وَجَدْنَاهُ صَابِرًا نِّعْمَ الْعَبْدُ إِنَّهُ أَوَّابٌ﴾.",
+        "نادى ربه بأدب نبوي رفيع: ﴿أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ﴾، فأمره الله أن يركض برجله، فانفجرت عين ماء بارد اغتسل منها وشرب، فذهب عنه كل داء، وردّ الله عليه أهله ومثلهم معهم، ﴿إِنَّا وَجَدْنَاهُ صَابِرًا نِّعْمَ الْعَبْدُ إِنَّهُ أَوَّابٌ﴾.",
       ),
     ],
     image: 'ayyub',
@@ -498,12 +498,12 @@ export const ibrahamicPeople: Person[] = [
         {
           name: t("Magha’ir Shu‘ayb (Caves of Midian)", "Magha’ir Shu‘ayb (Grottes de Madian)", "مغاير شعيب (مدين)"),
           type: 'city',
-          desc: t("Ancient monumental rock-cut façade tombs in the Tabuk province of Saudi Arabia where Jethro’s community dwelt.", "Tombeaux et habitations rupestres monumentales taillés dans les grès de la province de Tabuk.", "المعالم الأثرية الصخرية المنحوتة في واحة البدع بمنطقة تبوك حيث عاش أهل مدين."),
+          desc: t("Ancient monumental rock-cut façade tombs in the Tabuk province of Saudi Arabia where Jethro’s community dwelt.", "Tombeaux et habitations rupestres monumentales taillés dans les grès de la province de Tabouk.", "المعالم الأثرية الصخرية المنحوتة في واحة البدع بمنطقة تبوك حيث عاش أهل مدين."),
         },
         {
           name: t("The Watering Well of Midian (Bi’r Madyan)", "Le Puits de Madian (Bi’r Madyan)", "بئر ماء مدين"),
           type: 'well',
-          desc: t("The historic pastoral well where Musa watered the flocks for Shu‘ayb’s two daughters upon fleeing Egypt.", "Le puits où Moïse abreuva les bêtes des deux filles de Shu‘ayb lors de sa fuite d’Égypte.", "البئر العذبة التي سقى عندها موسى عليه السلام للفتاتين ابنتي شعيب حين ورد ماء مدين."),
+          desc: t("The historic pastoral well where Musa watered the flocks for Shu‘ayb’s two daughters upon fleeing Egypt.", "Le puits où Moïse abreuva les bêtes des deux filles de Shu‘ayb lors de sa fuite d’Égypte.", "البئر العذبة التي سقى عندها موسى عليه السلام لابنتي الشيخ الصالح حين ورد ماء مدين."),
         },
       ],
     },
@@ -516,7 +516,7 @@ export const ibrahamicPeople: Person[] = [
       t(
         "Shu‘ayb stood fearlessly before their marketplaces, pleading for fair trade and honest scales: \"Give full measure and weight with justice, and do not deprive people of their due.\" Instead of heeding his moral warnings, the arrogant magnates threatened to stone him, sneering: \"Does your prayer command you that we should leave what our fathers worshiped?\"",
         "Shu‘ayb les conjura de réformer leur commerce : « Donnez la pleine mesure et le juste poids, et ne lésez pas les gens dans leurs biens ». Les notables hautains répondirent par la menace de lapidation, raillant sa dévotion : « Est-ce que tes prières t’ordonnent que nous délaissions ce qu’adoraient nos pères ? »",
-        "نصحهم شعيب بحكمة وعاطفة: ﴿أَوْفُوا الْمِكْيَالَ وَالْمِيزَانَ بِالْقِسْطِ وَلَا تَبْخَسُوا النَّاسَ أَشْيَاءَهُمْ﴾ (هود 85)، فاستكبر طغاتهم وهددوه بالرجم والإخراج من قريتهم واستهزؤوا به: ﴿أَصَلَاتُكَ تَأْمُرُكَ أَن نَّتْرُكَ مَا يَعْبُدُ آبَاؤُنَا﴾.",
+        "نصحهم شعيب بحكمة وشفقة: ﴿أَوْفُوا الْمِكْيَالَ وَالْمِيزَانَ بِالْقِسْطِ وَلَا تَبْخَسُوا النَّاسَ أَشْيَاءَهُمْ﴾ (هود 85)، فاستكبر طغاتهم وهددوه بالرجم والإخراج من قريتهم واستهزؤوا به: ﴿أَصَلَاتُكَ تَأْمُرُكَ أَن نَّتْرُكَ مَا يَعْبُدُ آبَاؤُنَا﴾.",
       ),
       t(
         "When Musa fled Egypt, he sought refuge in Madyan, married a pious daughter of its old man and tended his flocks for a decade (some scholars identify that old man with Shu‘ayb; many reject this). Meanwhile, the unrepentant people of Madyan were struck by an unbearable fiery cloud (*Yawm az-Zullah*) and a deafening tremor (*ar-rajfah*) that left them dead in their homes, while Shu‘ayb and the faithful were saved.",
@@ -550,7 +550,7 @@ export const ibrahamicPeople: Person[] = [
     name: t('Hajar', 'Hajar', 'هاجر'),
     alt: t('Hagar', 'Agar', 'Hagar'),
     title: f('hadith', t('Mother of Ismail and mother of the Arabs of Hijaz', 'Mère d’Ismail et mère des Arabes du Hedjaz', 'أم إسماعيل وأم عرب الحجاز'), 'bukhari:3364'),
-    role: f('hadith', t('Wife of Ibrahim; mother of Ismail who ran between Safa and Marwah.', 'Épouse d’Ibrahim ; mère d’Ismail qui courut entre Safa et Marwa.', 'زوج إبراهيم وأم إسماعيل وسعت بين الصفا والمروة وتفجّر لها زمزم.'), 'bukhari:3364'),
+    role: f('hadith', t('Wife of Ibrahim; mother of Ismail who ran between Safa and Marwah.', 'Épouse d’Ibrahim ; mère d’Ismail qui courut entre Safa et Marwa.', 'زوج إبراهيم وأم إسماعيل، سعت بين الصفا والمروة فتفجّر لها زمزم.'), 'bukhari:3364'),
     order: 6,
     story: t(
       'Ibrahim left Hajar and their infant Ismail in the barren valley of Mecca by Allah’s command. She ran between Safa and Marwah searching for water until Jibril caused the spring of Zamzam to gush forth.',

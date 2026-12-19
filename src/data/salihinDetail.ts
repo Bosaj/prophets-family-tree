@@ -88,7 +88,7 @@ export const SALIHIN_STEPS: Record<string, StoryStep[]> = {
       l: 'quran', r: ['18:92-97'],
     },
     {
-      text: t('When it was done he credited Allah, not himself: “This is a mercy from my Lord; when my Lord’s promise comes, He will level it.”', 'Une fois terminé, il en attribua le mérite à Allah, non à lui-même : « C’est une miséricorde de mon Seigneur ; quand viendra la promesse de mon Seigneur, Il le nivellera. »', 'لما أتمّه نسب الفضل لله: هذا رحمة من ربي، فإذا جاء وعد ربي جعله دكّاء.', 'Al terminar, atribuyó el mérito a Allah y no a sí mismo: «Esto es una misericordia de mi Señor; cuando llegue la promesa de mi Señor, lo allanará».'),
+      text: t('When it was done he credited Allah, not himself: “This is a mercy from my Lord; when my Lord’s promise comes, He will level it.”', 'Une fois terminé, il en attribua le mérite à Allah, non à lui-même : « C’est une miséricorde de mon Seigneur ; quand viendra la promesse de mon Seigneur, Il le nivellera. »', 'لما أتمّه نسب الفضل إلى الله: هذا رحمة من ربي، فإذا جاء وعد ربي جعله دكّاء.', 'Al terminar, atribuyó el mérito a Allah y no a sí mismo: «Esto es una misericordia de mi Señor; cuando llegue la promesa de mi Señor, lo allanará».'),
       l: 'quran', r: ['18:98'],
     },
   ],

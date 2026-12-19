@@ -1491,9 +1491,9 @@ export function NatureView() {
     { id: 'all', label: { en: 'All Plants & Foods', fr: 'Toutes les plantes', ar: 'جميع النباتات والأطعمة', es: 'Todas las plantas y alimentos' } },
     { id: 'fruits', label: { en: 'Blessed Fruits', fr: 'Fruits Bénis', ar: 'الفواكه والأشجار المباركة', es: 'Frutos benditos' } },
     { id: 'herbs_medicinal', label: { en: 'Medicinal Herbs', fr: 'Herbes & Remèdes', ar: 'الأعشاب والطب النبوي', es: 'Hierbas medicinales' } },
-    { id: 'grains_vegetables', label: { en: 'Vegetables & Grains', fr: 'Légumes & Céréales', ar: 'الحبوب والخضروات', es: 'Verduras y cereales' } },
-    { id: 'drinks_sustenance', label: { en: 'Sustenance & Drinks', fr: 'Boissons & Aliments', ar: 'الأشربة والأغذية الكريمة', es: 'Alimentos y bebidas' } },
-    { id: 'heavenly', label: { en: 'Heavenly Flora', fr: 'Flore du Paradis', ar: 'نباتات ورياحين الجنة', es: 'Plantas del Paraíso' } },
+    { id: 'grains_vegetables', label: { en: 'Vegetables & Grains', fr: 'Légumes & Céréales', ar: 'الحبوب والخضراوات', es: 'Verduras y cereales' } },
+    { id: 'drinks_sustenance', label: { en: 'Sustenance & Drinks', fr: 'Boissons & Aliments', ar: 'الأشربة والأغذية', es: 'Alimentos y bebidas' } },
+    { id: 'heavenly', label: { en: 'Heavenly Flora', fr: 'Flore du Paradis', ar: 'نباتات الجنة ورياحينها', es: 'Plantas del Paraíso' } },
   ]
 
   const filteredAnimals = useMemo(() => {
@@ -1537,7 +1537,7 @@ export function NatureView() {
         <div className="inline-flex items-center gap-2 rounded-full border border-gold/30 bg-gold/10 px-4 py-1 text-xs font-semibold text-gold mb-3">
           <Leaf className="size-3.5" />
           <span>
-            {tx(lang, 'Fauna, Flora & Sacred Foods of the Qur’an and Sunnah', 'Faune, Flore & Aliments sacrés du Coran et de la Sunnah', 'الكائنات الحية والغطاء النباتي في القرآن والسنة', 'Fauna, flora y alimentos del Corán y la Sunna')}
+            {tx(lang, 'Fauna, Flora & Sacred Foods of the Qur’an and Sunnah', 'Faune, Flore & Aliments sacrés du Coran et de la Sunnah', 'الحيوان والنبات في القرآن والسنة', 'Fauna, flora y alimentos del Corán y la Sunna')}
           </span>
         </div>
         <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-ink">
@@ -1575,7 +1575,7 @@ export function NatureView() {
             }`}
           >
             <Leaf className="size-4" />
-            <span>{tx(lang, 'Plants & Foods of Qur’an & Sunnah', 'Plantes & Aliments Prophétiques', 'نباتات وأطعمة القرآن والطب النبوي', 'Plantas y alimentos del Corán y la Sunna')}</span>
+            <span>{tx(lang, 'Plants & Foods of Qur’an & Sunnah', 'Plantes & Aliments Prophétiques', 'نباتات القرآن وأطعمته والطب النبوي', 'Plantas y alimentos del Corán y la Sunna')}</span>
             <span className={`text-[0.65rem] px-1.5 py-0.5 rounded-full ${activeTab === 'plants' ? 'bg-night/20 text-night font-bold' : 'bg-white/10 text-gold'}`}>
               {QURAN_SUNNAH_PLANTS.length}
             </span>
@@ -1644,7 +1644,7 @@ export function NatureView() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={
-              tx(lang, 'Search by name, verse, benefit...', 'Rechercher par nom, verset ou bienfait...', 'ابحث بالاسم أو السورة أو الفائدة...', 'Buscar por nombre, versículo, beneficio…')
+              tx(lang, 'Search by name, verse, benefit...', 'Rechercher par nom, verset ou bienfait...', 'ابحث بالاسم أو السورة أو الفائدة…', 'Buscar por nombre, versículo, beneficio…')
             }
             className="w-full rounded-full border border-white/10 bg-white/5 py-1.5 ps-9 pe-4 text-xs text-ink placeholder:text-ink-3 focus:border-gold/40 focus:outline-none focus:ring-1 focus:ring-gold/30"
           />
@@ -1978,7 +1978,7 @@ export function NatureView() {
                 <BookOpen className="size-4" />
                 <span>
                   {'whatTheyDid' in detailItem
-                    ? (tx(lang, 'What They Did & Scripture Narrative', 'Leur rôle et le récit des textes', 'ماذا فعلت في القرآن والسنة (القصة والدور النبيل)', 'Su papel y el relato de los textos'))
+                    ? (tx(lang, 'What They Did & Scripture Narrative', 'Leur rôle et le récit des textes', 'قصته ودوره في القرآن والسنة', 'Su papel y el relato de los textos'))
                     : (tx(lang, 'Scripture Context & Prophetic Guidance', 'Contexte des textes et enseignement prophétique', 'السياق القرآني والنبوي لذكر هذا النبات والغذاء', 'Contexto de los textos y guía profética'))}
                 </span>
               </h3>
@@ -2012,7 +2012,7 @@ export function NatureView() {
                   <Heart className="size-4" />
                   <span>
                     {'benefits' in detailItem
-                      ? (tx(lang, 'Prophetic Medicine & Healing', 'Médecine prophétique et guérison', 'الطب النبوي والعلاج الإكلينيكي', 'Medicina profética y curación'))
+                      ? (tx(lang, 'Prophetic Medicine & Healing', 'Médecine prophétique et guérison', 'الطب النبوي والاستشفاء', 'Medicina profética y curación'))
                       : (tx(lang, 'Sunnah Guidance & Animal Ethics', 'Enseignement de la Sunna et éthique animale', 'هدي السنة والرحمة بالحيوان', 'Guía de la Sunna y ética animal'))}
                   </span>
                 </h4>
@@ -2040,7 +2040,7 @@ export function NatureView() {
               <div className="rounded-2xl border border-white/5 bg-white/[0.02] p-4">
                 <h4 className="flex items-center gap-2 text-xs font-bold uppercase text-sky-400 mb-2">
                   <Zap className="size-4" />
-                  <span>{tx(lang, 'Modern Science & Practical Benefits', 'Science moderne et bienfaits pratiques', 'أبحاث العلم الحديث والتطبيقات', 'Ciencia moderna y beneficios prácticos')}</span>
+                  <span>{tx(lang, 'Modern Science & Practical Benefits', 'Science moderne et bienfaits pratiques', 'أبحاث العلم الحديث وتطبيقاته', 'Ciencia moderna y beneficios prácticos')}</span>
                 </h4>
                 <p className="text-xs text-ink-3 leading-relaxed">
                   {'benefits' in detailItem

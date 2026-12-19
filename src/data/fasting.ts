@@ -57,7 +57,7 @@ export const FAST_INFO: Record<FastKind, FastInfo> = {
   arafah: {
     kind: 'arafah',
     rule: 'sunnah',
-    title: t('Day of ‘Arafah (9 Dhu al-Hijjah)', 'Jour de ‘Arafa (9 Dhou al-Hijja)', 'يوم عرفة (9 ذو الحجة)', 'Día de ‘Arafa (9 de Dhu al-Hiyya)'),
+    title: t('Day of ‘Arafah (9 Dhu al-Hijjah)', 'Jour de ‘Arafa (9 Dhou al-Hijja)', 'يوم عرفة (9 ذي الحجة)', 'Día de ‘Arafa (9 de Dhu al-Hiyya)'),
     why: t(
       'For those not on Hajj, fasting it expiates the year before and the year after.',
       'Pour qui n’est pas au Hajj, son jeûne expie l’année précédente et la suivante.',

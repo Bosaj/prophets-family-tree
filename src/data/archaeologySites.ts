@@ -214,7 +214,7 @@ export const SITE_SOURCE_META: Record<string, SiteSourceMetadata> = {
       en: 'Al-Ahqaf (Qur’an 46:21) and Iram of the Pillars (89:7) are Qur’anic toponyms broadly associated by classical geographers with southern Arabia (Hadhramaut/Dhofar); the specific Shisr/Ubar coordinate is a modern archaeological hypothesis and not certain.',
       fr: 'Al-Ahqaf (Coran 46:21) et Iram (89:7) désignent le sud de l’Arabie chez les géographes classiques ; les coordonnées précises de Shisr/Oubar restent une hypothèse archéologique non certaine.',
       ar: 'الأحقاف (الأحقاف 21) وإرم ذات العماد (الفجر 7) مواضع قرآنية في جنوب الجزيرة، أما تحديد النقطة بعينها في شصر/أوبار ففرضية أثرية حديثة غير جازمة.',
-      es: 'Al-Ahqaf (46:21) e Iram (89:7) son topónimos coránicos; la coordenada exacta en Dhofar/Hadhramaut es aproximada y tradicional.',
+      es: 'Al-Ahqaf (46:21) e Iram (89:7) son topónimos coránicos; la coordenada exacta en Dhofar/Hadramaut es aproximada y tradicional.',
     },
   },
   qabr_hud: {
@@ -229,7 +229,7 @@ export const SITE_SOURCE_META: Record<string, SiteSourceMetadata> = {
   dead_sea: {
     sourceLevel: 'archaeology',
     source: {
-      en: 'Qur’an 15:76, 37:137–138 ("by a highway that still remains" along theHijaz–Syria caravan corridor) & geological/archaeological surveys of the Dead Sea Lisan basin (Bab edh-Dhra‘ / Numeira).',
+      en: 'Qur’an 15:76, 37:137–138 ("by a highway that still remains" along the Hijaz–Syria caravan corridor) & geological/archaeological surveys of the Dead Sea Lisan basin (Bab edh-Dhra‘ / Numeira).',
       fr: 'Coran 15:76, 37:137–138 (sur la route caravanière du Levant) et relevés géologiques et archéologiques du bassin de la mer Morte (Bab edh-Dhra‘).',
       ar: 'القرآن الكريم (الحجر 76: ﴿وَإِنَّهَا لَبِسَبِيلٍ مُّقِيمٍ﴾، الصافات 137) والمسوحات الجيولوجية والأثرية لحوض البحر الميت (باب الذراع ونميرة).',
       es: 'Corán 15:76, 37:137–138 y estudios geológicos y arqueológicos de la cuenca del Mar Muerto.',
@@ -250,14 +250,14 @@ export const SITE_SOURCE_META: Record<string, SiteSourceMetadata> = {
       en: 'Surmounted by a 14th-century Mamluk shrine over a Byzantine monastic complex near Petra (Finnish Jabal Harun Project excavations); the association with Harun’s burial rests on Josephus and local tradition, not Qur’an or authentic Sunnah.',
       fr: 'Sanctuaire mamelouk du XIVe siècle sur un complexe byzantin près de Pétra (fouilles du Finnish Jabal Harun Project) ; l’attribution au tombeau de Haroun repose sur Flavius Josèphe et la tradition locale.',
       ar: 'مقام مملوكي من القرن الثامن الهجري فوق آثار بيزنطية قرب البتراء؛ ونسبة القبر إلى هارون عليه السلام مستندة إلى المؤرخين القدماء والموروث المحلي لا إلى نص صحيح.',
-      es: 'Santuario mameluco cerca de Petra; la atribución a la tumba de Harún proviene de la tradición local.',
+      es: 'Santuario mameluco cerca de Petra; la atribución a la tumba de Harun proviene de la tradición local.',
     },
   },
   ayn_ayyub: {
     sourceLevel: 'tradition',
     source: {
       en: 'The miraculous cool spring granted to Ayyub is stated in Qur’an 38:42; identifying it with Jabal Qara near Salalah (Dhofar) vs. Hauran/Al-Shaykh Sa‘d in southern Syria is a regional folk attribution.',
-      fr: 'La source fraîche accordée à Ayyoub est mentionnée dans le Coran (38:42) ; sa localisation à Salalah (Dhofar) ou dans le Hauran en Syrie relève de la tradition régionale.',
+      fr: 'La source fraîche accordée à Ayyub est mentionnée dans le Coran (38:42) ; sa localisation à Salalah (Dhofar) ou dans le Hauran en Syrie relève de la tradition régionale.',
       ar: 'نبع الماء البارد لأيوب عليه السلام نص قرآني (ص 42)، أما تعيينه في جبال ظفار بصلالة أو في حوران بالشام فنسبة شعبية وتقليدية.',
       es: 'El manantial de Ayyub consta en el Corán (38:42); su ubicación en Salalah o Siria es una tradición regional.',
     },
@@ -338,8 +338,8 @@ export const SITE_SOURCE_META: Record<string, SiteSourceMetadata> = {
     sourceLevel: 'tradition',
     source: {
       en: 'Dawud’s mihrab (sanctuary chamber) is mentioned in Qur’an 38:21; the extant Mamluk/Ottoman Citadel tower in Jerusalem is a medieval monument named in honor of Dawud rather than an Iron Age structure.',
-      fr: 'Le mihrab de Dawoud est cité dans le Coran (38:21) ; la tour actuelle de la Citadelle de Jérusalem est un monument médiéval nommé en mémoire de Dawoud.',
-      ar: 'محراب داود مذكور في القرآن (ص 21)، أما القلعة القائمة اليوم بالقدس فبناء تاريخي متأخر سُمّي تبركًا باسمه وليس المحراب الأصلي جزماً.',
+      fr: 'Le mihrab de Dawud est cité dans le Coran (38:21) ; la tour actuelle de la Citadelle de Jérusalem est un monument médiéval nommé en mémoire de Dawud.',
+      ar: 'محراب داود مذكور في القرآن (ص 21)، أما القلعة القائمة اليوم بالقدس فبناء تاريخي متأخر سُمّي تبركًا باسمه وليس المحراب الأصلي جزمًا.',
       es: 'El mihrab de Dawud se cita en el Corán (38:21); la torre actual de la Ciudadela de Jerusalén es una atribución conmemorativa.',
     },
   },
@@ -419,7 +419,7 @@ export const SITE_SOURCE_META: Record<string, SiteSourceMetadata> = {
     sourceLevel: 'archaeology',
     source: {
       en: 'Al-Dhahabi (Tadhkirat al-Huffaz & Siyar A‘lam an-Nubala, 12/557); historical burial ground of Imam Muslim ibn al-Hajjaj (d. 261 AH / 875 CE) at Nasrabad, Nishapur.',
-      fr: 'Al-Dhahabi (Tadhkirat al-Houffaz et Siyar) ; sépulture historique de l’Imam Muslim (m. 261 H / 875) à Nasrabad, Nichapour.',
+      fr: 'Al-Dhahabi (Tadhkirat al-Houffaz et Siyar) ; sépulture historique de l’Imam Muslim (m. 261 H / 875) à Nasrabad, Nishapour.',
       ar: 'الذهبي في «تذكرة الحفاظ» و«سير أعلام النبلاء» (12/ 557)؛ مرقد الإمام مسلم بن الحجاج (ت 261 هـ) بنصرآباد في نيسابور.',
       es: 'Al-Dhahabi (Tadhkirat al-Huffaz); sepultura histórica del imam Muslim (m. 261 H / 875) en Nishapur.',
     },
@@ -460,7 +460,7 @@ export const ARCHAEOLOGICAL_WAYPOINTS = [
     desc: {
       en: 'Ancient Bronze Age crossroads on the Balikh River famed in cuneiform tablets for the cult of the moon-god Sin and celestial bodies—illuminating the historical backdrop of Ibrahim’s argument against star, moon, and sun worship.',
       fr: 'Carrefour de l’âge du Bronze sur la rivière Balikh, connu par les tablettes cunéiformes pour le culte lunaire et astral, éclairant le contexte du débat d’Ibrahim contre l’adoration des astres.',
-      ar: 'حاضرة أثرية من العصر البرونزي على نهر البليخ، اشتهرت في الرقم المسمارية بعبادة القمر والكواكب، مما يجلّي البيئة التاريخية لمحاججة إبراهيم عليه السلام لعبدة الكواكب والشمس والقمر.',
+      ar: 'حاضرة أثرية من العصر البرونزي على نهر البليخ، اشتهرت في الرُّقُم المسمارية بعبادة القمر والكواكب، مما يجلّي البيئة التاريخية لمحاججة إبراهيم عليه السلام لعبدة الكواكب والشمس والقمر.',
       es: 'Encrucijada de la Edad del Bronce célebre en tablillas cuneiformes por el culto astral, contexto del debate de Ibrahim.',
     },
     prophetId: 'ibrahim',
@@ -622,7 +622,7 @@ export const ARCHAEOLOGICAL_WAYPOINTS = [
     desc: {
       en: 'Capital of the Kingdom of Saba’ (Sheba) explicitly commemorated in Surah Saba’ for its two irrigated garden expanses on the right and left, and the catastrophic breach of the Arim dam (Sayl al-‘Arim).',
       fr: 'Capitale du royaume de Saba’ explicitement citée dans la sourate Saba’ pour ses deux jardins irrigués à droite et à gauche et la rupture du barrage d’al-‘Arim (Sayl al-‘Arim).',
-      ar: 'حاضرة مملكة سبأ المنصوص عليها في سورة سبأ بآية «جنتين عن يمين وشمال»، والتي شهدت «سيل العرم» وتفرّق القبائل بعد انهيار السد التاريخي.',
+      ar: 'حاضرة مملكة سبأ المذكورة في سورة سبأ بجنتيها عن اليمين والشمال، وقد شهدت «سيل العرم» وتفرّق القبائل بعد انهيار السد التاريخي.',
       es: 'Capital del reino de Saba’ mencionada en la sura Saba’ por sus dos jardines irrigados y la inundación del dique (Sayl al-‘Arim).',
     },
     prophetId: 'sulayman',
@@ -665,8 +665,8 @@ export const ARCHAEOLOGICAL_WAYPOINTS = [
   {
     id: 'hudaybiyyah_shumaysi',
     name: {
-      en: 'Al-Hudaybiyyah / Ash-Shumaysi (Site of the Pledge of Ridwan)',
-      fr: 'Al-Houdaybiyyah / Ash-Shoumaysi (Lieu du Serment d’Agrément)',
+      en: 'Al-Hudaybiyah / Ash-Shumaysi (Site of the Pledge of Ridwan)',
+      fr: 'Al-Houdaybiya / Ash-Shoumaysi (Lieu du Serment d’Agrément)',
       ar: 'الحديبية / الشميسي (موضع صلح الحديبية وبيعة الرضوان)',
       es: 'Al-Hudaybiyyah / ash-Shumaysi (lugar del Pacto de Ridwan)',
     },
@@ -703,8 +703,8 @@ export const ARCHAEOLOGICAL_WAYPOINTS = [
     desc: {
       en: 'Excavated early Islamic settlement 200 km east of Madinah along the Kufa–Makkah pilgrimage highway, preserving Rashidun/Umayyad mosques, water reservoirs, and the residence of the ascetic companion Abu Dharr al-Ghifari (d. 32 AH).',
       fr: 'Ville islamique ancienne fouillée à 200 km à l’est de Médine sur la route de pèlerinage Koufa–La Mecque, conservant mosquées, citernes et demeure du compagnon Abou Dharr al-Ghifari (m. 32 H).',
-      ar: 'حاضرة إسلامية مبكرة منقّبة على بعد 200 كم شرق المدينة المنورة على طريق الحج الكوفي، تضم مساجد وبرك مياه أثرية ومقام سكنى الصحابي الجليل أبي ذر الغفاري (ت 32 هـ).',
-      es: 'Asentamiento islámico temprano excavado a 200 km al este de Medina con mezquitas, cisternas y residencia de Abu Dharr al-Ghifari.',
+      ar: 'حاضرة إسلامية مبكرة كشفتها التنقيبات على بعد 200 كم شرق المدينة المنورة على طريق الحج الكوفي، تضم مساجد وبرك مياه أثرية وموضع سكنى الصحابي الجليل أبي ذر الغفاري (ت 32 هـ).',
+      es: 'Asentamiento islámico temprano excavado a 200 km al este de Medina con mezquitas, cisternas y residencia de Abu Dharr al-Gifari.',
     },
     prophetId: 'muhammad',
     quranRef: 'Sahih al-Bukhari 1406',

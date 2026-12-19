@@ -110,7 +110,7 @@ export function ScienceView() {
               {tx(lang, 'The Qur’an, the Sunnah and Modern Science', 'Le Coran, la Sunna et la science moderne', 'القرآن والسنة والعلم الحديث', 'El Corán, la Sunna y la ciencia moderna')}
             </h1>
             <p className="text-sm sm:text-base text-ink-2 leading-relaxed">
-              {tx(lang, 'Each card places a verse or hadith next to real published research, with a checked DOI link.', 'Chaque fiche place un verset ou un hadith à côté d’une recherche réellement publiée, avec un lien DOI vérifié.', 'كل بطاقة تضع الآية أو الحديث بجانب بحث علمي حقيقي منشور برابط DOI تم التحقق منه.', 'Cada ficha pone un versículo o un hadiz junto a una investigación publicada real, con un enlace DOI comprobado.')}
+              {tx(lang, 'Each card places a verse or hadith next to real published research, with a checked DOI link.', 'Chaque fiche place un verset ou un hadith à côté d’une recherche réellement publiée, avec un lien DOI vérifié.', 'كل بطاقة تضع الآية أو الحديث بجانب بحث علمي حقيقي منشور، برابط DOI مُتحقَّق منه.', 'Cada ficha pone un versículo o un hadiz junto a una investigación publicada real, con un enlace DOI comprobado.')}
             </p>
             <p role="note" className="mt-4 rounded-2xl border border-amber-400/30 bg-amber-500/10 p-4 text-xs leading-relaxed text-amber-100/90 sm:text-sm">
               {tx(lang, 'Note: linking a verse to a modern discovery is an interpretation (tafsir ‘ilmi), not a definitive text. Many scholars warn against tying the Qur’an to theories that may change. The verse stays true either way; the research is context, not proof.', 'Attention : relier un verset à une découverte moderne est une interprétation (tafsir ‘ilmi), non un texte catégorique. Beaucoup de savants mettent en garde contre le fait de lier le Coran à des théories qui peuvent changer. Le verset reste vrai dans tous les cas ; la recherche est un contexte, pas une preuve.', 'تنبيه: ربط آية باكتشاف حديث تفسيرٌ علميٌّ اجتهاديٌّ (التفسير العلمي) وليس نصًّا قطعيًّا، وقد حذّر كثير من العلماء من حمل القرآن على نظريات قد تتغير. الآية صادقة في كل حال، والبحث العلمي يُقرأ على أنه سياق لا برهان.', 'Nota: vincular un versículo a un descubrimiento moderno es una interpretación (tafsir ‘ilmi), no un texto definitivo. Muchos sabios advierten contra atar el Corán a teorías que pueden cambiar. El versículo sigue siendo verdadero en cualquier caso; la investigación es contexto, no prueba.')}
@@ -162,7 +162,7 @@ export function ScienceView() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={
-              tx(lang, 'Search by verse, topic, scientist, or journal...', 'Rechercher par verset, thème, scientifique ou revue…', 'ابحث بالآية، السورة، التخصص، الباحث أو المجلة العلمية...', 'Buscar por versículo, tema, científico o revista…')
+              tx(lang, 'Search by verse, topic, scientist, or journal...', 'Rechercher par verset, thème, scientifique ou revue…', 'ابحث بالآية أو السورة أو التخصص أو الباحث أو المجلة العلمية…', 'Buscar por versículo, tema, científico o revista…')
             }
             className="w-full rounded-full border border-white/10 bg-white/5 py-2 pe-4 ps-10 text-xs sm:text-sm text-ink placeholder-ink-3 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
           />
@@ -206,7 +206,7 @@ export function ScienceView() {
                     }`}
                   >
                     {isReciting ? <Pause className="size-3.5" /> : <Play className="size-3.5" />}
-                    <span>{isReciting ? (tx(lang, 'Pause Recitation', 'Mettre la récitation en pause', 'إيقاف التلاوة', 'Pausar la recitación')) : (tx(lang, 'Recite Ayah', 'Réciter le verset', 'استماع للآية', 'Recitar el versículo'))}</span>
+                    <span>{isReciting ? (tx(lang, 'Pause Recitation', 'Mettre la récitation en pause', 'إيقاف التلاوة', 'Pausar la recitación')) : (tx(lang, 'Recite Ayah', 'Réciter le verset', 'استمع إلى الآية', 'Recitar el versículo'))}</span>
                   </button>
                 )}
               </div>

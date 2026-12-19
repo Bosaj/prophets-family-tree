@@ -6,6 +6,7 @@ import { HARDSHIP_DUAS, LIFE_ERAS, LIFE_MOMENTS, type LifeEra, type Supplication
 import { ADHKAR } from '../data/awqat'
 import { HISN, type HisnItem } from '../data/hisn'
 import { DUA_ADAB, DUA_TIMES, type AdabPoint } from '../data/duaAdab'
+import { arabicCount } from '../lib/arabicCount'
 import { arabicDigits, loadPassage, type Passage } from '../lib/quran'
 import { A, LevelChip, q, RefChip, useOpenVerse } from './ui'
 import { TranslationCredit } from './VerseSheet'
@@ -93,7 +94,7 @@ export function DuaCard({ d, compact = false }: { d: Supplication; compact?: boo
         {d.grade && <span className={`chip ${d.l === 'disputed' ? 'text-lvl-disputed' : 'text-ink-2'}`}>{q(pick(d.grade))}</span>}
         {d.count && (
           <span className="chip text-gold">
-            ×{d.count} {q(pick(UI.times))}
+            {lang === 'ar' ? arabicCount(d.count, { one: 'مرة', two: 'مرتان', few: 'مرات', many: 'مرة' }) : `×${d.count} ${pick(UI.times)}`}
           </span>
         )}
         {d.r.map((r) => (

@@ -53,7 +53,7 @@ export const BOOKS: Record<string, L3> = {
     en: "Al-Khatib al-Baghdadi, al-Kifayah fi ‘Ilm al-Riwayah and Tarikh Baghdad",
     fr: "Al-Khatib al-Baghdadi, al-Kifaya fi ‘Ilm ar-Riwaya et Tarikh Baghdad",
     ar: "الخطيب البغدادي، الكفاية في علم الرواية وتاريخ بغداد",
-    es: "Al-Jatib al-Baghdadi, al-Kifaya fi ‘Ilm ar-Riwaya y Tarij Baghdad",
+    es: "Al-Jatib al-Baghdadi, al-Kifaya fi ‘Ilm ar-Riwaya y Tarij Bagdad",
   },
   khaldun: {
     en: "Ibn Khaldun, al-Muqaddimah (third preface, on climate and colour)",
@@ -144,7 +144,7 @@ export const BOOKS: Record<string, L3> = {
 const HADITH_BOOK: Record<string, L3> = {
   bukhari: { en: 'Sahih al-Bukhari', fr: 'Sahih al-Bukhari', ar: 'صحيح البخاري', es: 'Sahih al-Bujari' },
   muslim: { en: 'Sahih Muslim', fr: 'Sahih Muslim', ar: 'صحيح مسلم', es: 'Sahih Muslim' },
-  tirmidhi: { en: 'Jami‘ al-Tirmidhi', fr: 'Jami‘ at-Tirmidhi', ar: 'جامع الترمذي', es: 'Yami‘ at-Tirmidi' },
+  tirmidhi: { en: 'Jami‘ al-Tirmidhi', fr: 'Jami‘ at-Tirmidhi', ar: 'جامع الترمذي', es: 'Yami‘ at-Tirmidhi' },
   abudawud: { en: 'Sunan Abi Dawud', fr: 'Sunan Abi Dawud', ar: 'سنن أبي داود', es: 'Sunan Abi Dawud' },
   nasai: { en: 'Sunan al-Nasa’i', fr: 'Sunan an-Nasa’i', ar: 'سنن النسائي', es: 'Sunan an-Nasa’i' },
   ibnmajah: { en: 'Sunan Ibn Majah', fr: 'Sunan Ibn Majah', ar: 'سنن ابن ماجه', es: 'Sunan Ibn Mayah' },

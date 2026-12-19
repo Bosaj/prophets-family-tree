@@ -28,7 +28,7 @@ export const INTRO: Point[] = [
     text: t(
       '“Islam” means submitting oneself to God. Muslims worship one God, the Creator, who has no partner, no child and no equal. “Allah” is the Arabic word for God; Arabic-speaking Christians use it too.',
       '« Islam » signifie se soumettre à Dieu. Les musulmans adorent un Dieu unique, le Créateur, qui n’a ni associé, ni enfant, ni égal. « Allah » est le mot arabe pour Dieu ; les chrétiens arabophones l’emploient aussi.',
-      'الإسلام هو الاستسلام لله. يعبد المسلمون إلهًا واحدًا هو الخالق، لا شريك له ولا ولد ولا كفء. و«الله» هو اسم الإله في العربية، ويستعمله المسيحيون العرب أيضًا.',
+      'الإسلام هو الاستسلام لله. يعبد المسلمون إلهًا واحدًا هو الخالق، لا شريك له ولا ولد ولا كفء. و«الله» هو اسم الإله في العربية، ويستعمله نصارى العرب أيضًا.',
       '«Islam» significa someterse a Dios. Los musulmanes adoran a un solo Dios, el Creador, que no tiene asociado, ni hijo, ni igual. «Allah» es la palabra árabe para Dios; los cristianos de habla árabe también la usan.',
     ),
     l: 'quran',
@@ -250,7 +250,7 @@ export const BASICS: Point[] = [
   {
     title: t('Who was Muhammad ﷺ?', 'Qui était Muhammad ﷺ ?', 'من هو محمد ﷺ؟', '¿Quién fue Muhammad ﷺ?'),
     text: t(
-      'He was born in Makkah around 570 CE. Revelation came to him at forty; he called people to God in Makkah for thirteen years, then emigrated to Madinah in 622 CE (the Hijra) and lived there ten more years until his death in 632 CE. Muslims believe he is the last of the prophets, sent to all people as a mercy, and his life (the Sunnah) shows how the Qur’an is lived.',
+      'He was born in Makkah around 570 CE. Revelation came to him at forty; he called people to God in Makkah for thirteen years, then emigrated to Madinah in 622 CE (the Hijrah) and lived there ten more years until his death in 632 CE. Muslims believe he is the last of the prophets, sent to all people as a mercy, and his life (the Sunnah) shows how the Qur’an is lived.',
       'Il naquit à La Mecque vers 570. La révélation lui vint à quarante ans ; il appela à Dieu à La Mecque pendant treize ans, puis émigra à Médine en 622 (l’Hégire) et y vécut encore dix ans, jusqu’à sa mort en 632. Les musulmans croient qu’il est le dernier des prophètes, envoyé à tous les humains comme une miséricorde, et sa vie (la Sunna) montre comment le Coran se vit.',
       'وُلد بمكة نحو سنة 570م، وبُعث على رأس الأربعين، فمكث بمكة ثلاث عشرة سنة يدعو إلى الله، ثم هاجر إلى المدينة سنة 622م ومكث بها عشر سنين حتى تُوفي سنة 632م. ويؤمن المسلمون أنه خاتم النبيين، أُرسل إلى الناس كافة رحمةً للعالمين، وأن سنته هي التطبيق العملي للقرآن.',
       'Nació en La Meca hacia el año 570. La revelación le llegó a los cuarenta años; llamó a Dios en La Meca durante trece años, luego emigró a Medina en 622 (la Hégira) y vivió allí diez años más, hasta su muerte en 632. Los musulmanes creen que es el último de los profetas, enviado a toda la humanidad como misericordia, y su vida (la Sunna) muestra cómo se vive el Corán.',
@@ -305,7 +305,7 @@ export const BASICS: Point[] = [
   {
     title: t('Friday, the two Eids and the calendar', 'Le vendredi, les deux Aïds et le calendrier', 'الجمعة والعيدان والتقويم', 'El viernes, los dos Eid y el calendario'),
     text: t(
-      'Friday is the weekly day of gathering: at midday Muslims leave their work for the sermon and the Friday prayer. There are two Eids: Eid al-Fitr at the end of Ramadan, and Eid al-Adha during the pilgrimage, which recalls Abraham’s readiness to sacrifice his son. The Islamic calendar has twelve lunar months and counts its years from the Hijra.',
+      'Friday is the weekly day of gathering: at midday Muslims leave their work for the sermon and the Friday prayer. There are two Eids: Eid al-Fitr at the end of Ramadan, and Eid al-Adha during the pilgrimage, which recalls Abraham’s readiness to sacrifice his son. The Islamic calendar has twelve lunar months and counts its years from the Hijrah.',
       'Le vendredi est le jour de rassemblement de la semaine : à midi, les musulmans quittent leur travail pour le sermon et la prière du vendredi. Il y a deux Aïds : l’Aïd al-Fitr à la fin du Ramadan, et l’Aïd al-Adha pendant le pèlerinage, qui rappelle qu’Abraham était prêt à sacrifier son fils. Le calendrier islamique a douze mois lunaires et compte ses années depuis l’Hégire.',
       'الجمعة عيد الأسبوع، يترك المسلمون أعمالهم ظهرًا للخطبة والصلاة. وللمسلمين عيدان: الفطر بعد رمضان، والأضحى في موسم الحج، ويذكّر بفداء إبراهيم ابنه. والتقويم الهجري اثنا عشر شهرًا قمريًا، تُعدّ سنواته من الهجرة.',
       'El viernes es el día semanal de reunión: a mediodía los musulmanes dejan su trabajo para el sermón y la oración del viernes. Hay dos Eid: el Eid al-Fitr al final del Ramadán, y el Eid al-Adha durante la peregrinación, que recuerda que Abraham estuvo dispuesto a sacrificar a su hijo. El calendario islámico tiene doce meses lunares y cuenta sus años desde la Hégira.',
