@@ -35,6 +35,7 @@ import { hrefOf } from '../lib/router'
 import { A, FactText, LevelChip, q, Refs, Scene, useOpenVerse } from './ui'
 import { NotFound } from './NotFound'
 import { SCRIPTURES_BY_PROPHET } from '../data/scriptures'
+import type { Nation } from '../data/nations'
 import { ScripturesModal } from './ScripturesModal'
 
 const FACTS: { key: keyof P & ('role' | 'sentTo' | 'place' | 'scripture' | 'era' | 'lifespan' | 'marriage' | 'children'); label: Key }[] = [
@@ -71,6 +72,20 @@ export function Person({ id }: { id: string }) {
   }, [id])
 
   const relatives = useMemo(() => (core ? relativesOf(core.id) : []), [core])
+  // The peoples dataset is only needed for a few links here: it loads after the page.
+  const [nations, setNations] = useState<Nation[]>([])
+  useEffect(() => {
+    let live = true
+    import('../data/nations').then(
+      (m) => live && setNations(m.nationsOf(id)),
+      () => {
+        /* offline: the card stays without its links */
+      },
+    )
+    return () => {
+      live = false
+    }
+  }, [id])
   const scriptureBook = core ? SCRIPTURES_BY_PROPHET.get(core.id) : null
 
   useEffect(() => {
@@ -208,6 +223,15 @@ export function Person({ id }: { id: string }) {
                   <h3 className="mb-2 text-xs tracking-wide text-ink-3 uppercase">{t(label)}</h3>
                   <FactText fact={fact} />
                 </div>
+                {key === 'sentTo' && nations.length > 0 && (
+                  <div className="mt-4 flex flex-wrap gap-2 border-t border-gold/20 pt-3">
+                    {nations.map((n) => (
+                      <A key={n.id} href={`/peoples#${n.id}`} className="inline-flex items-center gap-1.5 rounded-full border border-gold/30 px-3 py-1 text-xs font-medium text-gold-2 transition-colors hover:bg-gold/10">
+                        <Users aria-hidden="true" className="size-3" /> {q(pick(n.name))}
+                      </A>
+                    ))}
+                  </div>
+                )}
                 {key === 'scripture' && scriptureBook && (
                   <div className="mt-4 pt-3 border-t border-gold/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                     <div className="flex items-center gap-3">

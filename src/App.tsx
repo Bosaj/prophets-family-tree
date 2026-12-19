@@ -24,6 +24,7 @@ const SalihinView = lazy(() => import('./components/SalihinView').then((m) => ({
 const DuasView = lazy(() => import('./components/DuasView').then((m) => ({ default: m.DuasView })))
 const AwqatView = lazy(() => import('./components/AwqatView').then((m) => ({ default: m.AwqatView })))
 const IslamView = lazy(() => import('./components/IslamView').then((m) => ({ default: m.IslamView })))
+const PeoplesView = lazy(() => import('./components/PeoplesView').then((m) => ({ default: m.PeoplesView })))
 const HourView = lazy(() => import('./components/HourView').then((m) => ({ default: m.HourView })))
 const HadithView = lazy(() => import('./components/HadithView').then((m) => ({ default: m.HadithView })))
 const HijriView = lazy(() => import('./components/HijriView').then((m) => ({ default: m.HijriView })))
@@ -95,7 +96,7 @@ export default function App() {
       case 'map':
         return (
           <div className="fixed inset-x-0 top-[6.5rem] bottom-0 lg:top-16">
-            <TopographyMap key={route.focus ?? 'all'} focus={route.focus} />
+            <TopographyMap key={route.focus ?? route.people ?? 'all'} focus={route.focus} people={route.people} />
           </div>
         )
       case 'timeline':
@@ -112,6 +113,8 @@ export default function App() {
         return <AwqatView />
       case 'islam':
         return <IslamView />
+      case 'peoples':
+        return <PeoplesView />
       case 'hour':
         return <HourView />
       case 'hadith':

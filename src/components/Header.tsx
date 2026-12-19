@@ -28,6 +28,7 @@ const NAV: readonly NavItem[] = [
   { key: 'navStories', href: '/stories', route: 'stories', main: true, short: { en: 'Stories', fr: 'Récits', ar: 'القصص', es: 'Relatos' } },
   { key: 'navNature', href: '/nature', route: 'nature', main: true, short: { en: 'Nature', fr: 'Nature', ar: 'الكائنات', es: 'Naturaleza' } },
   { key: 'mapView', href: '/map', route: 'map', main: true, short: { en: 'Map', fr: 'Carte', ar: 'الخريطة', es: 'Mapa' } },
+  { key: 'navPeoples', href: '/peoples', route: 'peoples', short: { en: 'Peoples', fr: 'Peuples', ar: 'الأمم', es: 'Pueblos' } },
   { key: 'navHijri', href: '/hijri', route: 'hijri', short: { en: 'Hijri', fr: 'Hégire', ar: 'الهجري', es: 'Hégira' } },
   { key: 'navHour', href: '/hour', route: 'hour', short: { en: 'The Hour', fr: 'L’Heure', ar: 'الساعة', es: 'La Hora' } },
   { key: 'navHadith', href: '/hadith', route: 'hadith', short: { en: 'Hadith', fr: 'Hadith', ar: 'الحديث', es: 'Hadiz' } },

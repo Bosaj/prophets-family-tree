@@ -34,6 +34,7 @@ Shajara follows [Semantic Versioning](https://semver.org/): content corrections 
 | [v2.15.2](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.2) | 2026-12-09 | Moroccan Hijri calendar updated with the start of Rajab 1448 (`2026-12-11`) per Ministry of Habous announcement (#53) |
 | [v2.15.3](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.15.3) | 2026-12-13 | QuranEnc offline cache follows each new version, so a verse never shows next to another version’s number; HadeethEnc.com named on the Arabic hadith link (#55) |
 | [v2.16.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.16.0) | 2026-12-13 | 152 cited hadith joined to their translation and explanation on HadeethEnc.com (IslamHouse), matched by the book number HadeethEnc lists and by the Arabic wording (#57) |
+| [v2.17.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.17.0) | 2026-12-18 | Peoples and nations (`/peoples`): 20 peoples of the Qur’an with their place, worship, deeds and end; 16 of them on the map as approximate areas (#59) |
 
 There is no v2.1.0: work planned under that number shipped in v2.2.0.
 

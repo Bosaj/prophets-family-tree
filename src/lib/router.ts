@@ -3,7 +3,8 @@ import { useSyncExternalStore } from 'react'
 export type Route =
   | { name: 'home' }
   | { name: 'tree'; focus?: string }
-  | { name: 'map'; focus?: string }
+  | { name: 'map'; focus?: string; people?: string }
+  | { name: 'peoples' }
   | { name: 'timeline' }
   | { name: 'stature' }
   | { name: 'stories' }
@@ -47,9 +48,12 @@ export function parsePath(path: string, search = ''): Route {
     return focus ? { name: 'tree', focus } : { name: 'tree' }
   }
   if (p === '/map') {
-    const focus = new URLSearchParams(search).get('focus') ?? undefined
-    return focus ? { name: 'map', focus } : { name: 'map' }
+    const params = new URLSearchParams(search)
+    const focus = params.get('focus')
+    const people = params.get('people')
+    return { name: 'map', ...(focus && { focus }), ...(people && { people }) }
   }
+  if (p === '/peoples') return { name: 'peoples' }
   if (p === '/timeline') return { name: 'timeline' }
   if (p === '/stature') return { name: 'stature' }
   if (p === '/stories') return { name: 'stories' }
@@ -89,7 +93,10 @@ export const hrefOf = (r: Route): string => {
       sub = r.focus ? `/tree?focus=${r.focus}` : '/tree'
       break
     case 'map':
-      sub = r.focus ? `/map?focus=${r.focus}` : '/map'
+      sub = r.focus ? `/map?focus=${r.focus}` : r.people ? `/map?people=${r.people}` : '/map'
+      break
+    case 'peoples':
+      sub = '/peoples'
       break
     case 'timeline':
       sub = '/timeline'

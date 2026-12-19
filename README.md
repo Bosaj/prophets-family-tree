@@ -4,7 +4,7 @@
 
 **Live Demo (GitHub Pages):** [https://bosaj.github.io/prophets-family-tree/](https://bosaj.github.io/prophets-family-tree/)  
 **Mirror (Vercel):** [https://shajara-prophets.vercel.app](https://shajara-prophets.vercel.app)  
-**Status:** v2.16.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
+**Status:** v2.17.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
 
 [![CI](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml/badge.svg)](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml)
 [![Pages](https://github.com/Bosaj/prophets-family-tree/actions/workflows/deploy.yml/badge.svg)](https://bosaj.github.io/prophets-family-tree/)
@@ -29,6 +29,7 @@
 - **Prayer times and the day (`/times`)** — today's prayer times for a city or your location. In Morocco it follows the Ministry of Habous (Fajr 19°, 'Isha 17°) and matches its table to the minute. A guide for every part of the day and night, with the morning, evening and bedtime remembrances and a counter.
 - **What is Islam? (`/islam`)** — for readers who are not Muslim: one God, the prophets, the five pillars (what and why), the six articles of faith, and common questions, each with its verses.
 - **The Hijri calendar (`/hijri`)** — today's Hijri date live for your city (the day changes at Maghrib), in Saudi Arabia (Umm al-Qura), Morocco (from the Ministry of Habous announcements) and Turkey (Diyanet); who decides the month elsewhere; the twelve months and the Sunnah of each; the two Eids with a countdown; and the 300 / 309 years of the Cave (18:25).
+- **Peoples and nations (`/peoples`)** — the 20 peoples the Qur’an and the authentic hadith speak of: who was sent to them, where they lived, what they worshipped, what they did, how it ended and their link with Islam. What historians and archaeologists say is kept in its own block, with its source. 16 of them are drawn on the map as approximate areas (`/map?people=all`).
 - **The beginning and the end (`/hour`)** — the beginning of creation, the signs of the Hour (each marked as past, seen today, or still to come, as the scholars read them), the ten great signs, and the end of the world and what follows. Every Arabic hadith is copied from its source and checked; where scholars differ, the page says so.
 - **Dual Timeline (`/timeline`)** — the chronological sequence of the Prophets anchored on Qur'anic synchronisms with toggles for Hijri (BH / AH) and historical BCE/CE epochs.
 - **Interactive Relational Highlighting** — bidirectional focus between canvas relationship lines and the floating legend (parent, descendant, sacred marriage, sibling, cousin, legal guardianship).
@@ -60,7 +61,7 @@ Rules:
 
 Checks:
 - `npm run verify:sources` — the people and links datasets against the Qur'an and Hadith sources.
-- `npm run audit:content` — every dataset: 544 Qur'an references, 43 typed verses and 161 ﴿ ﴾ quotations compared with the Mushaf, 213 hadith numbers looked up in their collections, and 23 research DOIs resolved. Hard failures stop the build; paraphrases are listed for review.
+- `npm run audit:content` — every dataset: 735 Qur'an references, 43 typed verses and 161 ﴿ ﴾ quotations compared with the Mushaf, 213 hadith numbers looked up in their collections, and 23 research DOIs resolved. Hard failures stop the build; paraphrases are listed for review.
 - `npm run verify:duas` — every supplication and remembrance: its Arabic words must appear in the hadith it cites (diacritics ignored), the grades of the Sunan are listed, and every reference of the 2.5.0 pages must exist.
 
 Found a mistake? [Open an accuracy issue](https://github.com/Bosaj/prophets-family-tree/issues/new?labels=accuracy) with a primary source citation.

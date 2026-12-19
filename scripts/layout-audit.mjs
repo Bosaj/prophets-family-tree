@@ -23,7 +23,7 @@ import { SCRIPTURES } from '../src/data/scriptures.ts'
 const PORT = 4179
 const REMOTE = process.env.AUDIT_URL
 const BASE = REMOTE ?? `http://127.0.0.1:${PORT}`
-const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/hadith', '/404-check']
+const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/map?people=all', '/map?people=ad', '/peoples', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/hadith', '/404-check']
 const PEOPLE = peopleCore.map((p) => `/p/${p.id}`)
 const BOOKS = SCRIPTURES.map((b) => `/scriptures?book=${b.id}`)
 const ROUTES = process.env.AUDIT_ROUTES?.split(',') ?? [...MAIN, ...BOOKS, ...PEOPLE]
@@ -85,6 +85,7 @@ async function inspect(scroll) {
     return false
   }
   const visible = (el) => {
+    if (!el.checkVisibility()) return false // inside a closed <details>: not drawn, though it still has boxes
     for (let a = el; a && a !== document.body; a = a.parentElement) {
       const cs = getComputedStyle(a)
       if (cs.visibility === 'hidden' || cs.display === 'none' || +cs.opacity < 0.1) return false
@@ -281,6 +282,27 @@ async function auditLang(browser, lang, english) {
     await page.goto(BASE + route, { waitUntil: 'domcontentloaded', timeout: 30000 })
     await page.waitForTimeout(2600)
     const res = await page.evaluate(inspect, true)
+    // Folded notes (<details>): open them all, check the page again, then fold them back
+    const folded = await page.evaluate(() => {
+      const all = [...document.querySelectorAll('details:not([open])')]
+      for (const d of all) {
+        d.open = true
+        d.dataset.auditOpened = ''
+      }
+      return all.length
+    })
+    if (folded) {
+      await page.waitForTimeout(300)
+      const open = await page.evaluate(inspect, true)
+      for (const p of open.problems) if (!res.problems.includes(p)) problems.push(`[${lang}] ${route} (notes open) ${p}`)
+      res.texts = [...new Set([...res.texts, ...open.texts])]
+      await page.evaluate(() => {
+        for (const d of document.querySelectorAll('[data-audit-opened]')) {
+          d.open = false
+          delete d.dataset.auditOpened
+        }
+      })
+    }
     for (const p of res.problems) problems.push(`[${lang}] ${route} ${p}`)
     if (lang === 'en') english[route] = new Set(res.texts)
     else if (!CITATION_PAGES.has(route) && english[route]) {

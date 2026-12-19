@@ -123,7 +123,7 @@ function resolve(it: HisnItem): (Supplication & { when?: L4; title?: L4 }) | und
 }
 
 /** A du‘a from the Qur’an: the verses are loaded from the Mushaf (never typed), with a translation in the reader's language. */
-function QuranDua({ r }: { r: string }) {
+export function QuranDua({ r }: { r: string }) {
   const { pick, lang } = useI18n()
   const openVerse = useOpenVerse()
   const [passage, setPassage] = useState<Passage | null>(null)

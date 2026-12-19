@@ -4,7 +4,7 @@ Welcome to the official documentation for **Shajara** (`@Bosaj/prophets-family-t
 
 **Live Deployment (GitHub Pages):** [https://bosaj.github.io/prophets-family-tree/](https://bosaj.github.io/prophets-family-tree/)  
 **Mirror (Vercel):** [https://shajara-prophets.vercel.app](https://shajara-prophets.vercel.app)  
-**Current version:** v2.16.0 · [Releases](https://github.com/Bosaj/prophets-family-tree/releases) · [Changelog](https://github.com/Bosaj/prophets-family-tree/blob/main/CHANGELOG.md)
+**Current version:** v2.17.0 · [Releases](https://github.com/Bosaj/prophets-family-tree/releases) · [Changelog](https://github.com/Bosaj/prophets-family-tree/blob/main/CHANGELOG.md)
 
 ---
 
@@ -47,16 +47,18 @@ Welcome to the official documentation for **Shajara** (`@Bosaj/prophets-family-t
 
 9. **Stature, stories, scriptures and sources (`/stature`, `/stories`, `/scriptures`, `/sources`):** heights the texts give (illustrative ones marked and drawn as pillars), the stories of the Qur'an and the righteous, the revealed books, and every reference with the photo credits.
 
-10. **Worship and the calendar (`/salat`, `/times`, `/duas`, `/hijri`, `/islam`, `/hour`):**
+10. **Peoples and nations (`/peoples`, `/map?people=all`):** the 20 peoples the Qur’an and the authentic hadith speak of, with their place, worship, deeds and end, each statement with its level and source. Data: `src/data/nations.ts`.
+
+11. **Worship and the calendar (`/salat`, `/times`, `/duas`, `/hijri`, `/islam`, `/hour`):**
    - **The prayer:** what it is, its conditions, the ablution, how to pray step by step with posture figures, the rak‘ahs of the five prayers, the Sunnah prayers and the remembrance after it. Maliki notes where the schools differ.
    - **Prayer times** for your place (Morocco follows the Ministry of Habous method) and the parts of the day with their guidance.
    - **Supplications (`/duas`):** how to make du‘a and when it is answered; what to say at each moment of the day, by occasion; 24 du‘as from the Qur’an loaded from the Mushaf; forgiveness, comprehensive du‘as, refuge, steadfastness, well-being. The Prophet’s du‘as through his life are on `/islam#life`.
    - **The Hijri calendar:** today’s date by country (Morocco from the Ministry’s announcements, Saudi Arabia by Umm al-Qura, Turkey by Diyanet), the twelve months, the two Eids, al-Kahf 300/309, and **fasting reminders** with a calendar file (alarm the evening before).
    - **What is Islam?**, **how the hadith were preserved** (`/hadith`: the chain, one hadith followed as a tree from the Prophet ﷺ to today, the history of the collection up to the printed books and today, the five tests, why forgery was hard, common objections) and **the beginning and the end** (creation, the signs of the Hour with a checklist, the end).
-   - Every Arabic hadith is copied from its source and checked in CI (233 texts). Qur’an and hadith quotes inside texts use the Amiri Quran and Amiri fonts.
+   - Every Arabic hadith is copied from its source and checked in CI (239 texts). Qur’an and hadith quotes inside texts use the Amiri Quran and Amiri fonts.
    See [[Worship pages|6-Worship-Pages]].
 
-11. **Four languages, offline, always up to date:**
+12. **Four languages, offline, always up to date:**
    - Arabic, English, French and Spanish across the interface and the data (about 2,300 long Spanish texts load only for Spanish readers).
    - Works offline after the first visit; a new version replaces the old one by itself.
    - Every pull request opens all 87 pages on a phone in the four languages and fails on overlap, text off screen or cut, and text left untranslated.
