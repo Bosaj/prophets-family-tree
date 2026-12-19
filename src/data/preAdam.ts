@@ -285,9 +285,9 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
         author: { en: 'Ibn Kathir', fr: 'Ibn Kathir', ar: 'الحافظ ابن كثير' },
         work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihaya', ar: 'البداية والنهاية' },
         citation: {
-          en: '“Allah created the angels prior to the creation of Adam and prior to the creation of the heavens and the earth. They are honored servants who speak not until He has spoken, and act by His command.”',
-          fr: '« Allah créa les anges avant la création d’Adam et avant les cieux et la terre. Ce sont des serviteurs honorés qui ne devancent jamais Sa parole et exécutent Ses ordres. »',
-          ar: '«خلق الله الملائكة قبل خلق آدم وقبل خلق السماوات والأرض، وهم عباد مكرمون لا يسبقونه بالقول وهم بأمره يعملون، وكلّف كل طائفة منهم بوظيفة كونية وتشريعية.»',
+          en: '“The verses that mention the angels are very many. Allah describes them as strong in worship and in build, beautiful to look at and immense in form.”',
+          fr: '« Les versets qui mentionnent les anges sont très nombreux. Allah les décrit comme forts dans l’adoration et dans leur constitution, beaux à voir et immenses de forme. »',
+          ar: '«والآيات في ذكر الملائكة كثيرة جدًّا، يصفهم تعالى بالقوة في العبادة وفي الخلق، وحسن المنظر، وعظمة الأشكال.»',
         },
       },
     ],
@@ -342,18 +342,18 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
         author: { en: 'Ibn Kathir', fr: 'Ibn Kathir', ar: 'الحافظ ابن كثير' },
         work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihaya', ar: 'البداية والنهاية' },
         citation: {
-          en: '“The Jinn inhabited the earth before Adam, peace be upon him, by two thousand years. They spread corruption and shed blood, so Allah sent upon them an army of angels who drove them to the islands of the seas.”',
-          fr: '« Les djinns habitaient la terre deux mille ans avant Adam, paix sur lui. Ils y semèrent la corruption et firent couler le sang, alors Allah envoya contre eux une armée d’anges qui les chassèrent vers les îles des mers. »',
-          ar: '«كانت الجن تسكن الأرض قبل خلق آدم عليه السلام بألفي عام، فأفسدوا فيها وسفكوا الدماء، فبعث الله إليهم جندًا من الملائكة فأجلوهم إلى جزائر البحار ورؤوس الجبال.»',
+          en: '“Many scholars of tafsir said: the jinn were created before Adam, peace be upon him.”',
+          fr: '« Beaucoup de savants du tafsir ont dit : les djinns furent créés avant Adam, paix sur lui. »',
+          ar: '«قال كثير من علماء التفسير: خُلقت الجن قبل آدم عليه السلام.»',
         },
       },
       {
-        author: { en: 'Abdullah ibn Abbas (ra)', fr: 'Abdallah ibn Abbas (ra)', ar: 'عبد الله بن عباس رضي الله عنهما' },
-        work: { en: 'Tafsir al-Tabari (Jami‘ al-Bayan)', fr: 'Tafsir al-Tabari', ar: 'تفسير الطبري (جامع البيان)' },
+        author: { en: 'Attributed to Abdullah ibn Abbas (ra)', fr: 'Attribué à Abdallah ibn Abbas (ra)', ar: 'منسوب إلى عبد الله بن عباس رضي الله عنهما' },
+        work: { en: 'Tafsir al-Tabari (Jami‘ al-Bayan), on 2:30', fr: 'Tafsir al-Tabari, sur 2:30', ar: 'تفسير الطبري (جامع البيان)، البقرة 30' },
         citation: {
-          en: 'Ibn Abbas said: “When the angels said: ‘Will You place therein one who causes corruption and sheds blood?’, they spoke because they had witnessed the bloodshed and warfare of the Jinn on Earth prior to Adam.”',
-          fr: 'Ibn Abbas a dit : « Quand les anges dirent : “Vas-Tu y établir quelqu’un qui y sèmera la corruption et y répandra le sang ?”, ils le dirent car ils avaient constaté les guerres et le sang versé par les djinns sur terre avant Adam. »',
-          ar: '«قالت الملائكة ذلك قياسًا على ما رأوه من إفساد الجن وسفكهم الدماء في الأرض قبل خلق آدم، فقالوا: أتجعل فيها من يفسد فيها ويسفك الدماء؟»',
+          en: '“The first to live on the earth were the jinn. They spread corruption in it, shed blood and killed one another. So Allah sent Iblis against them with an army of angels, and Iblis and those with him fought them until they drove them to the islands of the seas and the edges of the mountains.”',
+          fr: '« Les premiers à habiter la terre furent les djinns. Ils y semèrent la corruption, y versèrent le sang et s’entretuèrent. Allah envoya alors contre eux Iblis avec une armée d’anges ; Iblis et ceux qui étaient avec lui les combattirent jusqu’à les repousser vers les îles des mers et les bords des montagnes. »',
+          ar: '«أول من سكن الأرض الجن، فأفسدوا فيها وسفكوا فيها الدماء وقتل بعضهم بعضًا، فبعث الله إليهم إبليس في جند من الملائكة، فقتلهم إبليس ومن معه حتى ألحقهم بجزائر البحور وأطراف الجبال.»',
         },
       },
     ],
@@ -400,20 +400,20 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     scholarlySources: [
       {
         author: { en: 'Al-Hasan al-Basri', fr: 'Al-Hasan al-Basri', ar: 'الحسن البصري رحمه الله' },
-        work: { en: 'Tafsir Ibn Kathir (Surah Al-Kahf 18:50)', fr: 'Tafsir Ibn Kathir', ar: 'تفسير ابن كثير' },
+        work: { en: 'Tafsir Ibn Kathir, on 18:50', fr: 'Tafsir Ibn Kathir, sur 18:50', ar: 'تفسير ابن كثير، الكهف 50' },
         citation: {
-          en: '“Iblis was not an angel for even a single blink of an eye; he is the origin and progenitor of the Jinn, just as Adam is the progenitor of humankind.”',
-          fr: '« Iblis ne fut pas un ange, ne fût-ce qu’un clin d’œil ; il est la souche des djinns, tout comme Adam est la souche de l’humanité. »',
-          ar: '«ما كان إبليس من الملائكة طرفة عين قط، وإنه لأصل الجن كما أن آدم أصل الإنس.»',
+          en: '“Iblis was never one of the angels, not even for the blink of an eye. He is the origin of the jinn, as Adam, peace be upon him, is the origin of mankind.”',
+          fr: '« Iblis ne fut jamais du nombre des anges, pas même le temps d’un clin d’œil. Il est l’origine des djinns, comme Adam, paix sur lui, est l’origine des humains. »',
+          ar: '«ما كان إبليس من الملائكة طرفة عين قط، وإنه لأصل الجن، كما أن آدم عليه السلام أصل البشر.»',
         },
       },
       {
         author: { en: 'Ibn Kathir', fr: 'Ibn Kathir', ar: 'الحافظ ابن كثير' },
         work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihaya', ar: 'البداية والنهاية' },
         citation: {
-          en: '“When Allah commanded the angels and all in their assembly to prostrate to Adam, Iblis said: ‘I am better than him: You created me from fire and created him from clay.’ So his hidden envy and pride were laid bare.”',
-          fr: '« Quand Allah ordonna la prosternation devant Adam, Iblis dit : “Je suis meilleur que lui : Tu m’as créé de feu et Tu l’as créé d’argile.” Son envie et son arrogance secrètes furent ainsi dévoilées. »',
-          ar: '«لما أمر الله بالسجود لآدم امتنع إبليس حسدًا واستكبارًا وقال: أنا خير منه خلقتني من نار وخلقته من طين، فكفر واستحق اللعنة والطرد من رحمة الله.»',
+          en: '“He looked at himself by comparing himself with Adam, saw himself as nobler than Adam, and so refused to prostrate to him, although the order to prostrate was given to him and to all the angels.”',
+          fr: '« Il se regarda en se comparant à Adam, se vit plus noble que lui et refusa donc de se prosterner devant lui, alors que l’ordre de se prosterner valait pour lui et pour tous les anges. »',
+          ar: '«نظر نفسه بطريق المقايسة بينه وبين آدم، فرأى نفسه أشرف من آدم، فامتنع من السجود له، مع وجود الأمر له ولسائر الملائكة بالسجود.»',
         },
       },
     ],
@@ -465,20 +465,20 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     scholarlySources: [
       {
         author: { en: 'Ibn Kathir', fr: 'Ibn Kathir', ar: 'الحافظ ابن كثير' },
-        work: { en: 'Al-Bidayah wa-n-Nihayah (Vol 1)', fr: 'Al-Bidayah wa-n-Nihaya', ar: 'البداية والنهاية' },
+        work: { en: 'Al-Bidayah wa-n-Nihayah', fr: 'Al-Bidayah wa-n-Nihaya', ar: 'البداية والنهاية' },
         citation: {
-          en: '“It was narrated from Ibn Abbas: Before the Jinn, there was a creation called Al-Hinn and Al-Binn. When they spread corruption and wickedness upon the earth, the Jinn were empowered over them and banished them.”',
-          fr: '« Il est rapporté d’Ibn Abbas : Avant les djinns, il existait une création appelée Al-Hinn et Al-Binn. Lorsqu’ils corrompirent la terre, les djinns prirent le dessus sur eux et les anéantirent. »',
-          ar: '«روي عن ابن عباس وغيره: كان قبل الجن خلق يقال لهم الحن والبن، فلما أفسدوا في الأرض سلط الله عليهم الجن فقتلوهم ونفوهم عنها وأسكنوا فيها عوضهم.»',
+          en: '“Many scholars of tafsir said: the jinn were created before Adam, peace be upon him, and before them the Hinn and the Binn were on the earth. Allah gave the jinn power over them, and they killed them, drove them out of it, wiped them from it and lived there after them, because of what they had done.”',
+          fr: '« Beaucoup de savants du tafsir ont dit : les djinns furent créés avant Adam, paix sur lui, et avant eux les Hinn et les Binn étaient sur la terre. Allah donna aux djinns le pouvoir sur eux ; ils les tuèrent, les en chassèrent, les en firent disparaître et y habitèrent après eux, à cause de ce qu’ils avaient commis. »',
+          ar: '«قال كثير من علماء التفسير: خُلقت الجن قبل آدم عليه السلام، وكان قبلهم في الأرض الحن والبن، فسلط الله الجن عليهم فقتلوهم، وأجلوهم عنها وأبادوهم منها، وسكنوها بعدهم بسبب ما أحدثوا.»',
         },
       },
       {
-        author: { en: 'Imam Al-Qurtubi', fr: 'L’Imam Al-Qurtubi', ar: 'الإمام القرطبي' },
-        work: { en: 'Al-Jami‘ li-Ahkam al-Qur’an (Tafsir al-Baqarah 2:30)', fr: 'Tafsir al-Qurtubi', ar: 'الجامع لأحكام القرآن' },
+        author: { en: 'Al-Mas‘udi', fr: 'Al-Mas‘oudi', ar: 'المسعودي' },
+        work: { en: 'Muruj adh-Dhahab (Meadows of Gold)', fr: 'Mouroudj adh-Dhahab', ar: 'مروج الذهب ومعادن الجوهر' },
         citation: {
-          en: '“Scholars cited the Hinn and Binn among the earth’s ancient populations whose bloodshed demonstrated to the angels what earthly physical creatures might do upon the land.”',
-          fr: '« Les savants mentionnent les Hinn et Binn parmi les anciennes populations terrestres dont le sang versé fit comprendre aux anges les conséquences des créatures matérielles sur terre. »',
-          ar: '«ذكر المفسرون أن الحن والبن كانوا من ساكني الأرض الأولين، وسفكوا فيها الدماء، فاستفادت الملائكة من ذلك علمًا بأن الخلق الأرضي يقع منه الفساد وسفك الدماء.»',
+          en: '“This division between the two kinds of jinn [jinn and hinn] has come in no report and is confirmed by no tradition. It is only something the Bedouins imagined.”',
+          fr: '« Cette distinction entre les deux sortes de djinns [djinns et hinn] n’est venue dans aucun récit et aucune tradition ne la confirme. Ce n’est qu’une imagination des Bédouins. »',
+          ar: '«وهذا التفصيل بين الجنسين من الجن لم يرد به خبر، ولا صح به أثر، وإنما ذلك من توهم الأعراب.»',
         },
       },
     ],
@@ -530,20 +530,20 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     scholarlySources: [
       {
         author: { en: 'Ibn Manzur', fr: 'Ibn Manzour', ar: 'ابن منظور' },
-        work: { en: 'Lisan al-Arab (Lexicon)', fr: 'Lisan al-Arab', ar: 'لسان العرب' },
+        work: { en: 'Lisan al-Arab (dictionary), quoting al-Tahdhib', fr: 'Lisan al-Arab (dictionnaire), citant al-Tahdhib', ar: 'لسان العرب، نقلًا عن التهذيب' },
         citation: {
-          en: '“Al-Nasnas: A creation that was upon the earth resembling humans, yet they were not from the descendants of Adam.”',
-          fr: '« Le Nasnās : une création qui se trouvait sur terre ressemblant à l’humain, bien qu’ils ne fussent point de la descendance d’Adam. »',
-          ar: '«النسناس: خلق في الأرض على صورة الإنسان، وليسوا من بني آدم ولا من ذريته.»',
+          en: '“The nasnas are creatures in the form of the children of Adam, like them in one thing and unlike them in another, and they are not of the children of Adam. It is also said: they are of the children of Adam.”',
+          fr: '« Les nasnas sont des créatures à la forme des fils d’Adam, semblables à eux en une chose et différentes en une autre, et ils ne sont pas des fils d’Adam. On dit aussi : ils sont des fils d’Adam. »',
+          ar: '«النسناس خلق على صورة بني آدم، أشبهوهم في شيء وخالفوهم في شيء، وليسوا من بني آدم، وقيل: هم من بني آدم.»',
         },
       },
       {
         author: { en: 'Al-Mas‘udi', fr: 'Al-Mas‘oudi', ar: 'المسعودي' },
         work: { en: 'Muruj adh-Dhahab (Meadows of Gold)', fr: 'Mouroudj adh-Dhahab', ar: 'مروج الذهب ومعادن الجوهر' },
         citation: {
-          en: '“Al-Mas‘udi recorded that God created diverse nations of physical creatures upon the Earth prior to Adam, endowed with upright posture and locomotion before the era of humankind began.”',
-          fr: '« Al-Mas‘oudi rapporte que Dieu créa diverses nations de créatures physiques sur Terre avant Adam, dotées de stature droite et de locomotion avant l’ère humaine. »',
-          ar: '«ذكر المسعودي أن الله تعالى خلق في الأرض أصنافًا من الخلق المنتصب القامة قبل خلق آدم عليه السلام، تداولوا عمارة الأرض في الدهور الخالية.»',
+          en: '“We have not set out to mention things whose existence in the world is not established for us by the senses […], such as the tales of the common people about the nasnas.”',
+          fr: '« Nous n’avons pas voulu mentionner ce dont l’existence dans le monde n’est pas établie pour nous par les sens […], comme les récits des gens du commun sur les nasnas. »',
+          ar: '«ولم نتعرض لذكر ما لم يصح عندنا في العالم وجوده حسًّا […] كأخبار العامة في كون النسناس.»',
         },
       },
     ],
@@ -589,12 +589,21 @@ export const PRE_ADAM_ENTITIES: PreAdamEntity[] = [
     quranRefs: ['2:30', '2:31-33'],
     scholarlySources: [
       {
-        author: { en: 'Tafsir Ibn Kathir', fr: 'Tafsir Ibn Kathir', ar: 'تفسير ابن كثير' },
-        work: { en: 'Surah Al-Baqarah, Ayah 30', fr: 'Sourate Al-Baqara, verset 30', ar: 'تفسير سورة البقرة، الآية 30' },
+        author: { en: 'Ibn Kathir', fr: 'Ibn Kathir', ar: 'الحافظ ابن كثير' },
+        work: { en: 'Tafsir Ibn Kathir, on 2:30', fr: 'Tafsir Ibn Kathir, sur 2:30', ar: 'تفسير ابن كثير، البقرة 30' },
         citation: {
-          en: '“The angels did not ask out of objection or envy, but rather to seek understanding of the divine wisdom, having witnessed the corruption of the previous inhabitants of Earth.”',
-          fr: '« Les anges n’ont point posé cette question par contestation ou jalousie, mais pour comprendre la sagesse divine, ayant constaté la corruption des habitants précédents de la Terre. »',
-          ar: '«سؤال الملائكة هذا ليس على وجه الاعتراض على الله، ولا على وجه الحسد لبني آدم، وإنما هو سؤال استعلام واستكشاف عن الحكمة في ذلك، لما شاهدوه من إفساد الأمم التي سبقت في الأرض.»',
+          en: '“These words of the angels are not an objection to Allah, nor envy of the children of Adam […]. They are only a question to learn and discover the wisdom in it.”',
+          fr: '« Ces paroles des anges ne sont pas une objection à Allah, ni de la jalousie envers les fils d’Adam […]. Ce n’est qu’une question pour apprendre et découvrir la sagesse que cela contient. »',
+          ar: '«وقول الملائكة هذا ليس على وجه الاعتراض على الله، ولا على وجه الحسد لبني آدم […] وإنما هو سؤال استعلام واستكشاف عن الحكمة في ذلك.»',
+        },
+      },
+      {
+        author: { en: 'Al-Qurtubi', fr: 'Al-Qurtubi', ar: 'الإمام القرطبي' },
+        work: { en: 'Al-Jami‘ li-Ahkam al-Qur’an, on 2:30', fr: 'Al-Jami‘ li-Ahkam al-Qur’an, sur 2:30', ar: 'الجامع لأحكام القرآن، البقرة 30' },
+        citation: {
+          en: '“It is also said: the angels had seen and known the corruption of the jinn and the blood they shed, because the jinn were on the earth before the creation of Adam.”',
+          fr: '« On a dit aussi : les anges avaient vu et su la corruption des djinns et le sang qu’ils versaient, car les djinns étaient sur la terre avant la création d’Adam. »',
+          ar: '«وقيل: إن الملائكة قد رأت وعلمت ما كان من إفساد الجن وسفكهم الدماء، وذلك لأن الأرض كان فيها الجن قبل خلق آدم.»',
         },
       },
     ],

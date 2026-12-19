@@ -271,6 +271,35 @@ async function clickTargets(page) {
   })
 }
 
+/** Opening a card once erased Leaflet's own classes: every tile shrank to no width and the map went black. */
+async function auditMapCard(page) {
+  const pin = await page.evaluate(() => {
+    for (const el of document.querySelectorAll('.site-pin-glow, .prophet-pin-glow')) {
+      const b = el.firstElementChild.getBoundingClientRect()
+      const x = b.left + b.width / 2
+      const y = b.top + b.height / 2
+      if (x > 0 && y > 0 && x < innerWidth && y < innerHeight && el.contains(document.elementFromPoint(x, y))) return { x, y }
+    }
+    return null
+  })
+  if (!pin) return ['no pin of the map can be touched']
+  await page.touchscreen.tap(pin.x, pin.y)
+  const card = page.locator('aside.glass-strong')
+  await card.waitFor({ timeout: 5000 }).catch(() => {})
+  if (!(await card.count())) return ['touching a pin opens no card']
+  const problems = await page.evaluate(() => {
+    const map = document.querySelector('.leaflet-map-pane').parentElement
+    const tiles = [...map.querySelectorAll('.leaflet-tile-pane img')]
+    const out = []
+    if (!map.classList.contains('leaflet-container')) out.push('opening a card erases the classes of Leaflet')
+    if (!tiles.length) out.push('the map has no tiles after a card opens')
+    if (tiles.some((t) => t.naturalWidth > 0 && t.getBoundingClientRect().width < 64)) out.push('black map: the tiles have no width after a card opens')
+    return out
+  })
+  await card.getByRole('button').first().click({ timeout: 2000 }).catch(() => {})
+  return problems
+}
+
 async function auditLang(browser, lang, english) {
   const problems = []
   const ctx = await browser.newContext({ viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, serviceWorkers: 'block' })
@@ -314,6 +343,7 @@ async function auditLang(browser, lang, english) {
     } else if (lang === 'ar' && !CITATION_PAGES.has(route)) {
       for (const s of res.texts) if (!allowed(s) && /[A-Za-z]{3,}[^\n]*[A-Za-z]{3,}/.test(s)) problems.push(`[ar] ${route} not translated: "${s.slice(0, 80)}"`)
     }
+    if (route === '/map') for (const p of await auditMapCard(page)) problems.push(`[${lang}] ${route} ${p}`)
     if (!CLICKS || !CLICK_ROUTES.has(route)) continue
     // Header popups
     for (const b of await page.$$('header [aria-haspopup], header button[aria-expanded]')) {
