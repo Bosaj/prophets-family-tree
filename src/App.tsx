@@ -1,6 +1,6 @@
 import { Suspense, lazy, useCallback, useEffect, useState } from 'react'
 import { GithubMark } from './components/GithubMark'
-import { useI18n } from './i18n'
+import { tx, useI18n } from './i18n'
 import { useRoute } from './lib/router'
 import { Starfield } from './components/Starfield'
 import { Header } from './components/Header'
@@ -13,6 +13,7 @@ import { VerseContext } from './components/ui'
 import { PlaceProvider } from './lib/place'
 import { UpdatePrompt } from './components/UpdatePrompt'
 import { Logo } from './components/Logo'
+import { AuthorName } from './components/AuthorName'
 import './data/es/apply'
 
 // Each page is its own chunk, so the home page only downloads what it shows.
@@ -26,6 +27,7 @@ const AwqatView = lazy(() => import('./components/AwqatView').then((m) => ({ def
 const IslamView = lazy(() => import('./components/IslamView').then((m) => ({ default: m.IslamView })))
 const PeoplesView = lazy(() => import('./components/PeoplesView').then((m) => ({ default: m.PeoplesView })))
 const PeoplesTodayView = lazy(() => import('./components/PeoplesTodayView').then((m) => ({ default: m.PeoplesTodayView })))
+const FontsView = lazy(() => import('./components/FontsView').then((m) => ({ default: m.FontsView })))
 const HourView = lazy(() => import('./components/HourView').then((m) => ({ default: m.HourView })))
 const HadithView = lazy(() => import('./components/HadithView').then((m) => ({ default: m.HadithView })))
 const HijriView = lazy(() => import('./components/HijriView').then((m) => ({ default: m.HijriView })))
@@ -118,6 +120,8 @@ export default function App() {
         return <PeoplesView />
       case 'peoplesToday':
         return <PeoplesTodayView />
+      case 'fonts':
+        return <FontsView />
       case 'hour':
         return <HourView />
       case 'hadith':
@@ -161,60 +165,7 @@ export default function App() {
             <div className="flex items-center gap-3">
               <Logo className="size-7" />
               <span>
-                {lang === 'ar' ? (
-                  <>
-                    مشروع مفتوح المصدر من{' '}
-                    <a
-                      href="https://www.linkedin.com/in/oussama-elhadji/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      lang="ar"
-                      className="font-maghribi ms-0.5 align-middle text-xl leading-none text-gold [font-synthesis:none] transition-colors hover:underline"
-                    >
-                      أسامة الحاجي
-                    </a>
-                    .
-                  </>
-                ) : lang === 'fr' ? (
-                  <>
-                    Un projet open-source par{' '}
-                    <a
-                      href="https://www.linkedin.com/in/oussama-elhadji/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-gold hover:underline font-semibold transition-colors"
-                    >
-                      Oussama EL HADJI
-                    </a>
-                    .
-                  </>
-                ) : lang === 'es' ? (
-                  <>
-                    Un proyecto de código abierto de{' '}
-                    <a
-                      href="https://www.linkedin.com/in/oussama-elhadji/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-gold hover:underline font-semibold transition-colors"
-                    >
-                      Oussama EL HADJI
-                    </a>
-                    .
-                  </>
-                ) : (
-                  <>
-                    An open-source work by{' '}
-                    <a
-                      href="https://www.linkedin.com/in/oussama-elhadji/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-gold hover:underline font-semibold transition-colors"
-                    >
-                      Oussama EL HADJI
-                    </a>
-                    .
-                  </>
-                )}
+                {tx(lang, 'An open-source work by', 'Un projet open-source par', 'مشروع مفتوح المصدر من', 'Un proyecto de código abierto de')} <AuthorName />.
               </span>
             </div>
             <p className="max-w-md text-xs">{t('disclaimer')}</p>

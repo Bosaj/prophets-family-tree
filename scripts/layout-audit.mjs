@@ -14,26 +14,29 @@
 //
 // Usage: npm run build && npm run audit:layout   (needs `npx playwright install chromium` once)
 // AUDIT_URL checks a deployed site instead of the local build; AUDIT_LANGS, AUDIT_ROUTES narrow the run;
-// AUDIT_CLICKS=0 skips the clicking; AUDIT_AR_FONT=naskh (or another choice) checks the pages in that Arabic typeface.
+// AUDIT_CLICKS=0 skips the clicking; AUDIT_AR_FONT=gulzar (or another id of src/data/arabicFonts.ts) checks the pages in that Arabic typeface.
 import { spawn } from 'node:child_process'
 import { chromium } from 'playwright'
 import { peopleCore } from '../src/data/peopleCore.ts'
 import { SCRIPTURES } from '../src/data/scriptures.ts'
+import { ARABIC_TYPEFACES } from '../src/data/arabicFonts.ts'
 
 const PORT = 4179
 const REMOTE = process.env.AUDIT_URL
 const BASE = REMOTE ?? `http://127.0.0.1:${PORT}`
-const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/map?people=all', '/map?people=ad', '/map?spread=all', '/map?spread=amazigh', '/peoples', '/peoples/today', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/hadith', '/404-check']
+const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/map?people=all', '/map?people=ad', '/map?spread=all', '/map?spread=amazigh', '/peoples', '/peoples/today', '/fonts', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/hadith', '/404-check']
 const PEOPLE = peopleCore.map((p) => `/p/${p.id}`)
 const BOOKS = SCRIPTURES.map((b) => `/scriptures?book=${b.id}`)
 const ROUTES = process.env.AUDIT_ROUTES?.split(',') ?? [...MAIN, ...BOOKS, ...PEOPLE]
 const CLICK_ROUTES = new Set(MAIN.concat('/p/ibrahim', '/p/muhammad', '/scriptures?book=quran'))
 const CLICKS = process.env.AUDIT_CLICKS !== '0'
-/** One of the Arabic typefaces of src/lib/arabicFont.ts, to check the pages with a reader's choice. */
-const AR_FONT = process.env.AUDIT_AR_FONT
+/** One of the Arabic typefaces, to check the pages with a reader's choice (saved as src/lib/arabicFont.ts does). */
+const typeface = ARABIC_TYPEFACES.find((f) => f.id === process.env.AUDIT_AR_FONT)
+if (process.env.AUDIT_AR_FONT && !typeface) throw new Error(`unknown typeface ${process.env.AUDIT_AR_FONT}`)
+const AR_FONT = typeface && { id: typeface.id, name: typeface.name, read: typeface.use === 'read', ...(typeface.style === 'nastaliq' && { tall: true }) }
 const LANGS = process.env.AUDIT_LANGS?.split(',') ?? ['en', 'fr', 'es', 'ar']
-/** Pages whose Latin text is bibliography, credits or scientific names, kept in their original language. */
-const CITATION_PAGES = new Set(['/science', '/sources', '/nature'])
+/** Pages whose Latin text is bibliography, credits, scientific names or names of typefaces, kept in their original language. */
+const CITATION_PAGES = new Set(['/science', '/sources', '/nature', '/fonts'])
 /** Texts that are the same in every language: names, book titles, units, scientific names. */
 const ALLOWED = [
   /\bibn\b|\bbint\b|\babu\b|ﷺ|\bal-|\bas-|\bad-|\bat-|\ban-|\bash-|\baz-/i,

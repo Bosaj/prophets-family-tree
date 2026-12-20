@@ -54,8 +54,8 @@ export default defineConfig({
         clientsClaim: true,
         cleanupOutdatedCaches: true,
         globPatterns: ['**/*.{js,css,html,svg,woff2}'],
-        // The other Arabic typefaces (400 KB) are kept for offline only once a reader has chosen them
-        globIgnores: ['**/node_modules/**/*', '**/{noto-naskh-arabic,scheherazade-new,cairo,tajawal,amiri-arabic-700}-*.woff2'],
+        // The other Arabic typefaces (3.4 MB) are kept for offline only once a reader has seen or chosen them
+        globIgnores: ['**/node_modules/**/*', '**/fonts/ar/**'],
         navigateFallback: `${cleanBase}index.html`,
         runtimeCaching: [
           {
@@ -79,7 +79,7 @@ export default defineConfig({
           {
             urlPattern: ({ url }) => /\.woff2$/.test(url.pathname),
             handler: 'CacheFirst',
-            options: { cacheName: 'arabic-fonts', expiration: { maxEntries: 20 } },
+            options: { cacheName: 'arabic-fonts', expiration: { maxEntries: 80 } },
           },
           {
             urlPattern: ({ url }) => /\/(img|nature|scriptures)\//.test(url.pathname),

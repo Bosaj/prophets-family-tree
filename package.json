@@ -1,7 +1,7 @@
 {
   "name": "prophets-family-tree",
   "private": true,
-  "version": "2.19.0",
+  "version": "2.20.0",
   "type": "module",
   "description": "Shajara — an interactive, source-cited family tree and timeline of the Prophets named in the Qur’an, with the Companions, the Prophet’s supplications and the prayer times (ar/fr/en/es).",
   "author": "Oussama EL HADJI",
@@ -21,14 +21,10 @@
     "map:hadeethenc": "node scripts/hadeethenc-map.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/cairo": "5.3.0",
-    "@fontsource-variable/noto-naskh-arabic": "5.3.0",
     "@fontsource-variable/reem-kufi": "5.3.0",
     "@fontsource-variable/sora": "5.3.0",
     "@fontsource/amiri": "5.3.0",
     "@fontsource/amiri-quran": "5.3.0",
-    "@fontsource/scheherazade-new": "5.3.0",
-    "@fontsource/tajawal": "5.3.0",
     "@types/leaflet": "^1.9.22",
     "adhan": "4.4.6",
     "d3-hierarchy": "3.1.2",

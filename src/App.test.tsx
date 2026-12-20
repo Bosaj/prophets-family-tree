@@ -218,6 +218,17 @@ describe('App', () => {
     expect(screen.getByRole('heading', { name: 'Three hundred years, and nine more' })).toBeInTheDocument()
   })
 
+  it('shows the Arabic fonts with their origin, and writes the footer name in the one chosen', async () => {
+    await renderAt('/fonts')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Arabic fonts')
+    const card = screen.getByRole('article', { name: 'Aref Ruqaa' })
+    expect(card).toHaveTextContent('Ottoman')
+    await userEvent.click(within(card).getByRole('button', { name: 'Use for the name' }))
+    expect(within(document.querySelector('footer')!).getByRole('link', { name: 'Oussama EL HADJI' })).toHaveStyle({ fontFamily: '"ar-aref-ruqaa", "Bouazzi Maghribi", "Amiri", serif' })
+    await userEvent.click(screen.getByRole('button', { name: 'Back to the site’s font' }))
+    expect(localStorage.getItem('shajara:name-font')).toBeNull()
+  })
+
   it('teaches the prayer step by step, with its sources', async () => {
     await renderAt('/salat')
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('The prayer')

@@ -38,6 +38,7 @@ Shajara follows [Semantic Versioning](https://semver.org/): content corrections 
 | [v2.18.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.18.0) | 2026-12-19 | Peoples of today and Islam (`/peoples/today`): 21 peoples, how Islam reached each, who kept another faith, with the sources; one dated point each on the map (#61) |
 | [v2.18.1](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.18.1) | 2026-12-19 | Scholars quoted in their exact words on the creatures before Adam; health claims of the nature cards made modest in every language; map cards easier to read; a CI check that the map never goes black (#63) |
 | [v2.19.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.19.0) | 2026-12-19 | Readers choose the typeface of Arabic text: Kufi, Naskh, Scheherazade, Amiri, Cairo or Tajawal (#65) |
+| [v2.20.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.20.0) | 2026-12-20 | Arabic fonts (`/fonts`): 56 open typefaces with their tradition and designer, the reader’s own font files, and a choice of font for the name in the footer (#67) |
 
 There is no v2.1.0: work planned under that number shipped in v2.2.0.
 

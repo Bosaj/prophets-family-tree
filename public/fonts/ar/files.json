@@ -1,0 +1,728 @@
+{
+ "alan-sans": {
+  "from": "@fontsource-variable/alan-sans@5.3.2",
+  "size": 104,
+  "files": [
+   {
+    "weight": "300 900",
+    "file": "alan-sans.woff2",
+    "bytes": 24448,
+    "sha256": "ae82ce6b1fc3c400"
+   }
+  ]
+ },
+ "alexandria": {
+  "from": "@fontsource-variable/alexandria@5.3.1",
+  "size": 91,
+  "files": [
+   {
+    "weight": "100 900",
+    "file": "alexandria.woff2",
+    "bytes": 31348,
+    "sha256": "e8d8ca61d4da1a1a"
+   }
+  ]
+ },
+ "alkalami": {
+  "from": "@fontsource/alkalami@5.3.1",
+  "size": 118,
+  "files": [
+   {
+    "weight": "400",
+    "file": "alkalami-400.woff2",
+    "bytes": 28340,
+    "sha256": "7e54f704620ab8c2"
+   }
+  ]
+ },
+ "almarai": {
+  "from": "@fontsource/almarai@5.3.1",
+  "size": 106,
+  "files": [
+   {
+    "weight": "400",
+    "file": "almarai-400.woff2",
+    "bytes": 31672,
+    "sha256": "530903c9168cfc13"
+   },
+   {
+    "weight": "700",
+    "file": "almarai-700.woff2",
+    "bytes": 32912,
+    "sha256": "006fba6fe32a900c"
+   }
+  ]
+ },
+ "alyamama": {
+  "from": "@fontsource-variable/alyamama@5.3.1",
+  "size": 113,
+  "files": [
+   {
+    "weight": "300 900",
+    "file": "alyamama.woff2",
+    "bytes": 29064,
+    "sha256": "21522266c612db00"
+   }
+  ]
+ },
+ "amiri": {
+  "from": "@fontsource/amiri@5.3.1",
+  "size": 114,
+  "files": [
+   {
+    "weight": "400",
+    "file": "amiri-400.woff2",
+    "bytes": 108560,
+    "sha256": "9abf8a10b4a2f27b"
+   },
+   {
+    "weight": "700",
+    "file": "amiri-700.woff2",
+    "bytes": 99968,
+    "sha256": "c775d9f8c3a7cf0d"
+   }
+  ]
+ },
+ "aref-ruqaa": {
+  "from": "@fontsource/aref-ruqaa@5.3.1",
+  "size": 109,
+  "files": [
+   {
+    "weight": "400",
+    "file": "aref-ruqaa-400.woff2",
+    "bytes": 38132,
+    "sha256": "98156c60a0838ddb"
+   },
+   {
+    "weight": "700",
+    "file": "aref-ruqaa-700.woff2",
+    "bytes": 45936,
+    "sha256": "a2d18c431048642f"
+   }
+  ]
+ },
+ "badeen-display": {
+  "from": "@fontsource/badeen-display@5.3.1",
+  "size": 104,
+  "files": [
+   {
+    "weight": "400",
+    "file": "badeen-display-400.woff2",
+    "bytes": 12684,
+    "sha256": "f287e60a34d08f12"
+   }
+  ]
+ },
+ "baloo-bhaijaan-2": {
+  "from": "@fontsource-variable/baloo-bhaijaan-2@5.3.1",
+  "size": 110,
+  "files": [
+   {
+    "weight": "400 800",
+    "file": "baloo-bhaijaan-2.woff2",
+    "bytes": 38424,
+    "sha256": "643bd83b53ec8f25"
+   }
+  ]
+ },
+ "beiruti": {
+  "from": "@fontsource-variable/beiruti@5.3.1",
+  "size": 117,
+  "files": [
+   {
+    "weight": "200 900",
+    "file": "beiruti.woff2",
+    "bytes": 57144,
+    "sha256": "39b09ced8d1aed71"
+   }
+  ]
+ },
+ "blaka": {
+  "from": "@fontsource/blaka@5.3.1",
+  "size": 110,
+  "files": [
+   {
+    "weight": "400",
+    "file": "blaka-400.woff2",
+    "bytes": 10172,
+    "sha256": "ce1e837d47eec79e"
+   }
+  ]
+ },
+ "bouazzi-maghribi": {
+  "from": "aleftypefoundry/bouazzi-maghribi@f8829d1bc4e7f7885ac172b9203cbf2565028ee2",
+  "size": 115,
+  "files": [
+   {
+    "weight": "400",
+    "file": "bouazzi-maghribi-400.woff2",
+    "bytes": 23168,
+    "sha256": "8aae62a94115dd66"
+   }
+  ]
+ },
+ "cairo": {
+  "from": "@fontsource-variable/cairo@5.3.1",
+  "size": 104,
+  "files": [
+   {
+    "weight": "200 900",
+    "file": "cairo.woff2",
+    "bytes": 30896,
+    "sha256": "748022f50c427456"
+   }
+  ]
+ },
+ "cascadia-code": {
+  "from": "@fontsource-variable/cascadia-code@5.3.1",
+  "size": 85,
+  "files": [
+   {
+    "weight": "200 700",
+    "file": "cascadia-code.woff2",
+    "bytes": 69288,
+    "sha256": "45fac4568b611859"
+   }
+  ]
+ },
+ "changa": {
+  "from": "@fontsource-variable/changa@5.3.1",
+  "size": 103,
+  "files": [
+   {
+    "weight": "200 800",
+    "file": "changa.woff2",
+    "bytes": 23076,
+    "sha256": "19d8649a87ff19b7"
+   }
+  ]
+ },
+ "el-messiri": {
+  "from": "@fontsource-variable/el-messiri@5.3.1",
+  "size": 106,
+  "files": [
+   {
+    "weight": "400 700",
+    "file": "el-messiri.woff2",
+    "bytes": 22280,
+    "sha256": "970b721e9b094fe8"
+   }
+  ]
+ },
+ "estedad": {
+  "from": "@fontsource-variable/estedad@5.3.1",
+  "size": 108,
+  "files": [
+   {
+    "weight": "100 900",
+    "file": "estedad.woff2",
+    "bytes": 57000,
+    "sha256": "e0efecd488020d6c"
+   }
+  ]
+ },
+ "firjar": {
+  "from": "@fontsource-variable/firjar@5.3.2",
+  "size": 115,
+  "files": [
+   {
+    "weight": "100 800",
+    "file": "firjar.woff2",
+    "bytes": 17484,
+    "sha256": "b5e1ca069e785f41"
+   }
+  ]
+ },
+ "fustat": {
+  "from": "@fontsource-variable/fustat@5.3.1",
+  "size": 99,
+  "files": [
+   {
+    "weight": "200 800",
+    "file": "fustat.woff2",
+    "bytes": 32508,
+    "sha256": "1d5c1ee69cbc19de"
+   }
+  ]
+ },
+ "google-sans": {
+  "from": "@fontsource-variable/google-sans@5.3.5",
+  "size": 96,
+  "files": [
+   {
+    "weight": "400 700",
+    "file": "google-sans.woff2",
+    "bytes": 71956,
+    "sha256": "4c507b2e411a8649"
+   }
+  ]
+ },
+ "gulzar": {
+  "from": "@fontsource/gulzar@5.3.1",
+  "size": 81,
+  "files": [
+   {
+    "weight": "400",
+    "file": "gulzar-400.woff2",
+    "bytes": 208800,
+    "sha256": "92dc772098b0f1fd"
+   }
+  ]
+ },
+ "handjet": {
+  "from": "@fontsource-variable/handjet@5.3.2",
+  "size": 115,
+  "files": [
+   {
+    "weight": "100 900",
+    "file": "handjet.woff2",
+    "bytes": 8964,
+    "sha256": "aa3414969c76309e"
+   }
+  ]
+ },
+ "harmattan": {
+  "from": "@fontsource/harmattan@5.3.1",
+  "size": 130,
+  "files": [
+   {
+    "weight": "400",
+    "file": "harmattan-400.woff2",
+    "bytes": 135712,
+    "sha256": "6629bf1a29d672f4"
+   },
+   {
+    "weight": "700",
+    "file": "harmattan-700.woff2",
+    "bytes": 132476,
+    "sha256": "a71c2c876c867a79"
+   }
+  ]
+ },
+ "ibm-plex-sans-arabic": {
+  "from": "@fontsource/ibm-plex-sans-arabic@5.3.1",
+  "size": 101,
+  "files": [
+   {
+    "weight": "400",
+    "file": "ibm-plex-sans-arabic-400.woff2",
+    "bytes": 42848,
+    "sha256": "6010e7fd0dce5d52"
+   },
+   {
+    "weight": "700",
+    "file": "ibm-plex-sans-arabic-700.woff2",
+    "bytes": 44280,
+    "sha256": "04c730b4292731cc"
+   }
+  ]
+ },
+ "jomhuria": {
+  "from": "@fontsource/jomhuria@5.3.1",
+  "size": 130,
+  "files": [
+   {
+    "weight": "400",
+    "file": "jomhuria-400.woff2",
+    "bytes": 43736,
+    "sha256": "80484073125a4e99"
+   }
+  ]
+ },
+ "katibeh": {
+  "from": "@fontsource/katibeh@5.3.1",
+  "size": 109,
+  "files": [
+   {
+    "weight": "400",
+    "file": "katibeh-400.woff2",
+    "bytes": 41028,
+    "sha256": "b22f602af5deb256"
+   }
+  ]
+ },
+ "kufam": {
+  "from": "@fontsource-variable/kufam@5.3.1",
+  "size": 96,
+  "files": [
+   {
+    "weight": "400 900",
+    "file": "kufam.woff2",
+    "bytes": 55800,
+    "sha256": "70d76d8da8205c10"
+   }
+  ]
+ },
+ "kuhmard": {
+  "from": "@fontsource/kuhmard@5.2.1",
+  "size": 104,
+  "files": [
+   {
+    "weight": "700",
+    "file": "kuhmard-700.woff2",
+    "bytes": 32008,
+    "sha256": "6b05f55cbaefdf92"
+   }
+  ]
+ },
+ "lalezar": {
+  "from": "@fontsource/lalezar@5.3.1",
+  "size": 129,
+  "files": [
+   {
+    "weight": "400",
+    "file": "lalezar-400.woff2",
+    "bytes": 52128,
+    "sha256": "661cc9e7a8587ed7"
+   }
+  ]
+ },
+ "lateef": {
+  "from": "@fontsource/lateef@5.3.1",
+  "size": 130,
+  "files": [
+   {
+    "weight": "400",
+    "file": "lateef-400.woff2",
+    "bytes": 62020,
+    "sha256": "37556c8b09bc2904"
+   },
+   {
+    "weight": "700",
+    "file": "lateef-700.woff2",
+    "bytes": 67720,
+    "sha256": "85fb15b03e5031ca"
+   }
+  ]
+ },
+ "lemonada": {
+  "from": "@fontsource-variable/lemonada@5.3.1",
+  "size": 85,
+  "files": [
+   {
+    "weight": "300 700",
+    "file": "lemonada.woff2",
+    "bytes": 34440,
+    "sha256": "d0848697c17716c7"
+   }
+  ]
+ },
+ "leraw": {
+  "from": "@fontsource-variable/leraw@5.2.1",
+  "size": 100,
+  "files": [
+   {
+    "weight": "300 900",
+    "file": "leraw.woff2",
+    "bytes": 114256,
+    "sha256": "a36173eb76681703"
+   }
+  ]
+ },
+ "mada": {
+  "from": "@fontsource-variable/mada@5.3.1",
+  "size": 119,
+  "files": [
+   {
+    "weight": "200 900",
+    "file": "mada.woff2",
+    "bytes": 27376,
+    "sha256": "06aa73f5ccbc45df"
+   }
+  ]
+ },
+ "maghribi-assile": {
+  "from": "elhizazi1/Font-Maghribi-Assile@5d9397c82c6a2d01d0d9f52ac32fbf6d175dd8de",
+  "size": 114,
+  "files": [
+   {
+    "weight": "400",
+    "file": "maghribi-assile-400.woff2",
+    "bytes": 28800,
+    "sha256": "3d9d770d80e43637"
+   }
+  ]
+ },
+ "marhey": {
+  "from": "@fontsource-variable/marhey@5.3.1",
+  "size": 103,
+  "files": [
+   {
+    "weight": "300 700",
+    "file": "marhey.woff2",
+    "bytes": 26876,
+    "sha256": "20389b17106ed2ca"
+   }
+  ]
+ },
+ "markazi-text": {
+  "from": "@fontsource-variable/markazi-text@5.3.1",
+  "size": 130,
+  "files": [
+   {
+    "weight": "400 700",
+    "file": "markazi-text.woff2",
+    "bytes": 41320,
+    "sha256": "5e875d6141dfb250"
+   }
+  ]
+ },
+ "mikhak": {
+  "from": "@fontsource-variable/mikhak@5.2.1",
+  "size": 112,
+  "files": [
+   {
+    "weight": "100 900",
+    "file": "mikhak.woff2",
+    "bytes": 66668,
+    "sha256": "18e507e1ae85db40"
+   }
+  ]
+ },
+ "mirza": {
+  "from": "@fontsource/mirza@5.3.1",
+  "size": 130,
+  "files": [
+   {
+    "weight": "400",
+    "file": "mirza-400.woff2",
+    "bytes": 40568,
+    "sha256": "81be8ab327c8ef91"
+   },
+   {
+    "weight": "700",
+    "file": "mirza-700.woff2",
+    "bytes": 41196,
+    "sha256": "94473de52973c917"
+   }
+  ]
+ },
+ "noto-kufi-arabic": {
+  "from": "@fontsource-variable/noto-kufi-arabic@5.3.1",
+  "size": 99,
+  "files": [
+   {
+    "weight": "100 900",
+    "file": "noto-kufi-arabic.woff2",
+    "bytes": 123688,
+    "sha256": "01290c72f7179c55"
+   }
+  ]
+ },
+ "noto-naskh-arabic": {
+  "from": "@fontsource-variable/noto-naskh-arabic@5.3.1",
+  "size": 108,
+  "files": [
+   {
+    "weight": "400 700",
+    "file": "noto-naskh-arabic.woff2",
+    "bytes": 94032,
+    "sha256": "2a10d33e1f7129ab"
+   }
+  ]
+ },
+ "noto-nastaliq-urdu": {
+  "from": "@fontsource-variable/noto-nastaliq-urdu@5.3.1",
+  "size": 82,
+  "files": [
+   {
+    "weight": "400 700",
+    "file": "noto-nastaliq-urdu.woff2",
+    "bytes": 239060,
+    "sha256": "609856a4affa1748"
+   }
+  ]
+ },
+ "noto-sans-arabic": {
+  "from": "@fontsource-variable/noto-sans-arabic@5.3.1",
+  "size": 106,
+  "files": [
+   {
+    "weight": "100 900",
+    "file": "noto-sans-arabic.woff2",
+    "bytes": 165960,
+    "sha256": "ce85091f020920b6"
+   }
+  ]
+ },
+ "oi": {
+  "from": "@fontsource/oi@5.3.1",
+  "size": 80,
+  "files": [
+   {
+    "weight": "400",
+    "file": "oi-400.woff2",
+    "bytes": 17628,
+    "sha256": "a6de36b2f900a512"
+   }
+  ]
+ },
+ "parastoo": {
+  "from": "@fontsource-variable/parastoo@5.3.1",
+  "size": 130,
+  "files": [
+   {
+    "weight": "400 700",
+    "file": "parastoo.woff2",
+    "bytes": 22488,
+    "sha256": "cb5998901cc4c613"
+   }
+  ]
+ },
+ "playpen-sans-arabic": {
+  "from": "@fontsource-variable/playpen-sans-arabic@5.3.1",
+  "size": 96,
+  "files": [
+   {
+    "weight": "100 800",
+    "file": "playpen-sans-arabic.woff2",
+    "bytes": 97808,
+    "sha256": "b7540f47d0c48a46"
+   }
+  ]
+ },
+ "qahiri": {
+  "from": "@fontsource/qahiri@5.3.2",
+  "size": 100,
+  "files": [
+   {
+    "weight": "400",
+    "file": "qahiri-400.woff2",
+    "bytes": 6880,
+    "sha256": "06c2d029cb2bb0bb"
+   }
+  ]
+ },
+ "rakkas": {
+  "from": "@fontsource/rakkas@5.3.1",
+  "size": 127,
+  "files": [
+   {
+    "weight": "400",
+    "file": "rakkas-400.woff2",
+    "bytes": 26040,
+    "sha256": "01ac7bf284ff135d"
+   }
+  ]
+ },
+ "readex-pro": {
+  "from": "@fontsource-variable/readex-pro@5.3.1",
+  "size": 101,
+  "files": [
+   {
+    "weight": "200 700",
+    "file": "readex-pro.woff2",
+    "bytes": 22864,
+    "sha256": "b5815b71c48e513b"
+   }
+  ]
+ },
+ "rubik": {
+  "from": "@fontsource-variable/rubik@5.3.1",
+  "size": 100,
+  "files": [
+   {
+    "weight": "300 900",
+    "file": "rubik.woff2",
+    "bytes": 32468,
+    "sha256": "f5052e4870bf211f"
+   }
+  ]
+ },
+ "ruwudu": {
+  "from": "@fontsource/ruwudu@5.3.1",
+  "size": 123,
+  "files": [
+   {
+    "weight": "400",
+    "file": "ruwudu-400.woff2",
+    "bytes": 25144,
+    "sha256": "1bb2ac344d9bc449"
+   },
+   {
+    "weight": "700",
+    "file": "ruwudu-700.woff2",
+    "bytes": 27316,
+    "sha256": "cf1cad5292767bba"
+   }
+  ]
+ },
+ "scheherazade-new": {
+  "from": "@fontsource/scheherazade-new@5.3.1",
+  "size": 118,
+  "files": [
+   {
+    "weight": "400",
+    "file": "scheherazade-new-400.woff2",
+    "bytes": 79368,
+    "sha256": "667b988ea3f67429"
+   },
+   {
+    "weight": "700",
+    "file": "scheherazade-new-700.woff2",
+    "bytes": 89408,
+    "sha256": "1418369ec0041972"
+   }
+  ]
+ },
+ "tajawal": {
+  "from": "@fontsource/tajawal@5.3.1",
+  "size": 114,
+  "files": [
+   {
+    "weight": "400",
+    "file": "tajawal-400.woff2",
+    "bytes": 8932,
+    "sha256": "6c9081fd00db0880"
+   },
+   {
+    "weight": "700",
+    "file": "tajawal-700.woff2",
+    "bytes": 9024,
+    "sha256": "fa5e72326681abee"
+   }
+  ]
+ },
+ "vazirmatn": {
+  "from": "@fontsource-variable/vazirmatn@5.3.1",
+  "size": 110,
+  "files": [
+   {
+    "weight": "100 900",
+    "file": "vazirmatn.woff2",
+    "bytes": 46308,
+    "sha256": "84a382e46c30fb4f"
+   }
+  ]
+ },
+ "vibes": {
+  "from": "@fontsource/vibes@5.3.1",
+  "size": 110,
+  "files": [
+   {
+    "weight": "400",
+    "file": "vibes-400.woff2",
+    "bytes": 16552,
+    "sha256": "8f102b355c3fc345"
+   }
+  ]
+ },
+ "zain": {
+  "from": "@fontsource/zain@5.3.1",
+  "size": 94,
+  "files": [
+   {
+    "weight": "400",
+    "file": "zain-400.woff2",
+    "bytes": 29908,
+    "sha256": "c88c951eaccee149"
+   },
+   {
+    "weight": "700",
+    "file": "zain-700.woff2",
+    "bytes": 29616,
+    "sha256": "223acac06d8d59c1"
+   }
+  ]
+ }
+}

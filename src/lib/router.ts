@@ -6,6 +6,7 @@ export type Route =
   | { name: 'map'; focus?: string; people?: string; spread?: string }
   | { name: 'peoples' }
   | { name: 'peoplesToday' }
+  | { name: 'fonts' }
   | { name: 'timeline' }
   | { name: 'stature' }
   | { name: 'stories' }
@@ -57,6 +58,7 @@ export function parsePath(path: string, search = ''): Route {
   }
   if (p === '/peoples') return { name: 'peoples' }
   if (p === '/peoples/today') return { name: 'peoplesToday' }
+  if (p === '/fonts') return { name: 'fonts' }
   if (p === '/timeline') return { name: 'timeline' }
   if (p === '/stature') return { name: 'stature' }
   if (p === '/stories') return { name: 'stories' }
@@ -103,6 +105,9 @@ export const hrefOf = (r: Route): string => {
       break
     case 'peoplesToday':
       sub = '/peoples/today'
+      break
+    case 'fonts':
+      sub = '/fonts'
       break
     case 'timeline':
       sub = '/timeline'
