@@ -55,6 +55,12 @@ export const BOOKS: Record<string, L3> = {
     ar: "الخطيب البغدادي، الكفاية في علم الرواية وتاريخ بغداد",
     es: "Al-Jatib al-Baghdadi, al-Kifaya fi ‘Ilm ar-Riwaya y Tarij Bagdad",
   },
+  bidaya: {
+    en: 'Ibn Kathir, al-Bidaya wa al-Nihaya (The Beginning and the End)',
+    fr: 'Ibn Kathir, al-Bidaya wa an-Nihaya (Le début et la fin)',
+    ar: 'ابن كثير، البداية والنهاية',
+    es: 'Ibn Kazir, al-Bidaya wa an-Nihaya (El principio y el fin)',
+  },
   khaldun: {
     en: "Ibn Khaldun, al-Muqaddimah (third preface, on climate and colour)",
     fr: "Ibn Khaldun, al-Muqaddima (troisième préambule, sur le climat et la couleur)",
@@ -305,6 +311,7 @@ export const BOOKS: Record<string, L3> = {
 
 /** Where a book or an article can be read: the page that says what is cited. shamela.ws keeps one page per page of the book. */
 export const BOOK_URL: Partial<Record<string, string>> = {
+  bidaya: 'https://shamela.ws/book/4445/1',
   muhkam: 'https://shamela.ws/book/5552/2',
   masahif: 'https://shamela.ws/book/13067/597',
   nahhas: 'https://shamela.ws/book/26803/171',

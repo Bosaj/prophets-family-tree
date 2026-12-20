@@ -5,6 +5,7 @@ import App from './App'
 import { navigate } from './lib/router'
 import { NATIONS } from './data/nations'
 import { PEOPLES_TODAY } from './data/peoplesToday'
+import { PROPHET_ORIGINS } from './data/prophetOrigins'
 
 const renderAt = async (path: string, lang: 'en' | 'fr' | 'ar' | 'es' = 'en') => {
   navigate(path, { replace: true })
@@ -114,6 +115,35 @@ describe('App', () => {
     }
     expect(screen.getByRole('link', { name: 'Peoples of today' })).toHaveAttribute('aria-current', 'page')
     expect(within(document.getElementById('rum_today')!).getByText(/Their page among/).closest('a')).toHaveAttribute('href', '/peoples#rum')
+  })
+
+  it('opens the page of peoples on the five groups readers ask for', async () => {
+    await renderAt('/peoples/today')
+    const doors = within(screen.getByRole('navigation', { name: 'Go straight to' })).getAllByRole('link')
+    expect(doors.map((a) => a.getAttribute('href'))).toEqual(['#arabs', '#amazigh', '#jews', '#christians', '#ajam'])
+    for (const a of doors) expect(document.querySelector(a.getAttribute('href')!)).not.toBeNull()
+    expect(document.getElementById('christians')).toHaveTextContent('A faith shared by many peoples, not one people.')
+    expect(document.getElementById('amazigh')).toHaveTextContent('Language and culture')
+  })
+
+  it('tells where each prophet came from, with his place on the tree and the map', async () => {
+    await renderAt('/peoples/prophets')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Where the prophets came from')
+    for (const o of PROPHET_ORIGINS) {
+      const card = document.getElementById(o.id)!
+      expect(card).toHaveTextContent(o.lineage.t.en)
+      expect(card).toHaveTextContent(o.from.t.en)
+      expect(within(card).getByText('On the tree').closest('a')).toHaveAttribute('href', `/tree?focus=${o.id}`)
+      expect(within(card).getByText('On the map').closest('a')).toHaveAttribute('href', `/map?focus=${o.id}`)
+    }
+    expect(within(document.getElementById('salih')!).getByText('Thamud', { selector: 'a' })).toHaveAttribute('href', '/peoples#thamud')
+    expect(screen.getByRole('link', { name: 'Origins of the prophets' })).toHaveAttribute('aria-current', 'page')
+  })
+
+  it('shows the origin of a prophet on his own page', async () => {
+    await renderAt('/p/ismail')
+    expect(await screen.findByRole('heading', { name: 'His origin' })).toBeInTheDocument()
+    expect(screen.getByText('The origins of all the prophets').closest('a')).toHaveAttribute('href', '/peoples/prophets#ismail')
   })
 
   it('opens the map on one people of today', async () => {

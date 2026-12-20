@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { nationById } from './nations'
 import { parseRef } from './sources'
 import { PEOPLES_TODAY, SPREAD_PRINCIPLES, SPREAD_QUOTES, SPREAD_REFS, SPREAD_REGIONS, SPREAD_SOURCES, SPREAD_WAYS, WORLD_2020, type Told } from './peoplesToday'
+import { PEOPLE_GROUPS, PEOPLE_ROOTS } from './peoplesRoots'
 import type { L4 } from './types'
 
 /** Every four-language text in the dataset, found by shape. */
@@ -17,6 +18,8 @@ const all = texts([PEOPLES_TODAY, SPREAD_REGIONS, SPREAD_PRINCIPLES, SPREAD_WAYS
 const told: [string, Told][] = [
   ...PEOPLES_TODAY.flatMap((p) => (['before', 'arrival', 'kept', 'trace'] as const).flatMap((k): [string, Told][] => (p[k] ? [[`${p.id}.${k}`, p[k]]] : []))),
   ...SPREAD_WAYS.map((w): [string, Told] => [`way.${w.id}`, w.told]),
+  ...Object.entries(PEOPLE_ROOTS).flatMap(([id, r]): [string, Told][] => [[`${id}.origin`, r.origin], [`${id}.culture`, r.culture]]),
+  ...PEOPLE_GROUPS.flatMap((g): [string, Told][] => [[`${g.id}.origin`, g.origin], [`${g.id}.culture`, g.culture], [`${g.id}.today`, g.today]]),
 ]
 
 describe('peoples of today', () => {

@@ -53,14 +53,16 @@ export function ToldText({ told, className = '' }: { told: Told; className?: str
   )
 }
 
-const TABS: { href: string; id: 'peoples' | 'peoplesToday'; label: L4 }[] = [
+type PeoplesTab = 'peoples' | 'peoplesToday' | 'prophetOrigins'
+const TABS: { href: string; id: PeoplesTab; label: L4 }[] = [
   { href: '/peoples', id: 'peoples', label: t('In the Qur’an', 'Dans le Coran', 'في القرآن', 'En el Corán') },
   { href: '/peoples/today', id: 'peoplesToday', label: t('Peoples of today', 'Peuples d’aujourd’hui', 'شعوب اليوم', 'Pueblos de hoy') },
+  { href: '/peoples/prophets', id: 'prophetOrigins', label: t('Origins of the prophets', 'Origine des prophètes', 'أصول الأنبياء', 'Origen de los profetas') },
 ]
 const TABS_LABEL = t('Peoples and nations', 'Peuples et nations', 'الأمم والشعوب', 'Pueblos y naciones')
 
-/** Links between the two pages about peoples. */
-export function PeoplesTabs({ current }: { current: 'peoples' | 'peoplesToday' }) {
+/** Links between the three pages about peoples. */
+export function PeoplesTabs({ current }: { current: PeoplesTab }) {
   const { pick } = useI18n()
   return (
     <nav aria-label={pick(TABS_LABEL)} className="mb-8 flex justify-center">

@@ -1,5 +1,5 @@
 import { useEffect, type ReactNode } from 'react'
-import { BookOpen, Footprints, Globe2, HeartHandshake, History, MapPin, MoonStar, Sparkles, Users } from 'lucide-react'
+import { ArrowDown, BookOpen, Footprints, Globe2, HeartHandshake, History, MapPin, MoonStar, Palette, Sparkles, Sprout, Users } from 'lucide-react'
 import { useI18n } from '../i18n'
 import type { L4 } from '../data/types'
 import { nationById } from '../data/nations'
@@ -14,6 +14,7 @@ import {
   type PeopleToday,
   type Told,
 } from '../data/peoplesToday'
+import { PEOPLE_DOORS, PEOPLE_GROUPS, PEOPLE_ROOTS, type PeopleGroup } from '../data/peoplesRoots'
 import { DuaCard } from './DuasView'
 import { PeoplesTabs, SPREAD_OUTCOME, ToldText } from './peoplesShared'
 import { A, FactText, LevelChip, q, RefChip } from './ui'
@@ -24,6 +25,12 @@ const UI = {
   mapAll: t('See places and dates on the map', 'Voir lieux et dates sur la carte', 'شاهد الأماكن والتواريخ على الخريطة', 'Ver lugares y fechas en el mapa'),
   mapOne: t('On the map', 'Sur la carte', 'على الخريطة', 'En el mapa'),
   glance: t('Find a people', 'Trouver un peuple', 'ابحث عن شعب', 'Encontrar un pueblo'),
+  doors: t('Go straight to', 'Aller directement à', 'انتقل مباشرة إلى', 'Ir directamente a'),
+  origin: t('Origin', 'Origine', 'الأصل', 'Origen'),
+  culture: t('Language and culture', 'Langue et culture', 'اللغة والثقافة', 'Lengua y cultura'),
+  groups: t('Two names that cover many peoples', 'Deux noms qui couvrent de nombreux peuples', 'اسمان يشملان شعوبًا كثيرة', 'Dos nombres que abarcan muchos pueblos'),
+  today: t('Today', 'Aujourd’hui', 'اليوم', 'Hoy'),
+  members: t('Peoples on this page', 'Peuples de cette page', 'شعوب في هذه الصفحة', 'Pueblos de esta página'),
   before: t('Before Islam', 'Avant l’islam', 'قبل الإسلام', 'Antes del islam'),
   arrival: t('How Islam came', 'Comment l’islam est venu', 'كيف وصل الإسلام', 'Cómo llegó el islam'),
   kept: t('Those who kept another faith', 'Ceux qui gardèrent une autre foi', 'من بقي على دين آخر', 'Quienes conservaron otra fe'),
@@ -108,6 +115,8 @@ function PeopleCard({ p }: { p: PeopleToday }) {
       </div>
 
       <div className="mt-6 grid gap-x-8 gap-y-6 md:grid-cols-2">
+        <ToldRow icon={<Sprout aria-hidden="true" className={icon} />} label={UI.origin} told={PEOPLE_ROOTS[p.id]?.origin} />
+        <ToldRow icon={<Palette aria-hidden="true" className={icon} />} label={UI.culture} told={PEOPLE_ROOTS[p.id]?.culture} />
         <ToldRow icon={<History aria-hidden="true" className={icon} />} label={UI.before} told={p.before} />
         <ToldRow icon={<Footprints aria-hidden="true" className={icon} />} label={UI.arrival} told={p.arrival} />
         <ToldRow icon={<HeartHandshake aria-hidden="true" className={icon} />} label={UI.kept} told={p.kept} />
@@ -130,6 +139,59 @@ function PeopleCard({ p }: { p: PeopleToday }) {
           <MoonStar aria-hidden="true" className={icon} /> {q(pick(UI.seeAlso))}
         </A>
       )}
+    </article>
+  )
+}
+
+const byId = new Map(PEOPLES_TODAY.map((p) => [p.id, p]))
+
+/** A faith or a word that covers several peoples. */
+function GroupCard({ g }: { g: PeopleGroup }) {
+  const { pick, lang } = useI18n()
+  const icon = 'size-4 shrink-0'
+  const quote = g.quoteOf ? byId.get(g.quoteOf)?.quote : undefined
+  return (
+    <article id={g.id} aria-labelledby={`${g.id}-name`} className="glass min-w-0 scroll-mt-32 rounded-3xl p-5 sm:p-8 lg:scroll-mt-24">
+      <header className="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <h3 id={`${g.id}-name`} className="text-2xl font-semibold text-ink text-balance">
+          {q(pick(g.name))}
+        </h3>
+        {lang !== 'ar' && (
+          <span lang="ar" dir="rtl" className="ar-name text-2xl font-bold text-gold">
+            {g.name.ar}
+          </span>
+        )}
+      </header>
+      <p className="mt-2 text-ink-2">{q(pick(g.what))}</p>
+      <div className="mt-6 grid gap-x-8 gap-y-6 md:grid-cols-2">
+        <ToldRow icon={<Sprout aria-hidden="true" className={icon} />} label={UI.origin} told={g.origin} />
+        <ToldRow icon={<Palette aria-hidden="true" className={icon} />} label={UI.culture} told={g.culture} />
+        <ToldRow icon={<Sparkles aria-hidden="true" className={icon} />} label={UI.today} told={g.today} />
+        <Row icon={<Users aria-hidden="true" className={icon} />} label={UI.members}>
+          <ul className="flex flex-wrap gap-2">
+            {g.members.map((id) => (
+              <li key={id}>
+                <a href={`#${id}`} className="inline-flex rounded-full border border-white/10 px-3 py-1 text-sm text-ink-2 transition-colors hover:border-gold/40 hover:text-gold">
+                  {q(pick(byId.get(id)!.name))}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Row>
+      </div>
+      <div className="mt-6 space-y-4 rounded-2xl border border-gold/20 bg-gold/[0.03] p-4">
+        <Row icon={<BookOpen aria-hidden="true" className={icon} />} label={UI.fact}>
+          <FactText fact={g.fact} className="text-[0.95rem]" />
+        </Row>
+        {quote && <DuaCard d={quote} compact />}
+      </div>
+      <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
+        {g.more.map((m) => (
+          <A key={m.href} href={m.href} className="inline-flex items-center gap-2 text-sm text-gold underline-offset-4 hover:underline">
+            <MoonStar aria-hidden="true" className={icon} /> {q(pick(m.label))}
+          </A>
+        ))}
+      </div>
     </article>
   )
 }
@@ -160,6 +222,25 @@ export function PeoplesTodayView() {
           <MapPin className="size-4" aria-hidden="true" /> {q(pick(UI.mapAll))}
         </A>
       </header>
+
+      <nav aria-labelledby="doors-title" className="mb-14">
+        <h2 id="doors-title" className="mb-4 text-center text-sm font-semibold tracking-wide text-gold">
+          {q(pick(UI.doors))}
+        </h2>
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          {PEOPLE_DOORS.map((d) => (
+            <li key={d.id} className="min-w-0 last:col-span-2 sm:last:col-span-1">
+              <a href={`#${d.id}`} className="glass group flex h-full min-w-0 flex-col rounded-3xl p-4 transition-colors hover:border-gold/40">
+                <span className="flex items-start justify-between gap-2 font-semibold text-ink group-hover:text-gold">
+                  <span className="min-w-0">{q(pick(d.name))}</span>
+                  <ArrowDown aria-hidden="true" className="mt-1 size-4 shrink-0 text-gold" />
+                </span>
+                <span className="mt-1 text-xs leading-relaxed text-ink-2">{q(pick(d.line))}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
 
       <section id="principles" aria-labelledby="principles-title" className="mb-14 scroll-mt-32 lg:scroll-mt-24">
         <h2 id="principles-title" className="text-2xl font-semibold text-ink text-balance sm:text-3xl">
@@ -244,6 +325,17 @@ export function PeoplesTodayView() {
           ))}
         </div>
       </nav>
+
+      <section id="groups" aria-labelledby="groups-title" className="mb-16 scroll-mt-32 lg:scroll-mt-24">
+        <h2 id="groups-title" className="text-2xl font-semibold text-ink text-balance sm:text-3xl">
+          {q(pick(UI.groups))}
+        </h2>
+        <div className="mt-6 space-y-6">
+          {PEOPLE_GROUPS.map((g) => (
+            <GroupCard key={g.id} g={g} />
+          ))}
+        </div>
+      </section>
 
       {SPREAD_REGIONS.map((r) => (
         <section key={r.id} id={`region-${r.id}`} aria-labelledby={`region-${r.id}-title`} className="mb-16 scroll-mt-32 lg:scroll-mt-24">

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import {
   ArrowLeft,
   ArrowRight,
@@ -37,6 +37,9 @@ import { NotFound } from './NotFound'
 import { SCRIPTURES_BY_PROPHET } from '../data/scriptures'
 import type { Nation } from '../data/nations'
 import { ScripturesModal } from './ScripturesModal'
+
+// Lineage and land: the long texts load after the page.
+const PersonOrigin = lazy(() => import('./OriginDetails').then((m) => ({ default: m.PersonOrigin })))
 
 const FACTS: { key: keyof P & ('role' | 'sentTo' | 'place' | 'scripture' | 'era' | 'lifespan' | 'marriage' | 'children'); label: Key }[] = [
   { key: 'role', label: 'role' },
@@ -272,6 +275,13 @@ export function Person({ id }: { id: string }) {
             )
           })}
         </section>
+
+        {/* where he comes from */}
+        {p.kind === 'prophet' && (
+          <Suspense fallback={null}>
+            <PersonOrigin id={p.id} />
+          </Suspense>
+        )}
 
         {/* sacred topography & geography */}
         {p.topography && (

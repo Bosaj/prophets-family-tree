@@ -17,6 +17,8 @@ import { HISN_QUOTES, HISN_QURAN_REFS } from '../src/data/hisn.ts'
 import { DUA_ADAB_QUOTES } from '../src/data/duaAdab.ts'
 import { NATION_QUOTES, NATION_REFS } from '../src/data/nations.ts'
 import { SPREAD_QUOTES, SPREAD_REFS } from '../src/data/peoplesToday.ts'
+import { ROOTS_REFS } from '../src/data/peoplesRoots.ts'
+import { ORIGIN_BOOKS, ORIGIN_REFS } from '../src/data/prophetOrigins.ts'
 import { HADITH_SCIENCE_QUOTES, HADITH_SCIENCE_REFS } from '../src/data/hadithScience.ts'
 import { QURAN_WRITING_BOOKS, QURAN_WRITING_QUOTES, QURAN_WRITING_REFS } from '../src/data/quranWriting.ts'
 
@@ -136,6 +138,8 @@ refsOnly.push(
   ...QURAN_WRITING_REFS,
   ...NATION_REFS,
   ...SPREAD_REFS,
+  ...ROOTS_REFS,
+  ...ORIGIN_REFS,
   ...HISN_QURAN_REFS,
 )
 
@@ -192,7 +196,7 @@ for (const it of refsOnly) {
 
 // Sentences copied from the classical books: each must be on the page it names (text of al-Maktaba al-Shamela, read
 // through turath.io, which uses the same numbering as the shamela.ws links of the site).
-for (const b of QURAN_WRITING_BOOKS) {
+for (const b of [...QURAN_WRITING_BOOKS, ...ORIGIN_BOOKS]) {
   const [book, page] = b.at
   let text = null
   for (let i = 0; i < 3 && !text; i++) {

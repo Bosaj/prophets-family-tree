@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { CornerDownLeft, Search as SearchIcon } from 'lucide-react'
+import { CornerDownLeft, Search as SearchIcon, Users } from 'lucide-react'
 import { useI18n } from '../i18n'
 import { peopleCore } from '../data/peopleCore'
+import { PEOPLE_INDEX, type PeopleEntry } from '../data/peoplesIndex'
 import { SIGN_SEARCH_HINTS } from '../data/signSearchHints'
-import type { PersonSummary } from '../data/types'
+import type { L4, PersonSummary } from '../data/types'
 import { hrefOf, navigate } from '../lib/router'
 
 /** Remove Arabic diacritics and Latin accents so "ibrahim", "Ibrâhîm" and "إبْرَاهِيم" all match. */
@@ -33,13 +34,31 @@ export function search(q: string): PersonSummary[] {
     .map((x) => x.p)
 }
 
+const PEOPLES = PEOPLE_INDEX.map((p) => ({ p, h: fold(`${p.name.en} | ${p.name.fr} | ${p.name.ar} | ${p.name.es} | ${p.hints ?? ''}`) }))
+
+/** Peoples and groups: Arabs, Amazigh, Jews, Christians, ‘Ajam, ‘Ad, Thamud… */
+export function searchPeoples(q: string): PeopleEntry[] {
+  // «البربر» and «بربر» are the same name: the article does not count
+  const f = fold(q.trim()).replace(/^ال(?=.{2})/, '')
+  return f.length < 2 ? [] : PEOPLES.filter((x) => x.h.includes(f)).map((x) => x.p)
+}
+
+/** One line of the list. */
+type Hit = { key: string; href: string; ar: string; title: L4 | PersonSummary['name']; sub?: string; people?: boolean }
+
 export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { t, pick } = useI18n()
   const dialog = useRef<HTMLDialogElement>(null)
   const input = useRef<HTMLInputElement>(null)
   const [q, setQ] = useState('')
   const [active, setActive] = useState(0)
-  const results = useMemo(() => search(q).slice(0, 12), [q])
+  const results = useMemo((): Hit[] => {
+    const persons = search(q).slice(0, 12).map((p): Hit => ({ key: p.id, href: hrefOf({ name: 'person', id: p.id }), ar: p.name.ar, title: p.name, sub: p.sentTo && pick(p.sentTo.t) }))
+    const peoples = searchPeoples(q).slice(0, 6).map((p): Hit => ({ key: p.href, href: p.href, ar: p.name.ar, title: p.name, sub: t(p.href.startsWith('/peoples/today') ? 'peoplesTodayTitle' : 'peoplesTitle'), people: true }))
+    // A name typed in full comes first, whether it is a prophet or a people.
+    const exact = (h: Hit) => [h.title.en, h.title.fr, h.ar, h.title.es ?? ''].some((n) => fold(n).split(/[^\p{L}\p{N}]+/u).includes(fold(q.trim())))
+    return [...persons, ...peoples].sort((a, b) => Number(exact(b)) - Number(exact(a)))
+  }, [q, pick, t])
 
   useEffect(() => {
     const d = dialog.current
@@ -53,10 +72,10 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
     if (!open && d.open) d.close()
   }, [open])
 
-  const go = (p?: PersonSummary) => {
+  const go = (p?: Hit) => {
     if (!p) return
     onClose()
-    navigate(hrefOf({ name: 'person', id: p.id }))
+    navigate(p.href)
   }
 
   return (
@@ -91,7 +110,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
             role="combobox"
             aria-expanded="true"
             aria-controls="search-results"
-            aria-activedescendant={results[active] ? `sr-${results[active]!.id}` : undefined}
+            aria-activedescendant={results[active] ? `sr-${active}` : undefined}
             className="h-16 w-full bg-transparent text-lg outline-none placeholder:text-ink-3"
           />
         </div>
@@ -99,18 +118,24 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
           {results.length === 0 && <li className="p-6 text-center text-ink-3">{t('noResults')}</li>}
           {results.map((p, i) => (
             <li
-              key={p.id}
-              id={`sr-${p.id}`}
+              key={p.key}
+              id={`sr-${i}`}
               role="option"
               aria-selected={i === active}
               onMouseEnter={() => setActive(i)}
               onClick={() => go(p)}
               className={`flex cursor-pointer items-center gap-4 rounded-2xl px-4 py-3 ${i === active ? 'bg-white/10' : ''}`}
             >
-              <span className="ar-name gold-text w-24 shrink-0 text-2xl font-bold">{p.name.ar}</span>
+              {p.people ? (
+                <span className="flex w-24 shrink-0 justify-start text-gold">
+                  <Users className="size-5" aria-hidden="true" />
+                </span>
+              ) : (
+                <span className="ar-name gold-text w-24 shrink-0 text-2xl font-bold">{p.ar}</span>
+              )}
               <span className="min-w-0 flex-1">
-                <span className="block text-ink">{pick(p.name)}</span>
-                {p.sentTo && <span className="block truncate text-xs text-ink-3">{pick(p.sentTo.t)}</span>}
+                <span className="block text-ink">{pick(p.title)}</span>
+                {p.sub && <span className="block truncate text-xs text-ink-3">{p.sub}</span>}
               </span>
               {i === active && <CornerDownLeft className="size-4 text-ink-3 rtl:-scale-x-100" aria-hidden="true" />}
             </li>
