@@ -1,87 +1,71 @@
-/* The typefaces a reader can choose for Arabic (src/lib/arabicFont.ts). All are under the SIL Open Font License.
-   A browser downloads one only when it is chosen, or when the menu shows its sample. size-adjust brings the
-   letters of each to about the height of Reem Kufi, so a choice does not make the text look smaller. */
-@font-face {
-  font-family: 'Shajara Naskh';
-  src: url('@fontsource-variable/noto-naskh-arabic/files/noto-naskh-arabic-arabic-wght-normal.woff2') format('woff2');
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 108%;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
-}
-@font-face {
-  font-family: 'Shajara Scheherazade';
-  src: url('@fontsource/scheherazade-new/files/scheherazade-new-arabic-400-normal.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 118%;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
-}
-@font-face {
-  font-family: 'Shajara Scheherazade';
-  src: url('@fontsource/scheherazade-new/files/scheherazade-new-arabic-700-normal.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 118%;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
-}
-@font-face {
-  font-family: 'Shajara Amiri';
-  src: url('@fontsource/amiri/files/amiri-arabic-400-normal.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 114%;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
-}
-@font-face {
-  font-family: 'Shajara Amiri';
-  src: url('@fontsource/amiri/files/amiri-arabic-700-normal.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 114%;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
-}
-@font-face {
-  font-family: 'Shajara Cairo';
-  src: url('@fontsource-variable/cairo/files/cairo-arabic-wght-normal.woff2') format('woff2');
-  font-weight: 200 1000;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 104%;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
-}
-@font-face {
-  font-family: 'Shajara Tajawal';
-  src: url('@fontsource/tajawal/files/tajawal-arabic-400-normal.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 114%;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
-}
-@font-face {
-  font-family: 'Shajara Tajawal';
-  src: url('@fontsource/tajawal/files/tajawal-arabic-500-normal.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 114%;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
-}
-@font-face {
-  font-family: 'Shajara Tajawal';
-  src: url('@fontsource/tajawal/files/tajawal-arabic-700-normal.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 114%;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
-}
+/* Written by scripts/fetch-fonts.mjs. The typefaces a reader can choose for Arabic (src/lib/arabicFont.ts), all under
+   the SIL Open Font License. A browser downloads one only when it is chosen or when its sample is on the screen. */
+@font-face { font-family: 'ar-alan-sans'; src: url('/fonts/ar/alan-sans.woff2') format('woff2'); font-weight: 300 900; font-display: swap; size-adjust: 104%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-alexandria'; src: url('/fonts/ar/alexandria.woff2') format('woff2'); font-weight: 100 900; font-display: swap; size-adjust: 91%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-alkalami'; src: url('/fonts/ar/alkalami-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 118%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-almarai'; src: url('/fonts/ar/almarai-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 106%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-almarai'; src: url('/fonts/ar/almarai-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 106%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-alyamama'; src: url('/fonts/ar/alyamama.woff2') format('woff2'); font-weight: 300 900; font-display: swap; size-adjust: 113%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-amiri'; src: url('/fonts/ar/amiri-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 114%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-amiri'; src: url('/fonts/ar/amiri-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 114%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-aref-ruqaa'; src: url('/fonts/ar/aref-ruqaa-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 109%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-aref-ruqaa'; src: url('/fonts/ar/aref-ruqaa-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 109%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-badeen-display'; src: url('/fonts/ar/badeen-display-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 104%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-baloo-bhaijaan-2'; src: url('/fonts/ar/baloo-bhaijaan-2.woff2') format('woff2'); font-weight: 400 800; font-display: swap; size-adjust: 110%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-beiruti'; src: url('/fonts/ar/beiruti.woff2') format('woff2'); font-weight: 200 900; font-display: swap; size-adjust: 117%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-blaka'; src: url('/fonts/ar/blaka-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 110%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-bouazzi-maghribi'; src: url('/fonts/ar/bouazzi-maghribi-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 115%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-cairo'; src: url('/fonts/ar/cairo.woff2') format('woff2'); font-weight: 200 900; font-display: swap; size-adjust: 104%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-cascadia-code'; src: url('/fonts/ar/cascadia-code.woff2') format('woff2'); font-weight: 200 700; font-display: swap; size-adjust: 85%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-changa'; src: url('/fonts/ar/changa.woff2') format('woff2'); font-weight: 200 800; font-display: swap; size-adjust: 103%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-el-messiri'; src: url('/fonts/ar/el-messiri.woff2') format('woff2'); font-weight: 400 700; font-display: swap; size-adjust: 106%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-estedad'; src: url('/fonts/ar/estedad.woff2') format('woff2'); font-weight: 100 900; font-display: swap; size-adjust: 108%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-firjar'; src: url('/fonts/ar/firjar.woff2') format('woff2'); font-weight: 100 800; font-display: swap; size-adjust: 115%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-fustat'; src: url('/fonts/ar/fustat.woff2') format('woff2'); font-weight: 200 800; font-display: swap; size-adjust: 99%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-google-sans'; src: url('/fonts/ar/google-sans.woff2') format('woff2'); font-weight: 400 700; font-display: swap; size-adjust: 96%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-gulzar'; src: url('/fonts/ar/gulzar-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 81%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-handjet'; src: url('/fonts/ar/handjet.woff2') format('woff2'); font-weight: 100 900; font-display: swap; size-adjust: 115%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-harmattan'; src: url('/fonts/ar/harmattan-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 130%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-harmattan'; src: url('/fonts/ar/harmattan-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 130%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-ibm-plex-sans-arabic'; src: url('/fonts/ar/ibm-plex-sans-arabic-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 101%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-ibm-plex-sans-arabic'; src: url('/fonts/ar/ibm-plex-sans-arabic-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 101%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-jomhuria'; src: url('/fonts/ar/jomhuria-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 130%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-katibeh'; src: url('/fonts/ar/katibeh-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 109%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-kufam'; src: url('/fonts/ar/kufam.woff2') format('woff2'); font-weight: 400 900; font-display: swap; size-adjust: 96%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-kuhmard'; src: url('/fonts/ar/kuhmard-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 104%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-lalezar'; src: url('/fonts/ar/lalezar-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 129%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-lateef'; src: url('/fonts/ar/lateef-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 130%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-lateef'; src: url('/fonts/ar/lateef-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 130%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-lemonada'; src: url('/fonts/ar/lemonada.woff2') format('woff2'); font-weight: 300 700; font-display: swap; size-adjust: 85%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-leraw'; src: url('/fonts/ar/leraw.woff2') format('woff2'); font-weight: 300 900; font-display: swap; size-adjust: 100%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-mada'; src: url('/fonts/ar/mada.woff2') format('woff2'); font-weight: 200 900; font-display: swap; size-adjust: 119%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-maghribi-assile'; src: url('/fonts/ar/maghribi-assile-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 114%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-marhey'; src: url('/fonts/ar/marhey.woff2') format('woff2'); font-weight: 300 700; font-display: swap; size-adjust: 103%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-markazi-text'; src: url('/fonts/ar/markazi-text.woff2') format('woff2'); font-weight: 400 700; font-display: swap; size-adjust: 130%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-mikhak'; src: url('/fonts/ar/mikhak.woff2') format('woff2'); font-weight: 100 900; font-display: swap; size-adjust: 112%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-mirza'; src: url('/fonts/ar/mirza-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 130%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-mirza'; src: url('/fonts/ar/mirza-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 130%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-noto-kufi-arabic'; src: url('/fonts/ar/noto-kufi-arabic.woff2') format('woff2'); font-weight: 100 900; font-display: swap; size-adjust: 99%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-noto-naskh-arabic'; src: url('/fonts/ar/noto-naskh-arabic.woff2') format('woff2'); font-weight: 400 700; font-display: swap; size-adjust: 108%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-noto-nastaliq-urdu'; src: url('/fonts/ar/noto-nastaliq-urdu.woff2') format('woff2'); font-weight: 400 700; font-display: swap; size-adjust: 82%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-noto-sans-arabic'; src: url('/fonts/ar/noto-sans-arabic.woff2') format('woff2'); font-weight: 100 900; font-display: swap; size-adjust: 106%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-oi'; src: url('/fonts/ar/oi-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 80%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-parastoo'; src: url('/fonts/ar/parastoo.woff2') format('woff2'); font-weight: 400 700; font-display: swap; size-adjust: 130%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-playpen-sans-arabic'; src: url('/fonts/ar/playpen-sans-arabic.woff2') format('woff2'); font-weight: 100 800; font-display: swap; size-adjust: 96%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-qahiri'; src: url('/fonts/ar/qahiri-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 100%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-rakkas'; src: url('/fonts/ar/rakkas-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 127%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-readex-pro'; src: url('/fonts/ar/readex-pro.woff2') format('woff2'); font-weight: 200 700; font-display: swap; size-adjust: 101%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-rubik'; src: url('/fonts/ar/rubik.woff2') format('woff2'); font-weight: 300 900; font-display: swap; size-adjust: 100%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-ruwudu'; src: url('/fonts/ar/ruwudu-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 123%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-ruwudu'; src: url('/fonts/ar/ruwudu-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 123%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-scheherazade-new'; src: url('/fonts/ar/scheherazade-new-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 118%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-scheherazade-new'; src: url('/fonts/ar/scheherazade-new-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 118%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-tajawal'; src: url('/fonts/ar/tajawal-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 114%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-tajawal'; src: url('/fonts/ar/tajawal-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 114%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-vazirmatn'; src: url('/fonts/ar/vazirmatn.woff2') format('woff2'); font-weight: 100 900; font-display: swap; size-adjust: 110%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-vibes'; src: url('/fonts/ar/vibes-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 110%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-zain'; src: url('/fonts/ar/zain-400.woff2') format('woff2'); font-weight: 400; font-display: swap; size-adjust: 94%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'ar-zain'; src: url('/fonts/ar/zain-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 94%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
 
 :root {
   /* Arabic in the interface, and the names */
@@ -91,27 +75,21 @@
   /* The Qur'an */
   --font-arabic-mushaf: 'Amiri Quran';
 }
-html[data-ar-font='naskh'] {
-  --font-arabic: 'Shajara Naskh', 'Reem Kufi Variable';
-  --font-arabic-read: 'Shajara Naskh', 'Amiri';
-  --font-arabic-mushaf: 'Shajara Naskh', 'Amiri Quran';
+/* Nasta'liq words slope down to the line: their lines are taller */
+html[lang='ar'][data-ar-tall],
+html[data-ar-tall] [lang='ar'] {
+  --leading-tight: 1.9;
+  --leading-snug: 2;
+  --leading-normal: 2.1;
+  --leading-relaxed: 2.3;
+  --leading-loose: 2.5;
+  --text-xs--line-height: 2;
+  --text-sm--line-height: 2;
+  --text-base--line-height: 2.1;
+  --text-lg--line-height: 2;
+  --text-xl--line-height: 2;
+  --text-2xl--line-height: 1.9;
+  --text-3xl--line-height: 1.8;
+  --text-4xl--line-height: 1.8;
+  --text-5xl--line-height: 1.8;
 }
-html[data-ar-font='scheherazade'] {
-  --font-arabic: 'Shajara Scheherazade', 'Reem Kufi Variable';
-  --font-arabic-read: 'Shajara Scheherazade', 'Amiri';
-  --font-arabic-mushaf: 'Shajara Scheherazade', 'Amiri Quran';
-}
-html[data-ar-font='amiri'] {
-  --font-arabic: 'Shajara Amiri', 'Reem Kufi Variable';
-  --font-arabic-read: 'Shajara Amiri', 'Amiri';
-}
-html[data-ar-font='cairo'] {
-  --font-arabic: 'Shajara Cairo', 'Reem Kufi Variable';
-  --font-arabic-read: 'Shajara Cairo', 'Amiri';
-}
-html[data-ar-font='tajawal'] {
-  --font-arabic: 'Shajara Tajawal', 'Reem Kufi Variable';
-  --font-arabic-read: 'Shajara Tajawal', 'Amiri';
-}
-/* Amiri keeps Amiri Quran for the Qur'an: the same design, made for the Mushaf. Cairo and Tajawal lack signs of the
-   Mushaf (the small meem and waw, the pause marks), so the Qur'an stays in Amiri Quran with them. */

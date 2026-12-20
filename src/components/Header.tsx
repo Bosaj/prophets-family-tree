@@ -37,6 +37,7 @@ const NAV: readonly NavItem[] = [
   { key: 'navScience', href: '/science', route: 'science', short: { en: 'Miracles', fr: 'Miracles', ar: 'الإعجاز', es: 'Milagros' } },
   { key: 'navStature', href: '/stature', route: 'stature', short: { en: 'Stature', fr: 'Stature', ar: 'القامة', es: 'Estatura' } },
   { key: 'navScriptures', href: '/scriptures', route: 'scriptures', short: { en: 'Scriptures', fr: 'Livres', ar: 'الكتب', es: 'Libros' } },
+  { key: 'navFonts', href: '/fonts', route: 'fonts', short: { en: 'Fonts', fr: 'Polices', ar: 'الخطوط', es: 'Letras' } },
   { key: 'navSources', href: '/sources', route: 'sources', short: { en: 'Sources', fr: 'Sources', ar: 'المصادر', es: 'Fuentes' } },
 ]
 
