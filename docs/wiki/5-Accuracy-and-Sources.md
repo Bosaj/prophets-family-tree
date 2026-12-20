@@ -31,13 +31,14 @@ Accuracy is the product. Every fact, relationship and quotation carries a **sour
 15. The page on the peoples of today is history, not revelation: every statement links to the page that says it, no number stands without its source, and what the Qur’an or the hadith says is shown apart with its level. No people is praised or blamed as a whole. Conquest, taxes, captivity and forced conversion are named when historians name them, whoever did them, and so are those who kept their religion. Each people has one dated point on the map, never an area. English-only sources are marked as such.
 
 **Outside books and PDFs** (sira books, du‘a booklets) are used as checklists only: every text shown comes from the Qur’an or the hadith collection it cites, author-composed du‘as are not shown as the Prophet’s, and a book’s own prose is not copied.
+15. On the Qur’an page, the first three stages of the script are an illustration: `src/lib/quranScript.ts` takes the verse of the Mushaf as it is loaded, removes or redraws its marks, and the page says so. They never carry the brackets ﴿ ﴾. The reports differ on who dotted the letters, so that card is marked disputed. The date of a parchment is not given as the date of the text, and manuscripts are never offered as a proof of faith.
 
 ## Automated checks
 | Command | What it checks |
 |---|---|
 | `npm run verify:sources` | The people and links datasets against Qur'an and Hadith sources |
 | `npm run audit:content` | Every dataset (nature, science, angels, stature, sahaba, scriptures, peoples): 744 Qur'an references, 43 typed verses and 161 ﴿ ﴾ quotations against the Mushaf (`quran-simple-clean`), 233 hadith numbers in their collections (fawazahmed0/hadith-api; Sahih Muslim by Abd al-Baqi numbering), 23 DOIs via `doi.org` |
-| `npm run verify:duas` | Every Arabic supplication and quote (duas and their etiquette, the day guide, the Hour, the Hijri calendar, the prayer and the other prayers, fasting, the hadith page, the two pages about peoples): 243 texts found word for word in the hadith they cite; every reference exists; Abu Dawud, al-Tirmidhi, al-Nasa’i and Ibn Majah entries carry a grade |
+| `npm run verify:duas` | Every Arabic supplication and quote (duas and their etiquette, the day guide, the Hour, the Hijri calendar, the prayer and the other prayers, fasting, the hadith page, the Qur’an page, the two pages about peoples): 263 texts found word for word in the hadith they cite, or on the page of the classical book they cite (text of al-Maktaba al-Shamela, read through turath.io); every reference exists; Abu Dawud, al-Tirmidhi, al-Nasa’i and Ibn Majah entries carry a grade |
 | `npm run audit:layout` | Every page (93 per language, with the opened tabs, cards and dialogs) on a 375-pixel phone in the four languages: no overlap, no text off screen or cut, no unnamed button, nothing left in English. Runs as the `layout` job (about 14 minutes) |
 | `npm run credits:photos` | Traces each nature photo to its Commons file, author and licence by matching the image bytes |
 

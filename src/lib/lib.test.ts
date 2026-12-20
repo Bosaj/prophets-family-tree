@@ -126,6 +126,7 @@ describe('router', () => {
     expect(parsePath('/peoples/')).toEqual({ name: 'peoples' })
     expect(parsePath('/peoples/today/')).toEqual({ name: 'peoplesToday' })
     expect(parsePath('/fonts')).toEqual({ name: 'fonts' })
+    expect(parsePath('/quran/')).toEqual({ name: 'quran' })
     expect(parsePath('/map')).toEqual({ name: 'map' })
     expect(parsePath('/map', '?focus=hud')).toEqual({ name: 'map', focus: 'hud' })
     expect(parsePath('/map', '?people=ad')).toEqual({ name: 'map', people: 'ad' })
@@ -133,6 +134,7 @@ describe('router', () => {
     expect(hrefOf({ name: 'peoples' })).toBe('/peoples')
     expect(hrefOf({ name: 'peoplesToday' })).toBe('/peoples/today')
     expect(hrefOf({ name: 'fonts' })).toBe('/fonts')
+    expect(hrefOf({ name: 'quran' })).toBe('/quran')
     expect(hrefOf({ name: 'map', spread: 'hui' })).toBe('/map?spread=hui')
     expect(hrefOf({ name: 'map', people: 'ad' })).toBe('/map?people=ad')
     expect(parsePath('/nope')).toEqual({ name: 'notfound' })
@@ -174,6 +176,23 @@ describe('Qur’an loader', () => {
     expect(urls).toContain('https://api.alquran.cloud/v1/surah/96/editions/quran-uthmani,en.sahih?offset=0&limit=1')
     expect(p.ayahs[0]!.arabic).toBe('ٱقْرَأْ بِٱسْمِ رَبِّكَ')
     expect(p.ayahs[0]!.translation).toMatch(/Recite/)
+  })
+
+  it('strips the basmala that starts with a shadda too, as alquran.cloud writes it in surahs 95 and 97', async () => {
+    const verse = 'إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ'
+    // The API sends the shadda first; Unicode normalisation puts the kasra first. Both are the same text.
+    for (const marks of ['\u0651\u0650', '\u0650\u0651']) {
+      const fake = (async () =>
+        new Response(
+          JSON.stringify({
+            data: [
+              { name: 'سُورَةُ القَدۡرِ', englishName: 'Al-Qadr', ayahs: [{ number: 6126, numberInSurah: 1, text: `ب${marks}سْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ${verse}` }] },
+              { name: '', englishName: '', ayahs: [{ number: 6126, numberInSurah: 1, text: 'Indeed, We sent it down' }] },
+            ],
+          }),
+        )) as typeof fetch
+      expect((await loadPassage('97:1', 'en', fake)).ayahs[0]!.arabic).toBe(verse)
+    }
   })
 
   it('shows the QuranEnc translation unchanged, with its translator, version and footnotes', async () => {

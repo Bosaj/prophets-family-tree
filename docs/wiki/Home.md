@@ -4,7 +4,7 @@ Welcome to the official documentation for **Shajara** (`@Bosaj/prophets-family-t
 
 **Live Deployment (GitHub Pages):** [https://bosaj.github.io/prophets-family-tree/](https://bosaj.github.io/prophets-family-tree/)  
 **Mirror (Vercel):** [https://shajara-prophets.vercel.app](https://shajara-prophets.vercel.app)  
-**Current version:** v2.20.0 · [Releases](https://github.com/Bosaj/prophets-family-tree/releases) · [Changelog](https://github.com/Bosaj/prophets-family-tree/blob/main/CHANGELOG.md)
+**Current version:** v2.21.0 · [Releases](https://github.com/Bosaj/prophets-family-tree/releases) · [Changelog](https://github.com/Bosaj/prophets-family-tree/blob/main/CHANGELOG.md)
 
 ---
 
@@ -55,8 +55,8 @@ Welcome to the official documentation for **Shajara** (`@Bosaj/prophets-family-t
    - **Prayer times** for your place (Morocco follows the Ministry of Habous method) and the parts of the day with their guidance.
    - **Supplications (`/duas`):** how to make du‘a and when it is answered; what to say at each moment of the day, by occasion; 24 du‘as from the Qur’an loaded from the Mushaf; forgiveness, comprehensive du‘as, refuge, steadfastness, well-being. The Prophet’s du‘as through his life are on `/islam#life`.
    - **The Hijri calendar:** today’s date by country (Morocco from the Ministry’s announcements, Saudi Arabia by Umm al-Qura, Turkey by Diyanet), the twelve months, the two Eids, al-Kahf 300/309, and **fasting reminders** with a calendar file (alarm the evening before).
-   - **What is Islam?**, **how the hadith were preserved** (`/hadith`: the chain, one hadith followed as a tree from the Prophet ﷺ to today, the history of the collection up to the printed books and today, the five tests, why forgery was hard, common objections) and **the beginning and the end** (creation, the signs of the Hour with a checklist, the end).
-   - Every Arabic hadith is copied from its source and checked in CI (243 texts). Qur’an and hadith quotes inside texts use the Amiri Quran and Amiri fonts.
+   - **What is Islam?**, **how the Qur’an was written and preserved** (`/quran`: a verse in the four stages of the script, who added the dots and the vowels, the road from the first revelation to the printed Mushaf, the chains of Hafs and Warsh, the oldest manuscripts), **how the hadith were preserved** (`/hadith`: the chain, one hadith followed as a tree from the Prophet ﷺ to today, the history of the collection up to the printed books and today, the five tests, why forgery was hard, common objections) and **the beginning and the end** (creation, the signs of the Hour with a checklist, the end).
+   - Every Arabic hadith is copied from its source and checked in CI (263 texts, with the sentences quoted from classical books). Qur’an and hadith quotes inside texts use the Amiri Quran and Amiri fonts.
    See [[Worship pages|6-Worship-Pages]].
 
 12. **Four languages, offline, always up to date:**

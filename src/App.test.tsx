@@ -150,6 +150,20 @@ describe('App', () => {
     expect(screen.getByText('Four things in one')).toBeInTheDocument()
   })
 
+  it('explains how the Qur’an was written without dots or vowels, who added them, and how it was kept', async () => {
+    const view = await renderAt('/quran')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('How the Qur’an was written and preserved')
+    expect(screen.getByRole('heading', { level: 3, name: 'Abu al-Aswad al-Du’ali: the vowels' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 3, name: 'Al-Khalil ibn Ahmad: the signs of today' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 2, name: 'Like the hadith, and unlike it' })).toBeInTheDocument()
+    expect(screen.getByText('Hafs ibn Sulayman')).toBeInTheDocument()
+    expect(document.querySelectorAll('a[href^="https://shamela.ws/book/"]').length).toBeGreaterThan(10)
+    expect(document.querySelector('a[href="https://sunnah.com/bukhari:4987"]')).not.toBeNull()
+    view.unmount()
+    await renderAt('/quran', 'ar')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('كيف كُتب القرآن وكيف حُفظ')
+  })
+
   it('explains how the hadith were preserved, with the chain of the first hadith of al-Bukhari', async () => {
     await renderAt('/hadith')
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('How the hadith were preserved')

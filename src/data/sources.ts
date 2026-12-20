@@ -97,6 +97,168 @@ export const BOOKS: Record<string, L3> = {
     ar: "الشافعي، اختلاف الحديث؛ ابن قتيبة، تأويل مختلف الحديث",
     es: "Ash-Shafi‘i, Ijtilaf al-Hadiz; Ibn Qutayba, Ta’wil Mujtalif al-Hadiz",
   },
+  muhkam: {
+    en: 'Abu ‘Amr al-Dani (d. 444 AH), al-Muhkam fi Naqt al-Masahif (on dotting the Mushaf)',
+    fr: 'Abu ‘Amr ad-Dani (m. 444 H), al-Muhkam fi Naqt al-Masahif (sur la ponctuation du Mushaf)',
+    ar: 'أبو عمرو الداني (ت 444هـ)، المحكم في نقط المصاحف',
+    es: 'Abu ‘Amr ad-Dani (m. 444 H), al-Muhkam fi Naqt al-Masahif (sobre la puntuación del Mushaf)',
+  },
+  masahif: {
+    en: 'Ibn Abi Dawud (d. 316 AH), Kitab al-Masahif',
+    fr: 'Ibn Abi Dawud (m. 316 H), Kitab al-Masahif',
+    ar: 'ابن أبي داود (ت 316هـ)، كتاب المصاحف',
+    es: 'Ibn Abi Dawud (m. 316 H), Kitab al-Masahif',
+  },
+  nahhas: {
+    en: 'Abu Ja‘far al-Nahhas (d. 338 AH), ‘Umdat al-Kuttab',
+    fr: 'Abu Ja‘far an-Nahhas (m. 338 H), ‘Umdat al-Kuttab',
+    ar: 'أبو جعفر النحاس (ت 338هـ)، عمدة الكتّاب',
+    es: 'Abu Ya‘far an-Nahhas (m. 338 H), ‘Umdat al-Kuttab',
+  },
+  fihrist: {
+    en: 'Ibn al-Nadim, al-Fihrist',
+    fr: 'Ibn an-Nadim, al-Fihrist',
+    ar: 'ابن النديم، الفهرست',
+    es: 'Ibn an-Nadim, al-Fihrist',
+  },
+  wafayat: {
+    en: 'Ibn Khallikan (d. 681 AH), Wafayat al-A‘yan, quoting Abu Ahmad al-‘Askari',
+    fr: 'Ibn Khallikan (m. 681 H), Wafayat al-A‘yan, citant Abu Ahmad al-‘Askari',
+    ar: 'ابن خلكان (ت 681هـ)، وفيات الأعيان، نقلًا عن أبي أحمد العسكري',
+    es: 'Ibn Jallikan (m. 681 H), Wafayat al-A‘yan, que cita a Abu Ahmad al-‘Askari',
+  },
+  tibyan: {
+    en: 'Al-Nawawi (d. 676 AH), al-Tibyan fi Adab Hamalat al-Qur’an',
+    fr: 'An-Nawawi (m. 676 H), at-Tibyan fi Adab Hamalat al-Qur’an',
+    ar: 'النووي (ت 676هـ)، التبيان في آداب حملة القرآن',
+    es: 'An-Nawawi (m. 676 H), at-Tibyan fi Adab Hamalat al-Qur’an',
+  },
+  burhan: {
+    en: 'Al-Zarkashi (d. 794 AH), al-Burhan fi ‘Ulum al-Qur’an',
+    fr: 'Az-Zarkashi (m. 794 H), al-Burhan fi ‘Ulum al-Qur’an',
+    ar: 'الزركشي (ت 794هـ)، البرهان في علوم القرآن',
+    es: 'Az-Zarkashi (m. 794 H), al-Burhan fi ‘Ulum al-Qur’an',
+  },
+  nashr: {
+    en: 'Ibn al-Jazari (d. 833 AH), al-Nashr fi al-Qira’at al-‘Ashr',
+    fr: 'Ibn al-Jazari (m. 833 H), an-Nashr fi al-Qira’at al-‘Achr',
+    ar: 'ابن الجزري (ت 833هـ)، النشر في القراءات العشر',
+    es: 'Ibn al-Yazari (m. 833 H), an-Nashr fi al-Qira’at al-‘Ashr',
+  },
+  taqrib: {
+    en: 'Ibn Hajar al-‘Asqalani (d. 852 AH), Taqrib al-Tahdhib, no. 1405',
+    fr: 'Ibn Hajar al-‘Asqalani (m. 852 H), Taqrib at-Tahdhib, n° 1405',
+    ar: 'ابن حجر العسقلاني (ت 852هـ)، تقريب التهذيب، رقم 1405',
+    es: 'Ibn Hayar al-‘Asqalani (m. 852 H), Taqrib at-Tahdhib, n.º 1405',
+  },
+  itqan: {
+    en: 'Al-Suyuti (d. 911 AH), al-Itqan fi ‘Ulum al-Qur’an',
+    fr: 'As-Suyuti (m. 911 H), al-Itqan fi ‘Ulum al-Qur’an',
+    ar: 'السيوطي (ت 911هـ)، الإتقان في علوم القرآن',
+    es: 'As-Suyuti (m. 911 H), al-Itqan fi ‘Ulum al-Qur’an',
+  },
+  marifa: {
+    en: 'Al-Dhahabi (d. 748 AH), Ma‘rifat al-Qurra’ al-Kibar (lives of the great reciters)',
+    fr: 'Adh-Dhahabi (m. 748 H), Ma‘rifat al-Qurra’ al-Kibar (vies des grands récitateurs)',
+    ar: 'الذهبي (ت 748هـ)، معرفة القراء الكبار',
+    es: 'Adh-Dhahabi (m. 748 H), Ma‘rifat al-Qurra’ al-Kibar (vidas de los grandes recitadores)',
+  },
+  jazairi: {
+    en: 'Tahir al-Jaza’iri (d. 1338 AH), Tawjih al-Nazar, on the signs for pauses',
+    fr: 'Tahir al-Jaza’iri (m. 1338 H), Tawjih an-Nazar, sur les signes de pause',
+    ar: 'طاهر الجزائري (ت 1338هـ)، توجيه النظر، في علامات الوقف',
+    es: 'Tahir al-Yaza’iri (m. 1338 H), Tawyih an-Nazar, sobre los signos de pausa',
+  },
+  muharrar: {
+    en: 'The statement printed at the end of the Mushaf of Madinah, in Musa‘id al-Tayyar, al-Muharrar fi ‘Ulum al-Qur’an',
+    fr: 'La notice imprimée à la fin du Mushaf de Médine, dans Musa‘id at-Tayyar, al-Muharrar fi ‘Ulum al-Qur’an',
+    ar: 'التعريف المطبوع في آخر مصحف المدينة، في كتاب المحرر في علوم القرآن لمساعد الطيار',
+    es: 'La nota impresa al final del Mushaf de Medina, en Musa‘id at-Tayyar, al-Muharrar fi ‘Ulum al-Qur’an',
+  },
+  perf: {
+    en: 'The papyrus PERF 558 (Austrian National Library), Wikipedia',
+    fr: 'Le papyrus PERF 558 (Bibliothèque nationale d’Autriche), Wikipédia',
+    ar: 'البردية رقم 558 في المكتبة الوطنية النمساوية، ويكيبيديا',
+    es: 'El papiro PERF 558 (Biblioteca Nacional de Austria), Wikipedia',
+  },
+  maghribi: {
+    en: 'Maghribi script, Wikipedia',
+    fr: 'L’écriture maghribi, Wikipédia',
+    ar: 'الخط المغربي، ويكيبيديا',
+    es: 'La escritura magrebí, Wikipedia',
+  },
+  qiraat: {
+    en: 'The readings (qira’at), Wikipedia',
+    fr: 'Les lectures (qira’at), Wikipédia',
+    ar: 'القراءات، ويكيبيديا',
+    es: 'Las lecturas (qira’at), Wikipedia',
+  },
+  hafs: {
+    en: 'Hafs, Wikipedia',
+    fr: 'Hafs, Wikipédia',
+    ar: 'حفص بن سليمان، ويكيبيديا',
+    es: 'Hafs, Wikipedia',
+  },
+  warsh: {
+    en: 'Warsh, Wikipedia',
+    fr: 'Warsh, Wikipédia',
+    ar: 'ورش، ويكيبيديا',
+    es: 'Warsh, Wikipedia',
+  },
+  birmingham: {
+    en: 'The Birmingham Qur’an manuscript, University of Birmingham',
+    fr: 'Le manuscrit coranique de Birmingham, Université de Birmingham',
+    ar: 'مخطوط برمنغهام، جامعة برمنغهام',
+    es: 'El manuscrito coránico de Birmingham, Universidad de Birmingham',
+  },
+  birminghamwiki: {
+    en: 'Birmingham Quran manuscript, with the debate on its date, Wikipedia',
+    fr: 'Le manuscrit de Birmingham et le débat sur sa date, Wikipédia',
+    ar: 'مخطوط برمنغهام والخلاف في تاريخه، ويكيبيديا',
+    es: 'El manuscrito de Birmingham y el debate sobre su fecha, Wikipedia',
+  },
+  parisino: {
+    en: 'Codex Parisino-petropolitanus, Wikipedia',
+    fr: 'Codex Parisino-petropolitanus, Wikipédia',
+    ar: 'مخطوط باريس وسانت بطرسبرغ، ويكيبيديا',
+    es: 'Códice Parisino-petropolitano, Wikipedia',
+  },
+  corpus: {
+    en: 'Corpus Coranicum, catalogue of early manuscripts (Berlin-Brandenburg Academy)',
+    fr: 'Corpus Coranicum, catalogue des manuscrits anciens (Académie de Berlin-Brandebourg)',
+    ar: 'مشروع كوربوس كورانيكوم، فهرس المخطوطات القديمة (أكاديمية برلين)',
+    es: 'Corpus Coranicum, catálogo de manuscritos antiguos (Academia de Berlín-Brandeburgo)',
+  },
+  sanaa: {
+    en: 'The Sanaa manuscript, Wikipedia',
+    fr: 'Le manuscrit de Sanaa, Wikipédia',
+    ar: 'مخطوط صنعاء، ويكيبيديا',
+    es: 'El manuscrito de Saná, Wikipedia',
+  },
+  earlymss: {
+    en: 'Early Quranic manuscripts, Wikipedia',
+    fr: 'Les premiers manuscrits du Coran, Wikipédia',
+    ar: 'مخطوطات القرآن الأولى، ويكيبيديا',
+    es: 'Los primeros manuscritos del Corán, Wikipedia',
+  },
+  cairo: {
+    en: 'The Cairo edition of 1924, Wikipedia',
+    fr: 'L’édition du Caire de 1924, Wikipédia',
+    ar: 'مصحف القاهرة 1924، ويكيبيديا',
+    es: 'La edición de El Cairo de 1924, Wikipedia',
+  },
+  husary: {
+    en: 'Mahmoud Khalil al-Husary, Wikipedia',
+    fr: 'Mahmoud Khalil al-Husary, Wikipédia',
+    ar: 'محمود خليل الحصري، ويكيبيديا',
+    es: 'Mahmoud Jalil al-Husari, Wikipedia',
+  },
+  kfgqpc: {
+    en: 'King Fahd Glorious Qur’an Printing Complex, Wikipedia',
+    fr: 'Complexe du roi Fahd pour l’impression du Coran, Wikipédia',
+    ar: 'مجمع الملك فهد لطباعة المصحف الشريف، ويكيبيديا',
+    es: 'Complejo del Rey Fahd para la impresión del Corán, Wikipedia',
+  },
   qisas: {
     en: 'Ibn Kathir, Qisas al-Anbiya (Stories of the Prophets), and the classical commentaries',
     fr: 'Ibn Kathir, Qisas al-Anbiya (Histoires des prophètes), et les commentaires classiques',
@@ -141,6 +303,37 @@ export const BOOKS: Record<string, L3> = {
   },
 }
 
+/** Where a book or an article can be read: the page that says what is cited. shamela.ws keeps one page per page of the book. */
+export const BOOK_URL: Partial<Record<string, string>> = {
+  muhkam: 'https://shamela.ws/book/5552/2',
+  masahif: 'https://shamela.ws/book/13067/597',
+  nahhas: 'https://shamela.ws/book/26803/171',
+  fihrist: 'https://shamela.ws/book/1493/65',
+  wafayat: 'https://shamela.ws/book/1000/504',
+  tibyan: 'https://shamela.ws/book/1969/184',
+  burhan: 'https://shamela.ws/book/11436/257',
+  nashr: 'https://shamela.ws/book/22642/14',
+  taqrib: 'https://shamela.ws/book/8609/98',
+  itqan: 'https://shamela.ws/book/11728/203',
+  marifa: 'https://shamela.ws/book/8349/86',
+  jazairi: 'https://shamela.ws/book/5981/789',
+  muharrar: 'https://shamela.ws/book/13896/256',
+  perf: 'https://en.wikipedia.org/wiki/PERF_558',
+  maghribi: 'https://en.wikipedia.org/wiki/Maghrebi_script',
+  qiraat: 'https://en.wikipedia.org/wiki/Qira%27at',
+  hafs: 'https://en.wikipedia.org/wiki/Hafs',
+  warsh: 'https://en.wikipedia.org/wiki/Warsh',
+  birmingham: 'https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran',
+  birminghamwiki: 'https://en.wikipedia.org/wiki/Birmingham_Quran_manuscript',
+  parisino: 'https://en.wikipedia.org/wiki/Codex_Parisino-petropolitanus',
+  corpus: 'https://corpuscoranicum.org/en/manuscripts',
+  sanaa: 'https://en.wikipedia.org/wiki/Sanaa_manuscript',
+  earlymss: 'https://en.wikipedia.org/wiki/Early_Quranic_manuscripts',
+  cairo: 'https://en.wikipedia.org/wiki/Cairo_edition',
+  husary: 'https://en.wikipedia.org/wiki/Mahmoud_Khalil_Al-Hussary',
+  kfgqpc: 'https://en.wikipedia.org/wiki/King_Fahd_Glorious_Quran_Printing_Complex',
+}
+
 const HADITH_BOOK: Record<string, L3> = {
   bukhari: { en: 'Sahih al-Bukhari', fr: 'Sahih al-Bukhari', ar: 'صحيح البخاري', es: 'Sahih al-Bujari' },
   muslim: { en: 'Sahih Muslim', fr: 'Sahih Muslim', ar: 'صحيح مسلم', es: 'Sahih Muslim' },
@@ -183,7 +376,7 @@ export function refUrl(raw: Ref): string | null {
   const p = parseRef(raw)
   if (p.kind === 'quran') return `https://quran.com/${p.s}/${p.a}${p.to > p.a ? `-${p.to}` : ''}`
   if (p.kind === 'hadith') return `https://sunnah.com/${p.book}:${p.n}`
-  return null
+  return BOOK_URL[p.key] ?? null
 }
 
 export const LEVELS: Level[] = ['quran', 'hadith', 'tradition', 'disputed']

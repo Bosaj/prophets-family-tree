@@ -8,12 +8,13 @@ import { addMyFont, asChoice, registerMyFonts, removeMyFont, updateMyFont, useMy
 import { AUTHOR, setNameFont, useNameFont, type NameFont } from '../lib/nameFont'
 import { REPO } from '../lib/repo'
 import { AuthorName } from './AuthorName'
-import { ASSET } from './ui'
+import { A, ASSET } from './ui'
 
 const t = (en: string, fr: string, ar: string, es: string): L4 => ({ en, fr, ar, es })
 const fill = (s: string, n: number) => s.replace('{n}', String(n))
 
 const UI = {
+  quranPage: t('How the Qur’an was written, before the dots and the vowels', 'Comment le Coran était écrit, avant les points et les voyelles', 'كيف كُتب القرآن قبل النقط والشكل', 'Cómo se escribía el Corán, antes de los puntos y las vocales'),
   kicker: t('Calligraphy and type', 'Calligraphie et typographie', 'الخط والطباعة', 'Caligrafía y tipografía'),
   title: t('Arabic fonts', 'Polices arabes', 'الخطوط العربية', 'Letras árabes'),
   lead: t(
@@ -262,6 +263,13 @@ function StyleSection({ s, fonts, sample }: { s: FontStyleInfo; fonts: ArabicTyp
         <a href={s.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1.5 text-xs text-sky-300 underline-offset-4 hover:underline">
           {pick(UI.read)} <ExternalLink aria-hidden="true" className="size-3 shrink-0" />
         </a>
+      )}
+      {s.id === 'kufi' && (
+        <p className="mt-2">
+          <A href="/quran" className="text-sm text-gold underline-offset-4 hover:underline">
+            {pick(UI.quranPage)}
+          </A>
+        </p>
       )}
       {fonts.length ? (
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

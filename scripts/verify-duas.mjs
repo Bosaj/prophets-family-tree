@@ -18,6 +18,7 @@ import { DUA_ADAB_QUOTES } from '../src/data/duaAdab.ts'
 import { NATION_QUOTES, NATION_REFS } from '../src/data/nations.ts'
 import { SPREAD_QUOTES, SPREAD_REFS } from '../src/data/peoplesToday.ts'
 import { HADITH_SCIENCE_QUOTES, HADITH_SCIENCE_REFS } from '../src/data/hadithScience.ts'
+import { QURAN_WRITING_BOOKS, QURAN_WRITING_QUOTES, QURAN_WRITING_REFS } from '../src/data/quranWriting.ts'
 
 const BASES = ['https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1', 'https://raw.githubusercontent.com/fawazahmed0/hadith-api/1']
 
@@ -104,6 +105,8 @@ const items = [
   ...DUA_ADAB_QUOTES,
   // 2.13.0: how the hadith were preserved
   ...HADITH_SCIENCE_QUOTES,
+  // 2.21.0: how the Qur'an was written and preserved
+  ...QURAN_WRITING_QUOTES,
   ...NATION_QUOTES,
   ...SPREAD_QUOTES,
 ]
@@ -130,6 +133,7 @@ refsOnly.push(
   ...FAST_REFS,
   ...SALAT_MORE_REFS,
   ...HADITH_SCIENCE_REFS,
+  ...QURAN_WRITING_REFS,
   ...NATION_REFS,
   ...SPREAD_REFS,
   ...HISN_QURAN_REFS,
@@ -183,6 +187,28 @@ for (const it of refsOnly) {
     if (p.kind !== 'hadith') continue
     const { ar } = await hadithText(p.book, p.n)
     if (!ar) problems.push(`${it.where}: ${raw} not found`)
+  }
+}
+
+// Sentences copied from the classical books: each must be on the page it names (text of al-Maktaba al-Shamela, read
+// through turath.io, which uses the same numbering as the shamela.ws links of the site).
+for (const b of QURAN_WRITING_BOOKS) {
+  const [book, page] = b.at
+  let text = null
+  for (let i = 0; i < 3 && !text; i++) {
+    try {
+      const r = await fetch(`https://api.turath.io/page?book_id=${book}&pg=${page}&ver=3`)
+      if (r.ok) text = (await r.json()).text?.replace(/<[^>]+>/g, ' ')
+    } catch {
+      /* retry */
+    }
+    if (!text) await new Promise((res) => setTimeout(res, 800 * 2 ** i))
+  }
+  if (!text) problems.push(`${b.where}: page ${book}/${page} could not be read`)
+  else {
+    const missing = contains(text, b.ar)
+    if (missing) problems.push(`${b.where}: "${missing}" is not on page ${book}/${page}`)
+    else checked++
   }
 }
 

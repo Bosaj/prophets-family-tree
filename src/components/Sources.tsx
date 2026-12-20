@@ -2,7 +2,7 @@ import { ExternalLink } from 'lucide-react'
 import { GithubMark } from './GithubMark'
 import { useI18n, tx } from '../i18n'
 import { LEVEL_TEXT } from '../i18n/strings'
-import { BOOKS, LEVELS } from '../data/sources'
+import { BOOKS, BOOK_URL, LEVELS } from '../data/sources'
 import { LevelChip } from './ui'
 import { VERIFIED_REFS } from '../data/peopleCore'
 import photoCredits from '../data/photoCredits.json'
@@ -57,7 +57,13 @@ export function Sources() {
         <ul className="mt-5 space-y-2">
           {Object.entries(BOOKS).map(([k, v]) => (
             <li key={k} className="glass rounded-2xl px-5 py-3 text-ink-2">
-              {v[lang]}
+              {BOOK_URL[k] ? (
+                <a className="hover:text-gold-2" href={BOOK_URL[k]} target="_blank" rel="noopener noreferrer">
+                  {v[lang]} <ExternalLink className="inline size-3 text-gold" aria-hidden="true" />
+                </a>
+              ) : (
+                v[lang]
+              )}
             </li>
           ))}
           <li className="glass rounded-2xl px-5 py-3 text-ink-2">
