@@ -17,6 +17,7 @@ import {
   Layers,
   Flame,
   BookOpen,
+  GitBranch,
   Info,
   Download,
   Printer,
@@ -1791,6 +1792,11 @@ export function Tree({ focus, mini = false }: { focus?: string; mini?: boolean }
                 </div>
               )}
 
+              {sel.kind === 'prophet' && (
+                <A href={`/peoples/prophets#${sel.id}`} className="mt-3 inline-flex items-center gap-1.5 text-xs text-gold underline-offset-4 hover:underline">
+                  <GitBranch className="size-3.5" aria-hidden="true" /> {tx(lang, 'Where he came from: people, lineage, land', 'D’où il venait : peuple, lignée, terre', 'أصله: قومه ونسبه وأرضه', 'De dónde venía: pueblo, linaje, tierra')}
+                </A>
+              )}
               <A href={hrefOf({ name: 'person', id: sel.id })} className="btn btn-gold mt-5 w-full justify-center">
                 {t('openProfile')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
               </A>

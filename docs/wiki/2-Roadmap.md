@@ -40,6 +40,7 @@ Shajara follows [Semantic Versioning](https://semver.org/): content corrections 
 | [v2.19.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.19.0) | 2026-12-19 | Readers choose the typeface of Arabic text: Kufi, Naskh, Scheherazade, Amiri, Cairo or Tajawal (#65) |
 | [v2.20.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.20.0) | 2026-12-20 | Arabic fonts (`/fonts`): 56 open typefaces with their tradition and designer, the reader’s own font files, and a choice of font for the name in the footer (#67) |
 | [v2.21.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.21.0) | 2026-12-20 | How the Qur’an was written and preserved (`/quran`): the script before the dots and the vowels, who added them, and the chains of the reciters (#69) |
+| [v2.22.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.22.0) | 2026-12-20 | Where the prophets came from (`/peoples/prophets`): people, lineage and land of each, on the tree and the map; origin and culture of the peoples of today, with cards for the Christians and the ‘Ajam (#71) |
 
 There is no v2.1.0: work planned under that number shipped in v2.2.0.
 

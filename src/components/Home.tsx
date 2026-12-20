@@ -1,8 +1,9 @@
 import { ArrowRight, BookOpen, ChevronDown, Compass, GitBranch, Globe2, Hourglass, Leaf, Ruler, ShieldCheck } from 'lucide-react'
 import { Suspense, lazy } from 'react'
-import { useI18n } from '../i18n'
+import { tx, useI18n } from '../i18n'
 import { LEVEL_TEXT } from '../i18n/strings'
 import { coreById as byId, heavens, coreProphets as prophets, ululAzm, VERIFIED_REFS } from '../data/peopleCore'
+import { PEOPLE_INDEX } from '../data/peoplesIndex'
 import { LEVELS } from '../data/sources'
 import { hrefOf } from '../lib/router'
 import { A, LevelChip, q, Refs, Scene, Section } from './ui'
@@ -10,6 +11,8 @@ import { A, LevelChip, q, Refs, Scene, Section } from './ui'
 // The "now" card needs the prayer engine and the day guide: it loads after the page.
 const NowCard = lazy(() => import('./NowCard'))
 
+/** The groups readers ask for first, shown on the card about peoples. */
+const DOORS = ['arabs', 'amazigh', 'jews', 'christians', 'ajam'].map((id) => PEOPLE_INDEX.find((p) => p.href === `/peoples/today#${id}`)!)
 
 const Tree = lazy(() => import('./Tree').then((m) => ({ default: m.Tree })))
 
@@ -208,7 +211,19 @@ export function Home() {
               <A href="/peoples/today" className="btn btn-ghost text-sm">
                 {t('peoplesTodayTitle')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
               </A>
+              <A href="/peoples/prophets" className="btn btn-ghost text-sm">
+                {tx(lang, 'Where the prophets came from', 'D’où venaient les prophètes', 'أصول الأنبياء', 'De dónde venían los profetas')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
+              </A>
             </div>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {DOORS.map((p) => (
+                <li key={p.href}>
+                  <A href={p.href} className="inline-flex rounded-full border border-gold/30 px-3.5 py-1.5 text-sm text-gold-2 transition-colors hover:bg-gold/10">
+                    {q(pick(p.name))}
+                  </A>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

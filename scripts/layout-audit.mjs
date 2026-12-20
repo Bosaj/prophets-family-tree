@@ -24,7 +24,7 @@ import { ARABIC_TYPEFACES } from '../src/data/arabicFonts.ts'
 const PORT = 4179
 const REMOTE = process.env.AUDIT_URL
 const BASE = REMOTE ?? `http://127.0.0.1:${PORT}`
-const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/map?people=all', '/map?people=ad', '/map?spread=all', '/map?spread=amazigh', '/peoples', '/peoples/today', '/fonts', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/quran', '/hadith', '/404-check']
+const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/map?people=all', '/map?people=ad', '/map?spread=all', '/map?spread=amazigh', '/peoples', '/peoples/today', '/peoples/prophets', '/fonts', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/quran', '/hadith', '/404-check']
 const PEOPLE = peopleCore.map((p) => `/p/${p.id}`)
 const BOOKS = SCRIPTURES.map((b) => `/scriptures?book=${b.id}`)
 const ROUTES = process.env.AUDIT_ROUTES?.split(',') ?? [...MAIN, ...BOOKS, ...PEOPLE]

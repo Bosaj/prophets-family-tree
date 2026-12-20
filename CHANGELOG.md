@@ -4,6 +4,22 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.22.0] — 2026-12-20
+
+### Added
+
+- **Where the prophets came from** (`/peoples/prophets`, #71). For each of the twenty-five prophets of the Qur’an: his people, his lineage and his land, with the level of each statement and links to the tree, the map and the pages about peoples. When nothing is told, or when the old scholars disagree, the card says so. Lineages of the genealogists name the page of Ibn Kathir and show his sentence.
+- **The origin of each prophet on his own page and in the panel of the tree.**
+- **Origin, language and culture of the 21 peoples of today**, each with the page that says it.
+- **Two new cards: the Christians and the ‘Ajam.** One is a faith and the other a word; neither is presented as one people.
+- **Five doors at the top of the page and on the home page**: Arabs, Amazigh, Jews, Christians, ‘Ajam.
+- **The search box finds peoples**, in the four languages and under their other names (“berbère”, “بربر”, “yahud”).
+- `verify:duas` checks the sentences of Ibn Kathir against the pages they name (282 Arabic texts in all).
+
+### Fixed
+
+- A link to a card of the page already open now goes to that card.
+
 ## [2.21.0] — 2026-12-20
 
 ### Added

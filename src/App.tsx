@@ -27,6 +27,7 @@ const AwqatView = lazy(() => import('./components/AwqatView').then((m) => ({ def
 const IslamView = lazy(() => import('./components/IslamView').then((m) => ({ default: m.IslamView })))
 const PeoplesView = lazy(() => import('./components/PeoplesView').then((m) => ({ default: m.PeoplesView })))
 const PeoplesTodayView = lazy(() => import('./components/PeoplesTodayView').then((m) => ({ default: m.PeoplesTodayView })))
+const ProphetOriginsView = lazy(() => import('./components/ProphetOriginsView').then((m) => ({ default: m.ProphetOriginsView })))
 const FontsView = lazy(() => import('./components/FontsView').then((m) => ({ default: m.FontsView })))
 const HourView = lazy(() => import('./components/HourView').then((m) => ({ default: m.HourView })))
 const QuranWritingView = lazy(() => import('./components/QuranWritingView').then((m) => ({ default: m.QuranWritingView })))
@@ -121,6 +122,8 @@ export default function App() {
         return <PeoplesView />
       case 'peoplesToday':
         return <PeoplesTodayView />
+      case 'prophetOrigins':
+        return <ProphetOriginsView />
       case 'fonts':
         return <FontsView />
       case 'hour':

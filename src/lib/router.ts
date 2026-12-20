@@ -6,6 +6,7 @@ export type Route =
   | { name: 'map'; focus?: string; people?: string; spread?: string }
   | { name: 'peoples' }
   | { name: 'peoplesToday' }
+  | { name: 'prophetOrigins' }
   | { name: 'fonts' }
   | { name: 'timeline' }
   | { name: 'stature' }
@@ -59,6 +60,7 @@ export function parsePath(path: string, search = ''): Route {
   }
   if (p === '/peoples') return { name: 'peoples' }
   if (p === '/peoples/today') return { name: 'peoplesToday' }
+  if (p === '/peoples/prophets') return { name: 'prophetOrigins' }
   if (p === '/fonts') return { name: 'fonts' }
   if (p === '/timeline') return { name: 'timeline' }
   if (p === '/stature') return { name: 'stature' }
@@ -107,6 +109,9 @@ export const hrefOf = (r: Route): string => {
       break
     case 'peoplesToday':
       sub = '/peoples/today'
+      break
+    case 'prophetOrigins':
+      sub = '/peoples/prophets'
       break
     case 'fonts':
       sub = '/fonts'
@@ -184,6 +189,9 @@ export function navigate(href: string, opts: { replace?: boolean } = {}) {
   else history.pushState(null, '', full)
   emit()
   if (!opts.replace) window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
+  // A link to a card of the page already open: that page does not mount again, so go to the card here.
+  const id = href.split('#')[1]
+  if (id) document.getElementById(id)?.scrollIntoView?.()
 }
 
 export function useRoute(): Route {
