@@ -4,6 +4,25 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.21.0] — 2026-12-20
+
+### Added
+
+- **How the Qur’an was written and preserved** (`/quran`, #69). One verse is shown in the four stages of the script: bare letters, the coloured dots of Abu al-Aswad for the vowels, the dots that separate the letters, and the signs of al-Khalil used today. The first three are drawn from the verse of the Mushaf and are marked as an illustration.
+- **Who added the dots, the fatha, the damma and the kasra, and why**, with the sentence of each classical book and a link to its page. The reports do not agree on who dotted the letters, and the page says so.
+- **How the text was kept**: memory, the scribes, the yearly review with Jibril, Abu Bakr’s collection, ‘Uthman’s copies, the teachers sent with them, the conditions of a reading, the printed Mushaf; and the chains of Hafs and Warsh back to the Prophet ﷺ.
+- **The Qur’an and the hadith side by side**: what protected both, and what differs.
+- The oldest manuscripts (Birmingham, Paris and Saint Petersburg, Sanaa), with what is still debated, and four common questions.
+- `verify:duas` now also checks each sentence quoted from a classical book against the page it names.
+
+### Changed
+
+- Books in the sources open their page when one exists online.
+
+### Fixed
+
+- In surahs 95 and 97 the verse sheet showed the basmala joined to the first verse.
+
 ## [2.20.0] — 2026-12-20
 
 ### Added

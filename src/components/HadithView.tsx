@@ -68,6 +68,7 @@ const UI = {
     'تشرح هذه الصفحة منهجًا، ولا تطلب من أحد قبول خبر دون تثبّت. وكل حديث في هذا الموقع يذكر مصدره، ويذكر حكمه إن كان في غير الصحيحين.',
     'Esta página explica un método; no pide a nadie aceptar un relato sin comprobarlo. Cada hadiz de este sitio indica su fuente y, fuera de al-Bujari y Muslim, su grado.',
   ),
+  quranPage: t('How the Qur’an was written and preserved', 'Comment le Coran a été écrit et préservé', 'كيف كُتب القرآن وكيف حُفظ', 'Cómo se escribió y se preservó el Corán'),
   islam: t('What is Islam?', 'Qu’est-ce que l’islam ?', 'ما هو الإسلام؟', '¿Qué es el islam?'),
   sources: t('Sources of this site', 'Sources de ce site', 'مصادر الموقع', 'Fuentes de este sitio'),
 }
@@ -309,6 +310,9 @@ export function HadithView() {
         <ul className="mt-4 flex flex-wrap gap-2">
           <li>
             <A href="/islam" className="ref">{pick(UI.islam)}</A>
+          </li>
+          <li>
+            <A href="/quran" className="ref">{pick(UI.quranPage)}</A>
           </li>
           <li>
             <A href="/sources" className="ref">{pick(UI.sources)}</A>

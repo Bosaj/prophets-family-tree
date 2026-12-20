@@ -29,6 +29,7 @@ const PeoplesView = lazy(() => import('./components/PeoplesView').then((m) => ({
 const PeoplesTodayView = lazy(() => import('./components/PeoplesTodayView').then((m) => ({ default: m.PeoplesTodayView })))
 const FontsView = lazy(() => import('./components/FontsView').then((m) => ({ default: m.FontsView })))
 const HourView = lazy(() => import('./components/HourView').then((m) => ({ default: m.HourView })))
+const QuranWritingView = lazy(() => import('./components/QuranWritingView').then((m) => ({ default: m.QuranWritingView })))
 const HadithView = lazy(() => import('./components/HadithView').then((m) => ({ default: m.HadithView })))
 const HijriView = lazy(() => import('./components/HijriView').then((m) => ({ default: m.HijriView })))
 const SalatView = lazy(() => import('./components/SalatView').then((m) => ({ default: m.SalatView })))
@@ -124,6 +125,8 @@ export default function App() {
         return <FontsView />
       case 'hour':
         return <HourView />
+      case 'quran':
+        return <QuranWritingView />
       case 'hadith':
         return <HadithView />
       case 'hijri':

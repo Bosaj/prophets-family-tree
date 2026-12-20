@@ -214,9 +214,10 @@ export function loadPassage(ref: string, lang: Lang, fetcher: typeof fetch = fet
   return job
 }
 
-/** The API prefixes verse 1 of each surah (except 1 and 9) with the basmala; show it separately. */
+/** The API prefixes verse 1 of each surah (except 1 and 9) with the basmala; show it separately.
+ *  In surahs 95 and 97 its first letter carries a shadda, because it follows a final "n" in the recitation. */
 function stripBasmala(text: string, s: number, a: number): string {
-  if (a !== 1 || s === 1 || s === 9 || !text.startsWith('بِسْمِ')) return text
+  if (a !== 1 || s === 1 || s === 9 || !/^ب[\u0650\u0651]{1,2}سْمِ /.test(text)) return text
   const parts = text.split(' ')
   return parts.length > 4 ? parts.slice(4).join(' ') : text
 }

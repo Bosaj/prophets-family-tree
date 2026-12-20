@@ -16,6 +16,7 @@ export type Route =
   | { name: 'islam' }
   | { name: 'hour' }
   | { name: 'hadith' }
+  | { name: 'quran' }
   | { name: 'hijri' }
   | { name: 'salat' }
   | { name: 'sahaba'; focus?: string }
@@ -68,6 +69,7 @@ export function parsePath(path: string, search = ''): Route {
   if (p === '/islam') return { name: 'islam' }
   if (p === '/hour') return { name: 'hour' }
   if (p === '/hadith') return { name: 'hadith' }
+  if (p === '/quran') return { name: 'quran' }
   if (p === '/hijri') return { name: 'hijri' }
   if (p === '/salat') return { name: 'salat' }
   if (p === '/sahaba') {
@@ -132,6 +134,9 @@ export const hrefOf = (r: Route): string => {
       break
     case 'hour':
       sub = '/hour'
+      break
+    case 'quran':
+      sub = '/quran'
       break
     case 'hadith':
       sub = '/hadith'
