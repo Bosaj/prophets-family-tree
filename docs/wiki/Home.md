@@ -4,7 +4,7 @@ Welcome to the official documentation for **Shajara** (`@Bosaj/prophets-family-t
 
 **Live Deployment (GitHub Pages):** [https://bosaj.github.io/prophets-family-tree/](https://bosaj.github.io/prophets-family-tree/)  
 **Mirror (Vercel):** [https://shajara-prophets.vercel.app](https://shajara-prophets.vercel.app)  
-**Current version:** v2.19.0 · [Releases](https://github.com/Bosaj/prophets-family-tree/releases) · [Changelog](https://github.com/Bosaj/prophets-family-tree/blob/main/CHANGELOG.md)
+**Current version:** v2.20.0 · [Releases](https://github.com/Bosaj/prophets-family-tree/releases) · [Changelog](https://github.com/Bosaj/prophets-family-tree/blob/main/CHANGELOG.md)
 
 ---
 
@@ -61,8 +61,9 @@ Welcome to the official documentation for **Shajara** (`@Bosaj/prophets-family-t
 
 12. **Four languages, offline, always up to date:**
    - Arabic, English, French and Spanish across the interface and the data (about 2,300 long Spanish texts load only for Spanish readers).
+   - **Arabic fonts (`/fonts`):** 56 open typefaces with their origin and designer, and the reader’s own font files. Data: `src/data/arabicFonts.ts`.
    - Works offline after the first visit; a new version replaces the old one by itself.
-   - Every pull request opens all 87 pages on a phone in the four languages and fails on overlap, text off screen or cut, and text left untranslated.
+   - Every pull request opens all 88 pages on a phone in the four languages and fails on overlap, text off screen or cut, and text left untranslated.
    See [[Languages, offline and updates|7-Languages-Offline-Updates]].
 
 ---

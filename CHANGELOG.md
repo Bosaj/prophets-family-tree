@@ -4,6 +4,21 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.20.0] — 2026-12-20
+
+### Added
+
+- **Arabic fonts** (`/fonts`): 56 open typefaces by style: Maghribi, Kufi, Naskh, Ruq‘ah, Nasta‘liq, Kano script, modern, titles and handwriting. Each one shows its tradition (Moroccan, early Islamic, Arab, Egyptian, Ottoman, Persian, South Asian, West African, Kurdish, Southeast Asian, or a Latin typeface extended to Arabic), its designer, a note and its official page. Any of them can be used for all the Arabic of the site (#67).
+- **Where each style comes from**, with its source: Kufa and the first Mushafs, the Maghreb and al-Andalus, the Ottoman chancery, Iran, Kano. Thuluth, Diwani and Muhaqqaq are explained too, though no open font of them was found.
+- **Your own fonts.** A reader can add TTF, OTF, WOFF or WOFF2 files, for the Arabic text or for the name in the footer, even a font that draws a whole name from one letter. The files stay in the browser and are never sent anywhere.
+- Type any words, such as your name, to see them in every font.
+- `scripts/fetch-fonts.mjs` downloads the typefaces, keeps their copyright lines and refuses any licence other than the SIL Open Font License.
+
+### Changed
+
+- The ع menu now has Maghribi and Ruq‘ah, the reader’s own fonts and a link to all of them.
+- With a font made for titles, hadith and supplications stay in Amiri so that they remain easy to read.
+
 ## [2.19.0] — 2026-12-19
 
 ### Added

@@ -4,7 +4,7 @@
 
 **Live Demo (GitHub Pages):** [https://bosaj.github.io/prophets-family-tree/](https://bosaj.github.io/prophets-family-tree/)  
 **Mirror (Vercel):** [https://shajara-prophets.vercel.app](https://shajara-prophets.vercel.app)  
-**Status:** v2.19.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
+**Status:** v2.20.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
 
 [![CI](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml/badge.svg)](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml)
 [![Pages](https://github.com/Bosaj/prophets-family-tree/actions/workflows/deploy.yml/badge.svg)](https://bosaj.github.io/prophets-family-tree/)
@@ -37,7 +37,7 @@
 - **Profiles (`/p/:id`)** — comprehensive dossiers for each Prophet: mission, people, scripture, lifespan, family links, miracles, and key Qur'anic passages.
 - **Live Qur'an Sheet** — every verse reference opens the Uthmani text, translation (QuranEnc.com: Saheeh International / Rachid Maach / Isa Garcia, shown unchanged with their version and footnotes; al-Tafsir al-Muyassar in Arabic), and Mishary Alafasy's audio recitation streaming live from the Al Quran Cloud API. The few verses quoted inside the data are checked word for word against the Mushaf in CI.
 - **Al-Mi‘raj** — the stations of the seven heavens (Sahih al-Bukhari 3207) and the Ulul ‘Azm messengers of firm resolve.
-- **Choice of Arabic font** — a button in the header sets all Arabic text in Kufi (default), Naskh, Scheherazade, Amiri, Cairo or Tajawal. Latin text does not change, and the Qur’an only follows fonts that have every sign of the Mushaf.
+- **Arabic fonts (`/fonts`)** — 56 open typefaces by style (Maghribi, Kufi, Naskh, Ruq‘ah, Nasta‘liq, Kano script, modern, titles), each with its tradition (Moroccan, Arab, Egyptian, Persian, Ottoman…), its designer and its official page. The ع button in the header, or this page, sets all Arabic text in one of them. Readers can add their own font files, for the Arabic text or for the name in the footer: the files stay in their browser. Latin text does not change, and the Qur’an only follows fonts that have every sign of the Mushaf.
 - **Multi-lingual & RTL** — instant switching between Arabic, English, French and Spanish with bespoke typography (Reem Kufi, Amiri, Sora) and responsive layouts. Spanish covers the interface, every page added in 2.5.0 and the prophets' main texts; older long texts show in English until translated.
 - **Offline PWA** — installable Progressive Web App with offline caching for visited routes. Pages load as separate chunks behind a static splash, so the first screen paints fast with no layout shift.
 
