@@ -4,6 +4,16 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.23.0] — 2026-12-21
+
+### Added
+
+- **Civilisations of the world** (`/peoples/world`, #73). Twenty civilisations in six regions, among them the Vikings, India and Japan: roots and ancestry, history, language, beliefs and arts, and how each met Muslims. Every statement links to the page that says it, and what scholars debate is called debated.
+- **How a Muslim looks at them**, with the verses: one origin, languages and colours as signs, a messenger for every community, and no judgement on what others did. No prophet is named for a people without a text that names him.
+- **A map of the civilisations** (`/map?world=all`): one place and one date for each, never a border.
+- The search box, the home page and the tabs of the pages about peoples lead to them.
+- The card of China says that “Seek knowledge, even in China” is not authentic, with the judgement of Ibn al-Jawzi. `verify:duas` checks his words on their page (284 Arabic texts in all).
+
 ## [2.22.0] — 2026-12-20
 
 ### Added

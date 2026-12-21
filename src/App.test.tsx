@@ -6,6 +6,8 @@ import { navigate } from './lib/router'
 import { NATIONS } from './data/nations'
 import { PEOPLES_TODAY } from './data/peoplesToday'
 import { PROPHET_ORIGINS } from './data/prophetOrigins'
+import { WORLD_TEXTS } from './data/worldCivs'
+import { WORLD_CORE } from './data/worldCore'
 
 const renderAt = async (path: string, lang: 'en' | 'fr' | 'ar' | 'es' = 'en') => {
   navigate(path, { replace: true })
@@ -144,6 +146,26 @@ describe('App', () => {
     await renderAt('/p/ismail')
     expect(await screen.findByRole('heading', { name: 'His origin' })).toBeInTheDocument()
     expect(screen.getByText('The origins of all the prophets').closest('a')).toHaveAttribute('href', '/peoples/prophets#ismail')
+  })
+
+  it('renders the civilisations of the world, each with its history and its place on the map', async () => {
+    await renderAt('/peoples/world')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Civilisations of the world')
+    for (const c of WORLD_CORE) {
+      const card = document.getElementById(c.id)!
+      const x = WORLD_TEXTS[c.id]!
+      for (const k of ['origin', 'history', 'culture', 'met'] as const) expect(card).toHaveTextContent(x[k].t.en)
+      if (x.fact) expect(card).toHaveTextContent(x.fact.t.en)
+      expect(within(card).getByText('On the map').closest('a')).toHaveAttribute('href', `/map?world=${c.id}`)
+    }
+    expect(screen.getByRole('link', { name: 'Civilisations' })).toHaveAttribute('aria-current', 'page')
+  })
+
+  it('opens the map on one civilisation, and goes back to its card', async () => {
+    await renderAt('/map?world=vikings')
+    expect(screen.getByRole('button', { name: /^Civilisations ?20/ })).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByRole('heading', { name: 'Vikings and Norse' })).toBeInTheDocument()
+    expect(screen.getByText('Read more about them').closest('a')).toHaveAttribute('href', '/peoples/world#vikings')
   })
 
   it('opens the map on one people of today', async () => {

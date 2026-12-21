@@ -12,7 +12,7 @@ import { A, LevelChip, q, Refs, Scene, Section } from './ui'
 const NowCard = lazy(() => import('./NowCard'))
 
 /** The groups readers ask for first, shown on the card about peoples. */
-const DOORS = ['arabs', 'amazigh', 'jews', 'christians', 'ajam'].map((id) => PEOPLE_INDEX.find((p) => p.href === `/peoples/today#${id}`)!)
+const DOORS = ['today#arabs', 'today#amazigh', 'today#jews', 'today#christians', 'today#ajam', 'world#vikings', 'world#india', 'world#japan'].map((id) => PEOPLE_INDEX.find((p) => p.href === `/peoples/${id}`)!)
 
 const Tree = lazy(() => import('./Tree').then((m) => ({ default: m.Tree })))
 
@@ -210,6 +210,9 @@ export function Home() {
               </A>
               <A href="/peoples/today" className="btn btn-ghost text-sm">
                 {t('peoplesTodayTitle')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
+              </A>
+              <A href="/peoples/world" className="btn btn-ghost text-sm">
+                {tx(lang, 'Civilisations of the world', 'Civilisations du monde', 'حضارات العالم', 'Civilizaciones del mundo')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />
               </A>
               <A href="/peoples/prophets" className="btn btn-ghost text-sm">
                 {tx(lang, 'Where the prophets came from', 'D’où venaient les prophètes', 'أصول الأنبياء', 'De dónde venían los profetas')} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden="true" />

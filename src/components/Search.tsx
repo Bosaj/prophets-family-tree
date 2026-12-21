@@ -43,6 +43,8 @@ export function searchPeoples(q: string): PeopleEntry[] {
   return f.length < 2 ? [] : PEOPLES.filter((x) => x.h.includes(f)).map((x) => x.p)
 }
 
+const WORLD: L4 = { en: 'Civilisations of the world', fr: 'Civilisations du monde', ar: 'حضارات العالم', es: 'Civilizaciones del mundo' }
+
 /** One line of the list. */
 type Hit = { key: string; href: string; ar: string; title: L4 | PersonSummary['name']; sub?: string; people?: boolean }
 
@@ -54,7 +56,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
   const [active, setActive] = useState(0)
   const results = useMemo((): Hit[] => {
     const persons = search(q).slice(0, 12).map((p): Hit => ({ key: p.id, href: hrefOf({ name: 'person', id: p.id }), ar: p.name.ar, title: p.name, sub: p.sentTo && pick(p.sentTo.t) }))
-    const peoples = searchPeoples(q).slice(0, 6).map((p): Hit => ({ key: p.href, href: p.href, ar: p.name.ar, title: p.name, sub: t(p.href.startsWith('/peoples/today') ? 'peoplesTodayTitle' : 'peoplesTitle'), people: true }))
+    const peoples = searchPeoples(q).slice(0, 6).map((p): Hit => ({ key: p.href, href: p.href, ar: p.name.ar, title: p.name, sub: p.href.startsWith('/peoples/world') ? pick(WORLD) : t(p.href.startsWith('/peoples/today') ? 'peoplesTodayTitle' : 'peoplesTitle'), people: true }))
     // A name typed in full comes first, whether it is a prophet or a people.
     const exact = (h: Hit) => [h.title.en, h.title.fr, h.ar, h.title.es ?? ''].some((n) => fold(n).split(/[^\p{L}\p{N}]+/u).includes(fold(q.trim())))
     return [...persons, ...peoples].sort((a, b) => Number(exact(b)) - Number(exact(a)))

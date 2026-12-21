@@ -4,7 +4,7 @@
 
 **Live Demo (GitHub Pages):** [https://bosaj.github.io/prophets-family-tree/](https://bosaj.github.io/prophets-family-tree/)  
 **Mirror (Vercel):** [https://shajara-prophets.vercel.app](https://shajara-prophets.vercel.app)  
-**Status:** v2.22.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
+**Status:** v2.23.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
 
 [![CI](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml/badge.svg)](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml)
 [![Pages](https://github.com/Bosaj/prophets-family-tree/actions/workflows/deploy.yml/badge.svg)](https://bosaj.github.io/prophets-family-tree/)
@@ -32,6 +32,7 @@
 - **Peoples and nations (`/peoples`)** — the 20 peoples the Qur’an and the authentic hadith speak of: who was sent to them, where they lived, what they worshipped, what they did, how it ended and their link with Islam. What historians and archaeologists say is kept in its own block, with its source. 16 of them are drawn on the map as approximate areas (`/map?people=all`).
 - **Peoples of today and Islam (`/peoples/today`)** — 21 peoples, from the Arabs to the Hui of China: what they believed before, how Islam reached them, who kept another faith and what remains today. It opens on what the Qur’an asks (no compulsion, justice, a message for all), names trade, teachers, conquest, taxes, captivity and force as historians do, and links every statement to its source. One place and one date for each on the map (`/map?spread=all`), never a border. Each card also tells the origin, the language and the culture of the people, and two more cards explain names that cover many peoples: the Christians and the ‘Ajam.
 - **Where the prophets came from (`/peoples/prophets`)** — the people, the lineage and the land of each of the twenty-five prophets, linked to the tree and the map. What revelation says and what genealogists report carry different levels, and the sentence of Ibn Kathir is shown with its page.
+- **Civilisations of the world (`/peoples/world`)** — twenty civilisations, from Sumer to the Pacific, among them the Vikings, India and Japan: roots, history, culture and their meeting with Muslims, each statement with its source. One dated place for each on the map (`/map?world=all`), and no prophet named without a text.
 - **The beginning and the end (`/hour`)** — the beginning of creation, the signs of the Hour (each marked as past, seen today, or still to come, as the scholars read them), the ten great signs, and the end of the world and what follows. Every Arabic hadith is copied from its source and checked; where scholars differ, the page says so.
 - **Dual Timeline (`/timeline`)** — the chronological sequence of the Prophets anchored on Qur'anic synchronisms with toggles for Hijri (BH / AH) and historical BCE/CE epochs.
 - **Interactive Relational Highlighting** — bidirectional focus between canvas relationship lines and the floating legend (parent, descendant, sacred marriage, sibling, cousin, legal guardianship).

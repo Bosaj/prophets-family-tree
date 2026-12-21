@@ -17,6 +17,7 @@ import { NATION_REFS } from '../src/data/nations.ts'
 import { SPREAD_REFS } from '../src/data/peoplesToday.ts'
 import { ROOTS_REFS } from '../src/data/peoplesRoots.ts'
 import { ORIGIN_REFS } from '../src/data/prophetOrigins.ts'
+import { WORLD_REFS } from '../src/data/worldCivs.ts'
 
 const out = { quranMissing: [], arabicMismatch: [], hadithMissing: [], hadithMismatch: [], doiMissing: [], unverifiable: [], unreachable: [] }
 
@@ -113,7 +114,7 @@ for (const d of PROPHETIC_DESCRIPTIONS) for (const n of d.authenticNarrations ??
 for (const s of SAHABA_FIGURES) if (s.propheticPraise?.hadithSource) addH(`sahaba.${s.id}`, s.propheticPraise.hadithSource, '', s.propheticPraise.en)
 for (const s of SALIHIN_DATA) for (const r of s.quranRefs ?? []) addQ(`salihin.${s.id}`, r)
 for (const s of QURANIC_STORIES) for (const r of s.verses ?? []) addQ(`story.${s.id}`, r)
-for (const x of [...NATION_REFS, ...SPREAD_REFS, ...ROOTS_REFS, ...ORIGIN_REFS]) for (const r of x.r) if (/^\d/.test(r)) addQ(x.where, r)
+for (const x of [...NATION_REFS, ...SPREAD_REFS, ...ROOTS_REFS, ...ORIGIN_REFS, ...WORLD_REFS]) for (const r of x.r) if (/^\d/.test(r)) addQ(x.where, r)
 for (const b of SCRIPTURES) for (const q of b.quranReferences ?? []) {
   addQ(`scripture.${b.id}`, `${q.surah}:${q.ayah}`)
   arabic.push({ where: `scripture.${b.id}.${q.surah}:${q.ayah}`, refs: [`${q.surah}:${q.ayah}`], text: q.arabicText })

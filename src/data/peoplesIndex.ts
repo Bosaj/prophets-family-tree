@@ -1,5 +1,6 @@
 // Names of the peoples and the links to their cards: what the search box and the pages of the prophets need, without
-// loading the long texts of nations.ts, peoplesToday.ts and peoplesRoots.ts. peoplesIndex.test.ts keeps it equal to them.
+// loading the long texts of nations.ts, peoplesToday.ts, peoplesRoots.ts and worldCivs.ts. prophetOrigins.test.ts keeps
+// it equal to them.
 import type { L4 } from './types'
 
 export interface PeopleEntry {
@@ -55,4 +56,24 @@ export const PEOPLE_INDEX: PeopleEntry[] = [
   { href: '/peoples#rass', name: { en: 'The Companions of the Rass', fr: 'Les Gens du Rass', ar: 'أصحاب الرس', es: 'Los Compañeros del Rass' } },
   { href: '/peoples#qarya', name: { en: 'The people of the town (Ya-Sin)', fr: 'Les gens de la cité (Ya-Sin)', ar: 'أصحاب القرية (يس)', es: 'La gente de la ciudad (Ya-Sin)' } },
   { href: '/peoples#yajuj', name: { en: 'Ya’juj and Ma’juj', fr: 'Ya’juj et Ma’juj', ar: 'يأجوج ومأجوج', es: 'Ya’yuy y Ma’yuy' }, hints: 'gog magog' },
+  { href: '/peoples/world#mesopotamia', name: { en: 'Mesopotamia: Sumer, Babylon, Assyria', fr: 'Mésopotamie : Sumer, Babylone, Assyrie', ar: 'بلاد الرافدين: سومر وبابل وآشور', es: 'Mesopotamia: Sumer, Babilonia, Asiria' }, hints: 'sumerian babylonian assyrian babylone babilonia irak iraq عراق بابليون سومريون آشوريون' },
+  { href: '/peoples/world#phoenicians', name: { en: 'Phoenicians and Carthage', fr: 'Phéniciens et Carthage', ar: 'الفينيقيون وقرطاج', es: 'Fenicios y Cartago' }, hints: 'phoenician phénicien fenicio canaanite cananéen cananeo lebanon liban tyre tunisia فينيقي كنعانيون قرطاجة' },
+  { href: '/peoples/world#persia', name: { en: 'Ancient Persia', fr: 'La Perse antique', ar: 'فارس القديمة', es: 'La Persia antigua' }, hints: 'achaemenid sasanian achéménide sassanide cyrus iran ساسانيون كسرى' },
+  { href: '/peoples/world#egypt', name: { en: 'Ancient Egypt', fr: 'L’Égypte antique', ar: 'مصر القديمة', es: 'El Egipto antiguo' }, hints: 'pharaohs pyramids pharaons pyramides faraones pirámides فراعنة أهرام' },
+  { href: '/peoples/world#kush', name: { en: 'The Kingdom of Kush', fr: 'Le royaume de Koush', ar: 'مملكة كوش', es: 'El reino de Kush' }, hints: 'kushite nubia meroe koush nubie sudan soudan مروي' },
+  { href: '/peoples/world#zimbabwe', name: { en: 'Great Zimbabwe and the Shona', fr: 'Grand Zimbabwe et les Shona', ar: 'زيمبابوي العظمى والشونا', es: 'Gran Zimbabue y los shona' }, hints: 'shona bantu bantou bantú rhodesia' },
+  { href: '/peoples/world#india', name: { en: 'India', fr: 'L’Inde', ar: 'الهند', es: 'La India' }, hints: 'indian indians indien indiens indio indios hindu hindou indus gupta mughal moghol هندي هنود هندوس' },
+  { href: '/peoples/world#china', name: { en: 'China', fr: 'La Chine', ar: 'الصين', es: 'China' }, hints: 'chinese chinois chino chinos han صيني صينيون' },
+  { href: '/peoples/world#japan', name: { en: 'Japan', fr: 'Le Japon', ar: 'اليابان', es: 'Japón' }, hints: 'japanese japonais japonés japoneses samurai samouraï shinto ياباني يابانيون ساموراي' },
+  { href: '/peoples/world#korea', name: { en: 'Korea', fr: 'La Corée', ar: 'كوريا', es: 'Corea' }, hints: 'korean coréen coreano silla joseon كوري كوريون' },
+  { href: '/peoples/world#greece', name: { en: 'Ancient Greece', fr: 'La Grèce antique', ar: 'اليونان القديمة', es: 'La Grecia antigua' }, hints: 'greek greeks grec grecs griego griegos athens athènes atenas mycenaean إغريق يوناني' },
+  { href: '/peoples/world#rome', name: { en: 'Rome', fr: 'Rome', ar: 'روما', es: 'Roma' }, hints: 'roman romans romain romains romano romanos latin latins رومان روماني' },
+  { href: '/peoples/world#celts', name: { en: 'The Celts', fr: 'Les Celtes', ar: 'الكلت', es: 'Los celtas' }, hints: 'celt celtic celte celtique celta gaul gaulois galo irish irlandais irlandés scottish welsh gaelic كلتيون سلتيون أيرلندا' },
+  { href: '/peoples/world#vikings', name: { en: 'Vikings and Norse', fr: 'Vikings et peuples nordiques', ar: 'الفايكنغ وأهل الشمال', es: 'Vikingos y pueblos nórdicos' }, hints: 'viking norse norseman nordic nordique nórdico scandinavia scandinave escandinavo rus varangian فايكينغ نورمان إسكندنافيا' },
+  { href: '/peoples/world#slavs', name: { en: 'The Slavs', fr: 'Les Slaves', ar: 'السلاف (الصقالبة)', es: 'Los eslavos' }, hints: 'slav slavic slave slaves eslavo russian russe ruso polish polonais polaco serb saqaliba صقالبة روس' },
+  { href: '/peoples/world#maya', name: { en: 'The Maya', fr: 'Les Mayas', ar: 'المايا', es: 'Los mayas' }, hints: 'mayan mayas maya guatemala mexico mexique' },
+  { href: '/peoples/world#aztecs', name: { en: 'The Aztecs', fr: 'Les Aztèques', ar: 'الأزتك', es: 'Los aztecas' }, hints: 'aztec aztèque azteca mexica nahua mexico mexique méxico mexicain أزتيك' },
+  { href: '/peoples/world#incas', name: { en: 'The Incas', fr: 'Les Incas', ar: 'الإنكا', es: 'Los incas' }, hints: 'inca quechua peru pérou perú إنكا بيرو' },
+  { href: '/peoples/world#polynesians', name: { en: 'The Polynesians', fr: 'Les Polynésiens', ar: 'البولينيزيون', es: 'Los polinesios' }, hints: 'polynesian polynésien polinesio maori māori hawaii hawaï samoa tonga new zealand ماوري' },
+  { href: '/peoples/world#australians', name: { en: 'First peoples of Australia', fr: 'Premiers peuples d’Australie', ar: 'سكان أستراليا الأصليون', es: 'Primeros pueblos de Australia' }, hints: 'aboriginal aborigines aborigène aborigen australia australie أبورجين' },
 ]

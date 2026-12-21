@@ -3,10 +3,11 @@ import { useSyncExternalStore } from 'react'
 export type Route =
   | { name: 'home' }
   | { name: 'tree'; focus?: string }
-  | { name: 'map'; focus?: string; people?: string; spread?: string }
+  | { name: 'map'; focus?: string; people?: string; spread?: string; world?: string }
   | { name: 'peoples' }
   | { name: 'peoplesToday' }
   | { name: 'prophetOrigins' }
+  | { name: 'world' }
   | { name: 'fonts' }
   | { name: 'timeline' }
   | { name: 'stature' }
@@ -56,11 +57,13 @@ export function parsePath(path: string, search = ''): Route {
     const focus = params.get('focus')
     const people = params.get('people')
     const spread = params.get('spread')
-    return { name: 'map', ...(focus && { focus }), ...(people && { people }), ...(spread && { spread }) }
+    const world = params.get('world')
+    return { name: 'map', ...(focus && { focus }), ...(people && { people }), ...(spread && { spread }), ...(world && { world }) }
   }
   if (p === '/peoples') return { name: 'peoples' }
   if (p === '/peoples/today') return { name: 'peoplesToday' }
   if (p === '/peoples/prophets') return { name: 'prophetOrigins' }
+  if (p === '/peoples/world') return { name: 'world' }
   if (p === '/fonts') return { name: 'fonts' }
   if (p === '/timeline') return { name: 'timeline' }
   if (p === '/stature') return { name: 'stature' }
@@ -102,7 +105,7 @@ export const hrefOf = (r: Route): string => {
       sub = r.focus ? `/tree?focus=${r.focus}` : '/tree'
       break
     case 'map':
-      sub = r.focus ? `/map?focus=${r.focus}` : r.people ? `/map?people=${r.people}` : r.spread ? `/map?spread=${r.spread}` : '/map'
+      sub = r.focus ? `/map?focus=${r.focus}` : r.people ? `/map?people=${r.people}` : r.spread ? `/map?spread=${r.spread}` : r.world ? `/map?world=${r.world}` : '/map'
       break
     case 'peoples':
       sub = '/peoples'
@@ -112,6 +115,9 @@ export const hrefOf = (r: Route): string => {
       break
     case 'prophetOrigins':
       sub = '/peoples/prophets'
+      break
+    case 'world':
+      sub = '/peoples/world'
       break
     case 'fonts':
       sub = '/fonts'

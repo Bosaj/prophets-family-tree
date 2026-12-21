@@ -27,6 +27,7 @@ const AwqatView = lazy(() => import('./components/AwqatView').then((m) => ({ def
 const IslamView = lazy(() => import('./components/IslamView').then((m) => ({ default: m.IslamView })))
 const PeoplesView = lazy(() => import('./components/PeoplesView').then((m) => ({ default: m.PeoplesView })))
 const PeoplesTodayView = lazy(() => import('./components/PeoplesTodayView').then((m) => ({ default: m.PeoplesTodayView })))
+const WorldView = lazy(() => import('./components/WorldView').then((m) => ({ default: m.WorldView })))
 const ProphetOriginsView = lazy(() => import('./components/ProphetOriginsView').then((m) => ({ default: m.ProphetOriginsView })))
 const FontsView = lazy(() => import('./components/FontsView').then((m) => ({ default: m.FontsView })))
 const HourView = lazy(() => import('./components/HourView').then((m) => ({ default: m.HourView })))
@@ -101,7 +102,7 @@ export default function App() {
       case 'map':
         return (
           <div className="fixed inset-x-0 top-[6.5rem] bottom-0 lg:top-16">
-            <TopographyMap key={route.focus ?? route.people ?? (route.spread ? `spread-${route.spread}` : 'all')} focus={route.focus} people={route.people} spread={route.spread} />
+            <TopographyMap key={route.focus ?? route.people ?? (route.spread ? `spread-${route.spread}` : route.world ? `world-${route.world}` : 'all')} focus={route.focus} people={route.people} spread={route.spread} world={route.world} />
           </div>
         )
       case 'timeline':
@@ -124,6 +125,8 @@ export default function App() {
         return <PeoplesTodayView />
       case 'prophetOrigins':
         return <ProphetOriginsView />
+      case 'world':
+        return <WorldView />
       case 'fonts':
         return <FontsView />
       case 'hour':

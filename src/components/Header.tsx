@@ -42,8 +42,8 @@ const NAV: readonly NavItem[] = [
   { key: 'navSources', href: '/sources', route: 'sources', short: { en: 'Sources', fr: 'Sources', ar: 'المصادر', es: 'Fuentes' } },
 ]
 
-/** The menu entry of a page: the three pages about peoples share one. */
-const entryOf = (route: Route): Route['name'] => (route.name === 'peoplesToday' || route.name === 'prophetOrigins' ? 'peoples' : route.name)
+/** The menu entry of a page: the four pages about peoples share one. */
+const entryOf = (route: Route): Route['name'] => (route.name === 'peoplesToday' || route.name === 'prophetOrigins' || route.name === 'world' ? 'peoples' : route.name)
 
 const MORE: Record<Lang, string> = { en: 'More', fr: 'Plus', ar: 'المزيد', es: 'Más' }
 
