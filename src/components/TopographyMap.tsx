@@ -37,7 +37,8 @@ import {
   type SiteSourceText,
 } from '../data/archaeologySites'
 import { nationById, NATIONS, type Nation } from '../data/nations'
-import { PEOPLES_TODAY, peopleTodayById, type PeopleToday } from '../data/peoplesToday'
+import { PEOPLES_TODAY, type PeopleToday } from '../data/peoplesToday'
+import { WORLD_CORE, type WorldCore } from '../data/worldCore'
 import { buildMapPosterSvg, downloadSvgPoster, printPosterAsPdf } from '../lib/posterExport'
 import { useArabicFont } from '../lib/arabicFont'
 import { coordText, mapRef } from '../lib/mapRef'
@@ -1313,7 +1314,15 @@ function declutterLabels(root: HTMLElement | null) {
   }
 }
 
-export function TopographyMap({ focus, people, spread }: { focus?: string; people?: string; spread?: string }) {
+/** What the dated layer draws: the peoples of today, or the civilisations when the map opens from their page. */
+type DatedPeople = Pick<PeopleToday, 'id' | 'name' | 'point'> & { today?: PeopleToday; civ?: WorldCore }
+const TODAY_POINTS: DatedPeople[] = PEOPLES_TODAY.map((p) => ({ id: p.id, name: p.name, point: p.point, today: p }))
+const WORLD_POINTS: DatedPeople[] = WORLD_CORE.map((c) => ({ id: c.id, name: c.name, point: c.point, civ: c }))
+const WORLD_COLOR = '#fbbf24'
+
+export function TopographyMap({ focus, people, spread: today, world }: { focus?: string; people?: string; spread?: string; world?: string }) {
+  const spread = today ?? world
+  const dated = world ? WORLD_POINTS : TODAY_POINTS
   const { t, pick, lang } = useI18n()
   const [filtersOpen, setFiltersOpen] = useState(false)
   const mapContainer = useRef<HTMLDivElement>(null)
@@ -1334,7 +1343,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
   // Peoples of today: one place and one date for each (`/map?spread=all` or `?spread=<id>`). The prophets' pins
   // are left out when the map opens on this layer, centuries after them.
   const [showSpread, setShowSpread] = useState(Boolean(spread))
-  const [selectedSpreadId, setSelectedSpreadId] = useState<string | null>(spread && peopleTodayById.has(spread) ? spread : null)
+  const [selectedSpreadId, setSelectedSpreadId] = useState<string | null>(dated.some((p) => p.id === spread) ? spread! : null)
   const [showProphets, setShowProphets] = useState(!spread)
   const [showRouteList, setShowRouteList] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
@@ -1366,7 +1375,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
     : undefined
   const selectedRoute = useMemo(() => ROUTES.find((r) => r.id === selectedRouteId), [selectedRouteId])
   const selectedNation = selectedNationId ? nationById.get(selectedNationId) : undefined
-  const selectedSpread = selectedSpreadId ? peopleTodayById.get(selectedSpreadId) : undefined
+  const selectedSpread = dated.find((p) => p.id === selectedSpreadId)
   const drawerOpen = Boolean(selectedPerson || selectedSite || selectedRoute || selectedNation || selectedSpread)
 
   // Filtered sacred sites according to category
@@ -1618,9 +1627,9 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
 
       // 0b. Peoples of today: one dated point each, never an area
       if (showSpread) {
-        PEOPLES_TODAY.forEach((p) => {
+        dated.forEach((p) => {
           const isSelected = selectedSpreadId === p.id
-          const { hex } = SPREAD_OUTCOME[p.outcome]
+          const hex = p.today ? SPREAD_OUTCOME[p.today.outcome].hex : WORLD_COLOR
           const size = isSelected ? 20 : 14
           const pin = Leaflet.marker([p.point.lat, p.point.lng], {
             keyboard: true,
@@ -1905,7 +1914,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
     flyToNation(n)
   }
 
-  const flyToSpread = (p: PeopleToday, duration = 1.2) => {
+  const flyToSpread = (p: DatedPeople, duration = 1.2) => {
     const map = mapInstance.current
     if (!map) return
     const zoom = 5
@@ -1916,7 +1925,7 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
     map.flyTo(map.unproject(centre, zoom), zoom, { duration })
   }
 
-  const selectSpread = (p: PeopleToday) => {
+  const selectSpread = (p: DatedPeople) => {
     setSelectedSpreadId(p.id)
     setSelectedNationId(null)
     setSelectedId(null)
@@ -1926,15 +1935,15 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
     flyToSpread(p)
   }
 
-  /** From al-Andalus to China and down to Kilwa; the Americas are one drag to the west. */
+  /** From al-Andalus to China and down to Kilwa; the Americas are one drag to the west. The civilisations need them all. */
   const showOldWorld = (animate: boolean) => {
-    mapInstance.current?.fitBounds([[-8, -10], [58, 122]], { animate, paddingTopLeft: [10, 120], paddingBottomRight: [10, 20], maxZoom: 5 })
+    mapInstance.current?.fitBounds(world ? [[-40, -105], [62, 176]] : [[-8, -10], [58, 122]], { animate, paddingTopLeft: [10, 120], paddingBottomRight: [10, 20], maxZoom: 5 })
   }
 
-  // Opened from the page about the peoples of today.
+  // Opened from the page about the peoples of today, or from the page about civilisations.
   useEffect(() => {
     if (!spread || !mapReady) return
-    const p = peopleTodayById.get(spread)
+    const p = dated.find((x) => x.id === spread)
     if (p) flyToSpread(p, 1.5)
     else showOldWorld(false)
   }, [spread, mapReady])
@@ -2121,12 +2130,16 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
             className={`rounded-full px-3 py-1 font-medium transition-colors ${
               showSpread ? 'bg-teal-400/20 text-teal-200' : 'text-ink-2 hover:text-ink'
             }`}
-            title={tx(lang, 'Show or hide the peoples of today, one place and one date each', 'Afficher ou masquer les peuples d’aujourd’hui, un lieu et une date chacun', 'إظهار شعوب اليوم أو إخفاؤها، لكل شعب مكان وتاريخ', 'Mostrar u ocultar los pueblos de hoy, un lugar y una fecha cada uno')}
+            title={
+              world
+                ? tx(lang, 'Show or hide the civilisations, one place and one date each', 'Afficher ou masquer les civilisations, un lieu et une date chacune', 'إظهار الحضارات أو إخفاؤها، لكل حضارة مكان وتاريخ', 'Mostrar u ocultar las civilizaciones, un lugar y una fecha cada una')
+                : tx(lang, 'Show or hide the peoples of today, one place and one date each', 'Afficher ou masquer les peuples d’aujourd’hui, un lieu et une date chacun', 'إظهار شعوب اليوم أو إخفاؤها، لكل شعب مكان وتاريخ', 'Mostrar u ocultar los pueblos de hoy, un lugar y una fecha cada uno')
+            }
           >
             <Globe2 className="me-1 inline size-3" />
-            <span>{t('mapSpread')}</span>
+            <span>{world ? tx(lang, 'Civilisations', 'Civilisations', 'الحضارات', 'Civilizaciones') : t('mapSpread')}</span>
             <span className="ms-1.5 rounded-full bg-teal-400/30 px-1.5 py-0.2 text-[0.65rem] font-bold">
-              {PEOPLES_TODAY.length}
+              {dated.length}
             </span>
           </button>
 
@@ -2588,7 +2601,9 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
         <aside className="map-card glass-strong absolute inset-x-3 bottom-3 z-[1100] flex max-h-[60vh] flex-col rounded-3xl border border-teal-400/40 p-5 shadow-2xl sm:inset-x-auto sm:end-6 sm:top-20 sm:bottom-auto sm:max-h-[75vh] sm:w-[400px]">
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
-              <span className={`rounded-full border px-2.5 py-0.5 text-[0.7rem] font-semibold ${SPREAD_OUTCOME[selectedSpread.outcome].chip}`}>{q(pick(SPREAD_OUTCOME[selectedSpread.outcome].label))}</span>
+              {selectedSpread.today && (
+                <span className={`rounded-full border px-2.5 py-0.5 text-[0.7rem] font-semibold ${SPREAD_OUTCOME[selectedSpread.today.outcome].chip}`}>{q(pick(SPREAD_OUTCOME[selectedSpread.today.outcome].label))}</span>
+              )}
               <h3 className="mt-2 text-lg font-bold text-ink sm:text-xl">{q(pick(selectedSpread.name))}</h3>
               <p className="mt-1 text-sm text-teal-200">
                 {q(pick(selectedSpread.point.label))} · {q(pick(selectedSpread.point.date))}
@@ -2604,10 +2619,11 @@ export function TopographyMap({ focus, people, spread }: { focus?: string; peopl
             </button>
           </div>
           <div className="mt-4 min-h-0 flex-1 space-y-4 overflow-y-auto pe-1 text-sm">
-            <ToldText told={selectedSpread.arrival} />
+            {selectedSpread.today && <ToldText told={selectedSpread.today.arrival} />}
+            {selectedSpread.civ && <p className="leading-relaxed text-ink">{q(pick(selectedSpread.civ.line))}</p>}
             <p className="text-xs text-ink-3">{tx(lang, 'One place and one date, not a border.', 'Un lieu et une date, pas une frontière.', 'مكان وتاريخ، لا حدود.', 'Un lugar y una fecha, no una frontera.')}</p>
           </div>
-          <A href={`/peoples/today#${selectedSpread.id}`} className="btn btn-gold mt-4 justify-center text-sm">
+          <A href={`/peoples/${world ? 'world' : 'today'}#${selectedSpread.id}`} className="btn btn-gold mt-4 justify-center text-sm">
             {tx(lang, 'Read more about them', 'En savoir plus sur eux', 'اقرأ المزيد عنهم', 'Leer más sobre ellos')}
           </A>
         </aside>

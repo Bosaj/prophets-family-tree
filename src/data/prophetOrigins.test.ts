@@ -8,6 +8,7 @@ import { PEOPLES_TODAY, SPREAD_SOURCES } from './peoplesToday'
 import { ORIGIN_BOOKS, ORIGIN_LINES, ORIGIN_REFS, ORIGIN_RULES, PROPHET_ORIGINS } from './prophetOrigins'
 import { parseRef } from './sources'
 import type { Fact, L4 } from './types'
+import { WORLD_CORE } from './worldCore'
 
 /** Every four-language text in a dataset, found by shape. */
 function texts(v: unknown, out: L4[] = []): L4[] {
@@ -100,6 +101,7 @@ describe('index of the peoples', () => {
       ...PEOPLES_TODAY.map((p) => ({ href: `/peoples/today#${p.id}`, name: p.name, prophets: undefined as string[] | undefined })),
       ...PEOPLE_GROUPS.map((p) => ({ href: `/peoples/today#${p.id}`, name: p.name, prophets: undefined })),
       ...NATIONS.map((n) => ({ href: `/peoples#${n.id}`, name: n.name, prophets: n.prophets.length ? n.prophets : undefined })),
+      ...WORLD_CORE.map((c) => ({ href: `/peoples/world#${c.id}`, name: c.name, prophets: undefined })),
     ]
     expect(PEOPLE_INDEX.map(({ href, name, prophets }) => ({ href, name, prophets }))).toEqual(want)
   })
