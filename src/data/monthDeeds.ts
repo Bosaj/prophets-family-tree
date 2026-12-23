@@ -38,7 +38,7 @@ export const EVERY_MONTH: QwPoint[] = [
     l: 'hadith',
     r: ['bukhari:1976', 'tirmidhi:761'],
     quotes: [Q('three-days', 'وَصُمْ مِنَ الشَّهْرِ ثَلاَثَةَ أَيَّامٍ، فَإِنَّ الْحَسَنَةَ بِعَشْرِ أَمْثَالِهَا، وَذَلِكَ مِثْلُ صِيَامِ الدَّهْرِ', 'bukhari:1976', t('Fast three days of the month, for a good deed is rewarded ten times, and that is like fasting for a lifetime.', 'Jeûne trois jours du mois, car la bonne action est comptée dix fois, et c’est comme jeûner toute la vie.', 'قاله ﷺ لعبد الله بن عمرو.', 'Ayuna tres días del mes, pues la buena obra se cuenta diez veces, y eso es como ayunar toda la vida.'))],
-    more: { href: '/hijri#reminders', label: t('Get a reminder', 'Recevoir un rappel', 'فعّل التذكير', 'Recibir un recordatorio') },
+    more: { href: '/fasting#white-days', label: t('The white days, and why the middle of the month', 'Les jours blancs, et pourquoi le milieu du mois', 'الأيام البيض، ولماذا وسط الشهر', 'Los días blancos, y por qué la mitad del mes') },
   },
   {
     id: 'monday-thursday',

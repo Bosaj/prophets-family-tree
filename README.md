@@ -4,7 +4,7 @@
 
 **Live Demo (GitHub Pages):** [https://bosaj.github.io/prophets-family-tree/](https://bosaj.github.io/prophets-family-tree/)  
 **Mirror (Vercel):** [https://shajara-prophets.vercel.app](https://shajara-prophets.vercel.app)  
-**Status:** v2.25.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
+**Status:** v2.26.0 · **Author:** [Oussama EL HADJI](https://www.linkedin.com/in/oussama-elhadji/)
 
 [![CI](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml/badge.svg)](https://github.com/Bosaj/prophets-family-tree/actions/workflows/ci.yml)
 [![Pages](https://github.com/Bosaj/prophets-family-tree/actions/workflows/deploy.yml/badge.svg)](https://bosaj.github.io/prophets-family-tree/)
@@ -34,6 +34,7 @@
 - **Where the prophets came from (`/peoples/prophets`)** — the people, the lineage and the land of each of the twenty-five prophets, linked to the tree and the map. What revelation says and what genealogists report carry different levels, and the sentence of Ibn Kathir is shown with its page.
 - **Civilisations of the world (`/peoples/world`)** — twenty civilisations, from Sumer to the Pacific, among them the Vikings, India and Japan: roots, history, culture and their meeting with Muslims, each statement with its source. One dated place for each on the map (`/map?world=all`), and no prophet named without a text.
 - **The beginning and the end (`/hour`)** — the beginning of creation, the signs of the Hour (each marked as past, seen today, or still to come, as the scholars read them), the ten great signs, and the end of the world and what follows. Every Arabic hadith is copied from its source and checked; where scholars differ, the page says so.
+- **Fasting (`/fasting`)** — why it was prescribed, its reward, the white days (13, 14, 15) and why they fall in the middle of the month, what studies found about the moon and the human body, fasting and health, and the days on which one fasts or does not.
 - **The Hijri years (`/hijri/years`)** — how the years began to be counted, then 89 events from the birth of the Prophet ﷺ to today, by period and by month, each with the sentence of the historian who dates it and a link to the page.
 - **Dual Timeline (`/timeline`)** — the chronological sequence of the Prophets anchored on Qur'anic synchronisms with toggles for Hijri (BH / AH) and historical BCE/CE epochs.
 - **Interactive Relational Highlighting** — bidirectional focus between canvas relationship lines and the floating legend (parent, descendant, sacred marriage, sibling, cousin, legal guardianship).

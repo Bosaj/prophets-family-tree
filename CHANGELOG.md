@@ -4,6 +4,18 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.26.0] — 2026-12-23
+
+### Added
+
+- **Fasting** (`/fasting`, #79): why Allah prescribed it, with the aim that the Qur’an names, then the wisdoms that scholars drew from the texts, and its reward.
+- **The white days**: which they are, why they are called white and why they fall in the middle of the month, with the words of Ibn Hajar; what to do when they are missed; and the story of Adam’s skin, judged invented. The page shows the next white days for your place and a drawing of the moon on each night of the month.
+- **The moon and the human body**: the idea that the full moon stirs the blood comes from old medicine, not from a hadith. Studies on tides, births, sleep and cycles are cited for what they found, including those that disagree.
+- **Fasting and health**, in modest words: findings are mixed, “Fast and be healthy” has a weak chain, and who does not fast.
+- **Days to fast and days not to fast**, each with its hadith.
+- The menu and the search box lead to the page (“ayam albid”, “jours blancs”, “الأيام البيض”).
+- `verify:duas` checks the new Arabic texts (423 in all), and `audit:content` checks that each study exists.
+
 ## [2.25.0] — 2026-12-23
 
 ### Added

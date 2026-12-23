@@ -54,6 +54,8 @@ export function searchMonths(q: string) {
 
 const WORLD: L4 = { en: 'Civilisations of the world', fr: 'Civilisations du monde', ar: 'حضارات العالم', es: 'Civilizaciones del mundo' }
 
+const FASTING: L4 = { en: 'Fasting', fr: 'Le jeûne', ar: 'الصيام', es: 'El ayuno' }
+
 const CALENDAR: L4 = { en: 'The Hijri calendar', fr: 'Le calendrier hégirien', ar: 'التقويم الهجري', es: 'El calendario hégira' }
 
 /** One line of the list. */
@@ -68,7 +70,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
   const results = useMemo((): Hit[] => {
     const persons = search(q).slice(0, 12).map((p): Hit => ({ key: p.id, href: hrefOf({ name: 'person', id: p.id }), ar: p.name.ar, title: p.name, sub: p.sentTo && pick(p.sentTo.t) }))
     const peoples = searchPeoples(q).slice(0, 6).map((p): Hit => ({ key: p.href, href: p.href, ar: p.name.ar, title: p.name, sub: p.href.startsWith('/peoples/world') ? pick(WORLD) : t(p.href.startsWith('/peoples/today') ? 'peoplesTodayTitle' : 'peoplesTitle'), icon: Users }))
-    const months = searchMonths(q).slice(0, 6).map((m): Hit => ({ key: m.href, href: m.href, ar: m.name.ar, title: m.name, sub: pick(CALENDAR), icon: Moon }))
+    const months = searchMonths(q).slice(0, 6).map((m): Hit => ({ key: m.href, href: m.href, ar: m.name.ar, title: m.name, sub: pick(m.href.startsWith('/fasting') ? FASTING : CALENDAR), icon: Moon }))
     // A name typed in full comes first, whether it is a prophet or a people.
     const exact = (h: Hit) => [h.title.en, h.title.fr, h.ar, h.title.es ?? ''].some((n) => fold(n).split(/[^\p{L}\p{N}]+/u).includes(fold(q.trim())))
     return [...persons, ...peoples, ...months].sort((a, b) => Number(exact(b)) - Number(exact(a)))

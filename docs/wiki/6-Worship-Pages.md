@@ -7,6 +7,7 @@ Pages that help a reader pray, fast and follow the calendar. Every Arabic hadith
 | `/salat` The prayer | What the prayer is, its conditions, the ablution step by step, how to pray step by step (posture figures), the rak‘ahs of the five prayers, fixing the prayer (sujud al-sahw), praying behind an imam and arriving late, the Sunnah prayers, the funeral prayer, istikharah, the two Eids, Friday, the traveller’s and the eclipse prayers, the remembrance after the prayer | `src/data/salat.ts`, `src/data/salatMore.ts` |
 | `/times` Prayer times | Today's times for the reader's place, the next prayer, the parts of the day with their guidance, Friday | `src/data/awqat.ts`, `src/lib/prayerTimes.ts` |
 | `/duas` Supplications | How to make du‘a and when it is answered; what to say at each moment of the day, by occasion (morning and evening, sleep, home, mosque, food and fasting, travel, sickness, worry, weather, people); du‘as from the Qur’an (loaded from the Mushaf); forgiveness, comprehensive du‘as, refuge, steadfastness, well-being; in full with grades | `src/data/duaAdab.ts`, `src/data/hisn.ts` (new texts; morning, sleep and prayer remembrances come from `awqat.ts`, hardship from `duas.ts`) |
+| `/fasting` Fasting | Its wisdom and reward, the white days, the moon and the human body, health, days to fast and not to fast | `src/data/fastingWisdom.ts`, `src/lib/moon.ts`, `src/lib/fastDays.ts` |
 | `/hijri` The Hijri calendar | Today's date by country, how the calendar works, the twelve months, the good deeds of each and their reward, the Eids, al-Kahf 300/309, fasting reminders | `src/data/hijri.ts`, `src/data/monthDeeds.ts`, `src/lib/hijri.ts`, `src/data/fasting.ts`, `src/lib/fastDays.ts` |
 | `/islam` What is Islam? | The pillars, the articles of faith, common questions, more about Islam and Muslims, and the Prophet's supplications through his life (`#life`) | `src/data/islam.ts`, `src/data/duas.ts` |
 | `/quran` How the Qur’an was written and preserved | One verse in the four stages of the script, one shape for several letters, where today’s signs come from, fa and qaf in the Maghreb, who added the marks and why, the timeline from the first revelation to the printed Mushaf, the chains of Hafs and Warsh, the Qur’an and the hadith compared, the oldest manuscripts, common questions | `src/data/quranWriting.ts`, `src/lib/quranScript.ts`, `src/components/WritingStages.tsx` |
@@ -18,6 +19,14 @@ The steps follow the hadith (al-Bukhari 757 "pray as you have seen me pray", 789
 
 ## Place and time
 `src/lib/place.tsx` (`PlaceProvider`) starts from the device's time zone and is shared by the header clock, `/times`, `/hijri` and the home card. Morocco uses the Ministry of Habous method (Fajr 19°, ‘Isha 17°, with its minute adjustments).
+
+## Fasting
+`/fasting` (`src/data/fastingWisdom.ts`) explains fasting in six parts. Three rules keep it honest:
+- The reason for fasting is the one that the Qur’an gives. Health is never offered as the reason.
+- What a scholar deduced is shown as his view, with his sentence and its page. Where no hadith gives a reason, the page says so.
+- A study is cited for what its own abstract says, with its DOI. Studies that disagree are shown together.
+
+The moons are drawn by `src/lib/moon.ts` for a mean month. They are a drawing, not a calculation of tonight’s moon.
 
 ## The Hijri years
 `/hijri/years` (`src/data/hijriYears.ts`) lists events by period. Each event has its Hijri year, its month when the source names one, a level, and the sentence of the historian with its page. `?month=9` opens the page on the events of one month; `#badr` opens it at one event. The month cards of `/hijri` take their events from the same list. The years of the common era come from the arithmetical calendar (`ceYears` in `src/lib/hijri.ts`), in the Julian calendar before 15 October 1582.

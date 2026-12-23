@@ -90,7 +90,7 @@ flowchart TD
 | `scripts/trace-photo-credits.mjs` | Matches each photo to its Commons file and writes the credits |
 
 | `src/data/people/*.ts`, `people/loader.ts`, `peopleCore.ts` | People split by era: a light core for the tree and lists, full records loaded per page |
-| `src/data/salat.ts`, `salatMore.ts`, `fasting.ts`, `hijri.ts`, `arabicMonths.ts`, `monthDeeds.ts`, `hijriYears.ts`, `awqat.ts`, `duas.ts`, `hisn.ts`, `duaAdab.ts`, `hour.ts`, `islam.ts`, `hadithScience.ts`, `quranWriting.ts` | Worship and calendar pages; their Arabic quotes are checked by `verify:duas` |
+| `src/data/salat.ts`, `salatMore.ts`, `fasting.ts`, `hijri.ts`, `arabicMonths.ts`, `monthDeeds.ts`, `hijriYears.ts`, `fastingWisdom.ts`, `awqat.ts`, `duas.ts`, `hisn.ts`, `duaAdab.ts`, `hour.ts`, `islam.ts`, `hadithScience.ts`, `quranWriting.ts` | Worship and calendar pages; their Arabic quotes are checked by `verify:duas` |
 | `src/lib/hijri.ts`, `fastDays.ts`, `place.tsx`, `prayerTimes.ts` | Hijri engine (Umm al-Qura, Morocco from `MOROCCO_STARTS`, Diyanet), fasting days and `.ics`, the reader’s place and time, prayer times (adhan) |
 | `src/data/es/*.es.ts`, `src/data/es/long/*.json` | Spanish names per page, and the long Spanish texts keyed by `textKey(english)`, loaded only for Spanish readers |
 | `src/components/UpdatePrompt.tsx` | Registers the service worker, checks for new versions, reloads into them, offline notice |

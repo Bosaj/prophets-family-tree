@@ -85,6 +85,36 @@ export const BOOKS: Record<string, L3> = {
     ar: "ابن حجر العسقلاني، فتح الباري شرح صحيح البخاري، الحديث الأول",
     es: "Ibn Hayar al-‘Asqalani, Fath al-Bari, comentario del Sahih de al-Bujari, hadiz 1",
   },
+  fath: {
+    en: 'Ibn Hajar, Fath al-Bari (commentary on Sahih al-Bukhari)',
+    fr: 'Ibn Hajar, Fath al-Bari (commentaire du Sahih d’al-Bukhari)',
+    ar: 'ابن حجر، فتح الباري شرح صحيح البخاري',
+    es: 'Ibn Hayar, Fath al-Bari (comentario del Sahih de al-Bujari)',
+  },
+  zadmaad: {
+    en: 'Ibn al-Qayyim, Zad al-Ma‘ad (the guidance of the Prophet ﷺ)',
+    fr: 'Ibn al-Qayyim, Zad al-Ma‘ad (la voie du Prophète ﷺ)',
+    ar: 'ابن القيم، زاد المعاد في هدي خير العباد',
+    es: 'Ibn al-Qayyim, Zad al-Ma‘ad (la guía del Profeta ﷺ)',
+  },
+  kashshaf: {
+    en: 'Al-Buhuti, Kashshaf al-Qina‘ (Hanbali law)',
+    fr: 'Al-Buhuti, Kashshaf al-Qina‘ (droit hanbalite)',
+    ar: 'البهوتي، كشاف القناع عن متن الإقناع',
+    es: 'Al-Buhuti, Kashshaf al-Qina‘ (derecho hanbalí)',
+  },
+  qanun: {
+    en: 'Ibn Sina (Avicenna), al-Qanun (the Canon of Medicine)',
+    fr: 'Ibn Sina (Avicenne), al-Qanun (le Canon de la médecine)',
+    ar: 'ابن سينا، القانون في الطب',
+    es: 'Ibn Sina (Avicena), al-Qanun (el Canon de medicina)',
+  },
+  iraqi: {
+    en: 'Al-‘Iraqi, on the hadiths of the Ihya’ (with az-Zabidi)',
+    fr: 'Al-‘Iraqi, sur les hadiths de l’Ihya’ (avec az-Zabidi)',
+    ar: 'العراقي، تخريج أحاديث إحياء علوم الدين (مع الزبيدي)',
+    es: 'Al-‘Iraqi, sobre los hadices del Ihya’ (con az-Zabidi)',
+  },
   sultaniyya: {
     en: "Sahih al-Bukhari, the Sultaniyya edition (Bulaq, Cairo, 1311–1313 AH), printed from the copy of al-Yunini",
     fr: "Sahih al-Bukhari, l’édition Sultaniyya (Bulaq, Le Caire, 1311–1313 H), imprimée d’après la copie d’al-Yunini",
@@ -336,6 +366,11 @@ export const BOOKS: Record<string, L3> = {
 /** Where a book or an article can be read: the page that says what is cited. shamela.ws keeps one page per page of the book. */
 export const BOOK_URL: Partial<Record<string, string>> = {
   bidaya: 'https://shamela.ws/book/4445/1',
+  fath: 'https://shamela.ws/book/1673/2516',
+  zadmaad: 'https://shamela.ws/book/21713/502',
+  kashshaf: 'https://shamela.ws/book/622/2258',
+  qanun: 'https://shamela.ws/book/10706/290',
+  iraqi: 'https://shamela.ws/book/38171/1581',
   istiqsa: 'https://shamela.ws/book/6627/1',
   dawlaaliyya: 'https://shamela.ws/book/6638/1',
   muhkam: 'https://shamela.ws/book/5552/2',

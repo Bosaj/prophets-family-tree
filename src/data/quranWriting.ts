@@ -20,6 +20,12 @@ export interface BookQuote {
   p: string
 }
 
+/** A study or a page of a scientific body. */
+export interface Paper {
+  label: string
+  url: string
+}
+
 export interface QwPoint {
   id: string
   title: L4
@@ -29,6 +35,7 @@ export interface QwPoint {
   r: Ref[]
   quotes?: Supplication[]
   books?: BookQuote[]
+  papers?: Paper[]
   /** A page of this site that says more. */
   more?: { href: string; label: L4 }
 }
