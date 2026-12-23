@@ -4,6 +4,20 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.24.0] — 2026-12-23
+
+### Added
+
+- **Why each month has its name** (`/hijri#months`, #75). Each of the twelve months now shows the word its name comes from and the sentence that explains it: as-Sakhawi, quoted by Ibn Kathir, with a link to the page.
+- **The four sacred months** (`/hijri#sacred`): why they are called *hurum*, why three follow each other and Rajab stands alone, how the Arabs kept them and moved them, and what changes in them. A ring of the year shows that 11, 12 and 1 touch each other. Whether fighting is still forbidden in them is marked as debated, with both views.
+- The search box finds the months and the sacred months, in the four languages and under other spellings (“7orom”, “chaabane”, “الأشهر الحرم”).
+- Links to the parts of the page at the top of the Hijri calendar.
+- `verify:duas` checks the 21 new Arabic texts against the page or the hadith they name (305 in all).
+
+### Changed
+
+- The meanings of the names now follow the source they cite. “Rabi‘” is explained by settling in the camp, as as-Sakhawi does, and no longer only by the spring.
+
 ## [2.23.0] — 2026-12-21
 
 ### Added

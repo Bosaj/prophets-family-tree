@@ -1,6 +1,7 @@
 import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { I18nProvider } from './i18n'
+import { MONTH_SEARCH } from './data/hijriMonths'
 import App from './App'
 import { navigate } from './lib/router'
 import { NATIONS } from './data/nations'
@@ -281,6 +282,11 @@ describe('App', () => {
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('The Hijri calendar')
     expect(screen.getByRole('heading', { name: 'The twelve months' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'The two Eids' })).toBeInTheDocument()
+    const sacred = screen.getByRole('region', { name: 'The four sacred months' })
+    expect(within(sacred).getByRole('heading', { name: 'Why they are called “sacred”' })).toBeInTheDocument()
+    expect([...sacred.querySelectorAll('ol a')].map((a) => a.getAttribute('href'))).toEqual(['/hijri#month-11', '/hijri#month-12', '/hijri#month-1', '/hijri#month-7'])
+    for (const { href } of MONTH_SEARCH) expect(document.getElementById(href.split('#')[1]!), href).not.toBeNull()
+    expect(document.querySelector('#month-7 a[href="https://shamela.ws/book/8473/1946"]')).not.toBeNull()
     expect(screen.getByRole('heading', { name: 'Three hundred years, and nine more' })).toBeInTheDocument()
   })
 

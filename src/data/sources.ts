@@ -301,6 +301,18 @@ export const BOOKS: Record<string, L3> = {
     ar: 'القرطبي، الجامع لأحكام القرآن',
     es: 'Al-Qurtubi, al-Yami‘ li-Ahkam al-Qur’an',
   },
+  saadi: {
+    en: 'As-Sa‘di, Taysir al-Karim ar-Rahman (Tafsir)',
+    fr: 'As-Sa‘di, Taysir al-Karim ar-Rahman (Tafsir)',
+    ar: 'السعدي، تيسير الكريم الرحمن',
+    es: 'As-Sa‘di, Taysir al-Karim ar-Rahman (Tafsir)',
+  },
+  nasafi: {
+    en: 'An-Nasafi, Madarik at-Tanzil (Tafsir)',
+    fr: 'An-Nasafi, Madarik at-Tanzil (Tafsir)',
+    ar: 'النسفي، مدارك التنزيل وحقائق التأويل',
+    es: 'An-Nasafi, Madarik at-Tanzil (Tafsir)',
+  },
   historians: {
     en: 'Estimates of modern historians — not from Islamic sources',
     fr: 'Estimations des historiens modernes — pas des sources islamiques',

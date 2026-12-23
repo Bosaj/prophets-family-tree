@@ -185,6 +185,7 @@ export interface HijriMonth {
   n: number
   ar: string
   name: L4
+  /** The word the name comes from. Why the month has it: MONTH_WHY in arabicMonths.ts. */
   meaning: L4
   sacred?: boolean
   days: MonthDay[]
@@ -198,7 +199,7 @@ export const MONTHS: HijriMonth[] = [
     n: 1,
     ar: 'مُحَرَّم',
     name: t('Muharram', 'Mouharram', 'محرم', 'Muharram'),
-    meaning: t('“Made sacred”: fighting was forbidden in it.', '« Rendu sacré » : on y interdisait le combat.', 'سُمّي لتحريم القتال فيه.', '«Hecho sagrado»: en él se prohibía combatir.'),
+    meaning: t('“Made sacred”, from haram.', '« Rendu sacré », de haram.', 'من الحُرمة.', '«Hecho sagrado», de haram.'),
     sacred: true,
     days: [
       {
@@ -221,7 +222,7 @@ export const MONTHS: HijriMonth[] = [
     n: 2,
     ar: 'صَفَر',
     name: t('Safar', 'Safar', 'صفر', 'Safar'),
-    meaning: t('Said to come from ṣifr, “empty”: homes emptied when people set out.', 'Viendrait de ṣifr, « vide » : les maisons se vidaient quand les gens partaient.', 'قيل: من الصِّفر، لخلوّ البيوت إذا خرج أهلها.', 'Vendría de ṣifr, «vacío»: las casas se vaciaban cuando la gente partía.'),
+    meaning: t('From safira, “to be empty”.', 'De safira, « être vide ».', 'من صَفِر المكان: خلا.', 'De safira, «estar vacío».'),
     days: [
       {
         title: t('No bad omen in Safar', 'Pas de mauvais présage en Safar', 'لا شؤم في صفر', 'Ningún mal augurio en Safar'),
@@ -236,7 +237,7 @@ export const MONTHS: HijriMonth[] = [
     n: 3,
     ar: 'رَبِيع الأَوَّل',
     name: t('Rabi‘ al-Awwal', 'Rabi‘ al-Awwal', 'ربيع الأول', 'Rabi‘ al-Awwal'),
-    meaning: t('“First spring”: named when it fell in spring.', '« Premier printemps » : nommé quand il tombait au printemps.', 'سُمّي لوقوعه في الربيع حين سُمّي.', '«Primera primavera»: así llamado cuando caía en primavera.'),
+    meaning: t('From irtiba‘, “to settle in the camp”; rabi‘ is also the word for spring.', 'D’irtiba‘, « se fixer au campement » ; rabi‘ veut aussi dire printemps.', 'من الارتباع، والربيع أيضًا اسم الفصل المعروف.', 'De irtiba‘, «asentarse en el campamento»; rabi‘ también significa primavera.'),
     days: [
       {
         title: t('His birth, the Hijrah and his death', 'Sa naissance, l’Hégire et sa mort', 'مولده وهجرته ووفاته', 'Su nacimiento, la Hégira y su muerte'),
@@ -251,28 +252,28 @@ export const MONTHS: HijriMonth[] = [
     n: 4,
     ar: 'رَبِيع الآخِر',
     name: t('Rabi‘ al-Akhir', 'Rabi‘ al-Akhir', 'ربيع الآخر', 'Rabi‘ al-Ajir'),
-    meaning: t('“Second spring”, also called Rabi‘ ath-Thani.', '« Second printemps », dit aussi Rabi‘ ath-Thani.', 'ويقال: ربيع الثاني.', '«Segunda primavera», también llamado Rabi‘ az-Zani.'),
+    meaning: t('“The other Rabi‘”, also called Rabi‘ ath-Thani, the second.', '« L’autre Rabi‘ », dit aussi Rabi‘ ath-Thani, le second.', 'ويقال: ربيع الثاني.', '«El otro Rabi‘», también llamado Rabi‘ az-Zani, el segundo.'),
     days: [],
   },
   {
     n: 5,
     ar: 'جُمَادَى الأُولَى',
     name: t('Jumada al-Ula', 'Joumada al-Oula', 'جمادى الأولى', 'Yumada al-Ula'),
-    meaning: t('From jamad, “frozen” or “dry”: named in a cold, dry season.', 'De jamad, « gelé » ou « sec » : nommé à une saison froide et sèche.', 'من الجَمَد، لجمود الماء فيه حين سُمّي.', 'De yamad, «helado» o «seco»: así llamado en una estación fría y seca.'),
+    meaning: t('From jumud, “freezing”.', 'De jumud, « le gel ».', 'من الجمود.', 'De yumud, «helarse».'),
     days: [],
   },
   {
     n: 6,
     ar: 'جُمَادَى الآخِرَة',
     name: t('Jumada al-Akhirah', 'Joumada al-Akhira', 'جمادى الآخرة', 'Yumada al-Ajira'),
-    meaning: t('The second Jumada, also called Jumada ath-Thaniyah.', 'Le second Joumada, dit aussi Joumada ath-Thaniya.', 'ويقال: جمادى الثانية.', 'El segundo Yumada, también llamado Yumada az-Zaniya.'),
+    meaning: t('“The other Jumada”, also called Jumada ath-Thaniyah, the second.', '« L’autre Joumada », dit aussi Joumada ath-Thaniya, le second.', 'ويقال: جمادى الثانية.', '«El otro Yumada», también llamado Yumada az-Zaniya, el segundo.'),
     days: [],
   },
   {
     n: 7,
     ar: 'رَجَب',
     name: t('Rajab', 'Rajab', 'رجب', 'Rayab'),
-    meaning: t('From tarjib, “to honour”: they honoured it by laying down arms.', 'De tarjib, « honorer » : on l’honorait en déposant les armes.', 'من الترجيب وهو التعظيم.', 'De taryib, «honrar»: lo honraban dejando las armas.'),
+    meaning: t('From tarjib, “to honour”.', 'De tarjib, « honorer ».', 'من الترجيب.', 'De taryib, «honrar».'),
     sacred: true,
     days: [
       {
@@ -287,7 +288,7 @@ export const MONTHS: HijriMonth[] = [
     n: 8,
     ar: 'شَعْبَان',
     name: t('Sha‘ban', 'Cha‘ban', 'شعبان', 'Sha‘ban'),
-    meaning: t('From tasha‘‘ub, “branching out”: the tribes dispersed in it.', 'De tasha‘‘ub, « se ramifier » : les tribus s’y dispersaient.', 'من التشعب، لتشعب القبائل فيه.', 'De tasha‘‘ub, «ramificarse»: las tribus se dispersaban en él.'),
+    meaning: t('From tasha‘‘ub, “branching out”.', 'De tasha‘‘ub, « se ramifier ».', 'من التشعّب.', 'De tasha‘‘ub, «ramificarse».'),
     days: [
       {
         title: t('The month he fasted most outside Ramadan', 'Le mois où il jeûnait le plus hors Ramadan', 'أكثر شهر صامه بعد رمضان', 'El mes en que más ayunaba fuera de Ramadán'),
@@ -302,7 +303,7 @@ export const MONTHS: HijriMonth[] = [
     n: 9,
     ar: 'رَمَضَان',
     name: t('Ramadan', 'Ramadan', 'رمضان', 'Ramadán'),
-    meaning: t('From ramaḍ, “scorching heat”: named in a hot season.', 'De ramaḍ, « chaleur brûlante » : nommé à une saison chaude.', 'من الرَّمَض، لشدة الحر حين سُمّي.', 'De ramaḍ, «calor abrasador»: así llamado en una estación calurosa.'),
+    meaning: t('From ramda’, “burning heat”.', 'De ramda’, « chaleur brûlante ».', 'من الرمضاء.', 'De ramda’, «calor abrasador».'),
     days: [
       {
         title: t('The month of the Qur’an, and the Night of Decree', 'Le mois du Coran, et la Nuit du Destin', 'شهر القرآن وليلة القدر', 'El mes del Corán, y la Noche del Decreto'),
@@ -317,7 +318,7 @@ export const MONTHS: HijriMonth[] = [
     n: 10,
     ar: 'شَوَّال',
     name: t('Shawwal', 'Chawwal', 'شوال', 'Shawwal'),
-    meaning: t('From shawl, “lifting”: said of she-camels raising their tails in that season.', 'De shawl, « lever » : se dit des chamelles levant la queue à cette saison.', 'من شَوَلان الإبل بأذنابها.', 'De shawl, «levantar»: se dice de las camellas que alzan la cola en esa estación.'),
+    meaning: t('From shala, “to raise”.', 'De shala, « lever ».', 'من شالت الناقة بذنبها: رفعته.', 'De shala, «alzar».'),
     days: [
       {
         title: t('Eid al-Fitr, then six days', 'L’Aïd al-Fitr, puis six jours', 'عيد الفطر ثم ست من شوال', 'El Eid al-Fitr, y luego seis días'),
@@ -332,7 +333,7 @@ export const MONTHS: HijriMonth[] = [
     n: 11,
     ar: 'ذُو القَعْدَة',
     name: t('Dhu al-Qa‘dah', 'Dhou al-Qa‘da', 'ذو القعدة', 'Dhu al-Qa‘da'),
-    meaning: t('“The one of sitting”: they sat back from fighting.', '« Celui où l’on s’assoit » : on s’abstenait de combattre.', 'لقعودهم فيه عن القتال.', '«El de sentarse»: se abstenían de combatir.'),
+    meaning: t('“The one of sitting”, from qu‘ud.', '« Celui où l’on s’assoit », de qu‘ud.', 'من القعود.', '«El de sentarse», de qu‘ud.'),
     sacred: true,
     days: [
       {
@@ -348,7 +349,7 @@ export const MONTHS: HijriMonth[] = [
     n: 12,
     ar: 'ذُو الحِجَّة',
     name: t('Dhu al-Hijjah', 'Dhou al-Hijja', 'ذو الحجة', 'Dhu al-Hiyya'),
-    meaning: t('“The one of the pilgrimage”.', '« Celui du pèlerinage ».', 'لوقوع الحج فيه.', '«El de la peregrinación».'),
+    meaning: t('“The one of the pilgrimage”, from Hajj.', '« Celui du pèlerinage », de Hajj.', 'من الحج.', '«El de la peregrinación», de Hayy.'),
     sacred: true,
     days: [
       {

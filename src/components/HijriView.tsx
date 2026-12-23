@@ -2,7 +2,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { CalendarDays, Info, Moon, Sunset } from 'lucide-react'
 import { useI18n } from '../i18n'
 import type { L4, Lang } from '../data/types'
-import { EID_STEPS, HIJRI_INTRO, KAHF, MONTHS, OCCASIONS, OTHER_COUNTRIES, SACRED_MONTHS_QUOTE, SACRED_NOTE } from '../data/hijri'
+import { MONTH_WHY, NAMES_POINT } from '../data/arabicMonths'
+import { EID_STEPS, HIJRI_INTRO, KAHF, MONTHS, OCCASIONS, OTHER_COUNTRIES, SACRED_NOTE } from '../data/hijri'
 import { diyanetDate, hijri, moroccoDate, nextOccurrence, solarToLunar, type HDate, type MoroccoStatus } from '../lib/hijri'
 import { arabicCount } from '../lib/arabicCount'
 import { dayTimes, PLACES } from '../lib/prayerTimes'
@@ -10,6 +11,8 @@ import { usePlace } from '../lib/place'
 import { DuaCard } from './DuasView'
 import { Step } from './HourView'
 import { FastingReminders } from './FastingReminders'
+import { Body, BookCard } from './PointBody'
+import { SACRED_TITLE, SacredMonths } from './SacredMonths'
 import { A, LevelChip, q, RefChip } from './ui'
 
 const t = (en: string, fr: string, ar: string, es: string): L4 => ({ en, fr, ar, es })
@@ -20,11 +23,12 @@ const UI = {
   kicker: t('Live, from the moon', 'En direct, d’après la lune', 'مباشر، على منازل القمر', 'En directo, según la luna'),
   title: t('The Hijri calendar', 'Le calendrier hégirien', 'التقويم الهجري', 'El calendario hégira'),
   lead: t(
-    'Today’s Hijri date where you are and in several countries, how the calendar works, its twelve months, the two Eids, and the 300 and 309 years of the Cave.',
-    'La date hégirienne d’aujourd’hui chez vous et dans plusieurs pays, le fonctionnement du calendrier, ses douze mois, les deux Aïds, et les 300 et 309 ans de la Caverne.',
-    'التاريخ الهجري اليوم حيث أنت وفي عدة بلدان، وكيف يعمل التقويم، وشهوره الاثنا عشر، والعيدان، وثلاثمائة سنين وتسع في سورة الكهف.',
-    'La fecha hégira de hoy donde estás y en varios países, cómo funciona el calendario, sus doce meses, los dos Eid, y los 300 y 309 años de la Cueva.',
+    'Today’s Hijri date where you are and in several countries, how the calendar works, its twelve months and why they have their names, the four sacred months, the two Eids, and the 300 and 309 years of the Cave.',
+    'La date hégirienne d’aujourd’hui chez vous et dans plusieurs pays, le fonctionnement du calendrier, ses douze mois et l’origine de leurs noms, les quatre mois sacrés, les deux Aïds, et les 300 et 309 ans de la Caverne.',
+    'التاريخ الهجري اليوم حيث أنت وفي عدة بلدان، وكيف يعمل التقويم، وشهوره الاثنا عشر وسبب تسميتها، والأشهر الحُرُم، والعيدان، وثلاثمائة سنين وتسع في سورة الكهف.',
+    'La fecha hégira de hoy donde estás y en varios países, cómo funciona el calendario, sus doce meses y el porqué de sus nombres, los cuatro meses sagrados, los dos Eid, y los 300 y 309 años de la Cueva.',
   ),
+  jump: t('On this page', 'Sur cette page', 'في هذه الصفحة', 'En esta página'),
   place: t('Place', 'Lieu', 'المكان', 'Lugar'),
   tonight: t('The Hijri day changes at Maghrib. Tonight at {time} begins', 'Le jour hégirien change au Maghrib. Ce soir à {time} commence', 'يتغير اليوم الهجري عند المغرب. الليلة عند {time} يبدأ', 'El día hégira cambia en el Magrib. Esta noche a las {time} empieza'),
   begun: t('Since Maghrib at {time}, it is already the night of', 'Depuis le Maghrib à {time}, c’est déjà la nuit du', 'منذ المغرب عند {time} دخلت ليلة', 'Desde el Magrib a las {time}, ya es la noche del'),
@@ -56,9 +60,9 @@ const UI = {
   method: t('Method', 'Méthode', 'الطريقة', 'Método'),
   explain: t('How the calendar works', 'Comment fonctionne le calendrier', 'كيف يعمل التقويم', 'Cómo funciona el calendario'),
   months: t('The twelve months', 'Les douze mois', 'الشهور الاثنا عشر', 'Los doce meses'),
-  monthsLead: t('Their names, what the classical lexicographers say they mean, and what the Sunnah says about each.', 'Leurs noms, leur sens selon les lexicographes classiques, et ce qu’en dit la Sunna.', 'أسماؤها، ومعانيها عند أهل اللغة، وما ورد فيها من السنة.', 'Sus nombres, su sentido según los lexicógrafos clásicos y lo que dice la Sunna de cada uno.'),
+  monthsLead: t('Why each month has its name, and what the Sunnah says about it.', 'Pourquoi chaque mois porte son nom, et ce qu’en dit la Sunna.', 'لماذا سُمّي كل شهر باسمه، وما ورد فيه من السنة.', 'Por qué cada mes tiene su nombre, y lo que dice de él la Sunna.'),
   now: t('Now', 'En cours', 'الشهر الحالي', 'Ahora'),
-  meaningLevel: t('The meanings of the names come from the Arabic lexicons.', 'Le sens des noms vient des lexiques arabes.', 'معاني الأسماء من معاجم اللغة.', 'El sentido de los nombres procede de los léxicos árabes.'),
+  meaningLevel: t('These reasons are those of as-Sakhawi, quoted by Ibn Kathir. For some names, other reasons are reported too.', 'Ces raisons sont celles d’as-Sakhawi, cité par Ibn Kathir. Pour certains noms, d’autres raisons sont aussi rapportées.', 'هذه التعليلات للسخاوي كما نقلها ابن كثير، ورُويت في بعض الأسماء تعليلات أخرى.', 'Estas razones son las de as-Sajawi, citado por Ibn Kazir. Para algunos nombres se relatan también otras razones.'),
   coming: t('Coming up', 'Prochainement', 'القادم', 'Próximamente'),
   comingLead: t(
     'Dates by Umm al-Qura. Ramadan, the Eids and ‘Arafah begin with each country’s announcement and can differ by a day.',
@@ -77,6 +81,13 @@ const UI = {
   more: t('Prayer times and the day', 'Horaires de prière et la journée', 'مواقيت الصلاة واليوم', 'Horarios de oración y el día'),
 }
 
+const JUMP: { id: string; label: L4 }[] = [
+  { id: 'months', label: UI.months },
+  { id: 'sacred', label: SACRED_TITLE },
+  { id: 'coming', label: UI.coming },
+  { id: 'eids', label: UI.eids },
+]
+
 function dayIn(tz: string, now: Date, offset: number): Date {
   const parts = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(now)
   const [y, m, d] = parts.split('-').map(Number) as [number, number, number]
@@ -88,6 +99,14 @@ export function HijriView() {
   const { place, setPlace, now } = usePlace()
   const [turkey, setTurkey] = useState<HDate | null | 'loading'>('loading')
   const [solar, setSolar] = useState(300)
+
+  // A link from the search box opens the page at one month, or at the sacred months.
+  useEffect(() => {
+    const id = location.hash.slice(1)
+    if (!id || id === 'reminders') return
+    const frame = requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView())
+    return () => cancelAnimationFrame(frame)
+  }, [])
 
   // Turkey: the Diyanet date, once per civil day in Istanbul
   const istanbulDay = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(now)
@@ -156,6 +175,13 @@ export function HijriView() {
           <span className="gold-text">{q(pick(UI.title))}</span>
         </h1>
         <p className="mt-5 text-base leading-relaxed text-pretty text-ink-2">{q(pick(UI.lead))}</p>
+        <nav aria-label={pick(UI.jump)} className="mt-6 flex flex-wrap justify-center gap-2">
+          {JUMP.map(({ id, label }) => (
+            <a key={id} href={`#${id}`} className="rounded-full border border-white/10 px-4 py-1.5 text-sm text-ink-2 transition-colors hover:border-gold/40 hover:text-ink">
+              {pick(label)}
+            </a>
+          ))}
+        </nav>
       </header>
 
       {/* Today where the reader is */}
@@ -259,15 +285,16 @@ export function HijriView() {
       </section>
 
       {/* The twelve months */}
-      <section className="mb-14">
+      <section id="months" className="mb-14 scroll-mt-24">
         <h2 className="text-2xl font-semibold text-ink sm:text-3xl">{q(pick(UI.months))}</h2>
         <p className="mt-2 max-w-2xl text-ink-2">{q(pick(UI.monthsLead))}</p>
-        <div className="mt-5">
-          <DuaCard d={SACRED_MONTHS_QUOTE} compact />
-        </div>
+        <article className="glass mt-6 rounded-3xl p-5 sm:p-6">
+          <h3 className="text-lg font-semibold text-ink text-balance">{q(pick(NAMES_POINT.title))}</h3>
+          <Body p={NAMES_POINT} />
+        </article>
         <div className="mt-6 grid items-start gap-4 md:grid-cols-2">
           {MONTHS.map((mo) => (
-            <article key={mo.n} id={`month-${mo.n}`} className={`min-w-0 rounded-2xl border p-5 ${mo.n === currentMonth ? 'border-gold/50 bg-gold/[0.06]' : 'border-white/10 bg-white/[0.02]'}`}>
+            <article key={mo.n} id={`month-${mo.n}`} className={`min-w-0 scroll-mt-24 rounded-2xl border p-5 ${mo.n === currentMonth ? 'border-gold/50 bg-gold/[0.06]' : 'border-white/10 bg-white/[0.02]'}`}>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="grid size-7 place-items-center rounded-full bg-night-2 text-xs font-semibold text-gold ring-1 ring-gold/40">{mo.n}</span>
                 <h3 className="text-lg font-semibold text-ink">
@@ -277,7 +304,8 @@ export function HijriView() {
                 {mo.sacred && <span className="rounded-full border border-gold/40 bg-gold/10 px-2.5 py-0.5 text-xs text-gold">{q(pick(SACRED_NOTE))}</span>}
                 {mo.n === currentMonth && <span className="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-2.5 py-0.5 text-xs text-emerald-300">{q(pick(UI.now))}</span>}
               </div>
-              <p className="mt-2 text-sm text-ink-2">{q(pick(mo.meaning))}</p>
+              <p className="mt-2 mb-3 text-sm text-ink-2">{q(pick(mo.meaning))}</p>
+              <BookCard b={MONTH_WHY[mo.n]!} />
               {mo.days.map((d, i) => (
                 <div key={i} className="mt-4 border-t border-white/5 pt-3">
                   <p className="text-sm font-semibold text-ink">{q(pick(d.title))}</p>
@@ -303,8 +331,10 @@ export function HijriView() {
         </p>
       </section>
 
+      <SacredMonths current={currentMonth} />
+
       {/* Coming up */}
-      <section className="mb-14">
+      <section id="coming" className="mb-14 scroll-mt-24">
         <h2 className="flex items-center gap-2 text-2xl font-semibold text-ink sm:text-3xl">
           <CalendarDays aria-hidden="true" className="size-6 text-gold" /> {q(pick(UI.coming))}
         </h2>
@@ -336,7 +366,7 @@ export function HijriView() {
       <FastingReminders />
 
       {/* The two Eids */}
-      <section className="mb-14">
+      <section id="eids" className="mb-14 scroll-mt-24">
         <h2 className="text-2xl font-semibold text-ink sm:text-3xl">{q(pick(UI.eids))}</h2>
         <ol className="relative mt-8 space-y-10 border-s border-gold/20 ps-6 sm:ps-10">
           {EID_STEPS.map((s, i) => (

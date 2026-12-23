@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { CornerDownLeft, Search as SearchIcon, Users } from 'lucide-react'
+import { CornerDownLeft, Moon, Search as SearchIcon, Users } from 'lucide-react'
 import { useI18n } from '../i18n'
 import { peopleCore } from '../data/peopleCore'
+import { MONTH_SEARCH } from '../data/hijriMonths'
 import { PEOPLE_INDEX, type PeopleEntry } from '../data/peoplesIndex'
 import { SIGN_SEARCH_HINTS } from '../data/signSearchHints'
 import type { L4, PersonSummary } from '../data/types'
@@ -43,10 +44,20 @@ export function searchPeoples(q: string): PeopleEntry[] {
   return f.length < 2 ? [] : PEOPLES.filter((x) => x.h.includes(f)).map((x) => x.p)
 }
 
+const MONTHS = MONTH_SEARCH.map((m) => ({ m, h: fold(`${m.name.en} | ${m.name.fr} | ${m.name.ar} | ${m.name.es} | ${m.hints}`) }))
+
+/** The Hijri months, their names and the four sacred ones. */
+export function searchMonths(q: string) {
+  const f = fold(q.trim()).replace(/^ال(?=.{2})/, '')
+  return f.length < 2 ? [] : MONTHS.filter((x) => x.h.includes(f)).map((x) => x.m)
+}
+
 const WORLD: L4 = { en: 'Civilisations of the world', fr: 'Civilisations du monde', ar: 'حضارات العالم', es: 'Civilizaciones del mundo' }
 
+const CALENDAR: L4 = { en: 'The Hijri calendar', fr: 'Le calendrier hégirien', ar: 'التقويم الهجري', es: 'El calendario hégira' }
+
 /** One line of the list. */
-type Hit = { key: string; href: string; ar: string; title: L4 | PersonSummary['name']; sub?: string; people?: boolean }
+type Hit = { key: string; href: string; ar: string; title: L4 | PersonSummary['name']; sub?: string; icon?: typeof Users }
 
 export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { t, pick } = useI18n()
@@ -56,10 +67,11 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
   const [active, setActive] = useState(0)
   const results = useMemo((): Hit[] => {
     const persons = search(q).slice(0, 12).map((p): Hit => ({ key: p.id, href: hrefOf({ name: 'person', id: p.id }), ar: p.name.ar, title: p.name, sub: p.sentTo && pick(p.sentTo.t) }))
-    const peoples = searchPeoples(q).slice(0, 6).map((p): Hit => ({ key: p.href, href: p.href, ar: p.name.ar, title: p.name, sub: p.href.startsWith('/peoples/world') ? pick(WORLD) : t(p.href.startsWith('/peoples/today') ? 'peoplesTodayTitle' : 'peoplesTitle'), people: true }))
+    const peoples = searchPeoples(q).slice(0, 6).map((p): Hit => ({ key: p.href, href: p.href, ar: p.name.ar, title: p.name, sub: p.href.startsWith('/peoples/world') ? pick(WORLD) : t(p.href.startsWith('/peoples/today') ? 'peoplesTodayTitle' : 'peoplesTitle'), icon: Users }))
+    const months = searchMonths(q).slice(0, 6).map((m): Hit => ({ key: m.href, href: m.href, ar: m.name.ar, title: m.name, sub: pick(CALENDAR), icon: Moon }))
     // A name typed in full comes first, whether it is a prophet or a people.
     const exact = (h: Hit) => [h.title.en, h.title.fr, h.ar, h.title.es ?? ''].some((n) => fold(n).split(/[^\p{L}\p{N}]+/u).includes(fold(q.trim())))
-    return [...persons, ...peoples].sort((a, b) => Number(exact(b)) - Number(exact(a)))
+    return [...persons, ...peoples, ...months].sort((a, b) => Number(exact(b)) - Number(exact(a)))
   }, [q, pick, t])
 
   useEffect(() => {
@@ -128,9 +140,9 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
               onClick={() => go(p)}
               className={`flex cursor-pointer items-center gap-4 rounded-2xl px-4 py-3 ${i === active ? 'bg-white/10' : ''}`}
             >
-              {p.people ? (
+              {p.icon ? (
                 <span className="flex w-24 shrink-0 justify-start text-gold">
-                  <Users className="size-5" aria-hidden="true" />
+                  <p.icon className="size-5" aria-hidden="true" />
                 </span>
               ) : (
                 <span className="ar-name gold-text w-24 shrink-0 text-2xl font-bold">{p.ar}</span>

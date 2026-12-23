@@ -1,4 +1,4 @@
-// The twelve Hijri month names, without the rest of the calendar page, for the header clock and the home card.
+// The twelve Hijri month names, without the rest of the calendar page, for the header clock, the home card and the search box.
 // A test checks they match MONTHS in hijri.ts.
 import type { L4 } from './types'
 
@@ -15,4 +15,11 @@ export const MONTH_NAMES: L4[] = [
   { en: "Shawwal", fr: "Chawwal", ar: "شوال", es: "Shawwal" },
   { en: "Dhu al-Qa‘dah", fr: "Dhou al-Qa‘da", ar: "ذو القعدة", es: "Dhu al-Qa‘da" },
   { en: "Dhu al-Hijjah", fr: "Dhou al-Hijja", ar: "ذو الحجة", es: "Dhu al-Hiyya" },
+]
+
+/** What the search box offers for the months: `hints` are other names and spellings readers may type. */
+export const MONTH_SEARCH: { href: string; name: L4; hints: string }[] = [
+  { href: '/hijri#sacred', name: { en: 'The four sacred months', fr: 'Les quatre mois sacrés', ar: 'الأشهر الحُرُم', es: 'Los cuatro meses sagrados' }, hints: 'ashhur al-hurum horom 7orom hourm haram شهر حرام أشهر حرم الشهر الحرام sacred month mois sacré mes sagrado' },
+  { href: '/hijri#months', name: { en: 'The names of the Arabic months', fr: 'Les noms des mois arabes', ar: 'أسماء الشهور العربية', es: 'Los nombres de los meses árabes' }, hints: 'hijri months mois hégiriens lunaires meses lunares شهور هجرية قمرية شهر عربي' },
+  ...['mouharam moharram', '', 'rabii 1 premier first', 'rabii 2 rabi thani ربيع الثاني', 'joumada 1', 'joumada 2 thania جمادى الثانية', 'redjeb', 'chaabane shaaban', 'ramadhan', 'shawal chawal', 'dhul qidah dou kaada', 'dhul hijja dou hijja'].map((hints, i) => ({ href: `/hijri#month-${i + 1}`, name: MONTH_NAMES[i]!, hints })),
 ]
