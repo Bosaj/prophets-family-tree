@@ -1,4 +1,4 @@
-import { BookOpenText, ExternalLink, Link2 } from 'lucide-react'
+import { BookOpenText, ExternalLink, FlaskConical, Link2 } from 'lucide-react'
 import { useI18n } from '../i18n'
 import type { L4, Ref } from '../data/types'
 import { BOOKS } from '../data/sources'
@@ -9,6 +9,7 @@ import { A, LevelChip, q, RefChip } from './ui'
 const PAGE: L4 = { en: 'p.', fr: 'p.', ar: 'ص', es: 'p.' }
 
 export function Chips({ refs, level }: { refs: Ref[]; level?: QwPoint['l'] }) {
+  if (!level && refs.length === 0) return null
   return (
     <div className="mt-3 flex flex-wrap gap-1.5">
       {level && <LevelChip level={level} />}
@@ -79,6 +80,15 @@ export function Body({ p }: { p: QwPoint }) {
           {p.quotes?.map((d) => <DuaCard key={d.id} d={d} compact />)}
           {p.books?.map((b) => <BookCard key={b.id} b={b} />)}
         </div>
+      )}
+      {p.papers && (
+        <p className="mt-3 flex flex-wrap gap-1.5">
+          {p.papers.map((x) => (
+            <a key={x.url} className="ref" href={x.url} target="_blank" rel="noopener noreferrer">
+              <FlaskConical aria-hidden="true" className="size-3" /> <bdi>{x.label}</bdi> <ExternalLink aria-hidden="true" className="size-2.5 opacity-60" />
+            </a>
+          ))}
+        </p>
       )}
       {p.more && (
         <p className="mt-3">

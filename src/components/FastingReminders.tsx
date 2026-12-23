@@ -53,6 +53,11 @@ export function FastingReminders() {
         <BellRing aria-hidden="true" className="size-6 text-gold" /> {q(pick(FAST_UI.title))}
       </h2>
       <p className="mt-3 max-w-2xl leading-relaxed text-ink-2 text-pretty">{q(pick(FAST_UI.lead))}</p>
+      <p className="mt-3">
+        <A href="/fasting" className="text-sm font-medium text-gold hover:text-gold-2">
+          {q(pick(FAST_UI.about))}
+        </A>
+      </p>
       <ul className="mt-6 grid gap-2 sm:grid-cols-2">
         {groups.map((g) => {
           const f = g[0]!

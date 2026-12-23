@@ -20,6 +20,7 @@ import { NATION_QUOTES, NATION_REFS } from '../src/data/nations.ts'
 import { SPREAD_QUOTES, SPREAD_REFS } from '../src/data/peoplesToday.ts'
 import { ROOTS_REFS } from '../src/data/peoplesRoots.ts'
 import { ORIGIN_BOOKS, ORIGIN_REFS } from '../src/data/prophetOrigins.ts'
+import { FASTING_BOOKS, FASTING_QUOTES, FASTING_REFS } from '../src/data/fastingWisdom.ts'
 import { YEAR_BOOKS, YEAR_REFS } from '../src/data/hijriYears.ts'
 import { DEED_QUOTES, DEED_REFS } from '../src/data/monthDeeds.ts'
 import { WORLD_BOOKS, WORLD_REFS } from '../src/data/worldCivs.ts'
@@ -108,6 +109,8 @@ const items = [
   ...MONTH_QUOTES,
   // 2.25.0: the reward of good deeds, month by month
   ...DEED_QUOTES,
+  // 2.26.0: fasting and the white days
+  ...FASTING_QUOTES,
   // 2.10.0: the prayer, the ablution and the Sunnah prayers
   ...SALAT_QUOTES,
   ...FAST_QUOTES,
@@ -144,6 +147,7 @@ refsOnly.push(
   ...HIJRI_REFS,
   ...MONTH_REFS,
   ...DEED_REFS,
+  ...FASTING_REFS,
   ...YEAR_REFS,
   ...SALAT_REFS,
   ...FAST_REFS,
@@ -211,7 +215,7 @@ for (const it of refsOnly) {
 
 // Sentences copied from the classical books: each must be on the page it names (text of al-Maktaba al-Shamela, read
 // through turath.io, which uses the same numbering as the shamela.ws links of the site).
-for (const b of [...QURAN_WRITING_BOOKS, ...ORIGIN_BOOKS, ...WORLD_BOOKS, ...MONTH_BOOKS, ...YEAR_BOOKS]) {
+for (const b of [...QURAN_WRITING_BOOKS, ...ORIGIN_BOOKS, ...WORLD_BOOKS, ...MONTH_BOOKS, ...YEAR_BOOKS, ...FASTING_BOOKS]) {
   const [book, page] = b.at
   let text = null
   for (let i = 0; i < 3 && !text; i++) {

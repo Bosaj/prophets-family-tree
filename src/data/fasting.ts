@@ -140,6 +140,7 @@ export const FAST_UI = {
     'أيام الصيام المستحبة القادمة في مكانك، والعيدان. أضفها إلى تقويم هاتفك: لكل يوم تذكير في الساعة الثامنة مساء اليوم السابق.',
     'Los próximos días de ayuno recomendados para tu lugar, y los Eid. Añádelos al calendario de tu teléfono: cada uno lleva un recordatorio a las 20 h de la víspera.',
   ),
+  about: t('Why we fast, and what the white days are', 'Pourquoi nous jeûnons, et ce que sont les jours blancs', 'لماذا نصوم، وما الأيام البيض', 'Por qué ayunamos, y qué son los días blancos'),
   add: t('Add to my calendar (.ics)', 'Ajouter à mon calendrier (.ics)', 'أضف إلى تقويمي (.ics)', 'Añadir a mi calendario (.ics)'),
   estimate: t('Estimate', 'Estimation', 'تقدير', 'Estimación'),
   estimateNote: t(

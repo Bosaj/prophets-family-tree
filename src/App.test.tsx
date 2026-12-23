@@ -286,7 +286,7 @@ describe('App', () => {
     const sacred = screen.getByRole('region', { name: 'The four sacred months' })
     expect(within(sacred).getByRole('heading', { name: 'Why they are called “sacred”' })).toBeInTheDocument()
     expect([...sacred.querySelectorAll('ol a')].map((a) => a.getAttribute('href'))).toEqual(['/hijri#month-11', '/hijri#month-12', '/hijri#month-1', '/hijri#month-7'])
-    for (const { href } of MONTH_SEARCH.filter((m) => m.href.includes('#'))) expect(document.getElementById(href.split('#')[1]!), href).not.toBeNull()
+    for (const { href } of MONTH_SEARCH.filter((m) => m.href.startsWith('/hijri#'))) expect(document.getElementById(href.split('#')[1]!), href).not.toBeNull()
     expect(document.querySelector('#month-7 a[href="https://shamela.ws/book/8473/1946"]')).not.toBeNull()
     expect(screen.getByRole('heading', { name: 'Three hundred years, and nine more' })).toBeInTheDocument()
   })
@@ -299,6 +299,17 @@ describe('App', () => {
     // A month without a hadith of its own says so
     for (const n of [2, 3, 4, 5, 6]) expect(document.getElementById(`month-${n}`), `${n}`).toHaveTextContent('We know of no authentic hadith')
     for (const n of [1, 7, 8, 9, 10, 11, 12]) expect(document.getElementById(`month-${n}`), `${n}`).not.toHaveTextContent('We know of no authentic hadith')
+  })
+
+  it('explains fasting, the white days and what is known about the moon', async () => {
+    await renderAt('/fasting')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Fasting')
+    for (const { href } of MONTH_SEARCH.filter((m) => m.href.startsWith('/fasting#'))) expect(document.getElementById(href.split('#')[1]!), href).not.toBeNull()
+    const white = within(screen.getByRole('region', { name: 'The white days' }))
+    expect(white.getByText(/The next white days where you are/)).toBeInTheDocument()
+    expect(white.getByRole('heading', { name: 'Why the middle of the month' })).toBeInTheDocument()
+    // Studies link to the study itself
+    expect(document.querySelector('#sleep a[href="https://doi.org/10.1126/sciadv.abe0465"]')).not.toBeNull()
   })
 
   it('tells the Hijri years by period, and through one month', async () => {
