@@ -24,7 +24,7 @@ import { ARABIC_TYPEFACES } from '../src/data/arabicFonts.ts'
 const PORT = 4179
 const REMOTE = process.env.AUDIT_URL
 const BASE = REMOTE ?? `http://127.0.0.1:${PORT}`
-const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/map?people=all', '/map?people=ad', '/map?spread=all', '/map?spread=amazigh', '/map?world=all', '/map?world=vikings', '/peoples', '/peoples/today', '/peoples/world', '/peoples/prophets', '/fonts', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/hijri/years', '/fasting', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/quran', '/hadith', '/404-check']
+const MAIN = ['/', '/tree', '/tree?focus=ibrahim', '/map', '/map?focus=ibrahim', '/map?people=all', '/map?people=ad', '/map?spread=all', '/map?spread=amazigh', '/map?world=all', '/map?world=vikings', '/peoples', '/peoples/today', '/peoples/world', '/peoples/prophets', '/fonts', '/timeline', '/stature', '/stories', '/nature', '/duas', '/times', '/islam', '/hour', '/hijri', '/hijri/years', '/fasting', '/apps', '/salat', '/sahaba', '/science', '/scriptures', '/sources', '/quran', '/hadith', '/404-check']
 const PEOPLE = peopleCore.map((p) => `/p/${p.id}`)
 const BOOKS = SCRIPTURES.map((b) => `/scriptures?book=${b.id}`)
 const ROUTES = process.env.AUDIT_ROUTES?.split(',') ?? [...MAIN, ...BOOKS, ...PEOPLE]
@@ -44,7 +44,7 @@ const ALLOWED = [
   /^[A-Z][a-z]+ [a-z]+( [a-z]+)?( \/ [A-Z][a-z]+ [a-z]+( [a-z]+)?)*$/, // Latin binomials
   /^[A-Z][a-z]+ \([A-Z][a-z]+( [a-z]+)?( \/ [A-Z][a-z]+)*\)$/, // Lepidoptera (Autographa gamma)
   /^NASA$|^[A-Z][\p{L}&., -]*, (19|20)\d{2}$/u, // a study: its authors and its year
-  /عليه السلام|Ctrl K|Oussama EL HADJI|GitHub|Shajara|Ulul ‘Azm|Azazil|New York|Salman|Selim|Abraham|Yam \(Kan‘an\)|Hamidullah|Motzki|HadeethEnc\.com|QuranEnc\.com|Brill|Muhammad ﷺ/,
+  /عليه السلام|Ctrl K|Oussama EL HADJI|GitHub|Shajara|Ulul ‘Azm|Azazil|New York|Salman|Selim|Abraham|Yam \(Kan‘an\)|Hamidullah|Motzki|HadeethEnc\.com|QuranEnc\.com|Brill|Muhammad ﷺ|3ibada\.exe|AlAdhan|Martinvl|Chrome أو Edge/,
 ]
 const allowed = (s) => ALLOWED.some((re) => re.test(s))
 

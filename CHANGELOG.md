@@ -4,6 +4,15 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.27.0] — 2026-12-24
+
+### Added
+
+- **Free apps** (`/apps`, #81): a page in four languages that presents two other free works of the author, with real pictures of each app, what it does, how to start and what to know before.
+  - **3ibada**: the next prayer on the Windows taskbar. The button downloads the latest version.
+  - **Tarawih Display**: the verse that the imam recites, on the mosque’s screen. The button opens it in the browser.
+- The two apps are also on the home page, in the menu, in the footer and in the search box. The prayer times page points to 3ibada, and the page about prayer to Tarawih Display.
+
 ## [2.26.0] — 2026-12-23
 
 ### Added

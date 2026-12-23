@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { CornerDownLeft, Moon, Search as SearchIcon, Users } from 'lucide-react'
+import { AppWindow, CornerDownLeft, Moon, Search as SearchIcon, Users } from 'lucide-react'
 import { useI18n } from '../i18n'
 import { peopleCore } from '../data/peopleCore'
+import { APPS_INDEX } from '../data/appsIndex'
 import { MONTH_SEARCH } from '../data/hijriMonths'
 import { PEOPLE_INDEX, type PeopleEntry } from '../data/peoplesIndex'
 import { SIGN_SEARCH_HINTS } from '../data/signSearchHints'
@@ -52,6 +53,14 @@ export function searchMonths(q: string) {
   return f.length < 2 ? [] : MONTHS.filter((x) => x.h.includes(f)).map((x) => x.m)
 }
 
+const APPS = APPS_INDEX.map((a) => ({ a, h: fold(`${a.name.en} | ${a.name.fr} | ${a.name.ar} | ${a.name.es} | ${a.hints}`) }))
+
+/** The other free works of the author. */
+export function searchApps(q: string) {
+  const f = fold(q.trim()).replace(/^ال(?=.{2})/, '')
+  return f.length < 3 ? [] : APPS.filter((x) => x.h.includes(f)).map((x) => x.a)
+}
+
 const WORLD: L4 = { en: 'Civilisations of the world', fr: 'Civilisations du monde', ar: 'حضارات العالم', es: 'Civilizaciones del mundo' }
 
 const FASTING: L4 = { en: 'Fasting', fr: 'Le jeûne', ar: 'الصيام', es: 'El ayuno' }
@@ -71,9 +80,10 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
     const persons = search(q).slice(0, 12).map((p): Hit => ({ key: p.id, href: hrefOf({ name: 'person', id: p.id }), ar: p.name.ar, title: p.name, sub: p.sentTo && pick(p.sentTo.t) }))
     const peoples = searchPeoples(q).slice(0, 6).map((p): Hit => ({ key: p.href, href: p.href, ar: p.name.ar, title: p.name, sub: p.href.startsWith('/peoples/world') ? pick(WORLD) : t(p.href.startsWith('/peoples/today') ? 'peoplesTodayTitle' : 'peoplesTitle'), icon: Users }))
     const months = searchMonths(q).slice(0, 6).map((m): Hit => ({ key: m.href, href: m.href, ar: m.name.ar, title: m.name, sub: pick(m.href.startsWith('/fasting') ? FASTING : CALENDAR), icon: Moon }))
+    const apps = searchApps(q).map((a): Hit => ({ key: a.href, href: a.href, ar: a.name.ar, title: a.name, sub: t('navApps'), icon: AppWindow }))
     // A name typed in full comes first, whether it is a prophet or a people.
     const exact = (h: Hit) => [h.title.en, h.title.fr, h.ar, h.title.es ?? ''].some((n) => fold(n).split(/[^\p{L}\p{N}]+/u).includes(fold(q.trim())))
-    return [...persons, ...peoples, ...months].sort((a, b) => Number(exact(b)) - Number(exact(a)))
+    return [...persons, ...peoples, ...months, ...apps].sort((a, b) => Number(exact(b)) - Number(exact(a)))
   }, [q, pick, t])
 
   useEffect(() => {

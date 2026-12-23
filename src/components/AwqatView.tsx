@@ -8,6 +8,7 @@ import { usePlace } from '../lib/place'
 import { hijriForPlace } from '../lib/hijri'
 import { MONTHS } from '../data/hijri'
 import { DuaCard } from './DuasView'
+import { AppNote } from './AppNote'
 import { A, LevelChip, q, RefChip } from './ui'
 
 const t = (en: string, fr: string, ar: string, es: string): L4 => ({ en, fr, ar, es })
@@ -188,6 +189,8 @@ export function AwqatView() {
         </div>
         <p className="mt-6 text-xs leading-relaxed text-ink-3">{q(pick(UI.note))}</p>
       </section>
+
+      <AppNote id="ibada" className="mt-6" />
 
       {/* Day guide */}
       <h2 className="mb-6 text-2xl font-semibold text-ink sm:text-3xl">{q(pick(UI.guide))}</h2>

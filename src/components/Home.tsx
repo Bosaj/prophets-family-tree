@@ -6,6 +6,7 @@ import { coreById as byId, heavens, coreProphets as prophets, ululAzm, VERIFIED_
 import { PEOPLE_INDEX } from '../data/peoplesIndex'
 import { LEVELS } from '../data/sources'
 import { hrefOf } from '../lib/router'
+import { AppNote } from './AppNote'
 import { A, LevelChip, q, Refs, Scene, Section } from './ui'
 
 // The "now" card needs the prayer engine and the day guide: it loads after the page.
@@ -230,6 +231,14 @@ export function Home() {
           </div>
         </div>
       </section>
+
+      {/* OTHER FREE WORKS */}
+      <Section kicker={tx(lang, 'From the same author', 'Du même auteur', 'للمؤلف نفسه', 'Del mismo autor')} title={t('navApps')} className="md:py-16">
+        <div className="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
+          <AppNote id="ibada" />
+          <AppNote id="tarawih" />
+        </div>
+      </Section>
 
       {/* METHOD */}
       <Section kicker={t('methodKicker')} title={t('methodTitle')} lead={t('methodLead')}>

@@ -312,6 +312,17 @@ describe('App', () => {
     expect(document.querySelector('#sleep a[href="https://doi.org/10.1126/sciadv.abe0465"]')).not.toBeNull()
   })
 
+  it('presents the two other free apps, and points to them where they help', async () => {
+    await renderAt('/apps')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Two free apps')
+    const ibada = within(screen.getByRole('region', { name: /3ibada/ }))
+    expect(ibada.getByRole('link', { name: 'Download for Windows' })).toHaveAttribute('href', 'https://github.com/Bosaj/3ibada/releases/latest/download/3ibada.exe')
+    const tarawih = within(screen.getByRole('region', { name: /Tarawih Display/ }))
+    expect(tarawih.getByRole('link', { name: 'Open the app' })).toHaveAttribute('href', 'https://tarawih-display.vercel.app/')
+    expect(tarawih.getByText(/not yet in a real mosque/)).toBeInTheDocument()
+    expect(within(screen.getByRole('contentinfo')).getByRole('link', { name: 'Free apps' })).toHaveAttribute('href', '/apps')
+  })
+
   it('tells the Hijri years by period, and through one month', async () => {
     await renderAt('/hijri/years')
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('The Hijri years')
