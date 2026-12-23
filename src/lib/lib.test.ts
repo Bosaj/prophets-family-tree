@@ -129,6 +129,8 @@ describe('router', () => {
     expect(parsePath('/peoples/world/')).toEqual({ name: 'world' })
     expect(parsePath('/hijri/years/')).toEqual({ name: 'hijriYears' })
     expect(parsePath('/fasting/')).toEqual({ name: 'fasting' })
+    expect(parsePath('/apps/')).toEqual({ name: 'apps' })
+    expect(hrefOf({ name: 'apps' })).toBe('/apps')
     expect(hrefOf({ name: 'fasting' })).toBe('/fasting')
     expect(parsePath('/hijri/years', '?month=9')).toEqual({ name: 'hijriYears', month: 9 })
     for (const bad of ['?month=13', '?month=0', '?month=x', '?month=1.5']) expect(parsePath('/hijri/years', bad), bad).toEqual({ name: 'hijriYears' })

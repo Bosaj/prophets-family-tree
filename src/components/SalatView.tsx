@@ -7,6 +7,7 @@ import { HOW_MODEL, HOW_STEPS, PRAYER_PLAN, SALAT_BEFORE, SALAT_WHAT, SUNNAH_STE
 import { JAMAA_STEPS, OTHER_PRAYERS, SAHW_STEPS } from '../data/salatMore'
 import { DuaCard } from './DuasView'
 import { Step } from './HourView'
+import { AppNote } from './AppNote'
 import { A, LevelChip, q, RefChip } from './ui'
 
 const t = (en: string, fr: string, ar: string, es: string): L4 => ({ en, fr, ar, es })
@@ -313,6 +314,7 @@ export function SalatView() {
 
       <Section id="other" icon={<Star aria-hidden="true" className="size-6" />} title={pick(MORE.other)} lead={pick(MORE.otherLead)}>
         <Steps steps={OTHER_PRAYERS} />
+        <AppNote id="tarawih" className="mt-6" />
       </Section>
 
       <Section id="after" icon={<HandHeart aria-hidden="true" className="size-6" />} title={pick(UI.after)}>

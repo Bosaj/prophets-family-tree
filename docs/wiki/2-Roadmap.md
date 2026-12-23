@@ -45,6 +45,7 @@ Shajara follows [Semantic Versioning](https://semver.org/): content corrections 
 | [v2.24.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.24.0) | 2026-12-23 | Why each Arabic month has its name, and the four sacred months (`/hijri#sacred`), with the sentence of Ibn Kathir for each (#75) |
 | [v2.25.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.25.0) | 2026-12-23 | Good deeds and their reward in each month, and the Hijri years (`/hijri/years`): 89 events, each with the sentence of its historian (#77) |
 | [v2.26.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.26.0) | 2026-12-23 | Fasting (`/fasting`): its wisdom, the white days, the moon and the human body (#79) |
+| [v2.27.0](https://github.com/Bosaj/prophets-family-tree/releases/tag/v2.27.0) | 2026-12-24 | Free apps (`/apps`): 3ibada and Tarawih Display (#81) |
 
 There is no v2.1.0: work planned under that number shipped in v2.2.0.
 

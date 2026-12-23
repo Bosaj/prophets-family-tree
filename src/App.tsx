@@ -9,7 +9,7 @@ import { REPO } from './lib/repo'
 import { NotFound } from './components/NotFound'
 import { SearchDialog } from './components/Search'
 import { VerseSheet } from './components/VerseSheet'
-import { VerseContext } from './components/ui'
+import { A, VerseContext } from './components/ui'
 import { PlaceProvider } from './lib/place'
 import { UpdatePrompt } from './components/UpdatePrompt'
 import { Logo } from './components/Logo'
@@ -27,6 +27,7 @@ const AwqatView = lazy(() => import('./components/AwqatView').then((m) => ({ def
 const IslamView = lazy(() => import('./components/IslamView').then((m) => ({ default: m.IslamView })))
 const PeoplesView = lazy(() => import('./components/PeoplesView').then((m) => ({ default: m.PeoplesView })))
 const PeoplesTodayView = lazy(() => import('./components/PeoplesTodayView').then((m) => ({ default: m.PeoplesTodayView })))
+const AppsView = lazy(() => import('./components/AppsView').then((m) => ({ default: m.AppsView })))
 const FastingView = lazy(() => import('./components/FastingView').then((m) => ({ default: m.FastingView })))
 const HijriYearsView = lazy(() => import('./components/HijriYearsView').then((m) => ({ default: m.HijriYearsView })))
 const WorldView = lazy(() => import('./components/WorldView').then((m) => ({ default: m.WorldView })))
@@ -137,6 +138,8 @@ export default function App() {
         return <QuranWritingView />
       case 'hadith':
         return <HadithView />
+      case 'apps':
+        return <AppsView />
       case 'fasting':
         return <FastingView />
       case 'hijriYears':
@@ -184,9 +187,14 @@ export default function App() {
               </span>
             </div>
             <p className="max-w-md text-xs">{t('disclaimer')}</p>
-            <a href={REPO} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-gold">
-              <GithubMark className="size-4" /> GitHub
-            </a>
+            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+              <A href="/apps" className="hover:text-gold">
+                {t('navApps')}
+              </A>
+              <a href={REPO} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-gold">
+                <GithubMark className="size-4" /> GitHub
+              </a>
+            </div>
           </div>
         </footer>
       )}
