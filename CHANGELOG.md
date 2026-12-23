@@ -4,6 +4,21 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [2.25.0] — 2026-12-23
+
+### Added
+
+- **Good deeds and their reward** (`/hijri#deeds`, #77). What a hasanah and its ajr are, and what is rewarded in all twelve months: three days of fasting, Monday and Thursday, a small deed kept up.
+- **The reward of each month, on its card.** Only what a hadith promises: Sha‘ban, Ramadan, Shawwal, Dhu al-Qa‘dah, Dhu al-Hijjah and the sacred months. For the five months from Safar to Jumada al-Akhirah, the card says that we know of no authentic hadith that gives them a special act or reward.
+- **The Hijri years** (`/hijri/years`): how the count began, then 89 events in eight periods, from the birth of the Prophet ﷺ to today, with every year of Madinah and the matching years of the common era. Each event shows the sentence of the historian who dates it, with a link to the page; for Morocco, an-Nasiri. Disputed dates are marked.
+- **What happened in each month**, on its card and as a filter of the new page.
+- The search box finds the years and the deeds (“hassanat”, “ajr”, “سنة هجرية”).
+- `verify:duas` checks the 101 new Arabic texts (406 in all).
+
+### Fixed
+
+- A link to a part of the Hijri calendar no longer stops under the menu on a phone.
+
 ## [2.24.0] — 2026-12-23
 
 ### Added

@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
-import { CalendarDays, Info, Moon, Sunset } from 'lucide-react'
+import { CalendarDays, HandHeart, Hourglass, Info, Moon, Sunset } from 'lucide-react'
 import { useI18n } from '../i18n'
 import type { L4, Lang } from '../data/types'
 import { MONTH_WHY, NAMES_POINT } from '../data/arabicMonths'
+import { eventsOfMonth } from '../data/hijriYears'
+import { EVERY_MONTH, MONTH_DEEDS, NO_SPECIAL, NO_SPECIAL_MONTHS, SACRED_REWARD, type MonthDeed } from '../data/monthDeeds'
 import { EID_STEPS, HIJRI_INTRO, KAHF, MONTHS, OCCASIONS, OTHER_COUNTRIES, SACRED_NOTE } from '../data/hijri'
 import { diyanetDate, hijri, moroccoDate, nextOccurrence, solarToLunar, type HDate, type MoroccoStatus } from '../lib/hijri'
 import { arabicCount } from '../lib/arabicCount'
@@ -11,7 +13,8 @@ import { usePlace } from '../lib/place'
 import { DuaCard } from './DuasView'
 import { Step } from './HourView'
 import { FastingReminders } from './FastingReminders'
-import { Body, BookCard } from './PointBody'
+import { Body, BookCard, Chips } from './PointBody'
+import { yearLabel } from './HijriYearsView'
 import { SACRED_TITLE, SacredMonths } from './SacredMonths'
 import { A, LevelChip, q, RefChip } from './ui'
 
@@ -78,12 +81,31 @@ const UI = {
   kahfEquals: t('are as long as', 'durent autant que', 'تعادل', 'duran lo mismo que'),
   lunarYears: t('lunar (Hijri) years', 'années lunaires (hégiriennes)', 'سنة قمرية (هجرية)', 'años lunares (hégira)'),
   differ: t('Where scholars differ', 'Divergence des savants', 'خلاف العلماء', 'Donde los sabios difieren'),
+  deeds: t('The deeds of every month', 'Les œuvres de chaque mois', 'أعمال كل شهر', 'Las obras de cada mes'),
+  deedsTitle: t('Good deeds and their reward', 'Les bonnes actions et leur récompense', 'الحسنات والأجر', 'Las buenas obras y su recompensa'),
+  deedsLead: t(
+    'What is rewarded in all twelve months. What a hadith promises for one month is on the card of that month, below.',
+    'Ce qui est récompensé dans les douze mois. Ce qu’un hadith promet pour un seul mois est sur la fiche de ce mois, plus bas.',
+    'ما يُؤجر عليه في الشهور الاثني عشر كلها. أما ما وعد به حديث في شهر بعينه فتجده في بطاقة ذلك الشهر أسفل الصفحة.',
+    'Lo que se recompensa en los doce meses. Lo que un hadiz promete para un solo mes está en la ficha de ese mes, más abajo.',
+  ),
+  happened: t('What happened in this month', 'Ce qui arriva dans ce mois', 'ما وقع في هذا الشهر', 'Lo que ocurrió en este mes'),
+  yearsTitle: t('The Hijri years', 'Les années hégiriennes', 'السنوات الهجرية', 'Los años de la Hégira'),
+  yearsLead: t(
+    'How the count began, then what happened from Makkah to today, year by year and period by period.',
+    'Comment le compte commença, puis ce qui arriva de La Mecque à aujourd’hui, année par année et période par période.',
+    'كيف بدأ عدّ السنين، ثم ما وقع من مكة إلى اليوم، سنة بعد سنة ومرحلة بعد مرحلة.',
+    'Cómo empezó la cuenta, y luego lo que ocurrió desde La Meca hasta hoy, año por año y período por período.',
+  ),
+  yearsOpen: t('Open the years', 'Ouvrir les années', 'افتح السنوات', 'Abrir los años'),
   more: t('Prayer times and the day', 'Horaires de prière et la journée', 'مواقيت الصلاة واليوم', 'Horarios de oración y el día'),
 }
 
 const JUMP: { id: string; label: L4 }[] = [
   { id: 'months', label: UI.months },
   { id: 'sacred', label: SACRED_TITLE },
+  { id: 'deeds', label: UI.deedsTitle },
+  { id: 'years', label: UI.yearsTitle },
   { id: 'coming', label: UI.coming },
   { id: 'eids', label: UI.eids },
 ]
@@ -92,6 +114,48 @@ function dayIn(tz: string, now: Date, offset: number): Date {
   const parts = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(now)
   const [y, m, d] = parts.split('-').map(Number) as [number, number, number]
   return new Date(Date.UTC(y, m - 1, d + offset, 12))
+}
+
+/** A deed of one month and its reward. */
+function Deed({ d }: { d: MonthDeed }) {
+  const { pick } = useI18n()
+  return (
+    <div className="mt-4 border-t border-white/5 pt-3">
+      <p className="text-sm font-semibold text-ink">{q(pick(d.title))}</p>
+      <p className="mt-1 text-sm text-ink-2">{q(pick(d.text))}</p>
+      <Chips refs={d.r} level={d.l} />
+      {d.quotes && (
+        <div className="mt-3 grid gap-3">
+          {d.quotes.map((x) => (
+            <DuaCard key={x.id} d={x} compact />
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
+
+/** What happened in this month, through the years. */
+function MonthEvents({ n, open }: { n: number; open: boolean }) {
+  const { pick, lang } = useI18n()
+  const events = eventsOfMonth(n)
+  return (
+    <details open={open} className="mt-4 border-t border-white/5 pt-3">
+      <summary className="cursor-pointer text-sm font-semibold text-gold hover:text-gold-2">
+        {pick(UI.happened)} ({events.length})
+      </summary>
+      <ul className="mt-3 space-y-2">
+        {events.map((e) => (
+          <li key={e.id} className="flex gap-3 text-sm">
+            <span className="w-16 shrink-0 text-ink-3">{yearLabel(e, lang)}</span>
+            <A href={`/hijri/years#${e.id}`} className="min-w-0 text-ink-2 underline decoration-white/20 underline-offset-4 hover:text-gold-2">
+              {q(pick(e.title))}
+            </A>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )
 }
 
 export function HijriView() {
@@ -285,7 +349,7 @@ export function HijriView() {
       </section>
 
       {/* The twelve months */}
-      <section id="months" className="mb-14 scroll-mt-24">
+      <section id="months" className="mb-14 scroll-mt-32 lg:scroll-mt-24">
         <h2 className="text-2xl font-semibold text-ink sm:text-3xl">{q(pick(UI.months))}</h2>
         <p className="mt-2 max-w-2xl text-ink-2">{q(pick(UI.monthsLead))}</p>
         <article className="glass mt-6 rounded-3xl p-5 sm:p-6">
@@ -294,7 +358,7 @@ export function HijriView() {
         </article>
         <div className="mt-6 grid items-start gap-4 md:grid-cols-2">
           {MONTHS.map((mo) => (
-            <article key={mo.n} id={`month-${mo.n}`} className={`min-w-0 scroll-mt-24 rounded-2xl border p-5 ${mo.n === currentMonth ? 'border-gold/50 bg-gold/[0.06]' : 'border-white/10 bg-white/[0.02]'}`}>
+            <article key={mo.n} id={`month-${mo.n}`} className={`min-w-0 scroll-mt-32 lg:scroll-mt-24 rounded-2xl border p-5 ${mo.n === currentMonth ? 'border-gold/50 bg-gold/[0.06]' : 'border-white/10 bg-white/[0.02]'}`}>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="grid size-7 place-items-center rounded-full bg-night-2 text-xs font-semibold text-gold ring-1 ring-gold/40">{mo.n}</span>
                 <h3 className="text-lg font-semibold text-ink">
@@ -306,6 +370,14 @@ export function HijriView() {
               </div>
               <p className="mt-2 mb-3 text-sm text-ink-2">{q(pick(mo.meaning))}</p>
               <BookCard b={MONTH_WHY[mo.n]!} />
+              {NO_SPECIAL_MONTHS.includes(mo.n) && (
+                <p className="mt-4 border-t border-white/5 pt-3 text-sm text-ink-2">
+                  {q(pick(NO_SPECIAL))}{' '}
+                  <a href="#deeds" className="font-medium text-gold hover:text-gold-2">
+                    {pick(UI.deeds)}
+                  </a>
+                </p>
+              )}
               {mo.days.map((d, i) => (
                 <div key={i} className="mt-4 border-t border-white/5 pt-3">
                   <p className="text-sm font-semibold text-ink">{q(pick(d.title))}</p>
@@ -323,6 +395,10 @@ export function HijriView() {
                   )}
                 </div>
               ))}
+              {[...(MONTH_DEEDS[mo.n] ?? []), ...(mo.sacred ? [SACRED_REWARD] : [])].map((d, i) => (
+                <Deed key={i} d={d} />
+              ))}
+              <MonthEvents n={mo.n} open={mo.n === currentMonth} />
             </article>
           ))}
         </div>
@@ -333,8 +409,35 @@ export function HijriView() {
 
       <SacredMonths current={currentMonth} />
 
+      {/* What is rewarded in every month */}
+      <section id="deeds" className="mb-14 scroll-mt-32 lg:scroll-mt-24">
+        <h2 className="flex items-center gap-2 text-2xl font-semibold text-ink sm:text-3xl">
+          <HandHeart aria-hidden="true" className="size-6 text-gold" /> {q(pick(UI.deedsTitle))}
+        </h2>
+        <p className="mt-2 max-w-2xl text-ink-2">{q(pick(UI.deedsLead))}</p>
+        <div className="mt-6 gap-4 md:columns-2">
+          {EVERY_MONTH.map((p) => (
+            <article key={p.id} className="glass mb-4 min-w-0 break-inside-avoid rounded-3xl p-5 sm:p-6">
+              <h3 className="text-lg font-semibold text-balance text-ink">{q(pick(p.title))}</h3>
+              <Body p={p} />
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* The years */}
+      <section id="years" className="glass mb-14 scroll-mt-32 lg:scroll-mt-24 rounded-3xl p-6 sm:p-8">
+        <h2 className="flex items-center gap-2 text-2xl font-semibold text-ink sm:text-3xl">
+          <Hourglass aria-hidden="true" className="size-6 text-gold" /> {q(pick(UI.yearsTitle))}
+        </h2>
+        <p className="mt-2 max-w-2xl text-ink-2">{q(pick(UI.yearsLead))}</p>
+        <A href="/hijri/years" className="btn btn-gold mt-5 text-sm">
+          {pick(UI.yearsOpen)}
+        </A>
+      </section>
+
       {/* Coming up */}
-      <section id="coming" className="mb-14 scroll-mt-24">
+      <section id="coming" className="mb-14 scroll-mt-32 lg:scroll-mt-24">
         <h2 className="flex items-center gap-2 text-2xl font-semibold text-ink sm:text-3xl">
           <CalendarDays aria-hidden="true" className="size-6 text-gold" /> {q(pick(UI.coming))}
         </h2>
@@ -366,7 +469,7 @@ export function HijriView() {
       <FastingReminders />
 
       {/* The two Eids */}
-      <section id="eids" className="mb-14 scroll-mt-24">
+      <section id="eids" className="mb-14 scroll-mt-32 lg:scroll-mt-24">
         <h2 className="text-2xl font-semibold text-ink sm:text-3xl">{q(pick(UI.eids))}</h2>
         <ol className="relative mt-8 space-y-10 border-s border-gold/20 ps-6 sm:ps-10">
           {EID_STEPS.map((s, i) => (

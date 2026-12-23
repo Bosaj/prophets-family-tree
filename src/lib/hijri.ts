@@ -34,6 +34,26 @@ export function hijri(date: Date, method: CalMethod = 'umalqura', timeZone = 'UT
   return { y: get('year'), m: get('month'), d: get('day') }
 }
 
+/** Year of the common era of a day counted from 1 January 4713 BCE: Julian calendar before 15 October 1582, Gregorian after. */
+function ceYearOfDay(jdn: number): number {
+  const julian = jdn < 2_299_161
+  const a = jdn + (julian ? 32_082 : 32_044)
+  const b = julian ? 0 : Math.floor((4 * a + 3) / 146_097)
+  const c = a - Math.floor((146_097 * b) / 4)
+  const d = Math.floor((4 * c + 3) / 1461)
+  const e = c - Math.floor((1461 * d) / 4)
+  const m = Math.floor((5 * e + 2) / 153)
+  return 100 * b + d - 4800 + Math.floor(m / 10)
+}
+
+/** The years of the common era that a Hijri year touches ("629–630"), from the arithmetical calendar. -1 is the year before the Hijra. */
+export function ceYears(y: number): string {
+  const n = y < 0 ? y + 1 : y
+  const start = (k: number) => (k - 1) * 354 + Math.floor((3 + 11 * k) / 30) + 1_948_440
+  const [from, to] = [ceYearOfDay(start(n)), ceYearOfDay(start(n + 1) - 1)]
+  return from === to ? `${from}` : `${from}–${to}`
+}
+
 /** "YYYY-MM-DD" of the civil day of `date` in `timeZone`. */
 export function civilDay(date: Date, timeZone: string): string {
   return new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(date)

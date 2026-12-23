@@ -20,6 +20,8 @@ import { NATION_QUOTES, NATION_REFS } from '../src/data/nations.ts'
 import { SPREAD_QUOTES, SPREAD_REFS } from '../src/data/peoplesToday.ts'
 import { ROOTS_REFS } from '../src/data/peoplesRoots.ts'
 import { ORIGIN_BOOKS, ORIGIN_REFS } from '../src/data/prophetOrigins.ts'
+import { YEAR_BOOKS, YEAR_REFS } from '../src/data/hijriYears.ts'
+import { DEED_QUOTES, DEED_REFS } from '../src/data/monthDeeds.ts'
 import { WORLD_BOOKS, WORLD_REFS } from '../src/data/worldCivs.ts'
 import { HADITH_SCIENCE_QUOTES, HADITH_SCIENCE_REFS } from '../src/data/hadithScience.ts'
 import { QURAN_WRITING_BOOKS, QURAN_WRITING_QUOTES, QURAN_WRITING_REFS } from '../src/data/quranWriting.ts'
@@ -46,6 +48,9 @@ async function getJson(path) {
 export const norm = (s) =>
   s
     .replace(/[ً-ٰٟۖ-ۭـ]/g, '')
+    // Joined signs that the hadith typeface does not have are written out in the data
+    .replace(/\uFD43/g, 'رضي الله عنهم')
+    .replace(/\uFD4A/g, 'عليه الصلاة والسلام')
     .replace(/[أإآٱ]/g, 'ا')
     .replace(/ى/g, 'ي')
     .replace(/ة/g, 'ه')
@@ -101,6 +106,8 @@ const items = [
   ...HIJRI_QUOTES,
   // 2.24.0: the names of the months, and the four sacred months
   ...MONTH_QUOTES,
+  // 2.25.0: the reward of good deeds, month by month
+  ...DEED_QUOTES,
   // 2.10.0: the prayer, the ablution and the Sunnah prayers
   ...SALAT_QUOTES,
   ...FAST_QUOTES,
@@ -136,6 +143,8 @@ refsOnly.push(
   ...HOUR_PARTS.flatMap((p) => p.steps.map((st) => ({ where: `hour/${p.id}/${st.id}`, r: st.r }))),
   ...HIJRI_REFS,
   ...MONTH_REFS,
+  ...DEED_REFS,
+  ...YEAR_REFS,
   ...SALAT_REFS,
   ...FAST_REFS,
   ...SALAT_MORE_REFS,
@@ -202,7 +211,7 @@ for (const it of refsOnly) {
 
 // Sentences copied from the classical books: each must be on the page it names (text of al-Maktaba al-Shamela, read
 // through turath.io, which uses the same numbering as the shamela.ws links of the site).
-for (const b of [...QURAN_WRITING_BOOKS, ...ORIGIN_BOOKS, ...WORLD_BOOKS, ...MONTH_BOOKS]) {
+for (const b of [...QURAN_WRITING_BOOKS, ...ORIGIN_BOOKS, ...WORLD_BOOKS, ...MONTH_BOOKS, ...YEAR_BOOKS]) {
   const [book, page] = b.at
   let text = null
   for (let i = 0; i < 3 && !text; i++) {
