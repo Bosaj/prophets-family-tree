@@ -44,6 +44,29 @@ export function BookCard({ b }: { b: BookQuote }) {
   )
 }
 
+/** Only the sentence and its page, when the text above already says what it means. */
+export function BookLine({ b }: { b: Pick<BookQuote, 'ar' | 'book' | 'at' | 'p'> }) {
+  const { pick, lang } = useI18n()
+  return (
+    <figure className="min-w-0 border-s-2 border-gold/30 ps-3 break-words">
+      <blockquote lang="ar" dir="rtl" className="font-hadith text-lg leading-[1.9] text-pretty text-gold-2">
+        {b.ar}
+      </blockquote>
+      <figcaption className="mt-1">
+        <a className="ref" href={`https://shamela.ws/book/${b.at[0]}/${b.at[1]}`} target="_blank" rel="noopener noreferrer">
+          <BookOpenText aria-hidden="true" className="size-3" />
+          <bdi>
+            {BOOKS[b.book]![lang] ?? BOOKS[b.book]!.en}
+            {lang === 'ar' ? '، ' : ', '}
+            {pick(PAGE)}&nbsp;<bdi dir="ltr">{b.p}</bdi>
+          </bdi>
+          <ExternalLink aria-hidden="true" className="size-2.5 opacity-60" />
+        </a>
+      </figcaption>
+    </figure>
+  )
+}
+
 /** A point of a page: its text, its level and references, then what it quotes. */
 export function Body({ p }: { p: QwPoint }) {
   const { pick } = useI18n()

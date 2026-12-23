@@ -27,6 +27,7 @@ const AwqatView = lazy(() => import('./components/AwqatView').then((m) => ({ def
 const IslamView = lazy(() => import('./components/IslamView').then((m) => ({ default: m.IslamView })))
 const PeoplesView = lazy(() => import('./components/PeoplesView').then((m) => ({ default: m.PeoplesView })))
 const PeoplesTodayView = lazy(() => import('./components/PeoplesTodayView').then((m) => ({ default: m.PeoplesTodayView })))
+const HijriYearsView = lazy(() => import('./components/HijriYearsView').then((m) => ({ default: m.HijriYearsView })))
 const WorldView = lazy(() => import('./components/WorldView').then((m) => ({ default: m.WorldView })))
 const ProphetOriginsView = lazy(() => import('./components/ProphetOriginsView').then((m) => ({ default: m.ProphetOriginsView })))
 const FontsView = lazy(() => import('./components/FontsView').then((m) => ({ default: m.FontsView })))
@@ -135,6 +136,8 @@ export default function App() {
         return <QuranWritingView />
       case 'hadith':
         return <HadithView />
+      case 'hijriYears':
+        return <HijriYearsView key={route.month ?? 'all'} month={route.month} />
       case 'hijri':
         return <HijriView />
       case 'salat':

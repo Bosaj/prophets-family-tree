@@ -20,6 +20,7 @@ export type Route =
   | { name: 'hadith' }
   | { name: 'quran' }
   | { name: 'hijri' }
+  | { name: 'hijriYears'; month?: number }
   | { name: 'salat' }
   | { name: 'sahaba'; focus?: string }
   | { name: 'science'; focus?: string }
@@ -76,6 +77,10 @@ export function parsePath(path: string, search = ''): Route {
   if (p === '/hadith') return { name: 'hadith' }
   if (p === '/quran') return { name: 'quran' }
   if (p === '/hijri') return { name: 'hijri' }
+  if (p === '/hijri/years') {
+    const month = Number(new URLSearchParams(search).get('month'))
+    return Number.isInteger(month) && month >= 1 && month <= 12 ? { name: 'hijriYears', month } : { name: 'hijriYears' }
+  }
   if (p === '/salat') return { name: 'salat' }
   if (p === '/sahaba') {
     const focus = new URLSearchParams(search).get('focus') ?? undefined
@@ -151,6 +156,9 @@ export const hrefOf = (r: Route): string => {
       break
     case 'hadith':
       sub = '/hadith'
+      break
+    case 'hijriYears':
+      sub = r.month ? `/hijri/years?month=${r.month}` : '/hijri/years'
       break
     case 'hijri':
       sub = '/hijri'

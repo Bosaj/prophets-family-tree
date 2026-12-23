@@ -2,6 +2,7 @@ import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { I18nProvider } from './i18n'
 import { MONTH_SEARCH } from './data/hijriMonths'
+import { eventsOfMonth, YEAR_EVENTS } from './data/hijriYears'
 import App from './App'
 import { navigate } from './lib/router'
 import { NATIONS } from './data/nations'
@@ -285,9 +286,30 @@ describe('App', () => {
     const sacred = screen.getByRole('region', { name: 'The four sacred months' })
     expect(within(sacred).getByRole('heading', { name: 'Why they are called “sacred”' })).toBeInTheDocument()
     expect([...sacred.querySelectorAll('ol a')].map((a) => a.getAttribute('href'))).toEqual(['/hijri#month-11', '/hijri#month-12', '/hijri#month-1', '/hijri#month-7'])
-    for (const { href } of MONTH_SEARCH) expect(document.getElementById(href.split('#')[1]!), href).not.toBeNull()
+    for (const { href } of MONTH_SEARCH.filter((m) => m.href.includes('#'))) expect(document.getElementById(href.split('#')[1]!), href).not.toBeNull()
     expect(document.querySelector('#month-7 a[href="https://shamela.ws/book/8473/1946"]')).not.toBeNull()
     expect(screen.getByRole('heading', { name: 'Three hundred years, and nine more' })).toBeInTheDocument()
+  })
+
+  it('lists the reward of good deeds and the events of each month', async () => {
+    await renderAt('/hijri')
+    const ramadan = within(document.getElementById('month-9')!)
+    expect(ramadan.getByText('Past sins forgiven')).toBeInTheDocument()
+    expect(ramadan.getByRole('link', { name: /Badr/, hidden: true })).toHaveAttribute('href', '/hijri/years#badr')
+    // A month without a hadith of its own says so
+    for (const n of [2, 3, 4, 5, 6]) expect(document.getElementById(`month-${n}`), `${n}`).toHaveTextContent('We know of no authentic hadith')
+    for (const n of [1, 7, 8, 9, 10, 11, 12]) expect(document.getElementById(`month-${n}`), `${n}`).not.toHaveTextContent('We know of no authentic hadith')
+  })
+
+  it('tells the Hijri years by period, and through one month', async () => {
+    await renderAt('/hijri/years')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('The Hijri years')
+    expect(document.querySelectorAll('ol article')).toHaveLength(YEAR_EVENTS.length)
+    expect(document.getElementById('constantinople')).toHaveTextContent('Constantinople is taken')
+    await userEvent.click(screen.getByRole('button', { name: 'Ramadan' }))
+    expect([...document.querySelectorAll('ol article')].map((a) => a.id)).toEqual(eventsOfMonth(9).map((e) => e.id))
+    await userEvent.click(screen.getByRole('button', { name: 'All months' }))
+    expect(document.querySelectorAll('ol article')).toHaveLength(YEAR_EVENTS.length)
   })
 
   it('shows the Arabic fonts with their origin, and writes the footer name in the one chosen', async () => {
