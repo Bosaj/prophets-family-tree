@@ -1,14 +1,13 @@
-import { ArrowDown, BookOpenText, ExternalLink, HelpCircle, Landmark, Link2, PenLine, Scale, ScanSearch, Type, Users } from 'lucide-react'
+import { ArrowDown, BookOpenText, HelpCircle, Landmark, PenLine, Scale, ScanSearch, Type, Users } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { useI18n } from '../i18n'
-import type { L4, Ref } from '../data/types'
-import { BOOKS } from '../data/sources'
+import type { L4 } from '../data/types'
 import { COMPARE, COMPARE_REFS } from '../data/hadithScience'
-import { ALIKE, KEPT, MAGHREB, MANUSCRIPTS, QUESTIONS_QW, RECITATIONS, SIGNS, SIGNS_REFS, WHO, type BookQuote, type QwPoint } from '../data/quranWriting'
+import { ALIKE, KEPT, MAGHREB, MANUSCRIPTS, QUESTIONS_QW, RECITATIONS, SIGNS, SIGNS_REFS, WHO, type QwPoint } from '../data/quranWriting'
 import { SHAPES } from '../lib/quranScript'
-import { DuaCard } from './DuasView'
+import { Body, Chips } from './PointBody'
 import { WritingStages } from './WritingStages'
-import { A, LevelChip, q, RefChip } from './ui'
+import { A, q } from './ui'
 
 const t = (en: string, fr: string, ar: string, es: string): L4 => ({ en, fr, ar, es })
 
@@ -53,7 +52,6 @@ const UI = {
   hadithPage: t('How the hadith were preserved', 'Comment les hadiths ont été préservés', 'كيف حُفظ الحديث النبوي', 'Cómo se preservaron los hadices'),
   reader: t('Read the Qur’an', 'Lire le Coran', 'اقرأ القرآن', 'Leer el Corán'),
   fonts: t('The styles of Arabic writing', 'Les styles de l’écriture arabe', 'أنواع الخط العربي', 'Los estilos de la escritura árabe'),
-  page: t('p.', 'p.', 'ص', 'p.'),
 }
 
 const JUMP: { id: string; label: L4 }[] = [
@@ -75,65 +73,6 @@ function Section({ id, icon, title, lead, children }: { id: string; icon: ReactN
       {lead && <p className="mt-3 max-w-2xl leading-relaxed text-pretty text-ink-2">{lead}</p>}
       <div className="mt-8">{children}</div>
     </section>
-  )
-}
-
-function Chips({ refs, level }: { refs: Ref[]; level?: QwPoint['l'] }) {
-  return (
-    <div className="mt-3 flex flex-wrap gap-1.5">
-      {level && <LevelChip level={level} />}
-      {refs.map((r) => (
-        <RefChip key={r} r={r} />
-      ))}
-    </div>
-  )
-}
-
-/** A sentence from a classical book, with a link to its page. */
-function BookCard({ b }: { b: BookQuote }) {
-  const { pick, lang } = useI18n()
-  const title = BOOKS[b.book]![lang] ?? BOOKS[b.book]!.en
-  return (
-    <figure className="min-w-0 rounded-2xl border border-gold/20 bg-gold/[0.04] p-4 break-words">
-      <blockquote lang="ar" dir="rtl" className="font-hadith text-lg leading-[2.1] text-pretty text-gold-2 sm:text-xl">
-        {b.ar}
-      </blockquote>
-      <p className="mt-3 text-sm leading-relaxed text-ink-2 sm:text-base">{q(pick(b.meaning))}</p>
-      <figcaption className="mt-3">
-        <a className="ref" href={`https://shamela.ws/book/${b.at[0]}/${b.at[1]}`} target="_blank" rel="noopener noreferrer">
-          <BookOpenText aria-hidden="true" className="size-3" />
-          <bdi>
-            {title}
-            {lang === 'ar' ? '، ' : ', '}
-            {pick(UI.page)}&nbsp;{b.p}
-          </bdi>
-          <ExternalLink aria-hidden="true" className="size-2.5 opacity-60" />
-        </a>
-      </figcaption>
-    </figure>
-  )
-}
-
-function Body({ p }: { p: QwPoint }) {
-  const { pick } = useI18n()
-  return (
-    <>
-      <p className="mt-2 max-w-3xl leading-relaxed text-pretty text-ink-2">{q(pick(p.text))}</p>
-      <Chips refs={p.r} level={p.l} />
-      {(p.quotes || p.books) && (
-        <div className="mt-4 grid gap-3">
-          {p.quotes?.map((d) => <DuaCard key={d.id} d={d} compact />)}
-          {p.books?.map((b) => <BookCard key={b.id} b={b} />)}
-        </div>
-      )}
-      {p.more && (
-        <p className="mt-3">
-          <A href={p.more.href} className="inline-flex items-center gap-1.5 text-sm font-medium text-gold hover:text-gold-2">
-            <Link2 aria-hidden="true" className="size-3.5" /> {pick(p.more.label)}
-          </A>
-        </p>
-      )}
-    </>
   )
 }
 

@@ -10,6 +10,7 @@ import { ADHKAR, DAY_PARTS, FRIDAY, PRAYERS } from '../src/data/awqat.ts'
 import { parseRef } from '../src/data/sources.ts'
 import { HOUR_PARTS, HOUR_QUOTES } from '../src/data/hour.ts'
 import { HIJRI_QUOTES, HIJRI_REFS } from '../src/data/hijri.ts'
+import { MONTH_BOOKS, MONTH_QUOTES, MONTH_REFS } from '../src/data/arabicMonths.ts'
 import { SALAT_QUOTES, SALAT_REFS } from '../src/data/salat.ts'
 import { FAST_QUOTES, FAST_REFS } from '../src/data/fasting.ts'
 import { SALAT_MORE_QUOTES, SALAT_MORE_REFS } from '../src/data/salatMore.ts'
@@ -98,6 +99,8 @@ const items = [
   ...HOUR_QUOTES,
   // 2.8.0: the Hijri calendar, its months and the two Eids
   ...HIJRI_QUOTES,
+  // 2.24.0: the names of the months, and the four sacred months
+  ...MONTH_QUOTES,
   // 2.10.0: the prayer, the ablution and the Sunnah prayers
   ...SALAT_QUOTES,
   ...FAST_QUOTES,
@@ -132,6 +135,7 @@ refsOnly.push(
   ...Object.entries(WHY_MENTIONED).map(([id, w]) => ({ where: `nature/${id}`, r: w.r })),
   ...HOUR_PARTS.flatMap((p) => p.steps.map((st) => ({ where: `hour/${p.id}/${st.id}`, r: st.r }))),
   ...HIJRI_REFS,
+  ...MONTH_REFS,
   ...SALAT_REFS,
   ...FAST_REFS,
   ...SALAT_MORE_REFS,
@@ -198,7 +202,7 @@ for (const it of refsOnly) {
 
 // Sentences copied from the classical books: each must be on the page it names (text of al-Maktaba al-Shamela, read
 // through turath.io, which uses the same numbering as the shamela.ws links of the site).
-for (const b of [...QURAN_WRITING_BOOKS, ...ORIGIN_BOOKS, ...WORLD_BOOKS]) {
+for (const b of [...QURAN_WRITING_BOOKS, ...ORIGIN_BOOKS, ...WORLD_BOOKS, ...MONTH_BOOKS]) {
   const [book, page] = b.at
   let text = null
   for (let i = 0; i < 3 && !text; i++) {
